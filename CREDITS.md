@@ -1,6 +1,14 @@
-## Credits ✨
+## Créditos ✨
 
-Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/en/reference/emoji-key/)):
+### Traducción al español
+- Traducción no oficial de [andyu19](https://github.com/andyu19), hecha con ayuda de inteligencia artificial (Claude).
+- Nombres oficiales en español de Pokémon, movimientos, habilidades y objetos: [PokéAPI](https://github.com/PokeAPI/pokeapi).
+
+### Pokémon Super Emerald
+- Juego original de [LiderMorti00](https://github.com/LiderMorti00/SuperEmerald). Los créditos de sus recursos están al final de esta página.
+
+### pokeemerald-expansion
+Gracias a todas estas personas maravillosas ([significado de los emojis, en inglés](https://allcontributors.org/en/reference/emoji-key/)):
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
 <!-- prettier-ignore-start -->
@@ -122,48 +130,48 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/e
 <!-- prettier-ignore-end -->
 
 <!-- ALL-CONTRIBUTORS-LIST:END -->
-This project follows the [all-contributors](https://github.com/all-contributors/allcontributors.org) specification. Contributions of any kind welcome!
+`pokeemerald-expansion` sigue la especificación [all-contributors](https://github.com/all-contributors/allcontributors.org). ¡Se agradece cualquier tipo de contribución!
 
-## Other Credits
-### Mega Evolution Overworld Sprite Credits:
+## Otros créditos
+### Sprites de mapa de las megaevoluciones:
 - [princess-phoenix](https://www.deviantart.com/princess-phoenix)
 - [larryturbo](https://www.deviantart.com/larryturbo)
 - [kidkatt](https://www.deviantart.com/kidkatt)
 
-## Resources
-- [Sugimori Palettes and Sprites](https://www.pokecommunity.com/showthread.php?t=336945)
-- [DS Style Gen VI Sprites](https://www.pokecommunity.com/showthread.php?t=314422)
-- [Gen VII and Beyond Sprites](https://www.pokecommunity.com/showthread.php?t=368703)
-- Some icons ripped from [Pokemon Gaia](https://www.pokecommunity.com/showthread.php?t=326118)
-- [Data Files](https://www.pokecommunity.com/showthread.php?t=417909)
+## Recursos
+- [Paletas y sprites de Sugimori](https://www.pokecommunity.com/showthread.php?t=336945)
+- [Sprites de la sexta generación al estilo de DS](https://www.pokecommunity.com/showthread.php?t=314422)
+- [Sprites de la séptima generación en adelante](https://www.pokecommunity.com/showthread.php?t=368703)
+- Algunos iconos extraídos de [Pokemon Gaia](https://www.pokecommunity.com/showthread.php?t=326118)
+- [Archivos de datos](https://www.pokecommunity.com/showthread.php?t=417909)
 - [Complete FireRed Upgrade](https://github.com/Skeli789/Complete-Fire-Red-Upgrade)
 - [pokeemerald](https://github.com/pret/pokeemerald/)
 
-### Super Fire Red: Hoenn overworld sprites in FireRed style
-- "FRHoenn" pack, PokeCommunity thread https://www.pokecommunity.com/threads/436714 (imported with `tools/sfr/import_frhoenn.py`)
-- Its credits: Game Freak (original sprites and designs), The Spriters Resource, Kalarie (overworld references), Jaizu, Citrus Bolt, PokeCommunity Discord
+### Super Fire Red: sprites de mapa de Hoenn al estilo de Rojo Fuego
+- Paquete «FRHoenn», hilo de PokeCommunity https://www.pokecommunity.com/threads/436714 (importado con `tools/sfr/import_frhoenn.py`)
+- Sus créditos: Game Freak (sprites y diseños originales), The Spriters Resource, Kalarie (referencias de sprites de mapa), Jaizu, Citrus Bolt, PokeCommunity Discord
 
-### Super Fire Red: Hoenn tilesets and maps in FireRed style
-- [Hoenn_FR_Style](https://github.com/Jaizu/Hoenn_FR_Style): Jaizu, Citrus Bolt, TheDeadHeroAlistair, Poffin_Case (special thanks: Syreldar)
+### Super Fire Red: tilesets y mapas de Hoenn al estilo de Rojo Fuego
+- [Hoenn_FR_Style](https://github.com/Jaizu/Hoenn_FR_Style): Jaizu, Citrus Bolt, TheDeadHeroAlistair, Poffin_Case (agradecimiento especial: Syreldar)
 
-### Super Emerald: battle presentation
+### Super Emerald: presentación de los combates
 
-- [pansygum](https://www.pokecommunity.com/threads/hg-ss-style-battle-screen.434907/): square battle buttons and move panel adapted from the shared Pokémon Essentials graphics.
-- Battle backdrops and platforms adapted from the supplied `Backgrounds.png` sheet.
+- [pansygum](https://www.pokecommunity.com/threads/hg-ss-style-battle-screen.434907/): botones cuadrados de combate y panel de movimientos adaptados de los gráficos compartidos para Pokémon Essentials.
+- Fondos y plataformas de combate adaptados de la hoja `Backgrounds.png` aportada.
 
-### Super Emerald: graphical start menu
+### Super Emerald: menú de inicio gráfico
 
-- [Miriam (miriamlefae)](https://github.com/miriamlefae/pokeemerald-expansion/tree/feat/usm/upcoming): Unbound Style Start Menu and original presentation.
-- Vol: original menu icons used by Miriam’s branch.
-- Brendan: debug and Safari icons, testing, and fixes for the Safari Zone and Battle Pyramid in Miriam’s branch.
-- Hedara: sprite utilities credited by the upstream menu.
-- Quick menu icons reuse the Town Map, Teachy TV, Repel, and return arrow already in Super Emerald. The Running Shoes sprite comes from the field interface graphics in [pret/pokeheartgold](https://github.com/pret/pokeheartgold/blob/1d3ed07c1eb41af5943ac525e734a7217600e243/files/a/0/1/4).
+- [Miriam (miriamlefae)](https://github.com/miriamlefae/pokeemerald-expansion/tree/feat/usm/upcoming): menú de inicio al estilo de Unbound y presentación original.
+- Vol: iconos originales del menú que usa la rama de Miriam.
+- Brendan: iconos de depuración y de la Zona Safari, pruebas y correcciones de la Zona Safari y la Pirámide Batalla en la rama de Miriam.
+- Hedara: utilidades de sprites reconocidas en el menú original.
+- Los iconos del menú rápido reutilizan el Mapa, la Poké Tele, el Repelente y la flecha de volver que ya estaban en Super Emerald. El sprite de las Deportivas procede de los gráficos de la interfaz de mapa de [pret/pokeheartgold](https://github.com/pret/pokeheartgold/blob/1d3ed07c1eb41af5943ac525e734a7217600e243/files/a/0/1/4).
 
-### Super Emerald: HGSS-style Kanto trainer sprites
-- "64x64 Trainer Sprites" pack, shrunk by Greenphx from the HeartGold / SoulSilver and Black / White sprites (The Spriters Resource): Karen, Brock, Misty, Lt. Surge, Erika, Sabrina, Blaine, Koga, Bruno
-- Janine sprites provided by LiderMorti00 (converted with `tools/sfr/convert_rmxp_npc.py`)
-- Janine and Karen overworld sprites converted with `tools/sfr/convert_rmxp_npc.py`
+### Super Emerald: sprites de Entrenadores de Kanto al estilo de HGSS
+- Paquete «64x64 Trainer Sprites», reducido por Greenphx a partir de los sprites de HeartGold / SoulSilver y Negro / Blanco (The Spriters Resource): Karen, Brock, Misty, Lt. Surge, Erika, Sabrina, Blaine, Koga, Bruno
+- Sprites de Sachiko (Janine) aportados por LiderMorti00 (convertidos con `tools/sfr/convert_rmxp_npc.py`)
+- Sprites de mapa de Sachiko (Janine) y Karen convertidos con `tools/sfr/convert_rmxp_npc.py`
 
-### Super Emerald: game data
-- ORAS and HGSS trainers and ORAS wild Pokémon: [Altissimo1's Pokémon pages](https://github.com/Altissimo1/altissimo1.github.io)
-- HGSS wild Pokémon and Kanto League teams: [pret/pokeheartgold](https://github.com/pret/pokeheartgold)
+### Super Emerald: datos del juego
+- Entrenadores de ROZA y HGSS y Pokémon salvajes de ROZA: [páginas de Pokémon de Altissimo1](https://github.com/Altissimo1/altissimo1.github.io)
+- Pokémon salvajes de HGSS y equipos de la Liga de Kanto: [pret/pokeheartgold](https://github.com/pret/pokeheartgold)

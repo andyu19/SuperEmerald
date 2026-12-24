@@ -1,156 +1,169 @@
-# Contributing to pokeemerald-expansion
+# Cómo contribuir
 
-First off, thanks for helping improve `pokeemerald-expansion`! ❤️
+Este repositorio es un fork en español de [Pokémon Super Emerald](https://github.com/LiderMorti00/SuperEmerald), que a su vez se basa en [`pokeemerald-expansion`](https://github.com/rh-hideout/pokeemerald-expansion). Según lo que quieras aportar, el sitio es distinto:
 
-All contributions are encouraged and valued. Please make sure to read the relevant section before making your contribution! It will make it a lot easier for you and the maintainers. We're excited to see your contributions. 🎉
+| Qué quieres hacer | Dónde |
+| --- | --- |
+| Avisar de una errata o corregir un texto en español | En este fork |
+| Avisar de un fallo de Super Emerald que también ocurre en la versión en inglés | En el [proyecto original](https://github.com/LiderMorti00/SuperEmerald) |
+| Mejorar el motor `pokeemerald-expansion` | En el [repositorio de RHH](https://github.com/rh-hideout/pokeemerald-expansion), con las normas de más abajo |
 
-## Large Language Models (AI) Policy
-- All contributions must not be generated or assisted by a large language model (AI). 
-- Your code and text must be made by a human, not a large langage model (LLM). LLM-generated assets (graphics, music, etc.) are also not permitted.
-- If a maintainer believes something was written with LLM assistance, it will be closed.
-- All communication to reviewers (PR descriptions, review responses) must be written by the contributor, not an LLM.
-- Repeat violators of this policy will be banned.
+**Importante**: `pokeemerald-expansion` no acepta contribuciones hechas con ayuda de inteligencia artificial. Esta traducción se ha hecho con esa ayuda, así que no envíes sus textos a ese proyecto.
 
-> What constitutes LLM-assistance?
-- Banned "LLM-assistance" entails using the LLM to write your text and code, or to create assets such as music or graphics.
-- Using an LLM in other ways related to your submission is not encouraged. As this is undetectable, we are asking contributors to be honest. If you do not believe the work involved in the contribution was overwhelmingly performed by humans, do not open a PR.
-- We actively encourage members of the community to learn how they can. While we do not recommend using an LLM to do so, learning is learning, and we have no intention of preventing your contributions.
+---
 
-## Bug Reports
+# Contribuir a pokeemerald-expansion
 
-We use [GitHub](https://github.com/rh-hideout/pokeemerald-expansion/issues?q=sort%3Aupdated-desc+is%3Aissue+is%3Aopen+label%3Abug) issues to track bugs.
+*Lo que sigue es la traducción de la guía de RHH. «Nosotros» se refiere al equipo de `pokeemerald-expansion`. Si hay alguna diferencia, vale la [versión original en inglés](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/CONTRIBUTING.md).*
 
-### What should I do before making a bug report?
+Antes de nada, ¡gracias por ayudar a mejorar `pokeemerald-expansion`! ❤️
 
-- Does your bug occur on the latest unmodified (clean) version of the [`upcoming`](https://github.com/rh-hideout/pokeemerald-expansion/tree/upcoming) or [`master`](https://github.com/rh-hideout/pokeemerald-expansion/tree/master) branch? If not, please do not submit a report - the issue is most likely one introduced by your game.
-- Has somebody else already found this issue? This is best done by searching the [bug tracker](https://github.com/rh-hideout/pokeemerald-expansion/issues?q=label%3Abug) to see if anybody else reported it. If there is already an issue, replying to the exsting issue with more information can help solve the problem.
+Animamos a hacer todo tipo de contribuciones y las valoramos todas. Lee el apartado correspondiente antes de hacer la tuya: será mucho más fácil para ti y para el equipo de mantenimiento. ¡Tenemos ganas de ver lo que aportas! 🎉
 
-### How do I submit a bug report?
+## Normas sobre los grandes modelos de lenguaje (IA)
+- Ninguna contribución puede estar generada o asistida por un gran modelo de lenguaje (IA).
+- Tu código y tus textos tienen que estar hechos por una persona, no por un gran modelo de lenguaje (LLM). Tampoco se permiten recursos generados con un LLM (gráficos, música, etc.).
+- Si alguien del equipo de mantenimiento cree que algo se ha escrito con ayuda de un LLM, se cerrará.
+- Toda la comunicación con quien revisa (descripciones de las PR, respuestas a las revisiones) tiene que escribirla la persona que contribuye, no un LLM.
+- Se expulsará a quien incumpla estas normas repetidamente.
 
-If you run into an issue with the project, open an [issue](https://github.com/rh-hideout/pokeemerald-expansion/issues/new).
+> ¿Qué se considera ayuda de un LLM?
+- La «ayuda de un LLM» prohibida consiste en usarlo para escribir tus textos y tu código o para crear recursos como música o gráficos.
+- No recomendamos usar un LLM para otras tareas relacionadas con tu contribución. Como no se puede detectar, pedimos honestidad. Si no crees que el trabajo de la contribución lo hayan hecho personas de forma abrumadoramente mayoritaria, no abras una PR.
+- Animamos a toda la comunidad a aprender como pueda. No recomendamos usar un LLM para ello, pero aprender es aprender, y no pretendemos impedir tus contribuciones.
 
-The best bug reports have enough information that we won't have to contact you for more information. We welcome all efforts to improve pokeemerald-expansion, but would be very grateful if you completed as much of the checklist as possible in your bug report. This will help other contributiors fix your issue.
+## Informes de errores
 
-### What happens after I submit a bug report?
+Usamos las [incidencias de GitHub](https://github.com/rh-hideout/pokeemerald-expansion/issues?q=sort%3Aupdated-desc+is%3Aissue+is%3Aopen+label%3Abug) para llevar el registro de los errores.
 
-- A maintainer will [label](https://github.com/rh-hideout/pokeemerald-expansion/labels) the bug report.
-- A maintainer will try to reproduce the bug with your provided steps.
-    - If there are no reproduction steps or no obvious way to reproduce the issue, somebody will ask you for those steps. Until the bug can be reproduced, the bug will retain the `bug:unconfirmed` label. Unconfirmed bugs are less likely to get fixed.
-- If the team is able to reproduce the bug, it will be labeled `bug:confirmed`, and the bug will be left to be [fixed by someone](#Pull-Requests).
-    - If the issue is particularly game-breaking, a maintainer will add it to a future version's [milestone](), meaning that version will not be released until the problem is solved.
+### ¿Qué debo hacer antes de informar de un error?
 
-## Feature Requests
+- ¿Ocurre el error en la última versión sin modificar (limpia) de la rama [`upcoming`](https://github.com/rh-hideout/pokeemerald-expansion/tree/upcoming) o [`master`](https://github.com/rh-hideout/pokeemerald-expansion/tree/master)? Si no es así, no envíes el informe: lo más probable es que el problema venga de tu juego.
+- ¿Ha encontrado ya alguien este problema? Lo mejor es buscarlo en el [registro de errores](https://github.com/rh-hideout/pokeemerald-expansion/issues?q=label%3Abug). Si ya existe una incidencia, responder en ella con más información puede ayudar a resolverla.
 
-This section guides you through submitting a feature request for pokeemerald-expansion, **including completely new features and minor improvements to existing functionality**. Following these guidelines will help maintainers and the community to understand your suggestion and find related suggestions.
+### ¿Cómo envío un informe de error?
 
-- We use [GitHub](https://github.com/rh-hideout/pokeemerald-expansion/issues?q=sort%3Aupdated-desc+is%3Aissue+is%3Aopen+label%3Afeature-request) issues to track feature requests.
+Si encuentras un problema en el proyecto, abre una [incidencia](https://github.com/rh-hideout/pokeemerald-expansion/issues/new).
 
-### What should I do before making a feature request?
+Los mejores informes tienen información suficiente para que no tengamos que pedirte más. Agradecemos cualquier esfuerzo por mejorar pokeemerald-expansion, pero te estaríamos muy agradecidos si completaras todo lo posible la lista del informe. Así será más fácil que alguien arregle el problema.
 
-- Make sure your request is in [pokeemerald-expansion's scope](docs/team_procedures/scope.md) - if it is not clear if something is in scope, you can start a discussion thread in the [#pr-discussions](https://discord.com/channels/419213663107416084/1102784418369785948) channel of the [the RHH Discord Server](https://discord.gg/6CzjAG6GZk).
+### ¿Qué pasa después de enviar un informe de error?
 
-### What should I do before making a feature request?
+- Alguien del equipo de mantenimiento [etiquetará](https://github.com/rh-hideout/pokeemerald-expansion/labels) el informe.
+- Alguien del equipo de mantenimiento intentará reproducir el error con los pasos que hayas indicado.
+    - Si no hay pasos o no está claro cómo reproducirlo, te los pediremos. Hasta que se pueda reproducir, el error conservará la etiqueta `bug:unconfirmed`. Es menos probable que se arreglen los errores sin confirmar.
+- Si el equipo consigue reproducirlo, recibirá la etiqueta `bug:confirmed` y quedará a la espera de que [alguien lo arregle](#pull-requests).
+    - Si el problema es especialmente grave, alguien del equipo lo añadirá al hito de una versión futura, lo que significa que esa versión no se publicará hasta resolverlo.
 
-- Read the [documentation](https://rh-hideout.github.io/pokeemerald-expansion/) to find out if the functionality is already covered, maybe by an individual configuration.
-- Perform a [search](https://github.com/rh-hideout/pokeemerald-expansion/issues) to see if the feature has already been requested. If it has, add a comment to the existing issue instead of opening a new one.
+## Peticiones de características
 
-### How do I submit a feature request?
+Este apartado explica cómo pedir una característica para pokeemerald-expansion, **ya sea algo totalmente nuevo o una pequeña mejora de algo que ya existe**. Si sigues estas indicaciones, será más fácil entender tu sugerencia y encontrar otras relacionadas.
 
-To request a feature to be added to the project, open a [feature request](https://github.com/rh-hideout/pokeemerald-expansion/issues/new).
+- Usamos las [incidencias de GitHub](https://github.com/rh-hideout/pokeemerald-expansion/issues?q=sort%3Aupdated-desc+is%3Aissue+is%3Aopen+label%3Afeature-request) para llevar el registro de las peticiones.
 
-### What happens after I submit a feature request?
+### ¿Qué debo hacer antes de pedir una característica?
 
-- A maintainer will [label](https://github.com/rh-hideout/pokeemerald-expansion/labels) the issue.
-- If the feature request is out of [scope](docs/team_procedures/scope.md), it will be closed.
-- if the request is in scope, any other contributor can volunteer to [fufill it via a pull request](#Pull-Requests). When the request is filled, the request will be closed.
+- Asegúrate de que tu petición entra en el [ámbito de pokeemerald-expansion](docs/team_procedures/scope.md). Si no lo tienes claro, puedes abrir un hilo en el canal [#pr-discussions](https://discord.com/channels/419213663107416084/1102784418369785948) del [servidor de Discord de RHH](https://discord.gg/6CzjAG6GZk).
+- Lee la [documentación](https://rh-hideout.github.io/pokeemerald-expansion/) para saber si la función ya existe, quizá como una opción de configuración.
+- [Busca](https://github.com/rh-hideout/pokeemerald-expansion/issues) si alguien ha pedido ya esa característica. Si es así, añade un comentario a la incidencia existente en lugar de abrir otra.
 
-## Pull Requests
+### ¿Cómo envío una petición?
 
-If you have read all of this and still need help, feel free to start a thread in #pr-discussions of the Discord server or ask questions in #expansion-dev.
+Para pedir que se añada una característica al proyecto, abre una [petición](https://github.com/rh-hideout/pokeemerald-expansion/issues/new).
 
-### What should I do before starting a pull request?
+### ¿Qué pasa después de enviar una petición?
 
-- If you're new to git and GitHub, [Team Aqua's Asset Repo](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/) has a [guide on forking and cloning the repository](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub). Make sure you have a [local copy](INSTALL.md) of `pokeemerald-expansion`.
-- Make sure your contribution is in [scope](docs/team_procedures/scope.md) - if it is not clear if something is in scope, you can start a discussion thread in the [#pr-discussions](https://discord.com/channels/419213663107416084/1102784418369785948) channel of the [the RHH Discord Server!](https://discord.gg/6CzjAG6GZk).
-- Choose a branch to contribute your PR to:
-    - **`master`**: If your PR contains meets any of the following criteria, it should go to `master`:
-      - Fixes for bugs that are currently present in the `master` branch
-      - PR is only documentation updates / changes
-      - PR is only tests
-    - **`upcoming`**: All other pull requests go to `upcoming`.
-- Create a new branch from the most recent version of the branch you've chosen.
-- If your contribution introduces, removes, or changes a lot of existing code, we reccomend getting a maintainer to agree to review it before you start on the work! We have a table that lists all [current maintainers and their areas of expertise](#maintainers).
+- Alguien del equipo de mantenimiento [etiquetará](https://github.com/rh-hideout/pokeemerald-expansion/labels) la incidencia.
+- Si la petición queda fuera del [ámbito](docs/team_procedures/scope.md), se cerrará.
+- Si entra en el ámbito, cualquier otra persona puede ofrecerse a [realizarla mediante una pull request](#pull-requests). Cuando se complete, se cerrará la petición.
 
-### How do I submit a pull request?
+## Pull requests
 
-#### 1. Get a working local copy
-If you haven't already, follow [INSTALL.md](INSTALL.md) to get a working local copy of `pokeemerald-expansion`.
+Si has leído todo esto y sigues necesitando ayuda, puedes abrir un hilo en #pr-discussions, en el servidor de Discord, o preguntar en #expansion-dev.
 
-#### 2. Set RHH as a remote
-This will designate the main `pokeemerald-expansion` repository as a remote.
+### ¿Qué debo hacer antes de empezar una pull request?
+
+- Si no conoces git ni GitHub, el [repositorio de recursos de Team Aqua](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/) tiene una [guía para hacer un fork y clonar el repositorio](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub). Asegúrate de tener una copia local de `pokeemerald-expansion`.
+- Asegúrate de que tu contribución entra en el [ámbito](docs/team_procedures/scope.md). Si no lo tienes claro, puedes abrir un hilo en el canal [#pr-discussions](https://discord.com/channels/419213663107416084/1102784418369785948) del [servidor de Discord de RHH](https://discord.gg/6CzjAG6GZk).
+- Elige a qué rama enviar tu PR:
+    - **`master`**: si tu PR cumple alguno de estos criterios, envíala a `master`:
+      - Corrige errores que existen ahora mismo en la rama `master`
+      - Solo cambia la documentación
+      - Solo contiene pruebas
+    - **`upcoming`**: todas las demás van a `upcoming`.
+- Crea una rama nueva a partir de la versión más reciente de la rama elegida.
+- Si tu contribución añade, elimina o cambia mucho código existente, te recomendamos que, antes de empezar, alguien del equipo de mantenimiento se comprometa a revisarla. Hay una tabla con [las personas del equipo y sus especialidades](#equipo-de-mantenimiento).
+
+### ¿Cómo envío una pull request?
+
+#### 1. Consigue una copia local que funcione
+Si aún no la tienes, sigue el [INSTALL.md de `pokeemerald-expansion`](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/INSTALL.md).
+
+#### 2. Añade RHH como repositorio remoto
+Esto define el repositorio principal de `pokeemerald-expansion` como repositorio remoto.
 ```bash
-git remote add RHH https://github.com/rh-hideout/pokeemerald-expansion # You can replace RHH with anything you want. This tutorial assumes you used RHH.
+git remote add RHH https://github.com/rh-hideout/pokeemerald-expansion # Puedes cambiar RHH por lo que quieras. Esta guía supone que has usado RHH.
 ```
 
-#### 3. Create a new branch
-This will create a new branch and switch to it.
+#### 3. Crea una rama nueva
+Esto crea una rama y te cambia a ella.
 ```bash
-git switch -c newFeature # the name newFeature can be anything you want. This tutorial assumes you used newFeature.
+git switch -c newFeature # Puedes cambiar newFeature por el nombre que quieras. Esta guía supone que has usado newFeature.
 ```
 
-#### 4. Copy your target branch to your new branch
-This will change your new branch to match the latest version of your chosen target branch.
+#### 4. Copia la rama de destino en tu rama nueva
+Esto deja tu rama igual que la última versión de la rama de destino que hayas elegido.
 ```bash
-git reset --hard upcoming # If your PR is going to target master, replace upcoming with master.
+git reset --hard upcoming # Si tu PR va dirigida a master, cambia upcoming por master.
 ```
 
-#### 5. Implement your code
-All of your work should go on this new, clean branch. If you already started work on a different branch, you can [cherry-pick](https://git-scm.com/docs/git-cherry-pick) you old commits onto this new branch, or just copy and paste the changes from the original files.
+#### 5. Escribe tu código
+Todo tu trabajo debe ir en esta rama nueva y limpia. Si ya habías empezado en otra, puedes traer tus commits antiguos con [cherry-pick](https://git-scm.com/docs/git-cherry-pick) o copiar y pegar los cambios desde los archivos originales.
 
-##### Popular Features / Feature Branches
+##### Características populares y sus ramas
 
-If you are implementing functionality from a known community feature branch, it is **strongly** recommended that you open a discussion thread _before_ starting. There are some situations where maintainers would ask you to use the existing feature branch as a base, and others where maintainers would want a feature to be written from scratch.
+Si vas a añadir algo que ya existe en una rama conocida de la comunidad, te recomendamos **encarecidamente** que abras un hilo de debate _antes_ de empezar. A veces el equipo te pedirá que partas de la rama existente y otras preferirá que se escriba desde cero.
 
-This changes on a case by case basis.
+Depende de cada caso.
 
-#### 6. Push your changes
-When you push your first commit, you'll need to push the new branch to the remote repo.
+#### 6. Sube tus cambios
+Cuando subas tu primer commit, tendrás que crear también la rama en el repositorio remoto.
 ```bash
 git push --set-upstream origin newFeature
 ```
 
-#### 7. Open Pull Request
-Once your work is complete and pushed to the branch on Github, you can open a [pull request from your branch](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork), targeting the branch you've chosen from `pokeemerald-expansion`. Please fill out the pull request description as completely as possible.
+#### 7. Abre la pull request
+Cuando hayas terminado y subido tu trabajo a la rama en GitHub, puedes abrir una [pull request desde tu rama](https://docs.github.com/es/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork) hacia la rama de `pokeemerald-expansion` que hayas elegido. Rellena la descripción de la forma más completa posible.
 
-### What happens after I submit a pull request?
+### ¿Qué pasa después de enviar una pull request?
 
-A maintainer will then assign themselves as a reviewer of your pull request, and may provide feedback in the form of a PR review.
+Alguien del equipo de mantenimiento se asignará la revisión y puede que te haga comentarios en una revisión de la PR.
 
-Contributors are responsible for responding to and updating their branch by addressing the feedback in the review. Contributors are also responsible for making sure the branch passes the checklist at all times.
+Quien contribuye es responsable de responder a la revisión y de actualizar su rama con los cambios pedidos. También es responsable de que la rama cumpla en todo momento la lista de comprobación.
 
-Once a maintainer has begun reviewing your PR, **please** do not force-push new changes - normal pushes are fine. Do not worry about git history - we squash most incoming changes.
+Cuando alguien haya empezado a revisar tu PR, **por favor**, no subas cambios nuevos con force-push; los push normales no son un problema. No te preocupes por el historial de git: agrupamos en un solo commit casi todos los cambios que recibimos.
 
-Maintainers will measure the submitted pull request against a [merge checklist](docs/team_procedures/merge_checklist.md).
+El equipo de mantenimiento comparará la pull request con una [lista de comprobación previa a la fusión](docs/team_procedures/merge_checklist.md).
 
-Once all items on the merge checklist are true, the branch will be merged in.
+Cuando se cumplan todos los puntos de la lista, se fusionará la rama.
 
 
-## Maintainers
+## Equipo de mantenimiento
 
-This list was last updated 2026 May 2.
+Lista actualizada por última vez el 2 de mayo de 2026.
 
-| Name | Discord | Currently Active | Areas of Expertise |
+| Nombre | Discord | En activo | Especialidades |
 | --- | --- | --- | --- |
-| [Alex](https://github.com/AlexOn1ine) | rainonline | ✅ | Battle Engine, Battle AI
-| [PhallenTree](https://github.com/PhallenTree) | phallentree | ✅ | Battle Engine
-| [Jasper](https://github.com/Bassoonian) | bassoonian | ✅ | Berries, Day / Night System, Followers, Feature Branches
-| [MGriffin](https://github.com/mrgriffin) | mgriffin | ✅ | Tests, Trainer Control
-| [psf](https://github.com/pkmnsnfrn) | pkmnsnfrn | ✅ | Rematches, Difficulty, Trainer Slides, Fake RTC, Fishing Minigames, Imperial / Metric, OW Item Balls, Sky Battles, Defog
-| [Hedara](https://github.com/hedara90) | hedara | ✅ | Compression, Sprites
-| [Pawkkie](https://github.com/Pawkkie) | pawkkie | ✅ | Battle AI
-| [SBird](https://github.com/SBird1337) | karathan | ✅ | Dynamic Multichoice, Damage Calculation, Animations, Trainer Control, Tests
-| [Jamie](https://github.com/FosterProgramming) | foster_harmony | ✅ | Overworld, Tests, Day / Night System, Dexnav, Battle Frontier, HGSS Dex, Pokerus, Learnsets, Mon Generation, Vs Seeker
-| [grintoul](https://github.com/grintoul1) | grintoul | ✅ | Tests, Battle AI, Battle Engine, Overworld, Trainer Slides, Follower NPCs, Multi Battles
+| [Alex](https://github.com/AlexOn1ine) | rainonline | ✅ | Motor de combate, IA de combate
+| [PhallenTree](https://github.com/PhallenTree) | phallentree | ✅ | Motor de combate
+| [Jasper](https://github.com/Bassoonian) | bassoonian | ✅ | Bayas, Sistema de día y noche, Pokémon que te siguen, Ramas de características
+| [MGriffin](https://github.com/mrgriffin) | mgriffin | ✅ | Pruebas, Control de Entrenadores
+| [psf](https://github.com/pkmnsnfrn) | pkmnsnfrn | ✅ | Revanchas, Dificultad, Mensajes de Entrenador, Reloj simulado, Minijuegos de pesca, Unidades imperiales y métricas, Objetos en el mapa, Combates aéreos, Despejar
+| [Hedara](https://github.com/hedara90) | hedara | ✅ | Compresión, Sprites
+| [Pawkkie](https://github.com/Pawkkie) | pawkkie | ✅ | IA de combate
+| [SBird](https://github.com/SBird1337) | karathan | ✅ | Menús de opciones dinámicos, Cálculo de daño, Animaciones, Control de Entrenadores, Pruebas
+| [Jamie](https://github.com/FosterProgramming) | foster_harmony | ✅ | Mapa, Pruebas, Sistema de día y noche, Dexnav, Frente Batalla, Pokédex de HGSS, Pokerus, Movimientos por especie, Generación de Pokémon, Buscapelea
+| [grintoul](https://github.com/grintoul1) | grintoul | ✅ | Pruebas, IA de combate, Motor de combate, Mapa, Mensajes de Entrenador, Personajes que te siguen, Combates múltiples
 
-## Attribution
-This guide is based on the [contributing.md](https://contributing.md/generator)!
+## Atribución
+Esta guía se basa en la de [contributing.md](https://contributing.md/generator).

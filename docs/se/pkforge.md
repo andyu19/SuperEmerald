@@ -1,54 +1,63 @@
-# PKForge compatibility
+# Compatibilidad con PKForge
 
-Super Emerald is based on pokeemerald-expansion 1.18.0. The regular PC
-holds 15 boxes of 30 Pokémon. The current save is 128 KiB and includes
-two rotating save slots. The game reads older 14-box storage as well.
+Super Emerald se basa en pokeemerald-expansion 1.18.0. El PC normal tiene
+15 cajas de 30 Pokémon. La partida actual ocupa 128 KiB e incluye dos
+ranuras de guardado que se alternan. El juego también lee el formato
+antiguo de 14 cajas.
 
-The current PC format needs a dedicated profile. The storage sectors use
-signature `0x08015025`. The legacy signature is `0x08012025`.
-Each packed box record omits the Pokémon's two-byte checksum at
-`BoxPokemon.checksum`. The game reconstructs that field after a successful
-read. Each sector has a 3,968-byte data area. The checksum covers the used bytes
-in that sector according to the packed or legacy layout.
-The buffer contains the active box index, packed records, names, wallpapers
-and fusion data. Sector stride, rotation, footer fields and the SaveBlock3
-chunks are defined in [save.h](../../include/save.h). The transfer and legacy
-paths are in [save.c](../../src/save.c). Species, forms, moves, items and
-abilities use this project's constants.
+El formato actual del PC necesita un perfil propio. Los sectores de
+almacenamiento usan la firma `0x08015025`. La firma antigua es `0x08012025`.
+Cada registro comprimido de las cajas omite la suma de comprobación de dos
+bytes del Pokémon, que está en `BoxPokemon.checksum`. El juego la reconstruye
+después de leer bien el registro. Cada sector tiene una zona de datos de
+3968 bytes. La suma de comprobación abarca los bytes usados en ese sector,
+según el formato comprimido o el antiguo.
+El búfer contiene el índice de la caja activa, los registros comprimidos, los
+nombres, los fondos y los datos de fusión. El tamaño de los sectores, la
+rotación, los campos del pie y los fragmentos de SaveBlock3 están definidos en
+[save.h](../../include/save.h). Las rutas de transferencia y del formato
+antiguo están en [save.c](../../src/save.c). Las especies, formas, movimientos,
+objetos y habilidades usan las constantes de este proyecto.
 
-PKForge's generic adapter selects sections with the legacy signature and
-expects full-sized Pokémon records. It cannot locate the packed PC sectors.
+El adaptador genérico de PKForge elige las secciones con la firma antigua y
+espera registros de Pokémon de tamaño completo. No puede localizar los sectores
+comprimidos del PC.
 
-A profile should round-trip a disposable save before enabling writes.
-Test the first and last Box 15 slots, a shiny Pokémon, a regional
-form, a held item and a nicknamed Pokémon. Reopen the returned save in
-the game and verify that the party, other boxes and progress are intact.
-Use [PKForge's developer reference](https://pkforgeapp.com/wiki/for-rom-hack-developers/)
-for the profile requirements and the [support list](https://pkforgeapp.com/wiki/rom-hacks/)
-for released compatibility.
+Un perfil debería leer y volver a escribir sin cambios una partida desechable
+antes de permitir la escritura. Prueba el primer y el último hueco de la
+caja 15, un Pokémon variocolor, una forma regional, un objeto equipado y un
+Pokémon con mote. Vuelve a abrir en el juego la partida resultante y comprueba
+que el equipo, las demás cajas y el progreso siguen intactos.
+Consulta la [guía para desarrolladores de PKForge](https://pkforgeapp.com/wiki/for-rom-hack-developers/)
+para conocer los requisitos del perfil y la [lista de juegos compatibles](https://pkforgeapp.com/wiki/rom-hacks/)
+para saber cuáles están publicados (ambas en inglés).
 
-## Adapter design
+## Diseño del adaptador
 
-1. Detect Super Emerald before the generic expansion profile. Recognize
-   sections 0–4 by `0x08012025` and PC sections 5–13 by `0x08015025`.
-   Select a complete, checksum-valid generation from one 14-sector slot.
-   The same save may contain a legacy generation in the other slot.
-2. Feed the unpacked records to the existing expansion codec. The packed
-   PC has 35,651 bytes, including names, wallpapers and fusion data. Box
-   records are 78 bytes on disk and expand to 80 bytes by restoring the
-   checksum at offset 28. The encrypted data starts at offset 32 after
-   expansion. Party records are 100 bytes and keep their original codec.
-   In the current build, SaveBlock1 stores the party count at byte 564
-   and the party at byte 568. Use the ROM's ID tables for species, forms,
-   moves, items and abilities.
-3. For a Bank deposit or return, repack the target record, write only the
-   affected sectors in the selected slot, and recompute their checksums.
-   Preserve the backup generation and the SaveBlock3 chunks that follow
-   each sector's data. Start by validating read-only recognition before
-   enabling edits or transfers.
+1. Detecta Super Emerald antes que el perfil genérico de la expansión. Reconoce
+   las secciones 0–4 por `0x08012025` y las secciones del PC, 5–13, por
+   `0x08015025`. Elige una generación completa y con sumas de comprobación
+   válidas de una ranura de 14 sectores. La misma partida puede contener una
+   generación antigua en la otra ranura.
+2. Pasa los registros descomprimidos al códec existente de la expansión. El PC
+   comprimido ocupa 35 651 bytes, con nombres, fondos y datos de fusión. Los
+   registros de las cajas ocupan 78 bytes en disco y pasan a 80 al restaurar la
+   suma de comprobación en la posición 28. Los datos cifrados empiezan en la
+   posición 32 después de la expansión. Los registros del equipo ocupan 100
+   bytes y conservan su códec original. En la compilación actual, SaveBlock1
+   guarda el número de Pokémon del equipo en el byte 564 y el equipo en el
+   byte 568. Usa las tablas de identificadores de la ROM para especies, formas,
+   movimientos, objetos y habilidades.
+3. Para depositar en el Banco o devolver desde él, vuelve a comprimir el
+   registro de destino, escribe solo los sectores afectados de la ranura elegida
+   y recalcula sus sumas de comprobación. Conserva la generación de respaldo y
+   los fragmentos de SaveBlock3 que siguen a los datos de cada sector. Empieza
+   por validar el reconocimiento en modo de solo lectura antes de permitir
+   ediciones o transferencias.
 
-A disposable mGBA save with two valid generations was used to swap the
-first and last records of Box 15. Only the active PC sector and its
-checksum changed. The game reopened the edited save with the Alolan
-Vulpix's held item and the Lapras's shiny status intact. This verifies
-the save-format operation outside PKForge.
+El proyecto original usó una partida desechable de mGBA con dos generaciones
+válidas para intercambiar el primer y el último registro de la caja 15. Solo
+cambiaron el sector activo del PC y su suma de comprobación. El juego volvió a
+abrir la partida editada con el objeto equipado del Vulpix de Alola y el
+variocolor del Lapras intactos. Esto comprueba la operación sobre el formato de
+guardado fuera de PKForge.

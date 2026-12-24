@@ -1,69 +1,69 @@
-# Instructions for macOS
-1. If the Xcode Command Line Tools are not installed, download the tools [here](https://developer.apple.com/xcode/resources/), open your Terminal, and run the following command:
+# Instrucciones para macOS
+1. Si no tienes instaladas las Xcode Command Line Tools, descárgalas [aquí](https://developer.apple.com/xcode/resources/), abre el Terminal y ejecuta este comando:
 
     ```bash
     xcode-select --install
     ```
 
-2.  - If libpng is **not installed**, then go to [Installing libpng (macOS)](#installing-libpng-macos).
-    - If pkg-config is **not installed**, then go to [Installing pkg-config (macos)](#installing-pkg-config-macos).
-    - If devkitARM is **not installed**, then go to [Installing devkitARM (macOS)](#installing-devkitarm-macos).
-    - Otherwise, **open the Terminal** and go to [Choosing where to store pokeemerald-expansion (macOS)](#choosing-where-to-store-pokeemerald-expansion-macos)
+2.  - Si **no tienes instalado** libpng, ve a [Instalar libpng (macOS)](#instalar-libpng-macos).
+    - Si **no tienes instalado** pkg-config, ve a [Instalar pkg-config (macOS)](#instalar-pkg-config-macos).
+    - Si **no tienes instalado** devkitARM, ve a [Instalar devkitARM (macOS)](#instalar-devkitarm-macos).
+    - Si ya lo tienes todo, **abre el Terminal** y ve a [Compilar Super Emerald en español](../../../INSTALL.md#compilar-super-emerald-en-español).
 
-3. **Optional: To run tests**, if the homebrew environment is not installed, install the package manager using [this reference](https://brew.sh). Open your terminal and run the following commands:
+3. **Opcional, para ejecutar las pruebas**: si no tienes Homebrew, instala este gestor de paquetes con [esta guía](https://brew.sh). Abre el Terminal y ejecuta estos comandos:
 
     ```bash
     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
     brew install coreutils
     ```
 
-4. **Optional: To run tests via Rosetta**
-    - You probably don't want to do this as it's much slower. Most users can use native tools, but some may have other reasons to use this setup such as working with Intel-only custom tooling.
-    - You will need an Intel-compatible homebrew installation. Understanding how to get one can be found [here](https://github.com/Homebrew/brew/issues/9173#issuecomment-729206868).
-    - Install `coreutils` like in step 3, but using your Intel-compatible installation of homebrew.
+4. **Opcional, para ejecutar las pruebas con Rosetta**
+    - Lo más probable es que no te interese, porque es mucho más lento. A casi todo el mundo le sirven las herramientas nativas, pero puede haber motivos para usar esta configuración, como trabajar con herramientas propias que solo funcionan en Intel.
+    - Necesitas una instalación de Homebrew compatible con Intel. [Aquí](https://github.com/Homebrew/brew/issues/9173#issuecomment-729206868) se explica cómo conseguirla (en inglés).
+    - Instala `coreutils` como en el paso 3, pero con la instalación de Homebrew compatible con Intel.
 
-### Installing libpng (macOS)
+### Instalar libpng (macOS)
 <details>
-    <summary><i>Note for advanced users...</i></summary>
+    <summary><i>Nota para usuarios avanzados...</i></summary>
 
->   This guide installs libpng via Homebrew as it is the easiest method, however advanced users can install libpng through other means if they so desire.
+>   Esta guía instala libpng con Homebrew porque es el método más sencillo, pero puedes instalarlo por otros medios si lo prefieres.
 </details>
 
-1. Open the Terminal.
-2. If Homebrew is not installed, then install [Homebrew](https://brew.sh/) by following the instructions on the website.
-3. Run the following command to install libpng.
+1. Abre el Terminal.
+2. Si no tienes [Homebrew](https://brew.sh/), instálalo siguiendo las instrucciones de su página.
+3. Ejecuta este comando para instalar libpng.
 
     ```bash
     brew install libpng
     ```
-    libpng is now installed.
+    Ya tienes libpng.
 
-    Continue to [Installing pkg-config (macOS)](#installing-pkg-config-macos) if **pkg-config is not installed**. Otherwise, continue to [Installing devkitARM (macOS)](#installing-devkitarm-macos) if **devkitARM is not installed**.
+    Continúa en [Instalar pkg-config (macOS)](#instalar-pkg-config-macos) si **no tienes pkg-config**. Si ya lo tienes, continúa en [Instalar devkitARM (macOS)](#instalar-devkitarm-macos) si **no tienes devkitARM**.
 
-    If both pkg-config and devkitARM are already installed, go to [Choosing where to store pokeemerald-expansion (macOS)](#choosing-where-to-store-pokeemerald-expansion-macos).
+    Si ya tienes pkg-config y devkitARM, ve a [Compilar Super Emerald en español](../../../INSTALL.md#compilar-super-emerald-en-español).
 
-### Installing pkg-config (macOS)
+### Instalar pkg-config (macOS)
 <details>
-    <summary><i>Note for advanced users...</i></summary>
+    <summary><i>Nota para usuarios avanzados...</i></summary>
 
->   This guide installs pkg-config via Homebrew as it is the easiest method, however advanced users can install pkg-config through other means if they so desire.
+>   Esta guía instala pkg-config con Homebrew porque es el método más sencillo, pero puedes instalarlo por otros medios si lo prefieres.
 </details>
 
-1. Open the Terminal.
-2. If Homebrew is not installed, then install [Homebrew](https://brew.sh/) by following the instructions on the website.
-3. Run the following command to install libpng.
+1. Abre el Terminal.
+2. Si no tienes [Homebrew](https://brew.sh/), instálalo siguiendo las instrucciones de su página.
+3. Ejecuta este comando para instalar pkg-config.
 
     ```bash
     brew install pkg-config
     ```
-    pkg-config is now installed.
+    Ya tienes pkg-config.
 
-    Continue to [Installing devkitARM (macOS)](#installing-devkitarm-macos) if **devkitARM is not installed**, otherwise, go to [Choosing where to store pokeemerald-expansion (macOS)](#choosing-where-to-store-pokeemerald-expansion-macos).
+    Continúa en [Instalar devkitARM (macOS)](#instalar-devkitarm-macos) si **no tienes devkitARM**. Si ya lo tienes, ve a [Compilar Super Emerald en español](../../../INSTALL.md#compilar-super-emerald-en-español).
 
-### Installing devkitARM (macOS)
-1. Download the `devkitpro-pacman-installer.pkg` package from [here](https://github.com/devkitPro/pacman/releases).
-2. Open the package to install devkitPro pacman.
-3. In the Terminal, run the following commands to install devkitARM:
+### Instalar devkitARM (macOS)
+1. Descarga el paquete `devkitpro-pacman-installer.pkg` [aquí](https://github.com/devkitPro/pacman/releases).
+2. Abre el paquete para instalar devkitPro pacman.
+3. Ejecuta estos comandos en el Terminal para instalar devkitARM:
 
     ```bash
     sudo dkp-pacman -Sy
@@ -71,9 +71,9 @@
     sudo dkp-pacman -S devkitarm-rules
     ```
 
-    The command with gba-dev will ask for the selection of packages to install. Just press Enter to install all of them, followed by entering Y to proceed with the installation.
+    El comando con gba-dev te pedirá que elijas qué paquetes instalar. Pulsa Intro para instalarlos todos y después escribe Y para continuar con la instalación.
 
-4. After the tools are installed, devkitARM must now be made accessible from anywhere by the system. To do so, run the following commands:
+4. Cuando estén instaladas las herramientas, hay que hacer que el sistema encuentre devkitARM desde cualquier carpeta. Para ello, ejecuta estos comandos:
 
     ```bash
     export DEVKITPRO=/opt/devkitpro
@@ -83,9 +83,9 @@
 
     echo "if [ -f ~/.zshrc ]; then . ~/.zshrc; fi" >> ~/.zprofile
     ```
-    *Note: Starting with macOS 10.15, the default Unix shell is now zsh. If you migrated from an older version of macOS, you might still be using bash. You can check my running `echo $0` in the terminal.*
+    *Nota: desde macOS 10.15, el intérprete de comandos predeterminado es zsh. Si has actualizado desde una versión anterior de macOS, puede que sigas usando bash. Lo puedes comprobar ejecutando `echo $0` en el terminal.*
     <details>
-        <summary><i>If your terminal is using bash instead of zsh...</i></summary>
+        <summary><i>Si tu terminal usa bash en lugar de zsh...</i></summary>
 
     ```bash
     export DEVKITPRO=/opt/devkitpro
@@ -97,9 +97,8 @@
     ```
     </details>
 
-### Installing Python (macOS)
-1. Download the latest Python package from [here](https://www.python.org/downloads/).
-2. Open the package to install Python.
+### Instalar Python (macOS)
+1. Descarga la última versión de Python [aquí](https://www.python.org/downloads/).
+2. Abre el paquete para instalar Python.
 
-Python is now installed.
-
+Ya tienes Python. Continúa en [Compilar Super Emerald en español](../../../INSTALL.md#compilar-super-emerald-en-español).

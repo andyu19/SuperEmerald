@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Super Emerald Pokédex</title>
+<title>Pokédex de Super Emerald en español</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -29,16 +29,16 @@ h1,h2,h3,.num{font-family:"Barlow Condensed",Barlow,sans-serif}
 .controls{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .controls input,.controls select{font:16px Barlow,sans-serif;height:44px;border-radius:10px;border:0;padding:0 12px;background:#fff;color:#10231a}
 .controls input{flex:1 1 220px}
-.controls select{flex:0 1 170px}
+.controls select{flex:0 1 210px}
 .controls :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 </style>
 <header class="top">
-  <h1>Super Emerald Pokédex</h1>
-  <p>Base stats, types, abilities, evolutions, moves and wild locations, read from the game's own data. Build {{COMMIT}}.</p>
+  <h1>Pokédex de Super Emerald</h1>
+  <p>Características base, tipos, habilidades, evoluciones, movimientos y localizaciones, leídos de los datos del propio juego. Versión {{COMMIT}}.</p>
   <div class="controls">
-    <input id="q" type="search" placeholder="Search a Pokémon, move or place" aria-label="Search">
-    <select id="type" aria-label="Type"><option value="">All types</option></select>
-    <select id="region" aria-label="Region"><option value="">Any region</option><option>Hoenn</option><option>Johto</option><option>Kanto</option><option>Sevii Islands</option><option>Sinnoh</option><option value="wild">Found in the wild</option><option value="none">Not found in the wild</option></select>
+    <input id="q" type="search" placeholder="Busca un Pokémon, movimiento o lugar" aria-label="Buscar">
+    <select id="type" aria-label="Tipo"><option value="">Todos los tipos</option></select>
+    <select id="region" aria-label="Región"><option value="">Todas las regiones</option><option>Hoenn</option><option>Johto</option><option>Kanto</option><option>Islas Sete</option><option>Sinnoh</option><option value="wild">Aparece en libertad</option><option value="none">No aparece en libertad</option></select>
   </div>
 </header>
 
@@ -72,7 +72,7 @@ h1,h2,h3,.num{font-family:"Barlow Condensed",Barlow,sans-serif}
 .screen{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:22px;margin-top:20px;background:var(--case2);padding:14px;border-radius:18px}
 .panel{background:var(--screen);border-radius:12px;padding:16px 18px}
 .panel h3{margin:0 0 8px;font-size:22px}
-.stat{display:grid;grid-template-columns:64px 40px minmax(0,1fr);gap:8px;align-items:center;font-size:15px;margin:5px 0}
+.stat{display:grid;grid-template-columns:72px 40px minmax(0,1fr);gap:8px;align-items:center;font-size:15px;margin:5px 0}
 .stat b{font-family:"Barlow Condensed",sans-serif;font-size:18px;text-align:right}
 .bar{height:14px;border-radius:7px;background:var(--line);overflow:hidden}
 .bar i{display:block;height:100%;border-radius:7px;transition:width .35s ease}
@@ -102,15 +102,15 @@ td.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 <script>
 {
 const DATA = /*DATA*/null;
-const TYPE_COL = {Normal:'#9a9a6e',Fire:'#e8692c',Water:'#4f7fe6',Electric:'#e0b400',Grass:'#4aa83a',Ice:'#5cbcbc',Fighting:'#b8312a',Poison:'#9a3e9a',Ground:'#c9a24a',Flying:'#8f7fe8',Psychic:'#e8487a',Bug:'#8fa21a',Rock:'#b09a36',Ghost:'#6a548e',Dragon:'#6a3cf0',Dark:'#6a5446',Steel:'#9c9cb8',Fairy:'#e07ab8',Stellar:'#40b5a5'};
-const STAT = ['HP','Attack','Defense','Sp. Atk','Sp. Def','Speed'];
+const TYPE_COL = {Normal:'#9a9a6e',Fuego:'#e8692c',Agua:'#4f7fe6','Eléctrico':'#e0b400',Planta:'#4aa83a',Hielo:'#5cbcbc',Lucha:'#b8312a',Veneno:'#9a3e9a',Tierra:'#c9a24a',Volador:'#8f7fe8','Psíquico':'#e8487a',Bicho:'#8fa21a',Roca:'#b09a36',Fantasma:'#6a548e','Dragón':'#6a3cf0',Siniestro:'#6a5446',Acero:'#9c9cb8',Hada:'#e07ab8',Astral:'#40b5a5'};
+const STAT = ['PS','Ataque','Defensa','At. Esp.','Def. Esp.','Velocidad'];
 const SC = ['#3fae6b','#e8692c','#e0b400','#4f7fe6','#7a6ae0','#e8487a'];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const chip = t => `<span class="tchip" style="background:${TYPE_COL[t]||'#777'}">${esc(t)}</span>`;
 const byKey = new Map(DATA.species.map(s => [s.k, s]));
 const byName = new Map(DATA.species.map(s => [s.n.toLowerCase(), s]));
 const $ = id => document.getElementById(id);
-const types = [...new Set(DATA.species.flatMap(s => s.t))].sort();
+const types = [...new Set(DATA.species.flatMap(s => s.t))].sort((a, b) => a.localeCompare(b, 'es'));
 $('type').insertAdjacentHTML('beforeend', types.map(t => `<option>${esc(t)}</option>`).join(''));
 let current = null;
 
@@ -144,25 +144,25 @@ function show(k, scroll = true) {
   document.querySelectorAll('.row').forEach(b => b.setAttribute('aria-current', b.dataset.k === k));
   const total = s.s.reduce((a, b) => a + b, 0);
   const evoFrom = DATA.species.filter(p => p.ev.some(e => e[2] === s.n));
-  const evoLine = (evoFrom.length ? `<div>From ${evoFrom.map(p => `<button data-go="${esc(p.k)}">${esc(p.n)}</button>`).join(' ')}</div>` : '')
-    + (s.ev.length ? `<div>Into ${s.ev.map(e => `<button data-go="${esc((byName.get(e[2].toLowerCase()) || {}).k || '')}">${esc(e[2])}</button> <span class="empty">${esc(e[0])}${e[1] && e[1] !== '0' ? ' ' + esc(e[1]) : ''}</span>`).join(' ')}</div>` : '')
-    || '<span class="empty">Does not evolve.</span>';
-  const locs = s.loc.length ? `<div class="scroll"><table><thead><tr><th>Region</th><th>Place</th><th>Method</th><th>Levels</th><th>When</th></tr></thead><tbody>${s.loc.map(l =>
-    `<tr><td>${esc(l[0])}</td><td>${esc(l[1])}${l[2] && l[2] !== l[1] ? `<br><span class="empty">${esc(l[2])}</span>` : ''}</td><td>${esc(l[3])}</td><td class="r">${l[4] === l[5] ? l[4] : l[4] + '–' + l[5]}</td><td>${esc(l[6] || 'Any')}</td></tr>`).join('')}</tbody></table></div>`
-    : '<p class="empty">Not found in the wild. It may be a gift, a trade, an evolution, an egg or a Frontier/Contest Pokémon.</p>';
+  const evoLine = (evoFrom.length ? `<div>De ${evoFrom.map(p => `<button data-go="${esc(p.k)}">${esc(p.n)}</button>`).join(' ')}</div>` : '')
+    + (s.ev.length ? `<div>A ${s.ev.map(e => `<button data-go="${esc((byName.get(e[2].toLowerCase()) || {}).k || '')}">${esc(e[2])}</button> <span class="empty">${esc(e[0])}${e[1] && e[1] !== '0' ? ' ' + esc(e[1]) : ''}</span>`).join(' ')}</div>` : '')
+    || '<span class="empty">No evoluciona.</span>';
+  const locs = s.loc.length ? `<div class="scroll"><table><thead><tr><th>Región</th><th>Lugar</th><th>Método</th><th>Niveles</th><th>Cuándo</th></tr></thead><tbody>${s.loc.map(l =>
+    `<tr><td>${esc(l[0])}</td><td>${esc(l[1])}${l[2] && l[2] !== l[1] ? `<br><span class="empty">${esc(l[2])}</span>` : ''}</td><td>${esc(l[3])}</td><td class="r">${l[4] === l[5] ? l[4] : l[4] + '–' + l[5]}</td><td>${esc(l[6] || 'Siempre')}</td></tr>`).join('')}</tbody></table></div>`
+    : '<p class="empty">No aparece en libertad. Puede ser un regalo, un intercambio, una evolución, un huevo o un Pokémon del Frente Batalla o de los Concursos.</p>';
   $('entry').innerHTML = `
     <div class="head"><span class="num">${s.num ? '#' + String(s.num).padStart(4, '0') : ''}</span><h2>${esc(s.n)}</h2><div class="types">${s.t.map(chip).join('')}</div></div>
-    <p class="cat">${s.cat ? esc(s.cat) + ' Pokémon. ' : ''}${esc(s.desc)}</p>
+    <p class="cat">${s.cat ? 'Pokémon ' + esc(s.cat) + '. ' : ''}${esc(s.desc)}</p>
     <div class="screen">
-      <div class="panel"><h3>Base stats</h3>${s.s.map((v, i) => `<div class="stat"><span>${STAT[i]}</span><b>${v}</b><div class="bar"><i style="width:${Math.min(100, v / 2.55)}%;background:${SC[i]}"></i></div></div>`).join('')}
+      <div class="panel"><h3>Características base</h3>${s.s.map((v, i) => `<div class="stat"><span>${STAT[i]}</span><b>${v}</b><div class="bar"><i style="width:${Math.min(100, v / 2.55)}%;background:${SC[i]}"></i></div></div>`).join('')}
         <div class="total">Total <b>${total}</b></div></div>
-      <div class="panel"><h3>Abilities</h3>${s.abk.map((a, i) => { const ab = DATA.abilities[a] || {n: s.ab[i], d: ''}; return `<p class="ab"><b>${esc(ab.n)}${i === 2 && s.abk.length === 3 ? ' (hidden)' : ''}</b><span>${esc(ab.d)}</span></p>`; }).join('')}
-        <h3 style="margin-top:14px">Evolution</h3><div class="evo">${evoLine}</div></div>
+      <div class="panel"><h3>Habilidades</h3>${s.abk.map((a, i) => { const ab = DATA.abilities[a] || {n: s.ab[i], d: ''}; return `<p class="ab"><b>${esc(ab.n)}${i === 2 && s.abk.length === 3 ? ' (oculta)' : ''}</b><span>${esc(ab.d)}</span></p>`; }).join('')}
+        <h3 style="margin-top:14px">Evolución</h3><div class="evo">${evoLine}</div></div>
     </div>
-    <div class="sec"><h3>Where to find it</h3>${locs}</div>
-    <div class="sec"><h3>Level-up moves</h3>${s.lu.length ? `<div class="scroll"><table><thead><tr><th>Lv.</th><th>Move</th><th>Type</th><th>Cat.</th><th>Pow.</th><th>Acc.</th></tr></thead><tbody>${s.lu.map(([l, m]) => moveRow(m, `<td class="r">${l}</td>`)).join('')}</tbody></table></div>` : '<p class="empty">None.</p>'}</div>
-    <div class="sec"><h3>TM, HM and tutor moves</h3>${s.tm.length ? `<div class="tmgrid">${s.tm.map(m => `<span class="tm">${esc(DATA.moves[m].n)}</span>`).join('')}</div>` : '<p class="empty">None.</p>'}</div>
-    <p class="note">Wild data lists the encounter tables the game reads for each map (Kanto uses the FireRed tables). In Sinnoh, some maps add species after the Sinnoh League; those rows say so. Gifts, static encounters, trades and Battle Frontier Pokémon are not listed.</p>`;
+    <div class="sec"><h3>Dónde encontrarlo</h3>${locs}</div>
+    <div class="sec"><h3>Movimientos por nivel</h3>${s.lu.length ? `<div class="scroll"><table><thead><tr><th>Nv.</th><th>Movimiento</th><th>Tipo</th><th>Cat.</th><th>Pot.</th><th>Prec.</th></tr></thead><tbody>${s.lu.map(([l, m]) => moveRow(m, `<td class="r">${l}</td>`)).join('')}</tbody></table></div>` : '<p class="empty">Ninguno.</p>'}</div>
+    <div class="sec"><h3>Movimientos de MT, MO y tutor</h3>${s.tm.length ? `<div class="tmgrid">${s.tm.map(m => `<span class="tm">${esc(DATA.moves[m].n)}</span>`).join('')}</div>` : '<p class="empty">Ninguno.</p>'}</div>
+    <p class="note">Las localizaciones salen de las tablas de encuentros que el juego lee en cada mapa (Kanto usa las de Rojo Fuego). En Sinnoh, algunos mapas añaden especies tras la Liga de Sinnoh, y esas filas lo indican. No se incluyen regalos, encuentros fijos, intercambios ni Pokémon del Frente Batalla.</p>`;
   if (location.hash.slice(1) !== k.toLowerCase().replace(/_/g, '-')) history.replaceState(null, '', '#' + k.toLowerCase().replace(/_/g, '-'));
   if (scroll && window.innerWidth < 760) $('entry').scrollIntoView({behavior: 'smooth'});
 }

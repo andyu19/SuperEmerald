@@ -1,90 +1,91 @@
-# Windows WSL instructions
-## Choosing WSL version
-If you must store your project on the Windows file system (under /mnt/c/), you should use WSL1.
-If you want the best performance and least amount of issues with Windows interfering with compiling the project, use WSL2 and store the project on the Linux file system (under ~/).
-## Installing WSL (Windows 11)
-1. Open [Windows Powershell **as Administrator**](https://i.imgur.com/QKmVbP9.png), and run the following commands (Right Click or Shift+Insert is paste in the Powershell).
+# Instrucciones para Windows con WSL
+## Elegir la versión de WSL
+Si tienes que guardar el proyecto en el sistema de archivos de Windows (dentro de /mnt/c/), usa WSL1.
+Si quieres el mejor rendimiento y los menos problemas posibles entre Windows y la compilación, usa WSL2 y guarda el proyecto en el sistema de archivos de Linux (dentro de ~/).
+## Instalar WSL (Windows 11)
+1. Abre [Windows PowerShell **como administrador**](https://i.imgur.com/QKmVbP9.png) y ejecuta este comando (en PowerShell se pega con clic derecho o con Mayús+Insert).
 
-    *If you are using Windows 11:*
     ```powershell
-	wsl --install -d FedoraLinux-45
+    wsl --install -d FedoraLinux-45
     ```
 
-2. Once the process finishes, restart your machine.
+2. Cuando termine, reinicia el equipo.
 
     <details>
-        <summary><i>Note...</i></summary>
+        <summary><i>Nota...</i></summary>
 
-    >   WSL may open automatically after restarting, but you can ignore it for now.
+    >   Es posible que WSL se abra solo después de reiniciar. De momento puedes ignorarlo.
     </details>
 
-## Installing WSL (Windows 10)
-1. Due to being EOL, Windows 10 may require additional checks. To simply install WSL2 on Windows, open Powershell and run the following command:
+## Instalar WSL (Windows 10)
+1. Windows 10 ya no tiene soporte y puede necesitar algún paso más. Para instalar WSL2, abre PowerShell y ejecuta este comando:
     ```powershell
-	wsl --install -d FedoraLinux-45 --enable-wsl1
+    wsl --install -d FedoraLinux-45 --enable-wsl1
     ```
 
-2. Like before, once the project finishes, restart your machine.
+2. Igual que antes, cuando termine, reinicia el equipo.
 
-3. Open Windows Powershell **as Administrator** again (after restarting), and run the following command to configure Ubuntu to use WSL2.
+3. Después de reiniciar, abre otra vez Windows PowerShell **como administrador** y ejecuta este comando para que Fedora use WSL2.
     ```powershell
     wsl --set-version FedoraLinux-45 2
     ```
 
-4. If PowerShell informs you of updating WSL2's kernel component, kindly follow the steps listed [here](https://learn.microsoft.com/en-us/windows/wsl/install-manual#step-4---download-the-linux-kernel-update-package) under `Step 4 - Download the Linux kernel update package`.
+4. Si PowerShell te avisa de que hay que actualizar el núcleo de WSL2, sigue los pasos que aparecen [aquí](https://learn.microsoft.com/es-es/windows/wsl/install-manual#step-4---download-the-linux-kernel-update-package), en el paso 4, sobre la descarga del paquete de actualización del kernel de Linux.
 
-## Installing dependencies
-Some tips before proceeding:
-- In WSL, Copy and Paste is either done via
-    - **right-click** (selection + right click to Copy, right click with no selection to Paste)
-    - **Ctrl+Shift+C/Ctrl+Shift+V** (enabled by right-clicking the title bar, going to Properties, then checking the checkbox next to "Use Ctrl+Shift+C/V as Copy/Paste").
-- Some of the commands that you'll run will ask for your WSL password and/or confirmation to perform the stated action. This is to be expected, just enter your WSL password and/or the yes action when necessary.
+## Instalar las dependencias
+Algunos consejos antes de seguir:
+- En WSL se copia y se pega de una de estas dos formas:
+    - **clic derecho** (con texto seleccionado, copia; sin nada seleccionado, pega)
+    - **Ctrl+Mayús+C/Ctrl+Mayús+V** (se activa con clic derecho en la barra de título, Propiedades, y marcando la casilla «Usar Ctrl+Mayús+C/V para copiar/pegar»).
+- Algunos de los comandos te pedirán la contraseña de WSL o que confirmes la acción. Es normal: escribe tu contraseña de WSL o responde que sí cuando haga falta.
 
-1. Open **Fedora** (e.g. using Search).
-2. WSL/Fedora will set up its own installation when it runs for the first time. Once WSL/Fedora finishes installing, it will ask for a username and password (to be input in).
+1. Abre **Fedora** (por ejemplo, buscándolo en el menú Inicio).
+2. La primera vez, Fedora terminará de instalarse. Cuando acabe, te pedirá que elijas un nombre de usuario y una contraseña.
     <details>
-        <summary><i>Note...</i></summary>
+        <summary><i>Nota...</i></summary>
 
-    >   When typing in the password, there will be no visible response, but the terminal will still read in input.
+    >   Al escribir la contraseña no verás nada en pantalla, pero el terminal sí la está leyendo.
     </details>
 
-3. Update WSL/Fedora before continuing. Do this by running the following command. These commands will likely take a long time to finish:
+3. Actualiza Fedora antes de continuar con este comando. Es probable que tarde bastante:
 
     ```bash
     sudo dnf update && sudo dnf upgrade
     ```
 
-4. Certain packages are required to build pokeemerald Expansion. Install these packages by running the following command:
+4. Para compilar el juego hacen falta algunos paquetes. Instálalos con este comando:
 
     ```bash
     sudo dnf install gcc g++ arm-none-eabi-binutils-cs arm-none-eabi-gcc-cs arm-none-eabi-newlib git libpng-devel python3
     ```
 
-## Choosing a location to store pokeemerald Expansion, WSL1
-WSL has its own file system that's not natively accessible from Windows, but Windows files *are* accessible from WSL. So you're going to want to store pokeemerald Expansion within Windows.
+## Elegir dónde guardar el proyecto, WSL1
+WSL tiene su propio sistema de archivos, al que no se accede directamente desde Windows. En cambio, los archivos de Windows *sí* se ven desde WSL, así que con WSL1 conviene guardar el proyecto dentro de Windows.
 
-For example, say you want to store pokeemerald Expansion in **C:\Users\\_\<user>_\Desktop\decomps**. First, ensure that the folder already exists. Then, enter this command to **change directory** to said folder, where *\<user>* is your **Windows** username:
+Por ejemplo, supongamos que quieres guardarlo en **C:\Users\\_\<usuario>_\Desktop\decomps**. Primero, asegúrate de que la carpeta existe. Después, usa este comando para **entrar en la carpeta**, donde *\<usuario>* es tu nombre de usuario de **Windows**:
 
 ```bash
-cd /mnt/c/Users/<user>/Desktop/decomps
+cd /mnt/c/Users/<usuario>/Desktop/decomps
 ```
 
 <details>
-    <summary><i>Notes...</i></summary>
+    <summary><i>Notas...</i></summary>
 
->   Note 1: The Windows C:\ drive is called /mnt/c/ in WSL.
->   Note 2: If the path has spaces, then the path must be wrapped with quotations, e.g. `cd "/mnt/c/users/<user>/Desktop/decomp folder"`.
->   Note 3: Windows path names are case-insensitive so adhering to capitalization isn't needed
+>   Nota 1: En WSL, la unidad C:\ de Windows se llama /mnt/c/.
+>   Nota 2: Si la ruta tiene espacios, escríbela entre comillas, por ejemplo `cd "/mnt/c/users/<usuario>/Desktop/carpeta decomp"`.
+>   Nota 3: Las rutas de Windows no distinguen mayúsculas y minúsculas, así que no hace falta respetarlas.
 </details>
 
-## Choosing a location to store pokeemerald Expansion, WSL2
-WSL has its own file system that's not natively accessible from Windows, but Windows files *are* accessible from WSL. But accessing files on the Windows file system with WSL2 is very slow, so you're going to want to store pokeemerald Expansion within WSL2.
-To access the files on the WSL filesystem from Windowsm, you have to open the WSL filesystem as a network attached storage in the file explorer, it should be at the bottom of the left sidebar as "Fedora".
+## Elegir dónde guardar el proyecto, WSL2
+WSL tiene su propio sistema de archivos, al que no se accede directamente desde Windows. Los archivos de Windows *sí* se ven desde WSL, pero con WSL2 el acceso es muy lento, así que conviene guardar el proyecto dentro de WSL2.
+Para ver desde Windows los archivos de WSL, abre el Explorador de archivos: verás «Linux» en la parte inferior de la barra lateral izquierda y, dentro, «Fedora».
 
-Thus you're going to make sure that you're in the WSL filesystem, then create the folder for decomps if it doesn't already exist, then move into that folder.
+Por tanto, entra en el sistema de archivos de WSL, crea la carpeta para el proyecto si aún no existe y entra en ella.
 
 ```bash
 cd ~/
 mkdir decomps
 cd decomps
 ```
+
+Cuando termines, continúa en [Compilar Super Emerald en español](../../../INSTALL.md#compilar-super-emerald-en-español).

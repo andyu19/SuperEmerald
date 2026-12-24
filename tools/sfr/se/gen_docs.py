@@ -84,6 +84,55 @@ def pretty(const, prefix):
     s = const[len(prefix):] if const.startswith(prefix) else const
     return s.replace('_', ' ').title()
 
+# ---------------------------------------------------------------- textos en español
+TIPO = {'NORMAL': 'Normal', 'FIGHTING': 'Lucha', 'FLYING': 'Volador', 'POISON': 'Veneno', 'GROUND': 'Tierra', 'ROCK': 'Roca',
+        'BUG': 'Bicho', 'GHOST': 'Fantasma', 'STEEL': 'Acero', 'MYSTERY': '???', 'FIRE': 'Fuego', 'WATER': 'Agua', 'GRASS': 'Planta',
+        'ELECTRIC': 'Eléctrico', 'PSYCHIC': 'Psíquico', 'ICE': 'Hielo', 'DRAGON': 'Dragón', 'DARK': 'Siniestro', 'FAIRY': 'Hada',
+        'STELLAR': 'Astral', 'NONE': '—'}
+CATEGORIA = {'PHYSICAL': 'Fís.', 'SPECIAL': 'Esp.', 'STATUS': 'Est.'}
+EVOLUCION = {'EVO_LEVEL': 'Nivel', 'EVO_ITEM': 'Objeto:', 'EVO_TRADE': 'Intercambio', 'EVO_SPIN': 'Girar', 'EVO_NONE': 'Especial',
+             'EVO_SCRIPT_TRIGGER': 'Especial', 'EVO_LEVEL_BATTLE_ONLY': 'Subir de nivel en combate', 'EVO_BATTLE_END': 'Al terminar un combate',
+             'EVO_SPLIT_FROM_EVO': 'Aparece al evolucionar'}
+EVO_DATO = {'SPIN_CW_SHORT': 'a la derecha, poco rato', 'SPIN_CCW_SHORT': 'a la izquierda, poco rato', 'SPIN_CW_LONG': 'a la derecha, mucho rato',
+            'SPIN_CCW_LONG': 'a la izquierda, mucho rato', 'SPIN_EITHER': 'en cualquier sentido', 'EVO_TRIGGER_WATER_SCROLL': '(Manuscrito Aguas)',
+            'EVO_TRIGGER_DARK_SCROLL': '(Manuscrito Sombras)', 'EVO_TRIGGER_TABLET_CURSE': '(maldición de la tabla)'}
+HORA = {'Morning': 'Mañana', 'Day': 'Día', 'Evening': 'Tarde', 'Night': 'Noche'}
+ZONA = {'North': 'norte', 'South': 'sur', 'East': 'este', 'West': 'oeste', 'Northeast': 'noreste', 'Northwest': 'noroeste',
+        'Southeast': 'sureste', 'Southwest': 'suroeste', 'Center': 'centro', 'NorthSide': 'lado norte', 'SouthSide': 'lado sur',
+        'Low': 'inferior', 'Top': 'superior', 'Left': 'izquierda', 'Mid': 'centro', 'Right': 'derecha', 'Entrance': 'entrada',
+        'Inside': 'interior', 'Inner': 'interior', 'Outside': 'exterior', 'Exterior': 'exterior', 'Summit': 'cima', 'Back': 'fondo',
+        'Descent': 'descenso', 'MountainSide': 'ladera', 'Snow': 'nieve', 'Stairs': 'escaleras', 'RubyPath': 'Senda Rubí',
+        'SummitPath': 'camino a la cima', 'StevensCave': 'sala de Máximo', 'StevensRoom': 'sala de Máximo', 'Rooms': 'camarotes',
+        'HiddenFloorCorridors': 'pasillos ocultos', 'TunnelRoom': 'túnel', 'ManiacTunnelRoom': 'túnel', 'ItemRoom': 'sala del objeto',
+        'MoltresRoom': 'sala de Moltres', 'WaterfallRoom': 'sala de la cascada', 'DiningRoom': 'comedor', 'SideRoom': 'sala lateral',
+        'LowTideEntranceRoom': 'entrada, marea baja', 'LowTideIceRoom': 'sala helada, marea baja', 'LowTideInnerRoom': 'interior, marea baja',
+        'LowTideLowerRoom': 'nivel inferior, marea baja', 'LowTideStairsRoom': 'escaleras, marea baja', 'BugContest': 'concurso de bichos',
+        'PortOutside': 'puerto', 'Route124': 'Ruta 124', 'Route126': 'Ruta 126'}
+
+def zona(mapdir):
+    """Planta, sala u orientación del mapa ('GraniteCave_B2F' -> 'S2'); vacío si no aporta nada."""
+    out = []
+    if mapdir.startswith('SafariZoneGate'):
+        return 'entrada'
+    for p in re.sub(r'_(sinnoh|hns|Frlg)$', '', mapdir).split('_')[1:]:
+        m = re.fullmatch(r'(B?)(\d+)F', p)
+        n = re.fullmatch(r'(?:Room)?(\d+)R?', p)
+        if m:
+            out.append(('S' if m.group(1) else 'P') + m.group(2))
+        elif n:
+            out.append(n.group(1) if out and out[-1] == 'sala lateral' else 'sala ' + n.group(1))
+        elif p in ZONA:
+            out.append(ZONA[p])
+    return ', '.join(out)
+
+def resolve_types(body):
+    """Resuelve los ternarios de configuración, como (8 >= 5 ? TYPE_FAIRY : TYPE_NORMAL) o (8 >= 8 + 1 ? ...)."""
+    num = r'(\d+(?:\s*\+\s*\d+)?)'
+    tern = re.compile(r'\(?\s*' + num + r'\s*(>=|<=|==|!=|>|<)\s*' + num + r'\s*\?\s*(\w+)\s*:\s*(\w+)\s*\)?')
+    for _ in range(5):
+        body = tern.sub(lambda m: m.group(4) if eval(m.group(1) + m.group(2) + m.group(3)) else m.group(5), body)
+    return body
+
 # ---------------------------------------------------------------- moves and abilities
 mv = preprocess('src/move.c')
 moves = {}
@@ -91,11 +140,11 @@ for key, body in blocks(mv, 'gMovesInfo[', r'\[(MOVE_\w+)\]\s*='):
     name = strlit(body, 'name')
     if not name:
         continue
-    t = field(body, 'type') or 'TYPE_NONE'
-    cat = field(body, 'category') or ''
+    t = resolve_types(field(body, 'type') or 'TYPE_NONE')
+    cat = resolve_types(field(body, 'category') or '')
     power = c_eval(field(body, 'power') or '0') or 0
     acc = c_eval(field(body, 'accuracy') or '0') or 0
-    moves[key] = {'n': name, 't': pretty(t, 'TYPE_'), 'c': pretty(cat, 'DAMAGE_CATEGORY_')[:4], 'p': power, 'a': acc}
+    moves[key] = {'n': name, 't': TIPO[t.replace('TYPE_', '')], 'c': CATEGORIA[cat.replace('DAMAGE_CATEGORY_', '')], 'p': power, 'a': acc}
 
 pk = preprocess('src/pokemon.c')
 abilities = {}
@@ -103,6 +152,12 @@ for key, body in blocks(pk, 'gAbilitiesInfo[', r'\[(ABILITY_\w+)\]\s*='):
     name = strlit(body, 'name')
     if name:
         abilities[key] = {'n': name, 'd': strlit(body, 'description') or ''}
+
+items = {}
+for key, body in blocks(preprocess('src/item.c'), 'gItemsInfo[] =', r'\[(ITEM_\w+)\]\s*='):
+    m = re.search(r'\.name\s*=[^"\n]*"([^"]*)"', body)
+    if m:
+        items[key] = m.group(1)
 
 # ---------------------------------------------------------------- learnsets
 levelup = {}
@@ -137,7 +192,7 @@ for key, body in blocks(pk, 'gSpeciesInfo[] =', r'\[(SPECIES_\w+)\]\s*='):
         'n': name,
         'dex': dex,
         's': stats,
-        't': sorted(set([pretty(types.group(1), 'TYPE_'), pretty(types.group(2), 'TYPE_')]), key=[pretty(types.group(1), 'TYPE_'), pretty(types.group(2), 'TYPE_')].index) if types else [],
+        't': list(dict.fromkeys(TIPO[x.replace('TYPE_', '')] for x in types.groups())) if types else [],
         'ab': [a.strip() for a in abl.group(1).split(',') if a.strip() and a.strip() != 'ABILITY_NONE'] if abl else [],
         'lu': levelup.get(lu, []),
         'tm': teach.get(tl, []),
@@ -171,15 +226,14 @@ def region_of(mapdir):
     if mapdir.endswith('_sinnoh'): return 'Sinnoh'
     if mapdir.endswith('_hns'): return 'Johto'
     if mapdir.endswith('_Frlg'):
-        return 'Sevii Islands' if re.match(r'(One|Two|Three|Four|Five|Six|Seven)Island|Navel|Birth|Tanoby|MtEmber|Sevault|Water|Resort|Kindle|Bond|Ruin|Pattern|Altering|Lost|Dotted|Trainer|Outcast|Canyon|Tanoby|Green|Memorial|Icefall', mapdir) else 'Kanto'
+        return 'Islas Sete' if re.match(r'(One|Two|Three|Four|Five|Six|Seven)Island|Navel|Birth|Tanoby|MtEmber|Sevault|Water|Resort|Kindle|Bond|Ruin|Pattern|Altering|Lost|Dotted|Trainer|Outcast|Canyon|Tanoby|Green|Memorial|Icefall', mapdir) else 'Kanto'
     return 'Hoenn'
 
 def place_name(mapconst):
     d, sec = maps.get(mapconst, (mapconst, ''))
     base = secnames.get(sec, '').replace('{AQUA}', 'Aqua').replace('{MAGMA}', 'Magma')
-    sub = re.sub(r'_(sinnoh|hns|Frlg)$', '', d)
-    sub = re.sub(r'([a-z])([A-Z0-9])', r'\1 \2', sub).replace('_', ' ')
-    return (base or sub), sub, region_of(d)
+    sub = zona(d)
+    return (base or pretty(re.sub(r'_(sinnoh|hns|Frlg)$', '', d), '')), sub, region_of(d)
 
 # Species aliases (SPECIES_SHELLOS = SPECIES_SHELLOS_WEST...): the tables use either name.
 _num, _alias = {}, {}
@@ -198,14 +252,14 @@ wild = json.load(open('src/data/wild_encounters.json'))['wild_encounter_groups']
 TIMES = ('_Morning', '_Day', '_Evening', '_Night')
 seen_header = {}
 locs = defaultdict(list)   # species -> [ [region, place, map, method, lmin, lmax, time] ]
-METHOD = {'land_mons': 'Grass/Cave', 'water_mons': 'Surfing', 'rock_smash_mons': 'Rock Smash', 'hidden_mons': 'Hidden', 'fishing_mons': 'Fishing'}
+METHOD = {'land_mons': 'Hierba/cueva', 'water_mons': 'Surf', 'rock_smash_mons': 'Golpe Roca', 'hidden_mons': 'Oculto', 'fishing_mons': 'Pesca'}
 ROD = {}
 SLOTS = {f['type']: len(f['encounter_rates']) for f in wild['fields']}
 for f in wild['fields']:
     if f['type'] == 'fishing_mons':
         for rod, idx in f.get('groups', {}).items():
             for i in idx:
-                ROD[i] = rod.replace('_', ' ').title()
+                ROD[i] = {'old_rod': 'Caña Vieja', 'good_rod': 'Caña Buena', 'super_rod': 'Supercaña'}[rod]
 for e in wild['encounters']:
     lab = e['base_label']
     if 'LeafGreen' in lab:
@@ -227,7 +281,7 @@ for e in wild['encounters']:
         for i, mon in enumerate(e[kind]['mons'][:SLOTS[kind]]):
             if mon['species'] == 'SPECIES_NONE':
                 continue
-            meth = label if kind != 'fishing_mons' else ROD.get(i, 'Fishing')
+            meth = label if kind != 'fishing_mons' else ROD.get(i, 'Pesca')
             sp = canon(mon['species'])
             t = 'After Sinnoh League' if post_league else time
             locs[sp].append([region_place[2], region_place[0], region_place[1], meth, mon['min_level'], mon['max_level'], t, m])
@@ -245,9 +299,9 @@ def compact_locs(rows):
         other = agg.get((r, place, sub, meth, mapc, not post_league))
         if post_league and other is not None and other[:2] == [lo, hi]:
             continue
-        tt = '' if 'Any' in times or len(times) >= 3 else '/'.join(sorted(times))
+        tt = '' if 'Any' in times or len(times) >= 3 else '/'.join(HORA.get(x, 'Tras la Liga de Sinnoh') for x in sorted(times))
         if not post_league and other is not None and other[:2] != [lo, hi]:
-            tt = f'Before Sinnoh League ({tt})' if tt else 'Before Sinnoh League'
+            tt = f'Antes de la Liga de Sinnoh ({tt})' if tt else 'Antes de la Liga de Sinnoh'
         out.append([r, place, sub, meth, lo, hi, tt, mapc])
     return out
 
@@ -260,7 +314,7 @@ for key, sp in species.items():
         'abk': sp['ab'],
         'lu': [[l, m] for l, m in sp['lu'] if m in moves],
         'tm': [m for m in sp['tm'] if m in moves],
-        'ev': [[pretty(e, 'EVO_'), p, s] for e, p, s in sp['ev']],
+        'ev': [[EVOLUCION[e], p, s] for e, p, s in sp['ev']],
         'cat': sp['cat'], 'desc': sp['desc'],
         'loc': compact_locs(locs.get(key, [])),
     })
@@ -270,7 +324,11 @@ for s in data['species']:
     for e in s['ev']:
         e[2] = names.get(e[2], pretty(e[2], 'SPECIES_'))
         if e[1].startswith('ITEM_'):
-            e[1] = pretty(e[1], 'ITEM_')
+            e[1] = items.get(e[1], pretty(e[1], 'ITEM_'))
+        elif e[1] in EVO_DATO:
+            e[1] = EVO_DATO[e[1]]
+        elif e[1].startswith('SPECIES_'):
+            e[1] = '(' + names.get(e[1], pretty(e[1], 'SPECIES_')) + ')'
         elif e[1].startswith('MOVE_') and e[1] in moves:
             e[1] = moves[e[1]]['n']
 
