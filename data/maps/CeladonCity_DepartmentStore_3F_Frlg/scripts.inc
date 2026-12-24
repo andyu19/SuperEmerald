@@ -50,72 +50,70 @@ CeladonCity_DepartmentStore_3F_EventScript_Poster::
 	end
 
 CeladonCity_DepartmentStore_3F_Text_OTStandsForOriginalTrainer::
-	.string "Captured Pokémon are registered\n"
-	.string "with an ID No. and the OT.\p"
-	.string "OT stands for “Original trainer” -\n"
-	.string "the trainer that caught it first.$"
+	.string "Los Pokémon capturados se registran\n"
+	.string "con un n.º de ID y el EO.\p"
+	.string "EO significa “Entrenador Original”:\n"
+	.string "el primero que lo atrapó.$"
 
 CeladonCity_DepartmentStore_3F_Text_BuddyTradingKangaskhanForHaunter::
-	.string "All right!\p"
-	.string "My buddy's going to trade me his\n"
-	.string "Kangaskhan for my Haunter!$"
+	.string "¡Genial!\p"
+	.string "¡Mi amigo me va a cambiar su Kangaskhan\n"
+	.string "por mi Haunter!$"
 
 CeladonCity_DepartmentStore_3F_Text_HaunterEvolvedOnTrade::
-	.string "Come on, Haunter!\p"
-	.string "I love Haunter!\n"
-	.string "I collect them!\p"
-	.string "Huh?\p"
-	.string "Haunter turned into a different\n"
-	.string "Pokémon while being traded!$"
+	.string "¡Vamos, Haunter!\p"
+	.string "¡Me encanta Haunter! ¡Los colecciono!\p"
+	.string "¿Eh?\p"
+	.string "¡Haunter se ha convertido en otro\n"
+	.string "Pokémon durante el intercambio!$"
 
 CeladonCity_DepartmentStore_3F_Text_CanIdentifyTradeMonsByID::
-	.string "You can identify Pokémon you get\n"
-	.string "in trades by their ID Numbers.$"
+	.string "Puedes reconocer los Pokémon\n"
+	.string "que recibes en intercambios por\l"
+	.string "su n.º de ID.$"
 
 CeladonCity_DepartmentStore_3F_Text_ItsSuperNES::
-	.string "It's a Super NES.$"
+	.string "Es una Super NES.$"
 
 CeladonCity_DepartmentStore_3F_Text_AnRPG::
-	.string "An RPG!\n"
-	.string "There's no time for that!$"
+	.string "¡Un RPG!\n"
+	.string "¡No hay tiempo para eso!$"
 
 CeladonCity_DepartmentStore_3F_Text_SportsGame::
-	.string "A sports game!\n"
-	.string "Dad'll like that!$"
+	.string "¡Un juego de deportes!\n"
+	.string "¡A papá le gustará!$"
 
 CeladonCity_DepartmentStore_3F_Text_PuzzleGame::
-	.string "A puzzle game!\n"
-	.string "Looks addictive!$"
+	.string "¡Un juego de puzles!\n"
+	.string "¡Parece adictivo!$"
 
 CeladonCity_DepartmentStore_3F_Text_FightingGame::
-	.string "A fighting game!\n"
-	.string "Looks tough!$"
+	.string "¡Un juego de lucha!\n"
+	.string "¡Parece difícil!$"
 
 CeladonCity_DepartmentStore_3F_Text_TVGameShop::
-	.string "3F: TV GAME SHOP$"
+	.string "3P: VIDEOJUEGOS$"
 
 CeladonCity_DepartmentStore_3F_Text_RedGreenBothArePokemon::
-	.string "Red and Green!\n"
-	.string "Both are POKéMON!$"
+	.string "¡Rojo y Verde!\n"
+	.string "¡Los dos son POKéMON!$"
 
 Text_CounterTeach::
-	.string "Oh, hi!\n"
-	.string "I finally finished Pokémon.\p"
-	.string "Not done yet? How about I teach\n"
-	.string "you a good move?\p"
-	.string "The move I have in mind is\n"
-	.string "COUNTER.\p"
-	.string "Not like the one I'm leaning on,\n"
-	.string "mind you!$"
+	.string "¡Hola! Por fin he terminado Pokémon.\p"
+	.string "¿Tú aún no? ¿Y si te enseño un\n"
+	.string "buen movimiento?\p"
+	.string "Estoy pensando en CONTRAATAQUE.\p"
+	.string "¡Es para combatir, no para atender\n"
+	.string "en la tienda!$"
 
 Text_CounterDeclined::
-	.string "You're not interested? Come see\n"
-	.string "me if you change your mind.$"
+	.string "¿No te interesa?\n"
+	.string "Ven a verme si cambias de idea.$"
 
 Text_CounterWhichMon::
-	.string "Which Pokémon should I teach\n"
-	.string "COUNTER to?$"
+	.string "¿A qué Pokémon le enseño\n"
+	.string "CONTRAATAQUE?$"
 
 Text_CounterTaught::
-	.string "Are you using that COUNTER move\n"
-	.string "I taught your Pokémon?$"
+	.string "¿Usas el CONTRAATAQUE que le\n"
+	.string "enseñé a tu Pokémon?$"

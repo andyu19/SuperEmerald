@@ -137,16 +137,15 @@ EventScript_UseSpray::
 
 
 Text_SprayWoreOff::
-	.string "{STR_VAR_1}'s effect wore off…$"
+	.string "Se ha pasado el efecto de {STR_VAR_1}…$"
 
 Text_SprayWoreOffAskUseAnother::
-	.string "{STR_VAR_1}'s effect wore off!\n"
-	.string "Use another?$"
+	.string "¡Se ha pasado el efecto de {STR_VAR_1}!\n"
+	.string "¿Usar otro?$"
 
 Text_SprayWoreOffAskUseX::
-	.string "{STR_VAR_1}'s effect wore off…\n"
-	.string "Use a {STR_VAR_2}?$"
+	.string "Se ha pasado el efecto de {STR_VAR_1}…\n"
+	.string "¿Usar {STR_VAR_2}?$"
 
 Text_SprayWoreOffUseX::
-	.string "{PLAYER} used the\n"
-	.string "{STR_VAR_2}.$"
+	.string "{PLAYER} usó {STR_VAR_2}.$"

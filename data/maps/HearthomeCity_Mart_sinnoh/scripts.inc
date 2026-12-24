@@ -10,10 +10,9 @@ HearthomeCity_Mart_EventScript_PtNpc1::
 	end
 
 HearthomeCity_Mart_Text_PtNpc1_0::
-	.string "The item REVIVE is something I could\n"
-	.string "use now.\p"
-	.string "But I've only got two gym badges, so I\n"
-	.string "can't buy any yet…$"
+	.string "Ahora me vendría bien un REVIVIR.\p"
+	.string "Pero solo tengo dos Medallas,\n"
+	.string "así que aún no puedo comprarlos…$"
 
 HearthomeCity_Mart_EventScript_PtNpc2::
 	lock
@@ -23,7 +22,7 @@ HearthomeCity_Mart_EventScript_PtNpc2::
 	end
 
 HearthomeCity_Mart_Text_PtNpc2_0::
-	.string "Do you know Amity Square? It's a happy\n"
-	.string "and cheerful place.\p"
-	.string "You can find Accessories there you\n"
-	.string "can't buy in POKé MARTs.$"
+	.string "¿Conoces la Plaza Amistad?\n"
+	.string "Es un sitio alegre y feliz.\p"
+	.string "Allí hay Accesorios que no venden\n"
+	.string "en las TIENDAS POKé.$"

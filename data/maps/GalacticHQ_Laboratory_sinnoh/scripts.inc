@@ -10,9 +10,9 @@ GalacticHQ_Laboratory_EventScript_PtNpc1::
 	end
 
 GalacticHQ_Laboratory_Text_PtNpc1_0::
-	.string "I feel awful about what we did…\n"
-	.string "That experiment went too far…\p"
-	.string "I'm glad it's all over now.$"
+	.string "Me siento fatal por lo que hicimos…\n"
+	.string "Aquel experimento fue demasiado lejos…\p"
+	.string "Me alegro de que todo haya acabado.$"
 
 GalacticHQ_Laboratory_EventScript_PtNpc2::
 	lock
@@ -22,87 +22,87 @@ GalacticHQ_Laboratory_EventScript_PtNpc2::
 	end
 
 GalacticHQ_Laboratory_Text_PtNpc2_0::
-	.string "Urff… I still feel sick thinking\n"
-	.string "about what we made…\p"
-	.string "I hope that machine is never used\n"
-	.string "again.$"
+	.string "Urff… Todavía me pongo malo al pensar\n"
+	.string "en lo que hicimos…\p"
+	.string "Espero que nadie vuelva a usar\n"
+	.string "esa máquina.$"
 
 GalacticHQ_Laboratory_EventScript_PtSign1::
 	msgbox GalacticHQ_Laboratory_Text_PtSign1, MSGBOX_SIGN
 	end
 
 GalacticHQ_Laboratory_Text_PtSign1::
-	.string "There is something suspended in a\n"
-	.string "green fluid…$"
+	.string "Hay algo suspendido en un líquido\n"
+	.string "verde…$"
 
 GalacticHQ_Laboratory_EventScript_PtSign2::
 	msgbox GalacticHQ_Laboratory_Text_PtSign2, MSGBOX_SIGN
 	end
 
 GalacticHQ_Laboratory_Text_PtSign2::
-	.string "There is something suspended in a\n"
-	.string "green fluid…$"
+	.string "Hay algo suspendido en un líquido\n"
+	.string "verde…$"
 
 GalacticHQ_Laboratory_EventScript_PtSign3::
 	msgbox GalacticHQ_Laboratory_Text_PtSign3, MSGBOX_SIGN
 	end
 
 GalacticHQ_Laboratory_Text_PtSign3::
-	.string "There is something suspended in a\n"
-	.string "green fluid…$"
+	.string "Hay algo suspendido en un líquido\n"
+	.string "verde…$"
 
 GalacticHQ_Laboratory_EventScript_PtSign4::
 	msgbox GalacticHQ_Laboratory_Text_PtSign4, MSGBOX_SIGN
 	end
 
 GalacticHQ_Laboratory_Text_PtSign4::
-	.string "There is something suspended in a\n"
-	.string "green fluid…$"
+	.string "Hay algo suspendido en un líquido\n"
+	.string "verde…$"
 
 GalacticHQ_Laboratory_EventScript_PtSign5::
 	msgbox GalacticHQ_Laboratory_Text_PtSign5, MSGBOX_SIGN
 	end
 
 GalacticHQ_Laboratory_Text_PtSign5::
-	.string "There is something suspended in a\n"
-	.string "green fluid…$"
+	.string "Hay algo suspendido en un líquido\n"
+	.string "verde…$"
 
 GalacticHQ_Laboratory_EventScript_PtSign6::
 	msgbox GalacticHQ_Laboratory_Text_PtSign6, MSGBOX_SIGN
 	end
 
 GalacticHQ_Laboratory_Text_PtSign6::
-	.string "There is something suspended in a\n"
-	.string "green fluid…$"
+	.string "Hay algo suspendido en un líquido\n"
+	.string "verde…$"
 
 GalacticHQ_Laboratory_EventScript_PtSign7::
 	msgbox GalacticHQ_Laboratory_Text_PtSign7, MSGBOX_SIGN
 	end
 
 GalacticHQ_Laboratory_Text_PtSign7::
-	.string "There is something suspended in a\n"
-	.string "green fluid…$"
+	.string "Hay algo suspendido en un líquido\n"
+	.string "verde…$"
 
 GalacticHQ_Laboratory_EventScript_PtSign8::
 	msgbox GalacticHQ_Laboratory_Text_PtSign8, MSGBOX_SIGN
 	end
 
 GalacticHQ_Laboratory_Text_PtSign8::
-	.string "There is something suspended in a\n"
-	.string "green fluid…$"
+	.string "Hay algo suspendido en un líquido\n"
+	.string "verde…$"
 
 GalacticHQ_Laboratory_EventScript_PtSign9::
 	msgbox GalacticHQ_Laboratory_Text_PtSign9, MSGBOX_SIGN
 	end
 
 GalacticHQ_Laboratory_Text_PtSign9::
-	.string "There is something suspended in a\n"
-	.string "green fluid…$"
+	.string "Hay algo suspendido en un líquido\n"
+	.string "verde…$"
 
 GalacticHQ_Laboratory_EventScript_PtSign10::
 	msgbox GalacticHQ_Laboratory_Text_PtSign10, MSGBOX_SIGN
 	end
 
 GalacticHQ_Laboratory_Text_PtSign10::
-	.string "There is something suspended in a\n"
-	.string "green fluid…$"
+	.string "Hay algo suspendido en un líquido\n"
+	.string "verde…$"

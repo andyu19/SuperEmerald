@@ -24,27 +24,27 @@ GoldenrodCity_BikeShop_EventScript_ClerkCombined::
 	end
 
 GoldenrodCity_BikeShop_Text_ClerkNoBike::
-	.string "…sigh… I moved here, but I can't\n"
-	.string "sell my BICYCLES. Why is that?\p"
-	.string "You don't ride a BIKE either?\n"
-	.string "In HOENN, RYDEL of MAUVILLE\l"
-	.string "gives them to travelers.$"
+	.string "…ay… Me mudé aquí, pero no vendo ni\n"
+	.string "una BICICLETA. ¿Por qué será?\p"
+	.string "¿Tú tampoco vas en BICI?\n"
+	.string "En HOENN, RYDEL, el de MALVALONA,\l"
+	.string "las regala a los viajeros.$"
 
 GoldenrodCity_BikeShop_Text_ClerkBike::
-	.string "Oh, a BIKE from RYDEL'S CYCLES!\n"
-	.string "He's famous even in JOHTO.\p"
-	.string "Ride it all over town. That's the\n"
-	.string "best advertising for any BIKE!$"
+	.string "¡Oh, una BICI de RYDEL!\n"
+	.string "Es famoso hasta en JOHTO.\p"
+	.string "Paséate con ella por toda la ciudad.\n"
+	.string "¡No hay mejor publicidad para una BICI!$"
 
 GoldenrodCity_BikeShop_Text_ClerkCombined::
-	.string "Is that RYDEL's COMBINED BIKE?\n"
-	.string "MACH and ACRO in one frame!\p"
-	.string "I could never build that…\n"
-	.string "Take good care of it!$"
+	.string "¿Esa es la BICI COMBINADA de RYDEL?\n"
+	.string "¡CARRERAS y ACROBACIAS en un\l"
+	.string "solo cuadro!\p"
+	.string "Yo nunca podría fabricar algo así…\n"
+	.string "¡Cuídala bien!$"
 
 GoldenrodCity_BikeShop_Text_Refused::
-    .string "…sigh… Oh, for the kindness of\n"
-    .string "people…$"
+    .string "…ay… Oh, si la gente fuera más amable…$"
 
 GoldenrodCity_BikeShop_EventScript_Clerk_BikeAgreed::
 	msgbox GoldenrodCity_BikeShop_Text_ClerkAgreed, MSGBOX_DEFAULT
@@ -56,15 +56,15 @@ GoldenrodCity_BikeShop_EventScript_Clerk_BikeAgreed::
 	end
 
 GoldenrodCity_BikeShop_Text_ClerkAgreed::
-    .string "Really? Great!\p"
-    .string "Give me your name and phone number,\n"
-    .string "and I'll loan you a BICYCLE.$"
+    .string "¿De verdad? ¡Genial!\p"
+    .string "Dame tu nombre y tu teléfono y te\n"
+    .string "prestaré una BICICLETA.$"
 
 GoldenrodCity_BikeShop_Text_ClerkIntro::
-    .string "…sigh… I moved here, but I can't\n"
-    .string "sell my BICYCLES. Why is that?\p"
-    .string "Could you ride a BICYCLE and\n"
-    .string "advertise for me?$"
+    .string "…ay… Me mudé aquí, pero no vendo ni\n"
+    .string "una BICICLETA. ¿Por qué será?\p"
+    .string "¿Me harías publicidad paseándote\n"
+    .string "en BICICLETA?$"
 
 GoldenrodCity_BikeShop_EventScript_Clerk_BikeReceived::
 	msgbox GoldenrodCity_BikeShop_Text_Mainshop, MSGBOX_DEFAULT
@@ -73,11 +73,11 @@ GoldenrodCity_BikeShop_EventScript_Clerk_BikeReceived::
 	end
 
 GoldenrodCity_BikeShop_Text_Mainshop::
-	.string "When we moved here from Kanto,\n"
-	.string "hardly anyone knew our shop.\p"
-	.string "Then a kid started riding one of\n"
-	.string "our bikes all over Johto. Best\l"
-	.string "advertising we ever had!$"
+	.string "Cuando nos mudamos desde Kanto,\n"
+	.string "casi nadie conocía la tienda.\p"
+	.string "Entonces alguien se puso a recorrer\n"
+	.string "todo Johto con una de nuestras bicis.\l"
+	.string "¡La mejor publicidad que hemos tenido!$"
 
 GoldenrodCity_BikeShop_EventScript_Clerk2::
 	lock
@@ -88,17 +88,15 @@ GoldenrodCity_BikeShop_EventScript_Clerk2::
 	end
 
 GoldenrodCity_BikeShop_Text_Clerk2::
-	.string "Riding the BIKE is as simple as\n"
-	.string "pressing a button if you\l"
-	.string "REGISTER it from the Bag.\p"
-	.string "If you need to go faster,\n"
-	.string "you first need to come to a stop!\p"
-	.string "That might seem like strange\n"
-	.string "advice, but you can only change\l"
-	.string "gears on the BIKE while stopped.\p"
-	.string "Press your R button when stopped\n"
-	.string "and the next time you pedal,\l"
-	.string "you will reach greater speeds!$"
+	.string "Usar la BICI es tan fácil como pulsar un\n"
+	.string "botón si la REGISTRAS desde la Mochila.\p"
+	.string "¡Para ir más deprisa, primero tienes\n"
+	.string "que pararte!\p"
+	.string "Parecerá un consejo raro,\n"
+	.string "pero solo se puede cambiar de marcha\l"
+	.string "con la BICI parada.\p"
+	.string "¡Pulsa el botón R al pararte y, cuando\n"
+	.string "vuelvas a pedalear, irás más rápido!$"
 
 GoldenrodCity_BikeShop_EventScript_Bike::
 	lock
@@ -108,4 +106,4 @@ GoldenrodCity_BikeShop_EventScript_Bike::
 	end
 
 GoldenrodCity_BikeShop_Text_Bicycle::
-    .string "It's a shiny new BICYCLE!$"
+    .string "¡Una BICICLETA nueva y reluciente!$"

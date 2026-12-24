@@ -7,6 +7,6 @@ SolaceonRuins_Room2_EventScript_PtNpc1::
 	end
 
 SolaceonRuins_Room2_Text_PtNpc1::
-	.string "I've finally got DEFOG!\p"
-	.string "I'll get to climbing the Lost Tower\n"
-	.string "now that I've got it.$"
+	.string "¡Por fin tengo DESPEJAR!\p"
+	.string "Ahora que lo tengo, subiré a la\n"
+	.string "Torre Perdida.$"

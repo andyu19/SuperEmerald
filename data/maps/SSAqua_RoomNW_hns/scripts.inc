@@ -7,16 +7,14 @@ SSAqua_RoomNW_EventScript_Edward::
 	end
 
 SSAqua_RoomNW_Text_GentlemanEdwardAfterBattle::
-	.string "I give up. You don't have to\n"
-	.string "look.\p"
-	.string "Just forget about it!$"
+	.string "Me rindo. No hace falta que busques.\p"
+	.string "¡Olvídalo!$"
 
 SSAqua_RoomNW_Text_GentlemanEdwardBeaten::
-	.string "I… I can't find it…$"
+	.string "No… no lo encuentro…$"
 
 SSAqua_RoomNW_Text_GentlemanEdwardSeen::
-	.string "Oh, no. I've lost something\n"
-	.string "that's very important.$"
+	.string "Oh, no. He perdido algo muy importante.$"
 
 SSAqua_RoomNW_EventScript_Corey::
     trainerbattle_single TRAINER_COREY_HNS, SSAqua_RoomNW_Text_BurglarCoreySeen, SSAqua_RoomNW_Text_BurglarCoreyBeaten
@@ -24,11 +22,11 @@ SSAqua_RoomNW_EventScript_Corey::
 	end
 
 SSAqua_RoomNW_Text_BurglarCoreyAfterBattle::
-	.string "I found a pretty coin here.\p"
-	.string "Someone must have lost it…$"
+	.string "He encontrado aquí una moneda bonita.\p"
+	.string "Se le habrá caído a alguien…$"
 
 SSAqua_RoomNW_Text_BurglarCoreyBeaten::
-	.string "How unlucky! I lost!$"
+	.string "¡Qué mala suerte! ¡He perdido!$"
 
 SSAqua_RoomNW_Text_BurglarCoreySeen::
-	.string "Yeehaw! Lucky!$"
+	.string "¡Yujuuu! ¡Qué suerte!$"

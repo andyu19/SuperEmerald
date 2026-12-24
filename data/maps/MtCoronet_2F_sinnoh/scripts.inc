@@ -10,8 +10,9 @@ MtCoronet_2F_EventScript_PtNpc1::
 	end
 
 MtCoronet_2F_Text_PtNpc1_0::
-	.string "Mt. Coronet is full of surprises.\n"
-	.string "Who knows what else is buried here?$"
+	.string "El Monte Corona está\n"
+	.string "lleno de sorpresas.\l"
+	.string "¿Quién sabe qué más habrá enterrado?$"
 
 MtCoronet_2F_EventScript_PtNpc1_TryAgainGiveBlackFlute::
 	msgbox MtCoronet_2F_Text_PtNpc1_1, MSGBOX_DEFAULT
@@ -27,11 +28,12 @@ MtCoronet_2F_EventScript_PtNpc1_YouMustStopTeamGalactic::
 	return
 
 MtCoronet_2F_Text_PtNpc1_2::
-	.string "Mt. Coronet is full of surprises.\n"
-	.string "Who knows what else is buried here?$"
+	.string "El Monte Corona está\n"
+	.string "lleno de sorpresas.\l"
+	.string "¿Quién sabe qué más habrá enterrado?$"
 
 MtCoronet_2F_Text_PtNpc1_1::
-	.string "Phew… These tunnels go on forever.\p"
-	.string "I found this odd flute while I was\n"
-	.string "digging. I've no use for it, though.\p"
-	.string "Here, you can have it.$"
+	.string "Uf… Estos túneles no se acaban nunca.\p"
+	.string "Al excavar encontré esta flauta tan\n"
+	.string "rara. Pero no me sirve de nada.\p"
+	.string "Toma, para ti.$"

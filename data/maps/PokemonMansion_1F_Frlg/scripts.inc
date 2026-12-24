@@ -77,93 +77,93 @@ PokemonMansion_1F_EventScript_Maid::
 	end
 
 PokemonMansion_1F_Text_Plaque::
-	.string "Pokémon Mansion Hotel\p"
-	.string "“Rebuilt from the ashes, stone by\n"
-	.string "stone, by the people of Cinnabar.”$"
+	.string "Hotel Mansión Pokémon\p"
+	.string "“Reconstruido de las cenizas, piedra a\n"
+	.string "piedra, por las gentes de Canela.”$"
 
 PokemonMansion_1F_Text_Bellhop::
-	.string "Welcome to the Pokémon Mansion\n"
-	.string "Hotel!\p"
-	.string "The dining room is on your left.\n"
-	.string "The guest rooms are upstairs.\p"
-	.string "Our manager, Madam Agatha, lives on\n"
-	.string "the top floor.$"
+	.string "¡Te damos la bienvenida al Hotel\n"
+	.string "Mansión Pokémon!\p"
+	.string "El comedor está a la izquierda.\n"
+	.string "Las habitaciones, arriba.\p"
+	.string "La directora, la señora Agatha,\n"
+	.string "vive en el último piso.$"
 
 PokemonMansion_1F_Text_GuestKalos::
-	.string "I came all the way from Kalos.\p"
-	.string "A mansion rebuilt as a hotel on a\n"
-	.string "volcano island… Magnifique!$"
+	.string "He venido desde Kalos.\p"
+	.string "Una mansión convertida en hotel en una\n"
+	.string "isla volcánica… ¡Magnifique!$"
 
 PokemonMansion_1F_Text_GuestHistory::
-	.string "Before the eruption, this place\n"
-	.string "was a ruin full of scary stories.\p"
-	.string "Now look at it! Fresh flowers and\n"
-	.string "warm soup.$"
+	.string "Antes de la erupción, esto era una ruina\n"
+	.string "llena de historias de miedo.\p"
+	.string "¡Y mírala ahora!\n"
+	.string "Flores frescas y sopa caliente.$"
 
 PokemonMansion_1F_Text_GuestFood::
-	.string "The chef makes Lava Cookies with\n"
-	.string "real volcanic salt.\p"
-	.string "I've had six. I regret nothing.$"
+	.string "El chef hace Galletas Lava con sal\n"
+	.string "volcánica de verdad.\p"
+	.string "Me he comido seis.\n"
+	.string "No me arrepiento de nada.$"
 
 PokemonMansion_1F_Text_GuestAlola::
-	.string "I flew in from Alola for the hot\n"
-	.string "springs of Cinnabar.\p"
-	.string "It feels like home, but with more\n"
-	.string "fire Pokémon.$"
+	.string "He volado desde Alola por las aguas\n"
+	.string "termales de Canela.\p"
+	.string "Es como estar en casa, pero con más\n"
+	.string "Pokémon de fuego.$"
 
 PokemonMansion_1F_Text_GuestGirl::
-	.string "Mommy says the hotel has a ghost!\p"
-	.string "But it's the nice lady upstairs.\n"
-	.string "She has lots of Gengar.$"
+	.string "¡Mamá dice que en el hotel hay un\n"
+	.string "fantasma!\p"
+	.string "Pero es la señora tan amable de arriba.\n"
+	.string "Tiene un montón de Gengar.$"
 
 PokemonMansion_1F_Text_GuestMom::
-	.string "The manager used to be one of the\n"
-	.string "Elite Four.\p"
-	.string "My daughter thinks she's a ghost.\n"
-	.string "I hope she doesn't hear that…$"
+	.string "La directora estuvo en el Alto Mando.\p"
+	.string "Mi hija cree que es un fantasma.\n"
+	.string "Espero que no la oiga…$"
 
 PokemonMansion_1F_Text_GuestGalar::
-	.string "I'm from Galar. I came for the\n"
-	.string "afternoon tea.\p"
-	.string "It's almost as good as at home.\n"
-	.string "Almost.$"
+	.string "Soy de Galar.\n"
+	.string "He venido por el té de la tarde.\p"
+	.string "Es casi tan bueno como el de casa. Casi.$"
 
 PokemonMansion_1F_Text_GuestVolcano::
-	.string "I lived on Cinnabar when the\n"
-	.string "volcano erupted.\p"
-	.string "When Agatha bought the old ruin,\n"
-	.string "the whole island came to help.\p"
-	.string "Now tourists come from all over\n"
-	.string "the world. We're very proud.$"
+	.string "Yo vivía en Canela cuando el volcán\n"
+	.string "entró en erupción.\p"
+	.string "Cuando Agatha compró la vieja ruina,\n"
+	.string "toda la isla vino a ayudar.\p"
+	.string "Ahora vienen turistas de todo el mundo.\n"
+	.string "Estamos muy orgullosos.$"
 
 PokemonMansion_1F_Text_Waitress::
-	.string "Today's special is Magby curry!\n"
-	.string "Don't worry, there's no Magby in it.$"
+	.string "¡El plato del día es curri Magby!\n"
+	.string "Tranquilidad, no lleva Magby.$"
 
 PokemonMansion_1F_Text_Waiter::
-	.string "Excuse me, coming through!\p"
-	.string "The dining room is full every day\n"
-	.string "since the reopening.$"
+	.string "¡Perdón, que paso!\p"
+	.string "El comedor está lleno todos los días\n"
+	.string "desde la reapertura.$"
 
 PokemonMansion_1F_Text_GuestJohto::
-	.string "I'm from Goldenrod City.\p"
-	.string "My friends said the rooms upstairs\n"
-	.string "have a view of the volcano!$"
+	.string "Soy de Ciudad Trigal.\p"
+	.string "¡Mis amigos dicen que las habitaciones\n"
+	.string "de arriba tienen vistas al volcán!$"
 
 PokemonMansion_1F_Text_GuestSinnoh::
-	.string "I came from Sinnoh by boat.\p"
-	.string "The guests on the terraces love\n"
-	.string "battling. Be careful up there!$"
+	.string "Vine de Sinnoh en barco.\p"
+	.string "A los huéspedes de las terrazas les\n"
+	.string "encanta combatir. ¡Cuidado ahí arriba!$"
 
 PokemonMansion_1F_Text_GuestPaldea::
-	.string "This is my third trip from Paldea.\p"
-	.string "Every time I come back, the island\n"
-	.string "looks a little more alive.$"
+	.string "Es mi tercer viaje desde Paldea.\p"
+	.string "Cada vez que vuelvo, la isla parece\n"
+	.string "un poco más viva.$"
 
 PokemonMansion_1F_Text_GuestUnova::
-	.string "In Unova we have tall buildings,\n"
-	.string "but nothing with this much history.$"
+	.string "En Teselia hay edificios altos,\n"
+	.string "pero ninguno con tanta historia.$"
 
 PokemonMansion_1F_Text_Maid::
-	.string "Madam Agatha wants every corner to\n"
-	.string "shine. Not one speck of ash!$"
+	.string "La señora Agatha quiere que brille cada\n"
+	.string "rincón. ¡Ni una mota de ceniza!$"

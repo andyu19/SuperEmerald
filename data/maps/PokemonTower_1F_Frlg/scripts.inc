@@ -16,9 +16,9 @@ PokemonTower_1F_EventScript_ChannelerCalm::
 	end
 
 PokemonTower_1F_Text_SpiritsAtPeace::
-	.string "I am a CHANNELER.\p"
-	.string "The spirits high in the TOWER are\n"
-	.string "at peace now. I can feel it.$"
+	.string "Soy MÉDIUM.\p"
+	.string "Los espíritus de lo alto de la TORRE\n"
+	.string "ya descansan en paz. Lo noto.$"
 
 PokemonTower_1F_EventScript_Woman1::
 	msgbox PokemonTower_1F_Text_GrowlitheWhyDidYouDie, MSGBOX_NPC
@@ -47,31 +47,30 @@ PokemonTower_1F_EventScript_WorkerF::
 	end
 
 PokemonTower_1F_Text_ErectedInMemoryOfDeadMons::
-	.string "Pokémon Tower was erected in the\n"
-	.string "memory of Pokémon that died.$"
+	.string "La Torre Pokémon se levantó en memoria\n"
+	.string "de los Pokémon fallecidos.$"
 
 PokemonTower_1F_Text_ComeToPayRespectsSon::
-	.string "Did you come to pay respects?\p"
-	.string "Bless your Pokémon-loving heart,\n"
-	.string "son.$"
+	.string "¿Has venido a presentar tus respetos?\p"
+	.string "Bendito sea tu amor por los Pokémon,\n"
+	.string "hijo.$"
 
 PokemonTower_1F_Text_ComeToPayRespectsGirl::
-	.string "Did you come to pay respects?\p"
-	.string "Bless your Pokémon-loving heart,\n"
-	.string "girl.$"
+	.string "¿Has venido a presentar tus respetos?\p"
+	.string "Bendito sea tu amor por los Pokémon,\n"
+	.string "hija.$"
 
 PokemonTower_1F_Text_CameToPrayForDepartedClefairy::
-	.string "I came to pray for my dearly\n"
-	.string "departed Clefairy.\p"
-	.string "Sniff!\n"
-	.string "I'm awash in tears…$"
+	.string "He venido a rezar por mi querida\n"
+	.string "Clefairy, que ya no está.\p"
+	.string "¡Snif! Estoy hecha un mar de lágrimas…$"
 
 PokemonTower_1F_Text_GrowlitheWhyDidYouDie::
-	.string "My Growlithe…\n"
-	.string "Why did you die?$"
+	.string "Mi Growlithe…\n"
+	.string "¿Por qué te fuiste?$"
 
 PokemonTower_1F_Text_SenseSpiritsUpToMischief::
-	.string "I am a CHANNELER.\p"
-	.string "There are spirits up to mischief.\n"
-	.string "I sense them high in the TOWER.$"
+	.string "Soy MÉDIUM.\p"
+	.string "Hay espíritus haciendo de las suyas.\n"
+	.string "Los siento en lo alto de la TORRE.$"
 

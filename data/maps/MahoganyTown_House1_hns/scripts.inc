@@ -3,9 +3,8 @@ MahoganyTown_House1_hns_MapScripts::
 
 
 MahoganyRedGyaradosHouse_Text_Teacher_Rockets::
-    .string "I've been hearing laughter on the\n"
-    .string "radio…\p"
-    .string "It's creepy.$"
+    .string "En la radio se oyen risas…\p"
+    .string "Da escalofríos.$"
 
 SE_J_MahoganyTown_House1_hns_MahoganyTown_House1_EventScript_Teacher::
 	goto_if_ne VAR_SE_ROCKET_QUEST, 1, SE_MahoganyHouse1_Radio_Script
@@ -17,16 +16,16 @@ MahoganyTown_House1_EventScript_BlackBelt::
 	end
 
 MahoganyRedGyaradosHouse_Text_BlackBelt::
-    .string "I heard that a red Gyarados appeared\n"
-    .string "at the LAKE.\p"
-    .string "That's odd, since even ordinary\n"
-    .string "Gyarados are rare in that lake…$"
+    .string "Dicen que en el LAGO apareció un\n"
+    .string "Gyarados rojo.\p"
+    .string "Qué raro, si hasta los Gyarados\n"
+    .string "normales son raros en ese lago…$"
 
 SE_MahoganyHouse1_Radio_Script::
 	msgbox SE_MahoganyHouse1_Radio_Text, MSGBOX_NPC
 	end
 
 SE_MahoganyHouse1_Radio_Text::
-	.string "The radio has been playing such\n"
-	.string "nice music lately.\p"
-	.string "It's so relaxing.$"
+	.string "Últimamente la radio pone una\n"
+	.string "música muy buena.\p"
+	.string "Es tan relajante.$"

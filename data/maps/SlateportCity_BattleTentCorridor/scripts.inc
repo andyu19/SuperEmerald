@@ -154,122 +154,122 @@ SlateportCity_BattleTentCorridor_Movement_AttendantExit:
 @ Leftover text from when this was a Contest Hall in R/S
 @ Unused
 SlateportCity_ContestHall_Text_AdviceForContests:
-	.string "Want a tasty little bit of advice\n"
-	.string "for contests?\p"
-	.string "Using a certain move after another\n"
-	.string "certain kind of move sometimes gets\l"
-	.string "you extra attention.\p"
-	.string "If you know what you're doing,\n"
-	.string "you can score big in appeal.\p"
-	.string "Of course, your opponents might try\n"
-	.string "disrupting your Pokémon's showing.$"
+	.string "¿Quieres un consejito para los\n"
+	.string "concursos?\p"
+	.string "Usar cierto movimiento después de\n"
+	.string "otro de cierto tipo a veces llama\l"
+	.string "más la atención.\p"
+	.string "Si sabes lo que haces, puedes conseguir\n"
+	.string "mucha puntuación en las actuaciones.\p"
+	.string "Claro que tus rivales pueden intentar\n"
+	.string "estropear la actuación de tu Pokémon.$"
 
 @ Unused
 SlateportCity_ContestHall_Text_MyPapaIsContestJudge:
-	.string "My papa, he's a contest JUDGE.\p"
-	.string "I wonder what I should be when I\n"
-	.string "grow up, a JUDGE or a gym leader?$"
+	.string "Mi papá es JUEZ de concursos.\p"
+	.string "¿Qué seré de mayor, JUEZ o Líder\n"
+	.string "de Gimnasio?$"
 
 @ Unused
 SlateportCity_ContestHall_Text_ImLikeMajorlyCheesed:
-	.string "Hey, man, I'm like majorly cheesed,\n"
-	.string "you know. Like, you know, I just\l"
-	.string "wanted to know why my Pokémon\l"
-	.string "never won, you know, like, hey?\p"
-	.string "So, like, I gave the JUDGE my two\n"
-	.string "cents, you know, they're free.\p"
-	.string "And he wouldn't hear me out, like, hey!\n"
-	.string "So, like, total bummer, man!\p"
-	.string "Hey, like, you! Zip it, you know?\n"
-	.string "Just, you know, take this!$"
+	.string "Tío, estoy superrebotado, ¿sabes?\n"
+	.string "O sea, solo quería saber por qué mi\l"
+	.string "Pokémon nunca ganaba, ¿sabes?\p"
+	.string "Así que le di mi opinión al JUEZ, ¿sabes?\n"
+	.string "Que es gratis.\p"
+	.string "Y no me quiso escuchar, ¡o sea, ya ves!\n"
+	.string "¡Qué bajón, tío!\p"
+	.string "¡Eh, oye, tú! ¡Calla, ¿vale?!\n"
+	.string "¡Toma esto y ya!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_ExplainTorment:
-	.string "That's, like, TM41, you know?\n"
-	.string "Hey, it's TORMENT, you hearing me?\p"
-	.string "Like, it won't let the other guy\n"
-	.string "use the same move twice in a row, see?\p"
-	.string "Hey, now, you listen here, like,\n"
-	.string "I'm not laying a torment on you!$"
+	.string "Eso es la MT41, ¿sabes?\n"
+	.string "¡Es TORMENTO, ¿me oyes?!\p"
+	.string "O sea, no deja que el otro use el mismo\n"
+	.string "movimiento dos veces seguidas, ¿ves?\p"
+	.string "¡Eh, escucha, que no te estoy\n"
+	.string "atormentando, ¿eh?!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_MCStepUpTakePartInContest:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, my, my!\n"
-	.string "Now isn't that a dandy of a Pokémon?\p"
-	.string "Please! Do step right up and take\n"
-	.string "part in our splendid contests!\p"
-	.string "You'll do well! I'm sure of it!\n"
-	.string "My eyes have never failed me!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}PRESENTADOR:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vaya, vaya!\n"
+	.string "¿No es ese un Pokémon estupendo?\p"
+	.string "¡Por favor! ¡Acércate y participa en\n"
+	.string "nuestros espléndidos concursos!\p"
+	.string "¡Lo harás muy bien! ¡Estoy seguro!\n"
+	.string "¡Mi ojo nunca falla!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_JudgeWouldntDoToMissContest:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Judge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, hello there!\n"
-	.string "I see that you're a trainer!\p"
-	.string "Then, it just wouldn't do for you\n"
-	.string "to miss a Pokémon contest!\p"
-	.string "Get a contest PASS in Verdanturf\n"
-	.string "CITY and enter anytime!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Juez:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, buenas!\n"
+	.string "¡Veo que entrenas Pokémon!\p"
+	.string "¡Entonces no puedes perderte un\n"
+	.string "concurso Pokémon!\p"
+	.string "Consigue un PASE CONCURSO en Pueblo\n"
+	.string "Verdegal y participa cuando quieras.$"
 
 @ Unused
 SlateportCity_ContestHall_Text_ItsAppealTime:
-	.string "It's appeal time!\n"
-	.string "What should I lead with?$"
+	.string "¡Es la hora de la actuación!\n"
+	.string "¿Con qué empiezo?$"
 
 @ Unused
 SlateportCity_ContestHall_Text_DidntPayAttentionToAppeal:
-	.string "They didn't pay much attention to\n"
-	.string "my Pokémon's appeal…\p"
-	.string "Humph, that JUDGE, he doesn't know\n"
-	.string "a good thing when he sees it.$"
+	.string "No le prestaron mucha atención a la\n"
+	.string "actuación de mi Pokémon…\p"
+	.string "Bah, ese JUEZ no reconoce algo bueno\n"
+	.string "ni cuando lo tiene delante.$"
 
 @ Unused
 SlateportCity_ContestHall_Text_RewardWithSageAdvice:
-	.string "Oh, hi! You must be a serious fan to get\n"
-	.string "this close to the action.\p"
-	.string "I'll reward your enthusiasm with\n"
-	.string "this sage advice.\p"
-	.string "If a move goes over really well,\n"
-	.string "the audience will get excited.\p"
-	.string "The Pokémon that makes its appeal\n"
-	.string "right when everyone's excited…\p"
-	.string "Well, you'd think something good has\n"
-	.string "to happen!$"
+	.string "¡Oh, hola! Para acercarte tanto a la\n"
+	.string "acción, tienes que ser fan de verdad.\p"
+	.string "Premiaré tu entusiasmo con este\n"
+	.string "sabio consejo.\p"
+	.string "Si un movimiento gusta mucho,\n"
+	.string "el público se emociona.\p"
+	.string "Y el Pokémon que actúe justo cuando\n"
+	.string "todos están emocionados…\p"
+	.string "¡En fin, algo bueno tiene que pasar!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_MoreFreakedOutThanMon:
-	.string "I can't do this! I'm more freaked out\n"
-	.string "than my Pokémon.\p"
-	.string "I'm shivering and my heart is racing!$"
+	.string "¡No puedo! Estoy más asustado\n"
+	.string "que mi Pokémon.\p"
+	.string "¡Estoy temblando y el corazón\n"
+	.string "me va a mil!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_BattleAndContestAlike:
-	.string "A battle and a contest aren't the\n"
-	.string "same, but they are alike, too.\p"
-	.string "You need to work hard and believe\n"
-	.string "in the Pokémon you've raised.$"
+	.string "Un combate y un concurso no son lo\n"
+	.string "mismo, pero se parecen.\p"
+	.string "Hay que esforzarse y confiar en el\n"
+	.string "Pokémon que has criado.$"
 
 @ Unused
 SlateportCity_ContestHall_Text_MonLooksOnTopOfGame:
-	.string "That Pokémon looks like it's on top\n"
-	.string "of its game, huh?\p"
-	.string "A Pokémon that does good in the\n"
-	.string "secondary judging seems to be more\l"
-	.string "relaxed when it's doing appeals.$"
+	.string "Ese Pokémon parece estar en plena\n"
+	.string "forma, ¿eh?\p"
+	.string "Un Pokémon al que le va bien en la\n"
+	.string "ronda secundaria parece más tranquilo\l"
+	.string "en las actuaciones.$"
 
 @ Unused
 SlateportCity_ContestHall_Text_MyMonBetterThanThatLot:
-	.string "Will you look at that sorry sight?\p"
-	.string "Heh, my Pokémon's absolutely better\n"
-	.string "than that lot!$"
+	.string "¿Has visto qué espectáculo tan\n"
+	.string "lamentable?\p"
+	.string "Je, mi Pokémon es muchísimo mejor\n"
+	.string "que esos.$"
 
 @ Unused
 SlateportCity_ContestHall_Text_GetUrgeToMoveWithMon:
-	.string "Don't you get the urge to move with\n"
-	.string "Pokémon if they're putting on an\l"
-	.string "energetic appeal?$"
+	.string "¿No te entran ganas de moverte\n"
+	.string "con los Pokémon cuando hacen una\l"
+	.string "actuación llena de energía?$"
 
 @ Unused
 SlateportCity_ContestHall_Text_HyperRankStage:
-	.string "Pokémon contests\n"
-	.string "HYPER RANK STAGE!$"
+	.string "Concursos Pokémon\n"
+	.string "ESCENARIO DE RANGO HIPER$"
 

@@ -46,45 +46,45 @@ PokemonTower_6F_EventScript_Jennifer::
 	end
 
 PokemonTower_6F_Text_AngelicaIntro::
-	.string "Give…me…\n"
-	.string "blood…$"
+	.string "Dame…\n"
+	.string "sangre…$"
 
 PokemonTower_6F_Text_AngelicaDefeat::
-	.string "Groan!$"
+	.string "¡Aaay!$"
 
 PokemonTower_6F_Text_AngelicaPostBattle::
-	.string "I feel anemic and weak…$"
+	.string "Me noto anémica y débil…$"
 
 PokemonTower_6F_Text_EmiliaIntro::
 	.string "Urff…\n"
-	.string "Kwaah!$"
+	.string "¡Kuaah!$"
 
 PokemonTower_6F_Text_EmiliaDefeat::
-	.string "Something fell out!$"
+	.string "¡Se ha salido algo!$"
 
 PokemonTower_6F_Text_EmiliaPostBattle::
-	.string "My hair didn't fall out!\n"
-	.string "It was a malevolent spirit!$"
+	.string "¡No se me ha caído el pelo!\n"
+	.string "¡Era un espíritu maligno!$"
 
 PokemonTower_6F_Text_JenniferIntro::
-	.string "Ke…ke…ke…\n"
-	.string "ke…ke…ke!$"
+	.string "Ke… ke… ke…\n"
+	.string "¡Ke… ke… ke!$"
 
 PokemonTower_6F_Text_JenniferDefeat::
-	.string "Keee!$"
+	.string "¡Kiii!$"
 
 PokemonTower_6F_Text_JenniferPostBattle::
-	.string "What's going on here?$"
+	.string "¿Qué pasa aquí?$"
 
 PokemonTower_6F_Text_BeGoneIntruders::
-	.string "Be gone…\n"
-	.string "Intruders…$"
+	.string "Fuera…\n"
+	.string "Intrusos…$"
 
 PokemonTower_6F_Text_GhostWasCubonesMother::
-	.string "The ghost was the restless spirit\n"
-	.string "of Cubone's mother!$"
+	.string "¡El fantasma era el espíritu inquieto\n"
+	.string "de la madre de Cubone!$"
 
 PokemonTower_6F_Text_MothersSpiritWasCalmed::
-	.string "The mother's spirit was calmed.\p"
-	.string "It departed to the afterlife…$"
+	.string "El espíritu de la madre se ha calmado.\p"
+	.string "Ha partido hacia el más allá…$"
 

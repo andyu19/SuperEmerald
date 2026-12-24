@@ -19,12 +19,12 @@ PokemonLeague_BerthaRoom_EventScript_Phoebe::
 	goto PokemonLeague_BerthaRoom_EventScript_SNAfterBattle
 
 PokemonLeague_BerthaRoom_Text_Defeat::
-	.string "You're quite something, youngster.\p"
-	.string "I like how you and your Pokémon earned\n"
-	.string "the win by working as one.\p"
-	.string "That's what makes you so strong.\p"
-	.string "Ahahaha! I think that you can go as\n"
-	.string "far as you want.$"
+	.string "Tienes mucho mérito, criatura.\p"
+	.string "Me gusta que tú y tus Pokémon hayan\n"
+	.string "ganado trabajando como uno solo.\p"
+	.string "Eso es lo que te da tanta fuerza.\p"
+	.string "¡Ja, ja, ja! Creo que puedes llegar\n"
+	.string "tan lejos como quieras.$"
 
 PokemonLeague_BerthaRoom_EventScript_SNRematchBattle::
 	trainerbattle_no_intro TRAINER_SE_ELITE_FOUR_BERTHA_REMATCH, PokemonLeague_BerthaRoom_Text_Defeat
@@ -38,22 +38,21 @@ PokemonLeague_BerthaRoom_EventScript_Defeated::
 	end
 
 PokemonLeague_BerthaRoom_Text_PostBattleSpeech::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bertha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The trainer in the next room is a much\n"
-	.string "more formidable opponent.\p"
-	.string "You really must have your wits about\n"
-	.string "you.\p"
-	.string "However, I think you can go as far as\n"
-	.string "you desire. Ahahaha!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gaia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El rival de la siguiente sala\n"
+	.string "es mucho más temible.\p"
+	.string "Tendrás que estar muy alerta.\p"
+	.string "Pero creo que puedes llegar tan lejos\n"
+	.string "como desees. ¡Ja, ja, ja!$"
 
 PokemonLeague_BerthaRoom_Text_IntroSpeech::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bertha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, well.\p"
-	.string "You're quite the adorable trainer, but\n"
-	.string "you've also got a spine.\p"
-	.string "Ahaha! I'm Bertha.\p"
-	.string "I have a preference for Ground-type\n"
-	.string "Pokémon.\p"
-	.string "Well, would you show this old lady how\n"
-	.string "much you've learned?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gaia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vaya, vaya.\p"
+	.string "Eres una ricura, pero también\n"
+	.string "tienes carácter.\p"
+	.string "¡Ja, ja! Soy Gaia.\p"
+	.string "Tengo debilidad por los Pokémon\n"
+	.string "de tipo Tierra.\p"
+	.string "Bueno, ¿le enseñas a esta anciana\n"
+	.string "cuánto has aprendido?$"
 
 PokemonLeague_BerthaRoom_EventScript_PostBattleSpeech::
 	msgbox PokemonLeague_BerthaRoom_Text_PostBattleSpeech, MSGBOX_DEFAULT
@@ -65,4 +64,8 @@ PokemonLeague_BerthaRoom_EventScript_SERematchIntro:: @ Super Emerald: the remat
 	goto PokemonLeague_BerthaRoom_EventScript_SNRematchBattle
 
 PokemonLeague_BerthaRoom_Text_SERematchIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bertha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, well. Back again,\nyoungster?\pAhaha! This old lady has been looking\nforward to it.\pShow me how much stronger you've\nbecome!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gaia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vaya, vaya.\n"
+	.string "¿Otra vez por aquí, criatura?\p"
+	.string "¡Ja, ja! Esta anciana lo estaba\n"
+	.string "deseando.\p"
+	.string "¡Enséñame cuánto has mejorado!$"

@@ -19,12 +19,11 @@ SunyshoreCity_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 SunyshoreCity_PokemonCenter_1F_Text_PtNpc1_0::
-	.string "I once dreamed of becoming a gym\n"
-	.string "leader…\p"
-	.string "Though that dream never came true, I\n"
-	.string "got to live with Pokémon all\p"
-	.string "this time.\p"
-	.string "It's been a blessed life.$"
+	.string "Una vez soñé con ser Líder de Gimnasio…\p"
+	.string "Ese sueño no se cumplió, pero he\n"
+	.string "vivido con Pokémon todo\p"
+	.string "este tiempo.\p"
+	.string "Ha sido una vida afortunada.$"
 
 SunyshoreCity_PokemonCenter_1F_EventScript_PtNpc2::
 	lock
@@ -36,10 +35,10 @@ SunyshoreCity_PokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 SunyshoreCity_PokemonCenter_1F_Text_PtNpc2_0::
-	.string "Wow, you're a trainer! Are you\n"
-	.string "collecting Sinnoh's gym badges?\p"
-	.string "You need all eight to challenge the\n"
-	.string "Pokémon League!$"
+	.string "¡Hala, entrenas Pokémon!\n"
+	.string "¿Reúnes las Medallas de Sinnoh?\p"
+	.string "¡Hacen falta las ocho para desafiar\n"
+	.string "a la Liga Pokémon!$"
 
 SunyshoreCity_PokemonCenter_1F_EventScript_PtNpc2_AwesomelyCoolEightBadges::
 	msgbox SunyshoreCity_PokemonCenter_1F_Text_PtNpc2_1, MSGBOX_DEFAULT
@@ -47,10 +46,10 @@ SunyshoreCity_PokemonCenter_1F_EventScript_PtNpc2_AwesomelyCoolEightBadges::
 	end
 
 SunyshoreCity_PokemonCenter_1F_Text_PtNpc2_1::
-	.string "Wow! You're awesomely cool! You have\n"
-	.string "all eight gym badges!\p"
-	.string "Now, you have to challenge the Pokémon\n"
-	.string "LEAGUE!$"
+	.string "¡Hala! ¡Qué pasada!\n"
+	.string "¡Tienes las ocho Medallas!\p"
+	.string "¡Ahora tienes que desafiar a la\n"
+	.string "LIGA Pokémon!$"
 
 SunyshoreCity_PokemonCenter_1F_EventScript_PtNpc3::
 	lock
@@ -60,12 +59,12 @@ SunyshoreCity_PokemonCenter_1F_EventScript_PtNpc3::
 	end
 
 SunyshoreCity_PokemonCenter_1F_Text_PtNpc3_0::
-	.string "To make up for the lack of space, the\n"
-	.string "city built roads out of solar panels.\p"
-	.string "Those solar panels provide us with\n"
-	.string "clean energy, and they're good roads.\p"
-	.string "It's a symbol of Sunyshore's will to\n"
-	.string "survive, I think.$"
+	.string "Por la falta de espacio, la ciudad\n"
+	.string "construyó caminos con paneles solares.\p"
+	.string "Esos paneles nos dan energía limpia\n"
+	.string "y además son buenos caminos.\p"
+	.string "Creo que son un símbolo de la voluntad\n"
+	.string "de vivir de Marina.$"
 
 SE_SunyshoreCity_PC_OnTransition::
 	setrespawn HEAL_LOCATION_SUNYSHORE_CITY_SINNOH

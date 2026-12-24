@@ -7,16 +7,17 @@ SunyshoreCity_Market_EventScript_PtNpc1::
 	end
 
 SunyshoreCity_Market_Text_PtNpc1::
-	.string "Effort Ribbons go to Pokémon that\n"
-	.string "train really hard.\p"
-	.string "I hope my Pokémon gets one someday!$"
+	.string "La Cinta Esfuerzo se da a los Pokémon\n"
+	.string "que entrenan mucho.\p"
+	.string "¡Ojalá mi Pokémon consiga una\n"
+	.string "algún día!$"
 
 SunyshoreCity_Market_EventScript_PtNpc2::
 	msgbox SunyshoreCity_Market_Text_PtNpc2, MSGBOX_NPC
 	end
 
 SunyshoreCity_Market_Text_PtNpc2::
-	.string "See the Seal Merchant there?$"
+	.string "¿Ves ahí al Vendedor de Sellos?$"
 
 SunyshoreCity_Market_EventScript_PtNpc3::
 	lock
@@ -26,19 +27,19 @@ SunyshoreCity_Market_EventScript_PtNpc3::
 	end
 
 SunyshoreCity_Market_Text_PtNpc3_0::
-	.string "Sunyshore Market is best known for its\n"
-	.string "big selection of Seals.$"
+	.string "El Mercado Marina es famoso por su\n"
+	.string "gran variedad de Sellos.$"
 
 SunyshoreCity_Market_EventScript_PtNpc4::
 	msgbox SunyshoreCity_Market_Text_PtNpc4, MSGBOX_NPC
 	end
 
 SunyshoreCity_Market_Text_PtNpc4::
-	.string "Ah, please, allow me a little of your\n"
-	.string "time, if you will.\p"
-	.string "…Oh, but, no, no, no! You have no Seal\n"
-	.string "Case? What a shame! They're quite\l"
-	.string "hard to come by these days.$"
+	.string "Ah, por favor, concédeme un poco\n"
+	.string "de tu tiempo.\p"
+	.string "…Oh, pero ¡no, no, no!\n"
+	.string "¿No tienes Caja Sellos? ¡Qué lástima!\l"
+	.string "Hoy en día es muy difícil encontrar una.$"
 
 SunyshoreCity_Market_EventScript_PtNpc5::
 	lock
@@ -48,7 +49,8 @@ SunyshoreCity_Market_EventScript_PtNpc5::
 	end
 
 SunyshoreCity_Market_Text_PtNpc5_0::
-	.string "I love Tap Toys! Plaza Games are great,\n"
-	.string "too!\p"
-	.string "I'm a huge fan of the Game Corner in\n"
-	.string "Veilstone, so I'm promoting it!$"
+	.string "¡Me encantan los juguetes de tocar!\n"
+	.string "¡Los Juegos de la Plaza también\l"
+	.string "son geniales!\p"
+	.string "¡Soy muy fan del Casino de Rocavelo,\n"
+	.string "así que le hago publicidad!$"

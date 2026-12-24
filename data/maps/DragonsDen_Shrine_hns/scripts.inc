@@ -3,7 +3,7 @@ DragonsDen_Shrine_hns_MapScripts::
 
 
 DragonsDen_Shrine_Text_ComeAgain::
-    .string "Come again, if you so desire.$"
+    .string "Vuelve cuando lo desees.$"
 
 SE_J_DragonsDen_Shrine_hns_DragonsDen_Shrine_EventScript_Elder::
 	msgbox DragonsDen_Shrine_Text_ComeAgain, MSGBOX_NPC
@@ -14,17 +14,16 @@ DragonsDen_Shrine_EventScript_Elder2::
 	end
 
 DragonsDen_Shrine_Text_Elder2::
-    .string "It's been quite some time since a\n"
-    .string "trainer has gained our MASTER's\l"
-    .string "rare approval.\p"
-    .string "In fact, not since Master Lance.$"
+    .string "Hacía mucho que nadie lograba la\n"
+    .string "aprobación de nuestro MAESTRO.\p"
+    .string "De hecho, desde el joven Lance.$"
 
 DragonsDen_Shrine_EventScript_Elder3::
 	msgbox DragonsDen_Shrine_Text_Elder3, MSGBOX_NPC
 	end
 
 DragonsDen_Shrine_Text_Elder3::
-    .string "You know young Master Lance?\p"
-    .string "He looks so much like our MASTER\n"
-    .string "did in his youth.\p"
-    .string "It's in their blood.$"
+    .string "¿Conoces al joven Lance?\p"
+    .string "Se parece muchísimo a nuestro\n"
+    .string "MAESTRO de joven.\p"
+    .string "Lo llevan en la sangre.$"

@@ -426,138 +426,134 @@ CeladonCity_GameCorner_EventScript_UnusableSlotMachine3::
 	end
 
 CeladonCity_GameCorner_Text_CanExchangeCoinsNextDoor::
-	.string "Welcome!\p"
-	.string "You can exchange your COINS for\n"
-	.string "fabulous prizes next door.$"
+	.string "¡Hola!\p"
+	.string "Puedes cambiar tus FICHAS por premios\n"
+	.string "fabulosos aquí al lado.$"
 
 CeladonCity_GameCorner_Text_WelcomeBuySomeCoins::
-	.string "Welcome to the Game Corner!\p"
-	.string "Do you need some game COINS?\n"
-	.string "Would you like to buy some?$"
+	.string "¡Te damos la bienvenida al Casino!\p"
+	.string "¿Necesitas FICHAS para jugar?\n"
+	.string "¿Quieres comprar algunas?$"
 
 CeladonCity_GameCorner_Text_ComePlaySometime::
-	.string "No?\n"
-	.string "Please come play sometime!$"
+	.string "¿No?\n"
+	.string "¡Ven a jugar cuando quieras!$"
 
 CeladonCity_GameCorner_Text_SorryDontHaveCoinCase::
-	.string "Oh, I'm sorry.\n"
-	.string "You don't have a COIN CASE.$"
+	.string "Oh, lo siento.\n"
+	.string "No tienes MONEDERO.$"
 
 CeladonCity_GameCorner_Text_CoinCaseIsFull::
-	.string "Whoops!\n"
-	.string "Your COIN CASE is full.$"
+	.string "¡Vaya!\n"
+	.string "Tu MONEDERO está lleno.$"
 
 CeladonCity_GameCorner_Text_CantAffordCoins::
-	.string "You can't afford the COINS.$"
+	.string "No te llega para las FICHAS.$"
 
 CeladonCity_GameCorner_Text_HereAreYourCoins::
-	.string "Thank you.\n"
-	.string "Here are your COINS!$"
+	.string "Gracias.\n"
+	.string "¡Aquí tienes tus FICHAS!$"
 
 CeladonCity_GameCorner_Text_RumoredTeamRocketRunsThisPlace::
-	.string "Keep this quiet.\p"
-	.string "They say this place used to be run\n"
-	.string "by Team Rocket, a long time ago.$"
+	.string "No se lo cuentes a nadie.\p"
+	.string "Dicen que hace mucho este sitio lo\n"
+	.string "llevaba el Team Rocket.$"
 
 CeladonCity_GameCorner_Text_ThinkMachinesHaveDifferentOdds::
-	.string "I think these machines have\n"
-	.string "different odds.$"
+	.string "Creo que estas máquinas no dan todas\n"
+	.string "los mismos premios.$"
 
 CeladonCity_GameCorner_Text_DoYouWantToPlay::
-	.string "Kid, do you want to play?$"
+	.string "Oye, ¿quieres jugar?$"
 
 CeladonCity_GameCorner_Text_Received10CoinsFromMan::
-	.string "{PLAYER} received 10 COINS\n"
-	.string "from the man.$"
+	.string "¡{PLAYER} recibió 10 FICHAS\n"
+	.string "del hombre!$"
 
 CeladonCity_GameCorner_Text_DontNeedMyCoins::
-	.string "You don't need my COINS!$"
+	.string "¡No necesitas mis FICHAS!$"
 
 CeladonCity_GameCorner_Text_WinsComeAndGo::
-	.string "Wins seem to come and go.\n"
-	.string "Nothing's a sure thing.$"
+	.string "Unas veces se gana y otras no.\n"
+	.string "No hay nada seguro.$"
 
 CeladonCity_GameCorner_Text_WinOrLoseItsOnlyLuck::
-	.string "These slot games…\n"
-	.string "Win or lose, it's only by luck.$"
+	.string "Estas tragaperras…\n"
+	.string "Ganar o perder es pura suerte.$"
 
 CeladonCity_GameCorner_Text_GymGuyAdvice::
-	.string "Hey!\p"
-	.string "You have better things to do,\n"
-	.string "champion!\p"
-	.string "Celadon GYM's leader is Erika.\p"
-	.string "She is a user of GRASS-type\n"
-	.string "Pokémon, and at one with nature.\p"
-	.string "She might appear docile because of\n"
-	.string "her flower arranging…\p"
-	.string "But she's not one to be taken\n"
-	.string "lightly!$"
+	.string "¡Oye!\p"
+	.string "¡Tienes cosas mejores que hacer!\p"
+	.string "La Líder del Gimnasio de Azulona\n"
+	.string "es Erika.\p"
+	.string "Usa Pokémon de tipo PLANTA y vive en\n"
+	.string "armonía con la naturaleza.\p"
+	.string "Parece dócil porque se dedica a los\n"
+	.string "arreglos florales…\p"
+	.string "¡Pero no hay que tomársela a la ligera!$"
 
 CeladonCity_GameCorner_Text_RareMonsForCoins::
-	.string "They offer rare Pokémon that can\n"
-	.string "be exchanged for your COINS.\p"
-	.string "But, I just can't seem to win!$"
+	.string "Dan Pokémon raros a cambio de FICHAS.\p"
+	.string "¡Pero es que no hay manera de ganar!$"
 
 CeladonCity_GameCorner_Text_SoEasyToGetHooked::
-	.string "Games are scary!\n"
-	.string "It's so easy to get hooked!$"
+	.string "¡El juego da miedo!\n"
+	.string "¡Es muy fácil engancharse!$"
 
 CeladonCity_GameCorner_Text_WantSomeCoins::
-	.string "What's up?\n"
-	.string "Want some COINS?$"
+	.string "¿Qué tal?\n"
+	.string "¿Quieres unas FICHAS?$"
 
 CeladonCity_GameCorner_Text_Received20CoinsFromNiceGuy::
-	.string "{PLAYER} received 20 COINS\n"
-	.string "from the nice guy.$"
+	.string "¡{PLAYER} recibió 20 FICHAS\n"
+	.string "del buen señor!$"
 
 CeladonCity_GameCorner_Text_YouHaveLotsOfCoins::
-	.string "You have lots of COINS!$"
+	.string "¡Tienes un montón de FICHAS!$"
 
 CeladonCity_GameCorner_Text_NeedMoreCoinsForMonIWant::
-	.string "Darn! I need more COINS for the\n"
-	.string "Pokémon I want!$"
+	.string "¡Porras! ¡Necesito más FICHAS para\n"
+	.string "el Pokémon que quiero!$"
 
 CeladonCity_GameCorner_Text_HereAreSomeCoinsShoo::
-	.string "Hey, what? You're throwing me off!\n"
-	.string "Here are some COINS, so shoo!$"
+	.string "¿Eh, qué? ¡Me desconcentras!\n"
+	.string "¡Toma unas FICHAS y largo!$"
 
 CeladonCity_GameCorner_Text_Received20CoinsFromMan::
-	.string "{PLAYER} received 20 COINS\n"
-	.string "from the man.$"
+	.string "¡{PLAYER} recibió 20 FICHAS\n"
+	.string "del hombre!$"
 
 CeladonCity_GameCorner_Text_YouveGotPlentyCoins::
-	.string "You've got plenty of your own\n"
-	.string "COINS!$"
+	.string "¡Ya tienes FICHAS de sobra!$"
 
 CeladonCity_GameCorner_Text_WatchReelsClosely::
-	.string "The trick is to watch the reels\n"
-	.string "closely.$"
+	.string "El truco es mirar bien los rodillos.$"
 
 CeladonCity_GameCorner_Text_SwitchBehindPosterPushIt::
-	.string "Hey!\p"
-	.string "A switch behind the poster!?\n"
-	.string "Let's push it!$"
+	.string "¡Eh!\p"
+	.string "¿¡Un interruptor detrás del póster!?\n"
+	.string "¡Vamos a pulsarlo!$"
 
 CeladonCity_GameCorner_Text_CoinCaseIsRequired::
-	.string "A COIN CASE is required…$"
+	.string "Hace falta un MONEDERO…$"
 
 CeladonCity_GameCorner_Text_DontHaveCoinCase::
-	.string "Oops!\n"
-	.string "Don't have the COIN CASE!$"
+	.string "¡Vaya!\n"
+	.string "¡No tienes MONEDERO!$"
 
 CeladonCity_GameCorner_Text_SlotMachineWantToPlay::
-	.string "A slot machine!\n"
-	.string "Want to play?$"
+	.string "¡Una máquina tragaperras!\n"
+	.string "¿Quieres jugar?$"
 
 CeladonCity_GameCorner_Text_OutOfOrder::
-	.string "OUT OF ORDER\n"
-	.string "This is broken.$"
+	.string "FUERA DE SERVICIO\n"
+	.string "Está estropeada.$"
 
 CeladonCity_GameCorner_Text_OutToLunch::
-	.string "OUT TO LUNCH\n"
-	.string "This is reserved.$"
+	.string "SALÍ A COMER\n"
+	.string "Está reservada.$"
 
 CeladonCity_GameCorner_Text_SomeonesKeys::
-	.string "Someone's keys!\n"
-	.string "They'll be back.$"
+	.string "¡Son las llaves de alguien!\n"
+	.string "Seguro que volverá.$"
 

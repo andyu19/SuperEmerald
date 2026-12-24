@@ -32,12 +32,12 @@ FuchsiaCity_Mart_Items::
 	end
 
 FuchsiaCity_Mart_Text_DontTheyHaveSafariZonePennants::
-	.string "Don't they have any pennants\n"
-	.string "promoting the Safari Zone?\p"
-	.string "How about some paper lanterns?\n"
-	.string "Aren't there even any calendars?$"
+	.string "¿No tienen banderines de la Zona\n"
+	.string "Safari?\p"
+	.string "¿Y farolillos de papel?\n"
+	.string "¿Ni siquiera calendarios?$"
 
 FuchsiaCity_Mart_Text_DidYouTryXSpeed::
-	.string "Did you try X SPEED?\n"
-	.string "It speeds up a Pokémon in battle.$"
+	.string "¿Has probado VELOCIDAD X?\n"
+	.string "Acelera a tu Pokémon en combate.$"
 

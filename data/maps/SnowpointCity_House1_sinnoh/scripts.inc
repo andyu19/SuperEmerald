@@ -12,7 +12,7 @@ SnowpointCity_House1_EventScript_SNTradeGaspar::
 	end
 
 SnowpointCity_House1_EventScript_SNTradeGaspar_Thanks::
-	.string "Thank you! Please take good care of my\n"
+	.string "¡Gracias! ¡Cuida bien de mi\n"
 	.string "POKéMON!$"
 
 SnowpointCity_House1_EventScript_SNTradeGaspar_Wrong::
@@ -22,7 +22,7 @@ SnowpointCity_House1_EventScript_SNTradeGaspar_Wrong::
 	end
 
 SnowpointCity_House1_EventScript_SNTradeGaspar_WrongT::
-	.string "That's not a {STR_VAR_1}…$"
+	.string "Ese no es un {STR_VAR_1}…$"
 
 SnowpointCity_House1_EventScript_SNTradeGaspar_No::
 	msgbox SnowpointCity_House1_EventScript_SNTradeGaspar_NoT, MSGBOX_DEFAULT
@@ -30,11 +30,11 @@ SnowpointCity_House1_EventScript_SNTradeGaspar_No::
 	end
 
 SnowpointCity_House1_EventScript_SNTradeGaspar_NoT::
-	.string "Oh… That's too bad.$"
+	.string "Oh… Qué lástima.$"
 
 SnowpointCity_House1_EventScript_SNTradeGaspar_Ask::
-	.string "Do you have a {STR_VAR_1}? Would you\n"
-	.string "trade it for my {STR_VAR_2}?$"
+	.string "¿Tienes un {STR_VAR_1}?\n"
+	.string "¿Me lo cambias por mi {STR_VAR_2}?$"
 
 SnowpointCity_House1_EventScript_SNTradeGaspar_Done::
 	msgbox SnowpointCity_House1_EventScript_SNTradeGaspar_DoneT, MSGBOX_DEFAULT
@@ -42,14 +42,13 @@ SnowpointCity_House1_EventScript_SNTradeGaspar_Done::
 	end
 
 SnowpointCity_House1_EventScript_SNTradeGaspar_DoneT::
-	.string "Our Pokémon are getting along great\n"
-	.string "with their new trainers, don't you\l"
-	.string "think?$"
+	.string "Nuestros Pokémon se llevan genial con\n"
+	.string "sus nuevos Entrenadores, ¿no crees?$"
 
 SnowpointCity_House1_EventScript_PtNpc2::
 	msgbox SnowpointCity_House1_Text_PtNpc2, MSGBOX_NPC
 	end
 
 SnowpointCity_House1_Text_PtNpc2::
-	.string "Thanks to Pokémon, we got to be\n"
-	.string "friends, didn't we?$"
+	.string "Nos hicimos amigos gracias a los\n"
+	.string "Pokémon, ¿verdad?$"

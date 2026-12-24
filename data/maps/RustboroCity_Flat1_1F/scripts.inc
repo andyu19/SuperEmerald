@@ -10,9 +10,10 @@ RustboroCity_Flat1_1F_EventScript_Woman::
 	end
 
 RustboroCity_Flat1_1F_Text_EveryPokemonHasAbility:
-	.string "Every Pokémon has a special ability\n"
-	.string "that it can use.$"
+	.string "Todo Pokémon tiene una habilidad\n"
+	.string "especial que puede usar.$"
 
 RustboroCity_Flat1_1F_Text_PokemonStrange:
-	.string "Pokémon are such strange creatures.$"
+	.string "Los Pokémon son unas criaturas\n"
+	.string "muy curiosas.$"
 

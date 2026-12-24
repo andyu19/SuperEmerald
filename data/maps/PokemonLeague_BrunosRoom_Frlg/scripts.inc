@@ -113,33 +113,31 @@ PokemonLeague_BrunosRoom_EventScript_BrunoLookAwayDown::
 	return
 
 PokemonLeague_BrunosRoom_Text_Intro::
-	.string "Fwahahahaha!\p"
-	.string "I am Koga of the Elite Four.\p"
-	.string "I live in the shadows, a ninja!\p"
-	.string "My intricate style will confound\n"
-	.string "and destroy you!\p"
-	.string "Confusion, sleep, poison…\n"
-	.string "Prepare to be the victim of my\l"
-	.string "sinister technique!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "¡Juajajajá!\p"
+	.string "Soy Koga, del Alto Mando.\p"
+	.string "¡Un ninja que vive en las sombras!\p"
+	.string "¡Mi intrincado estilo te confundirá\n"
+	.string "y te destruirá!\p"
+	.string "Confusión, sueño, veneno…\n"
+	.string "¡Prepárate para ser víctima de mis\l"
+	.string "siniestras técnicas!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_BrunosRoom_Text_RematchIntro::
-	.string "Fwahahahaha!\p"
-	.string "So, you have returned to face\n"
-	.string "Koga of the Elite Four!\p"
-	.string "My daughter Janine told me of\n"
-	.string "your battle in Fuchsia.\p"
-	.string "Now it is my turn.\n"
-	.string "Prepare yourself!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "¡Juajajajá!\p"
+	.string "¡Así que has vuelto para enfrentarte\n"
+	.string "a Koga, del Alto Mando!\p"
+	.string "Mi hija Sachiko me habló de su combate\n"
+	.string "contigo en Fucsia.\p"
+	.string "Ahora me toca a mí. ¡Prepárate!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_BrunosRoom_Text_Defeat::
-	.string "Ah!\n"
-	.string "You have proven your worth!$"
+	.string "¡Ah!\n"
+	.string "¡Has demostrado tu valía!$"
 
 PokemonLeague_BrunosRoom_Text_PostBattle::
-	.string "I subjected you to everything I\n"
-	.string "could muster.\p"
-	.string "But my efforts failed.\n"
-	.string "I must hone my skills.\p"
-	.string "Go on to the next room, and put\n"
-	.string "your abilities to the test!$"
+	.string "He usado contra ti todo lo que tenía.\p"
+	.string "Pero he fracasado.\n"
+	.string "Debo pulir mi técnica.\p"
+	.string "¡Ve a la siguiente sala y pon a prueba\n"
+	.string "tus habilidades!$"
 

@@ -7,17 +7,17 @@ TwinleafTown_Haouse1_EventScript_PtNpc1::
 	end
 
 TwinleafTown_Haouse1_Text_PtNpc1::
-	.string "Did you know?\p"
-	.string "The Pokémon professor in the next\n"
-	.string "town over once spent four long years\l"
-	.string "away on his research.\p"
-	.string "I wonder what amazing Pokémon he\n"
-	.string "found while he was gone?$"
+	.string "¿Lo sabías?\p"
+	.string "El profesor Pokémon del pueblo de\n"
+	.string "al lado pasó cuatro largos años\l"
+	.string "fuera investigando.\p"
+	.string "¿Qué Pokémon tan asombrosos\n"
+	.string "encontraría en ese tiempo?$"
 
 TwinleafTown_Haouse1_EventScript_PtNpc2::
 	msgbox TwinleafTown_Haouse1_Text_PtNpc2, MSGBOX_NPC
 	end
 
 TwinleafTown_Haouse1_Text_PtNpc2::
-	.string "Listen, listen! I want a cute\n"
-	.string "Pokémon too!$"
+	.string "¡Oye, oye! ¡Yo también quiero\n"
+	.string "un Pokémon lindo!$"

@@ -2,20 +2,20 @@ FloaromaMeadow_sinnoh_MapScripts::
 	.byte 0
 
 SN_HoneyTree_Text_Wait::
-	.string "The bark is slathered with HONEY…$"
+	.string "La corteza está untada de MIEL…$"
 
 SN_HoneyTree_Text_Mon::
-	.string "A wild {STR_VAR_1} appeared from the\n"
-	.string "tree you slathered with HONEY!$"
+	.string "¡Un {STR_VAR_1} salvaje salió del\n"
+	.string "árbol que untaste de MIEL!$"
 
 SN_HoneyTree_Text_Done::
-	.string "The bark was slathered with HONEY.$"
+	.string "Untaste la corteza de MIEL.$"
 
 SN_HoneyTree_Text_Ask::
-	.string "Slather the bark with HONEY?$"
+	.string "¿Untas la corteza de MIEL?$"
 
 SN_HoneyTree_Text_Scent::
-	.string "There is a sweet scent in the air…$"
+	.string "Hay un aroma dulce en el aire…$"
 
 @ Sinnoh is visited after its story: the grunts are gone, so the man always sells.
 FloaromaMeadow_EventScript_HoneyMan::
@@ -35,11 +35,11 @@ FloaromaMeadow_Pokemart_Honey::
 	pokemartlistend
 
 FloaromaMeadow_Text_HoneySell::
-	.string "Want some of my HONEY?$"
+	.string "¿Quieres un poco de mi MIEL?$"
 
 FloaromaMeadow_Text_HoneyInfo::
-	.string "Slather that HONEY on a sweet-smelling\n"
-	.string "tree. It might attract Pokémon.$"
+	.string "Unta esa MIEL en un árbol de aroma\n"
+	.string "dulce. Quizá atraiga Pokémon.$"
 
 FloaromaMeadow_EventScript_SNHoneyTree::
 	lock

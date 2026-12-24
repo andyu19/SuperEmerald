@@ -7,7 +7,7 @@ Route222_House1_EventScript_PtNpc1::
 	end
 
 Route222_House1_Text_PtNpc1::
-	.string "I had a dream! It was a wonderful\n"
-	.string "dream!\p"
-	.string "I dreamt that a trainer would bring me\n"
-	.string "a giant Remoraid!$"
+	.string "¡He tenido un sueño!\n"
+	.string "¡Un sueño maravilloso!\p"
+	.string "¡Soñé que alguien me traía un\n"
+	.string "Remoraid gigante!$"

@@ -31,23 +31,23 @@ LavenderTown_House1_EventScript_Cubone::
 	end
 
 LavenderTown_House1_Text_Cubone::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cubone:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kyarugoo!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cubone:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Kyarugoo!$"
 
 LavenderTown_House1_Text_RocketsKilledCubonesMother::
-	.string "Those horrible ROCKETS!\n"
-	.string "They deserve no mercy!\p"
-	.string "That poor Cubone's mother…\p"
-	.string "It was killed trying to escape from\n"
+	.string "¡Esos horribles ROCKET!\n"
+	.string "¡No merecen piedad!\p"
+	.string "La madre de ese pobre Cubone…\p"
+	.string "Murió intentando escapar del\n"
 	.string "Team Rocket.$"
 
 LavenderTown_House1_Text_TowerIsCalmAgain::
-	.string "Pokémon Tower feels peaceful again.\p"
-	.string "Someone must have soothed the\n"
-	.string "restless spirits up there!$"
+	.string "La Torre Pokémon vuelve a estar en paz.\p"
+	.string "¡Alguien habrá calmado a los espíritus\n"
+	.string "inquietos de ahí arriba!$"
 
 LavenderTown_House1_Text_GhostOfPokemonTowerIsGone::
-	.string "The spirits in Pokémon Tower still\n"
-	.string "can't rest, they say.\p"
-	.string "Even the CHANNELERS who went up to\n"
-	.string "calm them haven't come back down…$"
+	.string "Dicen que los espíritus de la Torre\n"
+	.string "Pokémon siguen sin descansar.\p"
+	.string "Ni siquiera han bajado las MÉDIUMS\n"
+	.string "que subieron a calmarlos…$"
 

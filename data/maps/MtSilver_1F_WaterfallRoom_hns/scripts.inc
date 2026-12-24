@@ -28,7 +28,7 @@ MtSilver_1F_WaterfallRoom_EventScript_MoltresHint::
 	end
 
 MtSilver_1F_WaterfallRoom_Text_MoltresHint:
-	.string "A warm draft blows out of the\n"
-	.string "opening, deep inside the mountain.\p"
-	.string "Embers drift in the dark like\n"
-	.string "feathers of flame.$"
+	.string "Por la abertura sale una corriente\n"
+	.string "cálida de lo más hondo de la montaña.\p"
+	.string "En la oscuridad flotan ascuas como\n"
+	.string "plumas de fuego.$"

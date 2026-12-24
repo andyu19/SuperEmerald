@@ -29,8 +29,8 @@ SilphCo_11F_EventScript_GiovanniReward::
 	end
 
 SilphCo_11F_Text_GiovanniReward:
-	.string "The police returned the crates.\n"
-	.string "Your Master Ball was with them.$"
+	.string "La policía devolvió las cajas.\n"
+	.string "Tu Master Ball estaba en ellas.$"
 
 SilphCo_11F_EventScript_NoRoomForMasterBall::
 	msgbox SilphCo_11F_Text_YouHaveNoRoomForThis
@@ -57,43 +57,45 @@ SilphCo_11F_EventScript_FloorSign::
 	end
 
 SilphCo_11F_Text_GiftForVisitingChampion::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome to Silph!\p"
-	.string "I hear you're the champion of\n"
-	.string "Hoenn. I'd like you to have this.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presidente:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Te doy la bienvenida\n"
+	.string "a Silph!\p"
+	.string "Me han dicho que ganaste la Liga de\n"
+	.string "Hoenn. Me gustaría que tuvieras esto.$"
 
 SilphCo_11F_Text_ObtainedMasterBallFromPresident::
-	.string "{PLAYER} obtained a Master Ball\n"
-	.string "from the PRESIDENT!$"
+	.string "¡{PLAYER} obtuvo una Master Ball\n"
+	.string "del PRESIDENTE!$"
 
 SilphCo_11F_Text_ThatsOurSecretPrototype::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You can't buy that\n"
-	.string "anywhere.\p"
-	.string "It's our secret prototype Master\n"
-	.string "Ball.\p"
-	.string "It will catch any Pokémon without\n"
-	.string "fail!\p"
-	.string "You should be quiet about using it,\n"
-	.string "though.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presidente:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Eso no se vende en\n"
+	.string "ninguna parte.\p"
+	.string "¡Es nuestro prototipo secreto,\n"
+	.string "la Master Ball!\p"
+	.string "¡Atrapa cualquier Pokémon sin\n"
+	.string "fallar nunca!\p"
+	.string "Eso sí, úsala con discreción.$"
 
 SilphCo_11F_Text_YouHaveNoRoomForThis::
-	.string "You have no room for this.$"
+	.string "No tienes sitio para esto.$"
 
 SilphCo_11F_Text_WelcomeBack::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome back!\n"
-	.string "Our researchers have been busy.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presidente:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Qué\n"
+	.string "alegría verte de nuevo!\l"
+	.string "Nuestros investigadores no paran.$"
 
 SilphCo_11F_Text_AfterGiovanni::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}President:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} With Giovanni gone,\n"
-	.string "Silph's research is back on track.\p"
-	.string "Thank you for bringing our work\n"
-	.string "back from Celadon.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presidente:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sin Giovanni,\n"
+	.string "la investigación de Silph vuelve a\l"
+	.string "ir sobre ruedas.\p"
+	.string "Gracias por traer nuestro trabajo\n"
+	.string "de Azulona.$"
 
 SilphCo_11F_Text_SilphOpenToVisitors::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Secretary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome!\p"
-	.string "Silph is open to visitors again.\n"
-	.string "It's good to see people back here.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Secretaria:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola!\p"
+	.string "Silph vuelve a estar abierta al público.\n"
+	.string "Da gusto ver gente por aquí.$"
 
 SilphCo_11F_Text_FloorSign::
-	.string "Silph Co. Head Office\n"
-	.string "11F$"
+	.string "Sede central de Silph S.A.\n"
+	.string "11P$"
 

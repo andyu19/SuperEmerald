@@ -16,11 +16,11 @@ CianwoodPokecenter_EventScript_Nerd::
 	end
 
 CianwoodCity_Text_PokecenterSuperNerd::
-	.string "I love showing off the Pokémon\n"
-	.string "that I've raised.\p"
-	.string "Don't you?\p"
-	.string "I'm going to get into a bunch of\n"
-	.string "battles, and show off my Pokémon!$"
+	.string "Me encanta presumir de los Pokémon\n"
+	.string "que he criado.\p"
+	.string "¿A ti no?\p"
+	.string "¡Voy a meterme en un montón de\n"
+	.string "combates para lucir a mis Pokémon!$"
 
 CianwoodGym_EventScript_GymGuide::
 	lock
@@ -32,21 +32,20 @@ CianwoodGym_EventScript_GymGuide::
 	end
 
 CianwoodCity_Text_GymGuide::
-	.string "The Pokémon gym trainers here are\n"
-	.string "macho bullies.\p"
-	.string "If I stick around, they might\n"
-	.string "come after me.\p"
-	.string "Here's some advice: The gym leader\n"
-	.string "uses the FIGHTING-type.\p"
-	.string "So you should confound him with\n"
-	.string "psychic Pokémon.\p"
-	.string "Wipe out his Pokémon before they\n"
-	.string "can use their physical strength.\p"
-	.string "And those boulders in the middle\n"
-	.string "of the gym?\p"
-	.string "If you don't move them correctly,\n"
-	.string "you won't reach the gym leader.\p"
-	.string "If you get stuck, go outside.$"
+	.string "Los Entrenadores de este Gimnasio\n"
+	.string "son unos matones.\p"
+	.string "Si me quedo por aquí, igual vienen\n"
+	.string "a por mí.\p"
+	.string "Un consejo: el Líder usa el tipo LUCHA.\p"
+	.string "Así que confúndelo con Pokémon\n"
+	.string "psíquicos.\p"
+	.string "Acaba con sus Pokémon antes de que\n"
+	.string "usen su fuerza física.\p"
+	.string "¿Y esas rocas que hay en medio\n"
+	.string "del Gimnasio?\p"
+	.string "Si no las mueves bien, no llegarás\n"
+	.string "hasta el Líder.\p"
+	.string "Si te atascas, sal fuera.$"
 
 CianwoodGym_EventScript_GymGuideAfter::
 	msgbox CianwoodCity_Text_GymGuideWin, MSGBOX_DEFAULT
@@ -55,8 +54,8 @@ CianwoodGym_EventScript_GymGuideAfter::
 	end
 
 CianwoodCity_Text_GymGuideWin::
-	.string "{PLAYER}! You won!\n"
-	.string "I could tell by looking at you!$"
+	.string "¡{PLAYER}! ¡Has ganado!\n"
+	.string "¡Se te nota en la cara!$"
 
 CianwoodPokecenter_EventScript_Lass::
 	lock
@@ -67,14 +66,12 @@ CianwoodPokecenter_EventScript_Lass::
 	end
 
 CianwoodCity_Text_PokecenterLass::
-	.string "Did you meet the POKéMANIAC?\p"
-	.string "He's always bragging about his\n"
-	.string "rare Pokémon.$"
+	.string "¿Has conocido al POKéMANÍACO?\p"
+	.string "Siempre presume de sus Pokémon raros.$"
 
 CianwoodPokemoncenter_Text_Fisher2::
-	.string "My WATER Pokémon carried me here\n"
-	.string "from Olivine. Now it's their turn\l"
-	.string "to rest.$"
+	.string "Mis Pokémon de AGUA me trajeron desde\n"
+	.string "Olivo. Ahora les toca descansar a ellos.$"
 
 SE_J_CianwoodPokecenter_hns_CianwoodPokemoncenter_EventScript_Fisher::
 	msgbox CianwoodPokemoncenter_Text_Fisher2, MSGBOX_NPC

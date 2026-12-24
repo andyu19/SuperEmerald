@@ -28,42 +28,43 @@ MtPyre_6F_EventScript_Cedric::
 	end
 
 MtPyre_6F_Text_ValerieIntro:
-	.string "When I'm here…\n"
-	.string "A curious power flows into me…$"
+	.string "Cuando estoy aquí…\n"
+	.string "Un poder extraño fluye en mi interior…$"
 
 MtPyre_6F_Text_ValerieDefeat:
-	.string "The power is ebbing away…$"
+	.string "El poder se está desvaneciendo…$"
 
 MtPyre_6F_Text_ValeriePostBattle:
-	.string "Perhaps the power is from the spirits\n"
-	.string "of Pokémon in fitful sleep here…$"
+	.string "Quizá ese poder venga de los\n"
+	.string "espíritus de los Pokémon que duermen\l"
+	.string "inquietos aquí…$"
 
 MtPyre_6F_Text_ValerieRegister:
-	.string "Fufufu… I lost the match, but…\n"
-	.string "I have this little ability…\p"
-	.string "Without ever laying my hands on\n"
-	.string "your PokéNav… Hiyah!$"
+	.string "Fufufu… He perdido el combate, pero…\n"
+	.string "Tengo una pequeña habilidad…\p"
+	.string "Sin tocar siquiera tu PokéNav… ¡Hiya!$"
 
 MtPyre_6F_Text_ValerieRematchIntro:
-	.string "Behind you…\n"
-	.string "What is it…$"
+	.string "Detrás de ti… ¿Qué es eso…?$"
 
 MtPyre_6F_Text_ValerieRematchDefeat:
-	.string "Something faded away…$"
+	.string "Algo se ha desvanecido…$"
 
 MtPyre_6F_Text_ValeriePostRematch:
-	.string "The Pokémon at rest here…\n"
-	.string "Sometimes, they play…$"
+	.string "Los Pokémon que descansan aquí…\n"
+	.string "A veces, juegan…$"
 
 MtPyre_6F_Text_CedricIntro:
-	.string "Have you lost your bearings?\n"
-	.string "Have no fear for I am here!$"
+	.string "¿Te has desorientado?\n"
+	.string "¡No temas, que aquí estoy yo!$"
 
 MtPyre_6F_Text_CedricDefeat:
-	.string "Weren't you lost?$"
+	.string "¿No te habías perdido?$"
 
 MtPyre_6F_Text_CedricPostBattle:
-	.string "I had this feeling that a lost trainer\n"
-	.string "would be panicked and easy to beat.\p"
-	.string "It's dirty and I won't try it again…$"
+	.string "Pensé que alguien que se ha perdido\n"
+	.string "entraría en pánico y sería fácil\l"
+	.string "de vencer.\p"
+	.string "Es una jugarreta y no lo volveré\n"
+	.string "a intentar…$"
 

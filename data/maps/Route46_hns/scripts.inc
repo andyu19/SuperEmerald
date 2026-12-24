@@ -12,16 +12,16 @@ Route46_EventScript_Ted::
 	end
 
 Route46_Text_CamperTedAfterBattle::
-	.string "I did my best but came up\n"
-	.string "short.\p"
-	.string "No excuses--I admit I lost.$"
+	.string "He hecho lo que he podido,\n"
+	.string "pero no ha bastado.\p"
+	.string "Sin excusas: admito que he perdido.$"
 
 Route46_Text_CamperTedBeaten::
-	.string "Wha…?$"
+	.string "¿Q-qué…?$"
 
 Route46_Text_CamperTedSeen::
-	.string "I'm raising Pokémon too!\p"
-	.string "Will you battle with me?$"
+	.string "¡Yo también crío Pokémon!\p"
+	.string "¿Luchas conmigo?$"
 
 Route46_EventScript_Erin::
 	trainerbattle_single TRAINER_ERIN_HNS, Route46_Text_PicnickerErinSeen, Route46_Text_PicnickerErinBeaten, Route46_EventScript_RegisterErin
@@ -31,9 +31,9 @@ Route46_EventScript_Erin::
 	end
 
 Route46_Text_PicnickerErinAfterBattle::
-	.string "I've been to many gyms, but the\n"
-	.string "gym in Goldenrod is my favorite.\p"
-	.string "It's filled with pretty flowers!$"
+	.string "He estado en muchos Gimnasios,\n"
+	.string "pero mi favorito es el de Trigal.\p"
+	.string "¡Está lleno de flores bonitas!$"
 
 Route46_EventScript_RematchErin::
 	trainerbattle_rematch TRAINER_ERIN_HNS, Route46_Text_ErinRematchIntro, Route46_Text_ErinRematchDefeat
@@ -41,16 +41,16 @@ Route46_EventScript_RematchErin::
 	end
 
 Route46_Text_ErinPostRematch::
-	.string "I've been to many gyms, but the\n"
-	.string "gym in Goldenrod is my favorite.\p"
-	.string "It's filled with pretty flowers!$"
+	.string "He estado en muchos Gimnasios,\n"
+	.string "pero mi favorito es el de Trigal.\p"
+	.string "¡Está lleno de flores bonitas!$"
 
 Route46_Text_ErinRematchDefeat::
-	.string "Oh, rats!$"
+	.string "¡Oh, porras!$"
 
 Route46_Text_ErinRematchIntro::
-	.string "I raise Pokémon too!\p"
-	.string "Will you battle with me?$"
+	.string "¡Yo también crío Pokémon!\p"
+	.string "¿Luchas conmigo?$"
 
 Route46_EventScript_RegisterErin::
 	special PlayerFaceTrainerAfterBattle
@@ -61,16 +61,16 @@ Route46_EventScript_RegisterErin::
 	end
 
 Route46_Text_ErinRegister::
-	.string "I've been to many gyms, but the\n"
-	.string "gym in Goldenrod is my favorite.\p"
-	.string "It's filled with pretty flowers!$"
+	.string "He estado en muchos Gimnasios,\n"
+	.string "pero mi favorito es el de Trigal.\p"
+	.string "¡Está lleno de flores bonitas!$"
 
 Route46_Text_PicnickerErinBeaten::
-	.string "Oh, rats!$"
+	.string "¡Oh, porras!$"
 
 Route46_Text_PicnickerErinSeen::
-	.string "I raise Pokémon too!\p"
-	.string "Will you battle with me?$"
+	.string "¡Yo también crío Pokémon!\p"
+	.string "¿Luchas conmigo?$"
 
 Route46_EventScript_Bailey::
 	trainerbattle_single TRAINER_BAILEY_HNS, Route46_Text_HikerBaileySeen, Route46_Text_HikerBaileyBeaten
@@ -78,16 +78,15 @@ Route46_EventScript_Bailey::
 	end
 
 Route46_Text_HikerBaileyAfterBattle::
-	.string "It's over. I don't mind.\n"
-	.string "We HIKERS are like that.$"
+	.string "Se acabó. No me importa.\n"
+	.string "Los MONTAÑEROS somos así.$"
 
 Route46_Text_HikerBaileyBeaten::
-	.string "Mercy! You showed me your\n"
-	.string "power!$"
+	.string "¡Piedad! ¡Ya he visto tu poder!$"
 
 Route46_Text_HikerBaileySeen::
-	.string "Awright! I'll show you the\n"
-	.string "power of mountain Pokémon!$"
+	.string "¡Muy bien! ¡Te enseñaré el poder de\n"
+	.string "los Pokémon de montaña!$"
 
 Route46_EventScript_Sign::
 	lock
@@ -97,5 +96,5 @@ Route46_EventScript_Sign::
 	end
 
 Route46_Text_Sign::
-	.string "Route 46\n"
-	.string "MOUNTAIN RD. AHEAD$"
+	.string "Ruta 46\n"
+	.string "CAMINO DE MONTAÑA$"

@@ -580,5 +580,5 @@ Movement_JumpInPlaceRight:
 	step_end
 
 Text_MoveCanOnlyBeLearnedOnce::
-	.string "This move can be learned only\n"
-	.string "once. Is that okay?$"
+	.string "Este movimiento solo se puede aprender\n"
+	.string "una vez. ¿Te parece bien?$"

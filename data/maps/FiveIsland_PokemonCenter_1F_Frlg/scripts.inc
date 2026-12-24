@@ -23,12 +23,12 @@ FiveIsland_PokemonCenter_1F_EventScript_CooltrainerF::
 	end
 
 FiveIsland_PokemonCenter_1F_Text_OnMyWayToPrepareMeal::
-	.string "I'm on my way to prepare a meal\n"
-	.string "for a certain high-society person.$"
+	.string "Voy a prepararle la comida a alguien\n"
+	.string "de la alta sociedad.$"
 
 FiveIsland_PokemonCenter_1F_Text_YoureOnQuestToCatchEveryMon::
-	.string "You're on a quest to catch every\n"
-	.string "single kind of Pokémon?\p"
-	.string "…How incredible. Please tell me if\n"
-	.string "you catch a strong one!$"
+	.string "¿Quieres atrapar todas las especies\n"
+	.string "de Pokémon?\p"
+	.string "…Qué increíble.\n"
+	.string "¡Dime si atrapas uno fuerte!$"
 

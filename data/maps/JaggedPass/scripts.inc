@@ -148,119 +148,115 @@ JaggedPass_EventScript_Autumn::
 	end
 
 JaggedPass_Text_EricIntro:
-	.string "Mt. Chimney's Jagged Pass…\p"
-	.string "Now this is what I've always wanted\n"
-	.string "in a mountain.\p"
-	.string "This jagged bumpiness…\n"
-	.string "It rocks my soul!$"
+	.string "El Camino Escabroso del Monte Cenizo…\p"
+	.string "Esto es lo que siempre he querido\n"
+	.string "en una montaña.\p"
+	.string "Este terreno tan escarpado…\n"
+	.string "¡Me llega al alma!$"
 
 JaggedPass_Text_EricDefeat:
-	.string "Losing left me bitter!$"
+	.string "¡Perder me ha dejado mal sabor de boca!$"
 
 JaggedPass_Text_EricPostBattle:
-	.string "Yes, I did lose at Pokémon…\p"
-	.string "But, when it comes to the love of\n"
-	.string "the mountains, I have you beat!$"
+	.string "Sí, he perdido en el combate Pokémon…\p"
+	.string "¡Pero en amor por las montañas,\n"
+	.string "te gano yo!$"
 
 JaggedPass_Text_DianaIntro:
-	.string "This place isn't your casual hike.\n"
-	.string "It's not suited for a picnic.$"
+	.string "Esto no es un paseo cualquiera.\n"
+	.string "No es sitio para un pícnic.$"
 
 JaggedPass_Text_DianaDefeat:
-	.string "Ohhh, no!\n"
-	.string "The ground is too bumpy…$"
+	.string "¡Oh, no! El suelo es demasiado irregular…$"
 
 JaggedPass_Text_DianaPostBattle:
-	.string "Did you know?\p"
-	.string "Some people cleverly ride their\n"
-	.string "bicycles up this horribly bumpy pass.$"
+	.string "¿Sabías que…?\p"
+	.string "Hay gente que sube en bici por este\n"
+	.string "paso tan irregular con mucha habilidad.$"
 
 JaggedPass_Text_DianaRegister:
-	.string "Will you ever be back in this area?\n"
-	.string "If you do return, I'd like a rematch.$"
+	.string "¿Volverás por esta zona alguna vez?\n"
+	.string "Si vuelves, me gustaría la revancha.$"
 
 JaggedPass_Text_DianaRematchIntro:
-	.string "Picnics are fun wherever you go.\n"
-	.string "Just like Pokémon!$"
+	.string "Los pícnics son divertidos vayas donde\n"
+	.string "vayas. ¡Igual que los Pokémon!$"
 
 JaggedPass_Text_DianaRematchDefeat:
-	.string "I only lost because the ground is\n"
-	.string "too bumpy!$"
+	.string "¡Solo he perdido porque el suelo es\n"
+	.string "demasiado irregular!$"
 
 JaggedPass_Text_DianaPostRematch:
-	.string "I'll forget about losing and just\n"
-	.string "enjoy this bumpy hike.$"
+	.string "Me olvidaré de la derrota y disfrutaré\n"
+	.string "de esta caminata tan accidentada.$"
 
 JaggedPass_Text_EthanIntro:
-	.string "Jagged Pass is hard to walk on.\n"
-	.string "It's a good place for training.$"
+	.string "Cuesta caminar por el Camino Escabroso.\n"
+	.string "Es un buen sitio para entrenar.$"
 
 JaggedPass_Text_EthanDefeat:
-	.string "It was all over while we were still\n"
-	.string "trying to find a good footing…$"
+	.string "Todo terminó mientras todavía\n"
+	.string "intentábamos hacer pie…$"
 
 JaggedPass_Text_EthanPostBattle:
-	.string "If I had an ACRO BIKE, I'd be able to\n"
-	.string "jump ledges.$"
+	.string "Si tuviera una BICI ACROBÁTICA,\n"
+	.string "podría saltar los desniveles.$"
 
 JaggedPass_Text_EthanRegister:
-	.string "When I get more used to this bumpiness,\n"
-	.string "I'll be sure to win!\p"
-	.string "Can you register me in your PokéNav?$"
+	.string "¡Cuando me acostumbre a este terreno,\n"
+	.string "ganaré seguro!\p"
+	.string "¿Me registras en tu PokéNav?$"
 
 JaggedPass_Text_EthanRematchIntro:
-	.string "I got used to this bumpiness.\n"
-	.string "I sing while I climb now.$"
+	.string "Ya me he acostumbrado a este terreno.\n"
+	.string "Ahora canto mientras subo.$"
 
 JaggedPass_Text_EthanRematchDefeat:
-	.string "It's still not easy to battle on this\n"
-	.string "bumpy ground…$"
+	.string "Sigue sin ser fácil combatir en este\n"
+	.string "suelo tan irregular…$"
 
 JaggedPass_Text_EthanPostRematch:
-	.string "I should get an ACRO BIKE from Rydel\n"
-	.string "in Mauville City…$"
+	.string "Debería conseguir una BICI ACROBÁTICA\n"
+	.string "de Rydel en Ciudad Malvalona…$"
 
 JaggedPass_Text_GruntIntro:
-	.string "Wah!\n"
-	.string "What are you doing here?\p"
-	.string "What am I doing in a place like this?\p"
-	.string "What business is it of yours?$"
+	.string "¡Uah! ¿Qué haces tú aquí?\p"
+	.string "¿Que qué hago yo en un sitio como este?\p"
+	.string "¿Y a ti qué te importa?$"
 
 JaggedPass_Text_GruntDefeat:
 	.string "Urrrgh…\p"
-	.string "I should've ducked into our HIDEOUT\n"
-	.string "right away…$"
+	.string "Tendría que haberme metido en nuestra\n"
+	.string "GUARIDA enseguida…$"
 
 JaggedPass_Text_GoWhereverYouWant:
-	.string "Okay, oh-kay!\n"
-	.string "I admit it--you're strong!\p"
-	.string "Don't worry about me.\n"
-	.string "Go wherever you want!$"
+	.string "¡Vale, vaaale! Lo admito: ¡eres fuerte!\p"
+	.string "No te preocupes por mí.\n"
+	.string "¡Ve adonde quieras!$"
 
 JaggedPass_Text_BoulderShakingInResponseToEmblem:
-	.string "Oh! This boulder is shaking in response\n"
-	.string "to the MAGMA EMBLEM!$"
+	.string "¡Oh! ¡Esta roca tiembla al reaccionar\n"
+	.string "al SIGNO MAGMA!$"
 
 JaggedPass_Text_JulioIntro:
-	.string "Aiyeeh! It's awfully scary to shoot\n"
-	.string "down the mountain in one go!$"
+	.string "¡Aaah! ¡Da muchísimo miedo bajar la\n"
+	.string "montaña de una tirada!$"
 
 JaggedPass_Text_JulioDefeat:
-	.string "I feel like I'm falling apart…$"
+	.string "Siento que me desmorono…$"
 
 JaggedPass_Text_JulioPostBattle:
-	.string "My bicycle bounced around so much,\n"
-	.string "my rear end's sore…$"
+	.string "La bici ha botado tanto que me\n"
+	.string "duele el trasero…$"
 
 JaggedPass_Text_AutumnIntro:
-	.string "I climb this hill every day.\n"
-	.string "I have confidence in my strength!$"
+	.string "Subo esta colina todos los días.\n"
+	.string "¡Confío en mi fuerza!$"
 
 JaggedPass_Text_AutumnDefeat:
-	.string "Hmm…\n"
-	.string "What went wrong?$"
+	.string "Mmm… ¿Qué ha fallado?$"
 
 JaggedPass_Text_AutumnPostBattle:
-	.string "What is that odd rock protrusion\n"
-	.string "a little up the hill from here?$"
+	.string "¿Qué será ese saliente de roca tan\n"
+	.string "raro que hay un poco más arriba?$"
 

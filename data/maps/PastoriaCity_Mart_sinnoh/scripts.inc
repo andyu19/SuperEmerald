@@ -10,10 +10,10 @@ PastoriaCity_Mart_EventScript_PtNpc1::
 	end
 
 PastoriaCity_Mart_Text_PtNpc1_0::
-	.string "The Pokémon Croagunk is the city's\n"
-	.string "official mascot.\p"
-	.string "Croagunk sure is purdy--we're hopin'\n"
-	.string "it'll get popular 'round the world.$"
+	.string "El Pokémon Croagunk es la mascota\n"
+	.string "oficial de la ciudad.\p"
+	.string "Qué salao es Croagunk.\n"
+	.string "Ojalá se haga famoso en tol mundo.$"
 
 PastoriaCity_Mart_EventScript_PtNpc2::
 	lock
@@ -23,18 +23,18 @@ PastoriaCity_Mart_EventScript_PtNpc2::
 	end
 
 PastoriaCity_Mart_Text_PtNpc2_0::
-	.string "Put Seals on the Capsule, then put it\n"
-	.string "on a Poké Ball…\p"
-	.string "And done! Another Poké Ball made by\n"
-	.string "me! It's one of a kind!\p"
-	.string "Giggle… Are you using Ball Capsules?$"
+	.string "Pones Sellos en la Cápsula,\n"
+	.string "la Cápsula en una Poké Ball…\p"
+	.string "¡Y listo! ¡Otra Poké Ball hecha por mí!\n"
+	.string "¡Es única!\p"
+	.string "Ji, ji… ¿Tú usas Cápsulas de Ball?$"
 
 PastoriaCity_Mart_EventScript_PtSign1::
 	msgbox PastoriaCity_Mart_Text_PtSign1, MSGBOX_SIGN
 	end
 
 PastoriaCity_Mart_Text_PtSign1::
-	.string "It's a wood carving of the POKéMON\n"
+	.string "Es una talla de madera del POKéMON\n"
 	.string "Croagunk.\p"
-	.string "Even though it's made of wood, it looks\n"
-	.string "like it's seeping poison…$"
+	.string "Aunque es de madera, parece que\n"
+	.string "rezuma veneno…$"

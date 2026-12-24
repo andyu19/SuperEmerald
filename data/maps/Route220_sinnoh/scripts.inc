@@ -8,15 +8,15 @@ Route220_EventScript_Erik::
 	end
 
 Route220_Text_ErikPost::
-	.string "I forgot to do my stretching\n"
-	.string "exercises…$"
+	.string "Se me olvidó hacer estiramientos…$"
 
 Route220_Text_ErikDefeat::
-	.string "Yow-ow-ow-ow! My leg's cramped up!$"
+	.string "¡Ay, ay, ay, ay!\n"
+	.string "¡Me ha dado un calambre en la pierna!$"
 
 Route220_Text_ErikIntro::
-	.string "On your marks, get set, go!\p"
-	.string "…When I say that, let's start.$"
+	.string "Preparados, listos, ¡ya!\p"
+	.string "…Cuando diga eso, empezamos.$"
 
 Route220_EventScript_Vincent::
 	trainerbattle_single TRAINER_KYLA_SINNOH, Route220_Text_VincentIntro, Route220_Text_VincentDefeat
@@ -24,16 +24,16 @@ Route220_EventScript_Vincent::
 	end
 
 Route220_Text_VincentPost::
-	.string "Listen, I have something important to\n"
-	.string "say to you.\p"
-	.string "Don't drown in your own talent.$"
+	.string "Escucha, tengo algo importante\n"
+	.string "que decirte.\p"
+	.string "No te ahogues en tu propio talento.$"
 
 Route220_Text_VincentDefeat::
-	.string "I let my momentum falter…$"
+	.string "He dejado que me fallara el impulso…$"
 
 Route220_Text_VincentIntro::
-	.string "OK! Get your breathing in order! OK!\n"
-	.string "You're ready to go!$"
+	.string "¡Vale! ¡Controla la respiración! ¡Vale!\n"
+	.string "¡Ya puedes empezar!$"
 
 Route220_EventScript_Jessica::
 	trainerbattle_single TRAINER_DENISE_SINNOH, Route220_Text_JessicaIntro, Route220_Text_JessicaDefeat
@@ -41,16 +41,16 @@ Route220_EventScript_Jessica::
 	end
 
 Route220_Text_JessicaPost::
-	.string "Well, Pokémon's one thing, but you\n"
-	.string "should take up swimming, too!$"
+	.string "¡Los Pokémon están muy bien, pero\n"
+	.string "deberías aprender también a nadar!$"
 
 Route220_Text_JessicaDefeat::
-	.string "Sunk like a stone!$"
+	.string "¡Hundido como una piedra!$"
 
 Route220_Text_JessicaIntro::
-	.string "Swimming is a workout for your entire\n"
-	.string "body.\p"
-	.string "Jump in and swim! Swim, you!$"
+	.string "Nadar es un ejercicio para todo\n"
+	.string "el cuerpo.\p"
+	.string "¡Al agua y a nadar! ¡Nada, venga!$"
 
 Route220_EventScript_Erica::
 	trainerbattle_single TRAINER_BETH_SINNOH, Route220_Text_EricaIntro, Route220_Text_EricaDefeat
@@ -58,15 +58,15 @@ Route220_EventScript_Erica::
 	end
 
 Route220_Text_EricaPost::
-	.string "I've got that sinking feeling…$"
+	.string "Siento que me hundo…$"
 
 Route220_Text_EricaDefeat::
-	.string "The sea is salty, but all I taste is\n"
-	.string "bitterness…$"
+	.string "El mar es salado, pero a mí solo me\n"
+	.string "sabe a amargura…$"
 
 Route220_Text_EricaIntro::
-	.string "The human body floats more easily in\n"
-	.string "the sea, so it's easy to swim!$"
+	.string "¡En el mar el cuerpo flota mejor,\n"
+	.string "así que es más fácil nadar!$"
 
 Route220_EventScript_Adrian::
 	trainerbattle_single TRAINER_TARA_SINNOH, Route220_Text_AdrianIntro, Route220_Text_AdrianDefeat
@@ -74,15 +74,15 @@ Route220_EventScript_Adrian::
 	end
 
 Route220_Text_AdrianPost::
-	.string "It's what I live for! Pokémon!$"
+	.string "¡Vivo para esto! ¡Los Pokémon!$"
 
 Route220_Text_AdrianDefeat::
-	.string "Oh, yeah, that was fun! I learned\n"
-	.string "something good!$"
+	.string "¡Oh, sí, qué divertido!\n"
+	.string "¡He aprendido algo bueno!$"
 
 Route220_Text_AdrianIntro::
-	.string "I only live to swim. Teach me what's so\n"
-	.string "fun about Pokémon!$"
+	.string "Solo vivo para nadar. ¡Enséñame qué\n"
+	.string "tienen de divertido los Pokémon!$"
 
 Route220_EventScript_Katelyn::
 	trainerbattle_single TRAINER_MISSY_SINNOH, Route220_Text_KatelynIntro, Route220_Text_KatelynDefeat
@@ -90,15 +90,16 @@ Route220_EventScript_Katelyn::
 	end
 
 Route220_Text_KatelynPost::
-	.string "If it were an underwater Pokémon\n"
-	.string "show, I would have shined.$"
+	.string "En un espectáculo Pokémon submarino,\n"
+	.string "habría brillado.$"
 
 Route220_Text_KatelynDefeat::
-	.string "I lost, but at least I had fun.$"
+	.string "He perdido, pero al menos me he\n"
+	.string "divertido.$"
 
 Route220_Text_KatelynIntro::
-	.string "I may not look it now, but I'm a star.\n"
-	.string "I'm always with my Pokémon.$"
+	.string "Ahora no lo parece, pero soy una\n"
+	.string "estrella. Siempre voy con mis Pokémon.$"
 
 Route220_EventScript_Claire::
 	trainerbattle_single TRAINER_ALICE_SINNOH, Route220_Text_ClaireIntro, Route220_Text_ClaireDefeat
@@ -106,12 +107,12 @@ Route220_EventScript_Claire::
 	end
 
 Route220_Text_ClairePost::
-	.string "I bought the wrong size of bikini. It's\n"
-	.string "a little too snug…$"
+	.string "Me equivoqué de talla de bañador.\n"
+	.string "Me aprieta un poco…$"
 
 Route220_Text_ClaireDefeat::
-	.string "Psssssh!$"
+	.string "¡Psssssh!$"
 
 Route220_Text_ClaireIntro::
-	.string "I bought a new bikini! It's this year's\n"
-	.string "newest model!$"
+	.string "¡Me he comprado un bañador!\n"
+	.string "¡Es el último modelo de este año!$"

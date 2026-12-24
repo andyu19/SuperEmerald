@@ -158,62 +158,60 @@ NationalPark_BugContest_Movement_AttendantSide:
 	step_end
 
 NationalPark_BugContest_Text_Trash:
-	.string "Nothing here.$"
+	.string "Aquí no hay nada.$"
 
 NationlParkBugContest_Text_EnjoyTheContest:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Attendant:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Enjoy the Contest!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Encargado:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Disfruta del Concurso!$"
 
 NationalParkBugContest_Text_Attendant:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Attendant:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Would you like to end\n"
-	.string "the contest?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Encargado:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Quieres terminar ya\n"
+	.string "el concurso?$"
 
 NationalParkBugContest_Text_ContestantBelinda:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Belinda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm going to win!\n"
-	.string "Don't bother me.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Belinda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Voy a ganar!\n"
+	.string "No me molestes.$"
 
 NationalParkBugContest_Text_Contestant2A:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Ed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My Parasect puts Pokémon to\n"
-	.string "sleep with SPORE.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Ed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi Parasect duerme a los Pokémon\n"
+	.string "con ESPORA.$"
 
 NationalParkBugContest_Text_ContestantShaun:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Shaun:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm not concerned about\n"
-	.string "winning.\p"
-	.string "I'm just looking for rare Pokémon.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Shaun:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No me preocupa ganar.\p"
+	.string "Solo busco Pokémon raros.$"
 
 NationalParkBugContest_Text_Contestant6A:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Barry:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You should weaken bug\n"
-	.string "Pokémon first,\p"
-	.string "then throw a BALL.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Barry:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Primero debilita a los\n"
+	.string "Pokémon bicho\p"
+	.string "y luego lanza una BALL.$"
 
 NationalParkBugContest_Text_Contestant7A:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Cindy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I love bug Pokémon.\p"
-	.string "I guess you must like them too.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Cindy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me encantan los Pokémon bicho.\p"
+	.string "Supongo que a ti también.$"
 
 NationalParkBugContest_Text_Contestant8A:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Josh:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I've been collecting bug\n"
-	.string "Pokémon since I was just a baby.\p"
-	.string "There's no way I'm going to lose!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Josh:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Colecciono Pokémon bicho\n"
+	.string "desde que era un bebé.\p"
+	.string "¡No pienso perder!$"
 
 NationalParkBugContest_Text_Contestant9A:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Samuel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you've got the time to\n"
-	.string "chat, go find some bug Pokémon.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Samuel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si tienes tiempo de charlar,\n"
+	.string "ve a buscar Pokémon bicho.$"
 
 NationalParkBugContest_Text_Contestant10A:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kipp:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I've studied about bug\n"
-	.string "Pokémon a lot.\p"
-	.string "I'm going to win for sure.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Kipp:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} He estudiado mucho los\n"
+	.string "Pokémon bicho.\p"
+	.string "Voy a ganar seguro.$"
 
 NationalParkBugContest_Text_Sign_RelaxationSquare:
-	.string "RELAXATION SQUARE\n"
-	.string "National Park$"
+	.string "PLAZA DEL RELAX\n"
+	.string "Parque Nacional$"
 
 NationalParkBugContest_Text_Sign_BattleNotice:
-	.string "What is this notice?\p"
-	.string "Please battle only in the grass.\p"
-	.string "National Park WARDEN'S OFFICE$"
+	.string "¿Qué dice este aviso?\p"
+	.string "Se ruega combatir solo en la hierba.\p"
+	.string "OFICINA DEL GUARDA del Parque Nacional$"
 
 NationalParkBugContest_Text_TrainerTips:
-	.string "The National Park has different\n"
-	.string "POKéMON during the BUG-CATCHING\l"
-	.string "CONTEST.$"
+	.string "En el Parque Nacional hay otros POKéMON\n"
+	.string "durante el CONCURSO DE CAZABICHOS.$"
 

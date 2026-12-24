@@ -14,11 +14,11 @@ ThreeIsland_House1_EventScript_DisplayCase::
 	end
 
 ThreeIsland_House1_Text_YoureAlwaysSoCool::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lostelle:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! Are you a trainer?\n"
-	.string "You look so cool!\p"
-	.string "I'll make lunch for you too, one\n"
-	.string "day!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lostelle:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola! ¿Entrenas Pokémon?\n"
+	.string "¡Cómo molas!\p"
+	.string "¡Algún día te prepararé la comida\n"
+	.string "a ti también!$"
 
 ThreeIsland_House1_Text_RareRocksGemsDisplayed::
-	.string "Rare rocks and gems are displayed.$"
+	.string "Hay expuestas rocas y gemas raras.$"
 

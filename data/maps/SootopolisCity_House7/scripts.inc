@@ -10,17 +10,16 @@ SootopolisCity_House7_EventScript_PokefanF::
 	end
 
 SootopolisCity_House7_Text_CityFromEruptedVolcano:
-	.string "An underwater volcano erupted and\n"
-	.string "forced itself up from the depths.\p"
-	.string "Its crater emerged from the sea and\n"
-	.string "became filled with rainwater.\p"
-	.string "That's how Sootopolis City came into\n"
-	.string "being.$"
+	.string "Un volcán submarino entró en erupción y\n"
+	.string "se abrió paso desde las profundidades.\p"
+	.string "Su cráter emergió del mar y se llenó\n"
+	.string "de agua de lluvia.\p"
+	.string "Así es como nació Ciudad Arrecípolis.$"
 
 SootopolisCity_House7_Text_CaveMadeToKeepSomething:
-	.string "The cave that links Sootopolis and\n"
-	.string "the outside world…\p"
-	.string "It seems as if the cave was made to\n"
-	.string "keep something from getting out.\p"
-	.string "Or am I just imagining things?$"
+	.string "La cueva que une Arrecípolis con\n"
+	.string "el mundo exterior…\p"
+	.string "Parece como si la hubieran hecho para\n"
+	.string "impedir que algo saliera.\p"
+	.string "¿O son imaginaciones mías?$"
 

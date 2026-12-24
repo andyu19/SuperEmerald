@@ -39,27 +39,25 @@ LavenderTown_Mart_Items::
 	end
 
 LavenderTown_Mart_Text_SearchingForStatRaiseItems::
-	.string "I'm searching for items that raise\n"
-	.string "the stats of Pokémon.\p"
-	.string "They're effective over the course\n"
-	.string "of a single battle.\p"
-	.string "X ATTACK, X DEFEND, X SPEED, \n"
-	.string "and X SPECIAL are what I'm after.\p"
-	.string "Do you know where I can get them?$"
+	.string "Busco objetos que suban las\n"
+	.string "características de los Pokémon.\p"
+	.string "Duran lo que dura un combate.\p"
+	.string "Busco ATAQUE X, DEFENSA X,\n"
+	.string "VELOCIDAD X y ESPECIAL X.\p"
+	.string "¿Sabes dónde los venden?$"
 
 LavenderTown_Mart_Text_DidYouBuyRevives::
-	.string "Did you buy some REVIVES?\n"
-	.string "They revive any fainted Pokémon!$"
+	.string "¿Has comprado REVIVIR?\n"
+	.string "¡Reanima a los Pokémon debilitados!$"
 
 LavenderTown_Mart_Text_TrainerDuosCanChallengeYou::
-	.string "Sometimes, a trainer duo will\n"
-	.string "challenge you with two Pokémon\l"
-	.string "at the same time.\p"
-	.string "If that happens, you have to send\n"
-	.string "out two Pokémon to battle, too.$"
+	.string "A veces una pareja de Entrenadores te\n"
+	.string "desafiará con dos Pokémon a la vez.\p"
+	.string "En ese caso, tú también tendrás que\n"
+	.string "sacar dos Pokémon.$"
 
 LavenderTown_Mart_Text_SoldNuggetFromMountainsFor5000::
-	.string "この　あいだ　やまおくで\n"
-	.string "きんのたまを　ひろい　ましてね！\p"
-	.string "つかえない　しなもの　ですが\n"
-	.string "うったら　なんと　5000¥でした$"
+	.string "El otro día, en lo hondo del monte,\n"
+	.string "¡encontré una Pepita!\p"
+	.string "No sirve para nada, pero al venderla\n"
+	.string "¡me dieron 5000 ¥!$"

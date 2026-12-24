@@ -6,95 +6,92 @@ SevenIsland_SevaultCanyon_Entrance_EventScript_RouteSign::
 	end
 
 SevenIsland_SevaultCanyon_Entrance_Text_MiahIntro::
-	.string "Kyahaha!\n"
-	.string "I'll flick you away effortlessly!$"
+	.string "¡Kiajajá!\n"
+	.string "¡Te apartaré de un papirotazo!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MiahDefeat::
-	.string "Tch!\n"
-	.string "Too strong for me!$"
+	.string "¡Tch!\n"
+	.string "¡Demasiada fuerza para mí!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MiahPostBattle::
-	.string "What's that?\n"
-	.string "I don't act the way I look?\p"
-	.string "Heh, that's a part of my strategy!$"
+	.string "¿Cómo? ¿Que no me comporto como\n"
+	.string "aparento?\p"
+	.string "¡Je, es parte de mi estrategia!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MasonIntro::
-	.string "Howdy!\n"
-	.string "Are you a member of my fan club?$"
+	.string "¡Hola!\n"
+	.string "¿Eres de mi club de fans?$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MasonDefeat::
-	.string "Oh, so you're not a fan…\p"
-	.string "Well, I can change that.\n"
-	.string "Let me sing for you!$"
+	.string "Oh, conque no eres fan…\p"
+	.string "Bueno, eso tiene arreglo.\n"
+	.string "¡Voy a cantarte algo!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MasonPostBattle::
-	.string "Lalalah…\n"
-	.string "My Pokémon, I send them out,\l"
-	.string "all the girls scream and shout!$"
+	.string "Lalalá… ¡Saco a mis Pokémon a bailar y\n"
+	.string "las chicas se ponen a gritar!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasIntro::
-	.string "This island is too spread out…\n"
-	.string "It's not easy patrolling the place.$"
+	.string "Esta isla está demasiado desperdigada…\n"
+	.string "Cuesta patrullarla.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasDefeat::
-	.string "Uh-huh…$"
+	.string "Ajá…$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasPostBattle::
-	.string "Trainers like you from cities,\n"
-	.string "they sure are tough.\p"
-	.string "You'll be headed for the TOWER,\n"
-	.string "won't you?$"
+	.string "Los Entrenadores de ciudad como tú\n"
+	.string "son duros de verdad.\p"
+	.string "Vas a la TORRE, ¿no?$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelineIntro::
-	.string "I punish people who abuse\n"
+	.string "¡Castigo a quien maltrata a los\n"
 	.string "Pokémon!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelineDefeat::
-	.string "You don't seem to be a problem\n"
-	.string "trainer.$"
+	.string "No parece que des problemas.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelinePostBattle::
-	.string "If you treat your Pokémon with\n"
-	.string "kindness, they'll understand.$"
+	.string "Si tratas a tus Pokémon con cariño,\n"
+	.string "ellos lo entenderán.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EveIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll team up with Jon and\n"
-	.string "battle together.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Haré equipo con Jon para\n"
+	.string "luchar juntos.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EveDefeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me and Jon, we lost.\n"
-	.string "Ehehe.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jon y yo hemos perdido.\n"
+	.string "Ji, ji.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EvePostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm going to work harder with\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me esforzaré más con\n"
 	.string "Jon.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EveNotEnoughMons::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I want to team up with Jon\n"
-	.string "when I battle you.\p"
-	.string "Come back with two Pokémon, okay?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Quiero luchar contra ti\n"
+	.string "junto a Jon.\p"
+	.string "Vuelve con dos Pokémon, ¿vale?$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonIntro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} When I'm with Eve, it feels\n"
-	.string "like we could never lose.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Con Eve a mi lado siento que\n"
+	.string "nunca podríamos perder.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonDefeat::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} When I'm with Eve,\n"
-	.string "it doesn't feel like I've lost!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Con Eve a mi lado no me parece\n"
+	.string "haber perdido!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonPostBattle::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} When I'm with Eve, I feel\n"
-	.string "giddy whether I win or lose.\p"
-	.string "It's magical!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Con Eve a mi lado estoy en las\n"
+	.string "nubes, gane o pierda.\p"
+	.string "¡Es mágico!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonNotEnoughMons::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If it's with Eve, I'll be\n"
-	.string "happy to battle with you.\p"
-	.string "So, I'd like to make it a\n"
-	.string "two-on-two battle, if I may.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si es con Eve, lucharé encantado\n"
+	.string "contigo.\p"
+	.string "Así que me gustaría que fuera un\n"
+	.string "dos contra dos.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_RouteSign::
-	.string "Sevault Canyon ENTRANCE\p"
-	.string "TRAINERS are asked to refrain from\n"
-	.string "damaging plants in the CANYON.$"
+	.string "ENTRADA al Cañón Sétimo\p"
+	.string "Se ruega a los ENTRENADORES que no\n"
+	.string "dañen las plantas del CAÑÓN.$"
 

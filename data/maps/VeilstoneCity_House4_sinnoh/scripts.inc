@@ -27,9 +27,9 @@ VeilstoneCity_House4_EventScript_PtNpc1::
 	end
 
 VeilstoneCity_House4_Text_SNWin::
-	.string "Bravo! A winner is you!\p"
-	.string "For our winner, I have here… A Coin\n"
-	.string "Case!$"
+	.string "¡Bravo! ¡Has ganado!\p"
+	.string "Y el premio es… ¡Un\n"
+	.string "Monedero!$"
 
 VeilstoneCity_House4_EventScript_SNClownLose::
 	msgbox VeilstoneCity_House4_Text_SNLose, MSGBOX_DEFAULT
@@ -37,24 +37,24 @@ VeilstoneCity_House4_EventScript_SNClownLose::
 	end
 
 VeilstoneCity_House4_Text_SNLose::
-	.string "Boo! Poor show! I challenge you to\n"
-	.string "challenge it again!$"
+	.string "¡Buu! ¡Qué mal!\n"
+	.string "¡Te desafío a desafiarlo otra vez!$"
 
 VeilstoneCity_House4_Text_SNRight::
-	.string "RIGHT$"
+	.string "DERECHA$"
 
 VeilstoneCity_House4_Text_SNLeft::
-	.string "LEFT$"
+	.string "IZQUIERDA$"
 
 VeilstoneCity_House4_Text_SNWhich::
-	.string "Now, which hand is that Coin in? My left\n"
-	.string "or right?$"
+	.string "Bien, ¿en qué mano está la Ficha?\n"
+	.string "¿La izquierda o la derecha?$"
 
 VeilstoneCity_House4_Text_SNSpin::
-	.string "Spin, spin, spin, spin, spin…$"
+	.string "Gira, gira, gira, gira, gira…$"
 
 VeilstoneCity_House4_Text_SNWatch::
-	.string "You there. Watch this Coin.$"
+	.string "Eh, tú. Mira esta Ficha.$"
 
 VeilstoneCity_House4_EventScript_SNClownDone::
 	msgbox VeilstoneCity_House4_Text_PtNpc1, MSGBOX_DEFAULT
@@ -62,8 +62,8 @@ VeilstoneCity_House4_EventScript_SNClownDone::
 	end
 
 VeilstoneCity_House4_Text_PtNpc1::
-	.string "Me, I am but a tearful clown. Though I\n"
-	.string "smile, I cry inside.$"
+	.string "No soy más que un payaso triste.\n"
+	.string "Aunque sonrío, lloro por dentro.$"
 
 VeilstoneCity_House4_EventScript_PtNpc2::
 	lock
@@ -73,7 +73,7 @@ VeilstoneCity_House4_EventScript_PtNpc2::
 	end
 
 VeilstoneCity_House4_Text_PtNpc2_0::
-	.string "There are many magicians in the world.\n"
-	.string "You know, the performance artists?\p"
-	.string "Don't you think that maybe, say, five\n"
-	.string "percent are actually psychics?$"
+	.string "En el mundo hay muchos magos.\n"
+	.string "Ya sabes, los artistas.\p"
+	.string "¿No crees que quizá un cinco por ciento\n"
+	.string "sean médiums de verdad?$"

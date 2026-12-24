@@ -7,16 +7,16 @@ Route203_EventScript_Sebastian::
 	end
 
 Route203_Text_SebastianPost::
-	.string "I guess if you don't have a single gym\n"
-	.string "badge, you're a total nobody…$"
+	.string "Supongo que sin una sola Medalla\n"
+	.string "no eres nadie…$"
 
 Route203_Text_SebastianDefeat::
-	.string "I guess it means I'm not ready for the\n"
-	.string "gym challenge yet…$"
+	.string "Será que aún no estoy listo para\n"
+	.string "desafiar el Gimnasio…$"
 
 Route203_Text_SebastianIntro::
-	.string "Before I challenge the Pokémon gym\n"
-	.string "leader, I'll test my strength on you!$"
+	.string "¡Antes de desafiar al Líder del\n"
+	.string "Gimnasio, probaré mi fuerza contigo!$"
 
 Route203_EventScript_Michael::
 	trainerbattle_single TRAINER_ALLEN_SINNOH, Route203_Text_MichaelIntro, Route203_Text_MichaelDefeat
@@ -24,17 +24,16 @@ Route203_EventScript_Michael::
 	end
 
 Route203_Text_MichaelPost::
-	.string "Keep out of the grass or dodge the\n"
-	.string "eyes of trainers…?\p"
-	.string "I always have a tough time choosing.$"
+	.string "¿No pisar la hierba o esquivar las\n"
+	.string "miradas de los Entrenadores…?\p"
+	.string "Siempre me cuesta decidirme.$"
 
 Route203_Text_MichaelDefeat::
-	.string "Ack! My Pokémon…$"
+	.string "¡Aaah! Mis Pokémon…$"
 
 Route203_Text_MichaelIntro::
-	.string "I get my get-up-and-go from my\n"
-	.string "Pokémon!\p"
-	.string "Here we go! Kricketot! Zubat!$"
+	.string "¡Mis Pokémon me dan toda la energía!\p"
+	.string "¡Allá vamos! ¡Kricketot! ¡Zubat!$"
 
 Route203_EventScript_Kaitlin::
 	trainerbattle_single TRAINER_DILLON_SINNOH, Route203_Text_KaitlinIntro, Route203_Text_KaitlinDefeat
@@ -42,15 +41,15 @@ Route203_EventScript_Kaitlin::
 	end
 
 Route203_Text_KaitlinPost::
-	.string "I walk through tall grass until I find\n"
-	.string "the Pokémon I want.$"
+	.string "Camino por la hierba alta hasta que\n"
+	.string "encuentro el Pokémon que quiero.$"
 
 Route203_Text_KaitlinDefeat::
-	.string "Hunh? You're finished so soon?$"
+	.string "¿Eh? ¿Ya se ha acabado?$"
 
 Route203_Text_KaitlinIntro::
-	.string "I found a trainer while looking for\n"
-	.string "some Pokémon!$"
+	.string "¡Buscaba Pokémon y te he encontrado\n"
+	.string "a ti!$"
 
 Route203_EventScript_Dallas::
 	trainerbattle_single TRAINER_JAYLEN_SINNOH, Route203_Text_DallasIntro, Route203_Text_DallasDefeat
@@ -60,8 +59,8 @@ Route203_EventScript_Dallas::
 	end
 
 Route203_Text_DallasPost::
-	.string "I don't bear grudges over losing. But I\n"
-	.string "promise I'll get tougher!$"
+	.string "No guardo rencor por perder. ¡Pero\n"
+	.string "prometo hacerme más fuerte!$"
 
 Route203_EventScript_Dallas_Rematch::
 	trainerbattle_rematch TRAINER_JAYLEN_SINNOH, Route203_Text_DallasIntro, Route203_Text_DallasDefeat
@@ -69,11 +68,11 @@ Route203_EventScript_Dallas_Rematch::
 	end
 
 Route203_Text_DallasDefeat::
-	.string "So sad… And so crushed…$"
+	.string "Qué triste… Y qué aplastante…$"
 
 Route203_Text_DallasIntro::
-	.string "I'm never apart from my Shinx. Our\n"
-	.string "bond is strong!$"
+	.string "Nunca me separo de mi Shinx.\n"
+	.string "¡Nuestro vínculo es fuerte!$"
 
 Route203_EventScript_Madeline::
 	trainerbattle_single TRAINER_TRAVIS_SINNOH, Route203_Text_MadelineIntro, Route203_Text_MadelineDefeat
@@ -83,8 +82,8 @@ Route203_EventScript_Madeline::
 	end
 
 Route203_Text_MadelinePost::
-	.string "I'm collecting lots of gym badges.\n"
-	.string "They're so sparkly and pretty!$"
+	.string "Estoy reuniendo muchas Medallas.\n"
+	.string "¡Son tan brillantes y bonitas!$"
 
 Route203_EventScript_Madeline_Rematch::
 	trainerbattle_rematch TRAINER_TRAVIS_SINNOH, Route203_Text_MadelineIntro, Route203_Text_MadelineDefeat
@@ -92,56 +91,55 @@ Route203_EventScript_Madeline_Rematch::
 	end
 
 Route203_Text_MadelineDefeat::
-	.string "Oh, I lost! Lalala!$"
+	.string "¡Oh, he perdido! ¡Lalalá!$"
 
 Route203_Text_MadelineIntro::
-	.string "I got a nifty-keen gym badge from the\n"
-	.string "gym leader in Oreburgh City!$"
+	.string "¡El Líder de Ciudad Pirita me dio una\n"
+	.string "Medalla chulísima!$"
 
 Route203_EventScript_PtNpc1::
 	msgbox Route203_Text_PtNpc1, MSGBOX_NPC
 	end
 
 Route203_Text_PtNpc1::
-	.string "Your favorite Pokémon should be\n"
-	.string "placed at the top left of your party\l"
-	.string "list.\p"
-	.string "That way, it will be the first to go out\n"
-	.string "in a battle.$"
+	.string "Pon a tu Pokémon favorito arriba a la\n"
+	.string "izquierda en la lista del equipo.\p"
+	.string "Así será el primero en salir a luchar.$"
 
 Route203_EventScript_Sign1::
 	msgbox Route203_Text_Sign1, MSGBOX_SIGN
 	end
 
 Route203_Text_Sign1::
-	.string "Route 203\p"
-	.string "West: Jubilife City East: Oreburgh\n"
-	.string "GATE$"
+	.string "Ruta 203\p"
+	.string "Oeste: Ciudad Jubileo Este: PUERTA\n"
+	.string "Pirita$"
 
 Route203_EventScript_Sign2::
 	msgbox Route203_Text_Sign2, MSGBOX_SIGN
 	end
 
 Route203_Text_Sign2::
-	.string "TRAINER TIPS\p"
-	.string "Some items can only be found by\n"
-	.string "searching carefully. Look closely\l"
-	.string "at odd-looking spots!$"
+	.string "PISTAS PARA ENTRENADORES\p"
+	.string "Hay objetos que solo se\n"
+	.string "encuentran buscando bien.\l"
+	.string "¡Fíjate en los sitios raros!$"
 
 Route203_EventScript_Sign3::
 	msgbox Route203_Text_Sign3, MSGBOX_SIGN
 	end
 
 Route203_Text_Sign3::
-	.string "TRAINER TIPS\p"
-	.string "Zubat fly out in dark caves. REPEL\n"
-	.string "keeps weak wild POKéMON away.$"
+	.string "PISTAS PARA ENTRENADORES\p"
+	.string "En las cuevas oscuras hay Zubat.\n"
+	.string "El REPELENTE aleja a los POKéMON\l"
+	.string "salvajes débiles.$"
 
 Route203_EventScript_Sign4::
 	msgbox Route203_Text_Sign4, MSGBOX_SIGN
 	end
 
 Route203_Text_Sign4::
-	.string "Oreburgh Gate\p"
-	.string "The tunnel ahead leads to Oreburgh\n"
-	.string "CITY.$"
+	.string "Puerta Pirita\p"
+	.string "El túnel de delante lleva a CIUDAD\n"
+	.string "Pirita.$"

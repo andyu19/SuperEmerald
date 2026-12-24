@@ -7,20 +7,18 @@ OreburghCity_Flat1_F2_EventScript_PtNpc1::
 	end
 
 OreburghCity_Flat1_F2_Text_PtNpc1::
-	.string "Giving nicknames to Pokémon is the\n"
-	.string "way to go.\p"
-	.string "It makes you feel as if they're your\n"
-	.string "very own.$"
+	.string "Lo mejor es ponerles motes a los\n"
+	.string "Pokémon.\p"
+	.string "Así sientes que son tuyos de verdad.$"
 
 OreburghCity_Flat1_F2_EventScript_PtNpc2::
 	msgbox OreburghCity_Flat1_F2_Text_PtNpc2, MSGBOX_NPC
 	end
 
 OreburghCity_Flat1_F2_Text_PtNpc2::
-	.string "But he named our Psyduck “Yellow”\n"
-	.string "just because of its color…\p"
-	.string "I don't understand the logic behind\n"
-	.string "that at all.$"
+	.string "Pero a nuestro Psyduck lo llamó\n"
+	.string "“Amarillo” solo por su color…\p"
+	.string "No le veo la lógica por ninguna parte.$"
 
 OreburghCity_Flat1_F2_EventScript_PtNpc3::
 	lock
@@ -34,8 +32,8 @@ OreburghCity_Flat1_F2_EventScript_PtNpc3::
 	end
 
 OreburghCity_Flat1_F2_Text_PtNpc3::
-	.string "Are you catching Pokémon? Here, take\n"
-	.string "this if you'd like.$"
+	.string "¿Estás atrapando Pokémon?\n"
+	.string "Toma esto, si quieres.$"
 
 OreburghCity_Flat1_F2_EventScript_PtNpc3_Received::
 	msgbox OreburghCity_Flat1_F2_Text_PtNpc3_Received, MSGBOX_DEFAULT
@@ -43,10 +41,9 @@ OreburghCity_Flat1_F2_EventScript_PtNpc3_Received::
 	end
 
 OreburghCity_Flat1_F2_Text_PtNpc3_Received::
-	.string "The DUSK BALL is a Poké Ball designed\n"
-	.string "for use in darkness.\p"
-	.string "It works better if you use it at night\n"
-	.string "or in a cave.$"
+	.string "La OCASO BALL es una Poké Ball\n"
+	.string "pensada para la oscuridad.\p"
+	.string "Funciona mejor de noche o en una cueva.$"
 
 OreburghCity_Flat1_F2_EventScript_PtNpc4::
 	lock
@@ -59,4 +56,4 @@ OreburghCity_Flat1_F2_EventScript_PtNpc4::
 	end
 
 OreburghCity_Flat1_F2_Text_PtNpc4::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Yellow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Duuuck?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amarillo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Duuuck?$"

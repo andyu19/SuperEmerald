@@ -83,8 +83,8 @@ RusturfTunnel_EventScript_StrengthBagFull::
 	return
 
 RusturfTunnel_Text_StrengthTryAgain:
-	.string "I'll keep Strength for you at\n"
-	.string "Wanda's house in Verdanturf.$"
+	.string "Te guardaré Fuerza en casa de Wanda,\n"
+	.string "en Verdegal.$"
 
 RusturfTunnel_EventScript_BoyfriendApproachWanda1::
 	applymovement LOCALID_PLAYER, RusturfTunnel_Movement_PlayerWatchBoyfriend1
@@ -433,109 +433,104 @@ RusturfTunnel_EventScript_Mike::
 	end
 
 RusturfTunnel_Text_ComeAndGetSome:
-	.string "What, are you coming?\n"
-	.string "Come and get some, then!$"
+	.string "¿Qué, vienes a por mí? ¡Pues adelante!$"
 
 RusturfTunnel_Text_Peeko:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Peeko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pii pihyoh!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Peeko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pii pijoh!$"
 
 RusturfTunnel_Text_GruntIntro:
-	.string "Grah, keelhaul it all!\p"
-	.string "That hostage Pokémon turned out to\n"
-	.string "be worthless!\p"
-	.string "And to think I made a getaway…\n"
-	.string "In this tunnel to nowhere!\p"
-	.string "Hey! You!\n"
-	.string "So you want to battle me?$"
+	.string "¡Grrr, por todos los rayos!\p"
+	.string "¡Ese Pokémon rehén no valía para nada!\p"
+	.string "Y pensar que me escapé…\n"
+	.string "¡a este túnel sin salida!\p"
+	.string "¡Eh! ¡Tú! ¿Así que quieres luchar\n"
+	.string "conmigo?$"
 
 RusturfTunnel_Text_GruntDefeat:
-	.string "Urrrggh! My career in crime comes to\n"
-	.string "a dead end!$"
+	.string "¡Arrrggh! ¡Mi carrera criminal acaba\n"
+	.string "en un callejón sin salida!$"
 
 RusturfTunnel_Text_GruntTakePackage:
-	.string "This is plain not right…\p"
-	.string "The BOSS told me this would be a\n"
-	.string "slick-and-easy job to pull.\p"
-	.string "All I had to do was steal some package\n"
-	.string "from Devon.\p"
-	.string "Tch!\n"
-	.string "You want it back that badly, take it!$"
+	.string "Esto no es justo…\p"
+	.string "El JEFE me dijo que sería un trabajo\n"
+	.string "fácil y limpio.\p"
+	.string "Solo tenía que robar un paquete\n"
+	.string "de Devon.\p"
+	.string "¡Bah! Si tantas ganas tienes de\n"
+	.string "recuperarlo, ¡toma!$"
 
 RusturfTunnel_Text_PeekoGladToSeeYouSafe:
-	.string "Peeko!\n"
-	.string "Am I glad to see you're safe!$"
+	.string "¡Peeko! ¡Qué alegría ver que estás\n"
+	.string "a salvo!$"
 
 RusturfTunnel_Text_ThankYouLetsGoHomePeeko:
-	.string "Peeko owes her life to you!\p"
-	.string "They call me Mr. Briney.\n"
-	.string "And, you are?\p"
+	.string "¡Peeko te debe la vida!\p"
+	.string "Me llaman Sr. Arenque. ¿Y tú eres…?\p"
 	.string "… … … … … … … …\n"
 	.string "… … … … … … … …\p"
-	.string "Ah, so you are {PLAYER}{KUN}!\n"
-	.string "I sincerely thank you!\p"
-	.string "Now, if there's anything that troubles\n"
-	.string "you, don't hesitate to tell me!\p"
-	.string "You can usually find me in my cottage\n"
-	.string "by the sea near Petalburg Woods.\p"
-	.string "Come, Peeko, we should make our way\n"
-	.string "home.\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Peeko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pihyoh!$"
+	.string "¡Ah, así que eres {PLAYER}{KUN}!\n"
+	.string "¡Te lo agradezco de corazón!\p"
+	.string "Si alguna vez tienes algún problema,\n"
+	.string "¡no dudes en decírmelo!\p"
+	.string "Normalmente estoy en mi casita junto\n"
+	.string "al mar, cerca del Bosque Petalia.\p"
+	.string "Vamos, Peeko, volvamos a casa.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Peeko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pijoh!$"
 
 RusturfTunnel_Text_WhyCantTheyKeepDigging:
 	.string "… …\p"
-	.string "Why can't they keep digging?\n"
-	.string "Is the bedrock too hard?\p"
-	.string "My beloved awaits me in Verdanturf\n"
-	.string "TOWN just beyond here…\p"
-	.string "If Rustboro and Verdanturf were\n"
-	.string "joined by this tunnel, I could visit\l"
-	.string "her every day…\p"
-	.string "But this…\n"
-	.string "What am I to do?$"
+	.string "¿Por qué no pueden seguir cavando?\n"
+	.string "¿Es la roca demasiado dura?\p"
+	.string "Mi amada me espera en Pueblo Verdegal,\n"
+	.string "justo al otro lado…\p"
+	.string "Si este túnel uniera Férrica y Verdegal,\n"
+	.string "podría verla todos los días…\p"
+	.string "Pero esto… ¿Qué voy a hacer?$"
 
 RusturfTunnel_Text_ToGetToVerdanturf:
-	.string "To get from Rustboro to Verdanturf,\n"
-	.string "you need to go to Dewford, then pass\l"
-	.string "through Slateport and Mauville…$"
+	.string "Para ir de Férrica a Verdegal,\n"
+	.string "hay que ir a Azuliza y luego pasar\l"
+	.string "por Portual y Malvalona…$"
 
 RusturfTunnel_Text_YouShatteredBoulderTakeHM:
-	.string "Wow! You shattered that boulder\n"
-	.string "blocking the way.\p"
-	.string "To show you how much I appreciate it,\n"
-	.string "I'd like you to have this HM.$"
+	.string "¡Uau! Has destrozado esa roca que\n"
+	.string "bloqueaba el paso.\p"
+	.string "Para demostrarte lo agradecido que\n"
+	.string "estoy, quiero que tengas esta MO.$"
 
 RusturfTunnel_Text_ExplainStrength:
-	.string "That HM contains STRENGTH.\p"
-	.string "Bring a Pokémon that can learn it.\n"
-	.string "With the right badge, it can move\l"
-	.string "large boulders for you.$"
+	.string "Esa MO contiene FUERZA.\p"
+	.string "Lleva un Pokémon que pueda aprenderla.\n"
+	.string "Con la medalla adecuada,\l"
+	.string "podrá mover rocas grandes.$"
 
 RusturfTunnel_Text_WandaReunion:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wanda's boyfriend:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wanda!\n"
-	.string "Now I can see you anytime!\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Wanda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That's…wonderful.\p"
-	.string "Please, take some rest at my home.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Novio de Wanda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Wanda!\n"
+	.string "¡Ahora puedo verte cuando quiera!\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Wanda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Eso es… maravilloso.\p"
+	.string "Por favor, ven a descansar a mi casa.$"
 
 RusturfTunnel_Text_BoyfriendOnOtherSideOfRock:
-	.string "On the other side of this rock…\n"
-	.string "My boyfriend is there.\p"
-	.string "He… He's not just digging the tunnel\n"
-	.string "to come see me.\p"
-	.string "He works his hands raw and rough\n"
-	.string "for the benefit of everyone.$"
+	.string "Al otro lado de esta roca…\n"
+	.string "está mi novio.\p"
+	.string "Él… no cava el túnel solo para\n"
+	.string "venir a verme.\p"
+	.string "Se destroza las manos trabajando\n"
+	.string "por el bien de todos.$"
 
 RusturfTunnel_Text_MikeIntro:
-	.string "What do you call a wild man up in the\n"
-	.string "mountains? A mountain man, right?\p"
-	.string "So why don't they call a Pokémon in\n"
-	.string "the mountains a mountain Pokémon?$"
+	.string "¿Cómo se llama a un hombre salvaje de\n"
+	.string "las montañas? Un montañés, ¿no?\p"
+	.string "Entonces, ¿por qué a un Pokémon\n"
+	.string "de las montañas no se le llama\l"
+	.string "Pokémon montañés?$"
 
 RusturfTunnel_Text_MikeDefeat:
-	.string "My Pokémon…\n"
-	.string "Ran out of power…$"
+	.string "Mis Pokémon…\n"
+	.string "Se han quedado sin fuerzas…$"
 
 RusturfTunnel_Text_MikePostBattle:
-	.string "They halted development here to\n"
-	.string "protect Pokémon, right?\l"
-	.string "There's a feel-good story!$"
+	.string "Pararon las obras aquí para\n"
+	.string "proteger a los Pokémon, ¿verdad?\l"
+	.string "¡Qué historia tan bonita!$"
 

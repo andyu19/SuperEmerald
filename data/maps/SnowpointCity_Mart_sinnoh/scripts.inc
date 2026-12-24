@@ -10,14 +10,14 @@ SnowpointCity_Mart_EventScript_PtNpc1::
 	end
 
 SnowpointCity_Mart_Text_PtNpc1_0::
-	.string "I'm using Technical Machines to teach\n"
-	.string "moves to my Pokémon.\p"
-	.string "I'm trying for different mixes of moves\n"
-	.string "in different types.\p"
-	.string "It's for when I go up against the Elite\n"
-	.string "Four of the Pokémon League.\p"
-	.string "They say the Elite Four are tougher\n"
-	.string "than any gym leader by far.$"
+	.string "Uso Máquinas Técnicas para enseñar\n"
+	.string "movimientos a mis Pokémon.\p"
+	.string "Intento combinar movimientos de\n"
+	.string "distintos tipos.\p"
+	.string "Es para cuando me enfrente al Alto\n"
+	.string "Mando de la Liga Pokémon.\p"
+	.string "Dicen que son mucho más duros que\n"
+	.string "cualquier Líder de Gimnasio.$"
 
 SnowpointCity_Mart_EventScript_PtNpc2::
 	lock
@@ -27,7 +27,6 @@ SnowpointCity_Mart_EventScript_PtNpc2::
 	end
 
 SnowpointCity_Mart_Text_PtNpc2_0::
-	.string "If your Pokémon gets frozen, it will\n"
-	.string "thaw out after a while.\p"
-	.string "But if I were you, I'd keep some Ice\n"
-	.string "Heals around.$"
+	.string "Si tu Pokémon se congela,\n"
+	.string "se descongelará al cabo de un rato.\p"
+	.string "Pero yo que tú llevaría algún Antihielo.$"

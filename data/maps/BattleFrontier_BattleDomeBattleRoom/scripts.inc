@@ -923,255 +923,252 @@ BattleFrontier_BattleDomeBattleRoom_Movement_RefereeExit:
 	step_end
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerHasEnteredDome:
-	.string "{PLAYER} has entered the Battle Dome!$"
+	.string "¡{PLAYER} ha entrado en la Cúpula\n"
+	.string "Batalla!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerVersusTrainer:
-	.string "{STR_VAR_1}\n"
-	.string "match!\p"
-	.string "{PLAYER} versus {STR_VAR_2}!\p"
-	.string "Let the battle begin!$"
+	.string "¡Combate de la\n"
+	.string "{STR_VAR_1}!\p"
+	.string "¡{PLAYER} contra {STR_VAR_2}!\p"
+	.string "¡Que empiece el combate!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsWinner:
-	.string "{PLAYER} is the winner!\n"
-	.string "Congratulations!$"
+	.string "¡Victoria para {PLAYER}! ¡Enhorabuena!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_TrainerIsWinner:
-	.string "{STR_VAR_2} is the winner!\n"
-	.string "Congratulations!$"
+	.string "¡Victoria para {STR_VAR_2}!\n"
+	.string "¡Enhorabuena!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLv50Champ:
-	.string "{PLAYER} is the Level 50\n"
-	.string "Battle Tournament champion!\p"
-	.string "Congratulations!$"
+	.string "¡{PLAYER} logra el Campeonato del\n"
+	.string "Torneo Batalla de Nivel 50!\p"
+	.string "¡Enhorabuena!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLvOpenChamp:
-	.string "{PLAYER} is the Open Level\n"
-	.string "Battle Tournament champion!\p"
-	.string "Congratulations!$"
+	.string "¡{PLAYER} logra el Campeonato del\n"
+	.string "Torneo Batalla de Nivel Libre!\p"
+	.string "¡Enhorabuena!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RefereeDecisionPleaseWait:
-	.string "What an unbelievable finish!\n"
-	.string "We have a double knockout!\p"
-	.string "In this event, the Battle Tournament\n"
-	.string "rules call for a REFEREE'S decision.\p"
-	.string "Please wait while the judging\n"
-	.string "is under way.$"
+	.string "¡Qué final tan increíble!\n"
+	.string "¡Tenemos un doble K.O.!\p"
+	.string "En este caso, las normas del Torneo\n"
+	.string "Batalla exigen la decisión de los\l"
+	.string "ÁRBITROS.\p"
+	.string "Esperen mientras se delibera, por favor.$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerTrainer:
-	.string "The REFEREES have reached\n"
-	.string "a decision!\p"
-	.string "The winner is…\n"
-	.string "Oh, my goodness!\l"
-	.string "The winner is {STR_VAR_1}!\l"
-	.string "Congratulations!$"
+	.string "¡Los ÁRBITROS han tomado una decisión!\p"
+	.string "La victoria es para…\n"
+	.string "¡Madre mía!\l"
+	.string "¡La victoria es para {STR_VAR_1}!\l"
+	.string "¡Enhorabuena!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerPlayer:
-	.string "The REFEREES have reached\n"
-	.string "a decision!\p"
-	.string "The winner is…\n"
-	.string "Oh, my goodness!\l"
-	.string "The winner is {PLAYER}!\l"
-	.string "Congratulations!$"
+	.string "¡Los ÁRBITROS han tomado una decisión!\p"
+	.string "La victoria es para…\n"
+	.string "¡Madre mía!\l"
+	.string "¡La victoria es para {PLAYER}!\l"
+	.string "¡Enhorabuena!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_BrightNewHope:
-	.string "The bright new hope!\p"
+	.string "¡La nueva gran esperanza!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RisingStar:
-	.string "The rising star!\p"
+	.string "¡La estrella en ascenso!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WillTheyRaceToChampionship:
-	.string "Will this trainer race to\n"
-	.string "the championship?\p"
+	.string "¿Llegará a toda velocidad al\n"
+	.string "campeonato?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_CanAchieveChampionFirstTry:
-	.string "Can the feat of a championship\n"
-	.string "on the first try be achieved?\p"
+	.string "¿Se logrará la hazaña de ganar el\n"
+	.string "campeonato al primer intento?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_CanLossBeAvenged:
-	.string "Can the loss of the last match\n"
-	.string "be avenged?\p"
+	.string "¿Podrá vengar la derrota del último\n"
+	.string "enfrentamiento?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_OnFireForChampionship:
-	.string "The trainer is on fire for\n"
-	.string "the first championship try!\p"
+	.string "¡Arde en deseos de lograr su primer\n"
+	.string "campeonato!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WinHereAdvancesToFinal:
-	.string "A win here means this trainer\n"
-	.string "advances to the final!\p"
+	.string "¡Una victoria aquí supone el pase\n"
+	.string "a la final!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WillLongHeldDreamComeTrue:
-	.string "Will the long-held dream of\n"
-	.string "a championship finally come true?\p"
+	.string "¿Se hará por fin realidad su largo\n"
+	.string "sueño de lograr el campeonato?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_TheInvincibleChampion:
-	.string "The invincible champion!\p"
+	.string "¡El Campeonato invencible!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_CanAnyoneHopeToBeatTrainer:
-	.string "Can anyone hope to beat this\n"
-	.string "trainer?\p"
+	.string "¿Hay alguien capaz de vencer a\n"
+	.string "esta figura?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_DoBattlesExistSolelyForTrainer:
-	.string "Do battles exist solely for\n"
-	.string "this trainer?\p"
+	.string "¿Existen los combates solo para\n"
+	.string "su lucimiento?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_CurrentChampAimingToRetainTitle:
-	.string "The current champion aiming to\n"
-	.string "retain the title!\p"
+	.string "¡Quien ostenta el título aspira\n"
+	.string "a conservarlo!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_FormerChampHasReturned:
-	.string "The former champion has returned!\p"
+	.string "¡Ha vuelto quien ostentó el título!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_FormerToughnessReturned:
-	.string "The former toughness has returned!\p"
+	.string "¡Ha vuelto su antigua dureza!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WillDoExpectedAdvanceToFinals:
-	.string "Will this trainer do as expected\n"
-	.string "and advance to the finals?\p"
+	.string "¿Cumplirá con lo esperado y llegará\n"
+	.string "a la final?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WillFormerChampRegainGlory:
-	.string "Will the former champ regain\n"
-	.string "lost glory?\p"
+	.string "¿Recuperará la gloria perdida quien\n"
+	.string "ostentó el título?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_FeelGlowOfTrueMaster:
-	.string "Feel the glow of a true master!$"
+	.string "¡Sientan el resplandor de un\n"
+	.string "auténtico maestro!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_MakeWayForDomeAceTucker:
-	.string "And now… The trainer standing in\n"
-	.string "{PLAYER}'s record-setting path…\p"
-	.string "Yes! The one and only!\n"
-	.string "The Battle Dome COMMISSIONER!\l"
-	.string "Our very own DOME ACE!\l"
-	.string "Make way for Tucker!$"
+	.string "Y ahora… La figura que se interpone en\n"
+	.string "el camino de récord de {PLAYER}…\p"
+	.string "¡Sí! ¡El único e inigualable!\n"
+	.string "¡El COMISARIO de la Cúpula Batalla!\l"
+	.string "¡Nuestro AS DE LA CÚPULA!\l"
+	.string "¡Abran paso a Tucker!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_SpectatorTuckerChant:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spectators:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tucker! Tucker!\n"
-	.string "Tucker! Tucker! Tucker!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Público:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Tucker! ¡Tucker! ¡Tucker!\n"
+	.string "¡Tucker! ¡Tucker!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_TuckerSilverIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tucker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahahah!\p"
-	.string "Do you hear it? This crowd!\n"
-	.string "They're all itching to see our match!\p"
-	.string "Ahahah!\p"
-	.string "I bet you're twitching all over from\n"
-	.string "the tension of getting to battle me!\p"
-	.string "But don't you worry about a thing!\p"
-	.string "I'm the no. 1 star of the Battle Dome!\n"
-	.string "I, Tucker the DOME ACE, will bathe you\l"
-	.string "in my brilliant glow!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tucker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ajajaja!\p"
+	.string "¿Lo oyes? ¡Este público! ¡Se mueren de\n"
+	.string "ganas de ver nuestro combate!\p"
+	.string "¡Ajajaja!\p"
+	.string "¡Seguro que tiemblas de los nervios por\n"
+	.string "tener que combatir contra mí!\p"
+	.string "¡Pero no te preocupes por nada!\p"
+	.string "¡Soy la estrella n.º 1 de la Cúpula\n"
+	.string "Batalla! ¡Yo, Tucker, el AS DE LA CÚPULA,\l"
+	.string "te bañaré con mi brillante resplandor!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_LetsSeeYourStrategy:
-	.string "Your strategy!\n"
-	.string "Let's see it!$"
+	.string "¡Tu estrategia! ¡Veámosla!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_IncredibleVictorIsPlayer:
-	.string "Unbelievable! It's incredible!\n"
-	.string "The victor is {PLAYER}!$"
+	.string "¡Increíble! ¡Es alucinante!\n"
+	.string "¡La victoria es para {PLAYER}!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WinnerIsTucker:
-	.string "The winner is Tucker!\n"
-	.string "The DOME ACE has prevailed!\p"
-	.string "Congratulations, Tucker!$"
+	.string "¡La victoria es para Tucker!\n"
+	.string "¡El AS DE LA CÚPULA se ha impuesto!\p"
+	.string "¡Enhorabuena, Tucker!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_SeeYourFrontierPass:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tucker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Rules are rules!\n"
-	.string "Let me see your FRONTIER PASS.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tucker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Las normas son las normas!\n"
+	.string "Déjame ver tu PASE FRENTE.$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_ReceivedTacticsSymbol:
-	.string "The Tactics Symbol was embossed on\n"
-	.string "the FRONTIER PASS!$"
+	.string "¡El Símbolo Táctica ha quedado\n"
+	.string "grabado en el PASE FRENTE!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WontUnderestimateYouNextTime:
 	.string "… … … … … …\p"
-	.string "I sorely underestimated you. I won't\n"
-	.string "make the same mistake next time…$"
+	.string "Te subestimé muchísimo. No cometeré\n"
+	.string "el mismo error la próxima vez…$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_CanWinStreakBeStretched:
-	.string "Can the win streak be stretched?\n"
-	.string "The confidence is there!$"
+	.string "¿Podrá alargar su racha de victorias?\n"
+	.string "¡Confianza no le falta!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_LegendHasReturnedDomeAceTucker:
-	.string "Ladies and gentlemen!\n"
-	.string "Boys, girls, and Pokémon!\p"
-	.string "Finally!\n"
-	.string "Finally, the legend has returned!\p"
-	.string "Yes, the name of that legend!\n"
-	.string "Our very own DOME ACE!\l"
-	.string "It's none other than Tucker!$"
+	.string "¡Damas y caballeros!\n"
+	.string "¡Niños, niñas y Pokémon!\p"
+	.string "¡Por fin! ¡Por fin ha vuelto la leyenda!\p"
+	.string "¡Sí, el nombre de esa leyenda!\n"
+	.string "¡Nuestro AS DE LA CÚPULA!\l"
+	.string "¡Nada menos que Tucker!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_TuckerGoldIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tucker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah…\n"
-	.string "The pummeling roar of the crowd…\l"
-	.string "Their furnace-like heat of excitement…\l"
-	.string "This is a wonderful place…\p"
-	.string "To the crowd, I am the DOME ACE…\n"
-	.string "I represent their hopes and dreams…\l"
-	.string "I must never fade from their sight…\p"
-	.string "I must burn!\n"
-	.string "Brighter and more brilliant!\l"
-	.string "I must light all that gather here!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tucker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah… El rugido atronador del\n"
+	.string "público… El calor de su emoción, como un\l"
+	.string "horno… Este lugar es maravilloso…\p"
+	.string "Para el público soy el AS DE LA CÚPULA…\n"
+	.string "Represento sus esperanzas y sueños…\l"
+	.string "Jamás debo desvanecerme ante\l"
+	.string "sus ojos…\p"
+	.string "¡Debo arder! ¡Con más brillo y esplendor!\n"
+	.string "¡Debo iluminar a todos los presentes!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_UnleashAllPowerIPossess:
-	.string "I will unleash all the power that\n"
-	.string "I possess! Right here and now!$"
+	.string "¡Desataré todo el poder que poseo!\n"
+	.string "¡Aquí y ahora!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_NeverLostWhenPowerUnleashed:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tucker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're genuinely fantastic!\p"
-	.string "Never before! I haven't ever lost in the\n"
-	.string "times I've had to unleash my power.\p"
-	.string "Yes, quite fantastic!\n"
-	.string "Your FRONTIER PASS, please?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tucker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Tu nivel es fantástico\n"
+	.string "de verdad!\p"
+	.string "¡Nunca antes! Nunca había perdido\n"
+	.string "cuando he tenido que desatar mi poder.\p"
+	.string "¡Sí, una auténtica maravilla!\n"
+	.string "¿Tu PASE FRENTE, por favor?$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_TacticsSymbolTookGoldenShine:
-	.string "The Tactics Symbol took on\n"
-	.string "a golden shine!$"
+	.string "¡El Símbolo Táctica ha adquirido\n"
+	.string "un brillo dorado!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_LookForwardToNextEncounter:
-	.string "You're strong, but above all,\n"
-	.string "you have a unique charm!\p"
-	.string "In you, I see a definite potential for\n"
-	.string "a superstar like me.\p"
-	.string "I will very much look forward to\n"
-	.string "our next encounter!$"
+	.string "¡Tienes fuerza, pero sobre todo\n"
+	.string "tienes un encanto único!\p"
+	.string "Veo en ti un claro potencial para ser\n"
+	.string "una superestrella como yo.\p"
+	.string "¡Esperaré con muchas ganas nuestro\n"
+	.string "próximo encuentro!$"
 
 @ Unused
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLv50Champ2:
-	.string "{PLAYER} is the Level 50\n"
-	.string "Battle Tournament champion!\p"
-	.string "Congratulations!$"
+	.string "¡{PLAYER} logra el Campeonato del\n"
+	.string "Torneo Batalla de Nivel 50!\p"
+	.string "¡Enhorabuena!$"
 
 @ Unused
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLvOpenChamp2:
-	.string "{PLAYER} is the Open Level\n"
-	.string "Battle Tournament champion!\p"
-	.string "Congratulations!$"
+	.string "¡{PLAYER} logra el Campeonato del\n"
+	.string "Torneo Batalla de Nivel Libre!\p"
+	.string "¡Enhorabuena!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerVersusTucker:
-	.string "The final match!\p"
-	.string "{PLAYER} versus the DOME ACE, Tucker!\p"
-	.string "Let the battle begin!$"
+	.string "¡El combate final!\p"
+	.string "¡{PLAYER} contra el AS DE LA CÚPULA,\n"
+	.string "Tucker!\p"
+	.string "¡Que empiece el combate!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerTucker:
-	.string "The REFEREES have reached\n"
-	.string "a decision!\p"
-	.string "The winner is…\n"
-	.string "Oh, my goodness!\l"
-	.string "The winner is our very own DOME ACE!\l"
-	.string "It's Tucker!\p"
-	.string "Congratulations! And thank you!\n"
-	.string "Let's hear it for the DOME ACE, Tucker!$"
+	.string "¡Los ÁRBITROS han tomado una decisión!\p"
+	.string "La victoria es para…\n"
+	.string "¡Madre mía!\l"
+	.string "¡Es para nuestro AS DE LA CÚPULA,\l"
+	.string "Tucker!\p"
+	.string "¡Enhorabuena! ¡Y gracias! ¡Un aplauso\n"
+	.string "para el AS DE LA CÚPULA, Tucker!$"

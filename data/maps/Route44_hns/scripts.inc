@@ -8,14 +8,13 @@ Route44_EventScript_Phil::
 	end
 
 Route44_Text_PsychicPhilAfter::
-    .string "It's important to have conviction\n"
-    .string "on your side.$"
+    .string "Es importante luchar con convicción.$"
 
 Route44_Text_PsychicPhilBeaten::
-    .string "Arrgh… That's a shocking loss…$"
+    .string "Arrgh… Qué derrota tan tremenda…$"
 
 Route44_Text_PsychicPhilSeen::
-    .string "I'm gonna win, for sure!$"
+    .string "¡Voy a ganar, seguro!$"
 
 Route44_EventScript_Edgar::
 	trainerbattle_single TRAINER_EDGAR_HNS, Route44_Text_FisherEdgarSeen, Route44_Text_FisherEdgarBeaten
@@ -23,31 +22,28 @@ Route44_EventScript_Edgar::
 	end
 
 Route44_Text_FisherEdgarAfter::
-    .string "That's 100 wins to 101 losses.\p"
-    .string "I won't battle again for a while.$"
+    .string "Van 100 victorias y 101 derrotas.\p"
+    .string "No volveré a luchar en un tiempo.$"
 
 Route44_Text_FisherEdgarBeaten::
-    .string "Hmmmm… This isn't right.$"
+    .string "Mmmm… Esto no va bien.$"
 
 Route44_Text_FisherEdgarSeen::
-    .string "I fish until I can't anymore.\p"
-    .string "I also battle until I drop.\p"
-    .string "That's my relationship with my\n"
-    .string "Pokémon.$"
+    .string "Pesco hasta que no puedo más.\p"
+    .string "Y lucho hasta caer rendido.\p"
+    .string "Así es la relación con mis Pokémon.$"
 
 Route44_Text_FisherWilton1Seen::
-    .string "Aack!\p"
-    .string "You made me lose a Poliwag!\n"
-    .string "What are you going to do about it?$"
+    .string "¡Aaah!\p"
+    .string "¡Se me ha escapado un Poliwag por tu\n"
+    .string "culpa! ¿Qué piensas hacer?$"
 
 Route44_Text_FisherWilton1Beaten::
-    .string "Just forget about it.$"
+    .string "Olvídalo, anda.$"
 
 Route44_Text_FisherWiltonHugePoliwag::
-    .string "That Poliwag that got away…\n"
-    .string "it was huge.\p"
-    .string "I swear it must've been\n"
-    .string "16 feet long!$"
+    .string "Ese Poliwag que se escapó… era enorme.\p"
+    .string "¡Juro que medía cinco metros!$"
 
 SE_J_Route44_hns_Route44_EventScript_Wilton::
 	trainerbattle_single TRAINER_WILTON_HNS, Route44_Text_FisherWilton1Seen, Route44_Text_FisherWilton1Beaten
@@ -60,17 +56,16 @@ Route44_EventScript_Zach::
 	end
 
 Route44_Text_PokemaniacZachAfter::
-    .string "If a Pokémon has different colors\n"
-    .string "from usual, it's more valuable.\p"
-    .string "What? You mean that's not true?$"
+    .string "Si un Pokémon tiene colores distintos\n"
+    .string "de los normales, vale más.\p"
+    .string "¿Cómo? ¿Que no es verdad?$"
 
 Route44_Text_PokemaniacZachBeaten::
-    .string "Oooh, your Pokémon are so\n"
-    .string "appealing.$"
+    .string "Oooh, qué atractivos son tus Pokémon.$"
 
 Route44_Text_PokemaniacZachSeen::
-    .string "I'll do anything to get my hands\n"
-    .string "on rare Pokémon!$"
+    .string "¡Haré lo que sea por conseguir\n"
+    .string "Pokémon raros!$"
 
 Route44_EventScript_Allen::
 	trainerbattle_single TRAINER_ALLEN_HNS, Route44_Text_CooltrainermAllenSeen, Route44_Text_CooltrainermAllenBeaten
@@ -78,20 +73,19 @@ Route44_EventScript_Allen::
 	end
 
 Route44_Text_CooltrainermAllenAfter::
-    .string "Wow. You have a lot of badges.\p"
-    .string "No wonder you're so tough.\p"
-    .string "I wonder if Ecruteak GYM's Morty\n"
-    .string "is still in training?\p"
-    .string "He really hammered me.$"
+    .string "Vaya. Tienes muchas Medallas.\p"
+    .string "Con razón tienes esa fuerza.\p"
+    .string "¿Seguirá entrenando Morti,\n"
+    .string "el del GIMNASIO de Iris?\p"
+    .string "Me dio una buena paliza.$"
 
 Route44_Text_CooltrainermAllenBeaten::
-    .string "Tch! It's a total loss on my part.$"
+    .string "¡Bah! He perdido en toda regla.$"
 
 Route44_Text_CooltrainermAllenSeen::
-    .string "I can tell you're a good trainer\n"
-    .string "by looking at you.\p"
-    .string "I'm good at Pokémon, and I can\n"
-    .string "see that you are too.$"
+    .string "Con solo mirarte sé que entrenas bien.\p"
+    .string "Se me dan bien los Pokémon y veo\n"
+    .string "que a ti también.$"
 
 Route44_EventScript_Cybil::
 	trainerbattle_single TRAINER_CYBIL_HNS, Route44_Text_CooltrainerfCybilSeen, Route44_Text_CooltrainerfCybilBeaten
@@ -99,18 +93,18 @@ Route44_EventScript_Cybil::
 	end
 
 Route44_Text_CooltrainerfCybilAfter::
-    .string "We all get better by experiencing\n"
-    .string "many battles.\p"
-    .string "I battled a lot to become what I\n"
-    .string "am today--an elite.$"
+    .string "Todos mejoramos con la experiencia\n"
+    .string "de muchos combates.\p"
+    .string "Yo he luchado mucho para ser lo que\n"
+    .string "soy ahora: élite.$"
 
 Route44_Text_CooltrainerfCybilBeaten::
-    .string "Nope! This won't do at all.$"
+    .string "¡No! Así no vamos a ninguna parte.$"
 
 Route44_Text_CooltrainerfCybilSeen::
-    .string "You look strong.\p"
-    .string "Good trainers seek tough\n"
-    .string "opponents instinctively.$"
+    .string "Pareces fuerte.\p"
+    .string "Los buenos Entrenadores buscan por\n"
+    .string "instinto rivales duros.$"
 
 Route44_EventScript_Item_Elixir::
 	finditem ITEM_ELIXIR
@@ -132,10 +126,9 @@ Route44_EventScript_Vance::
 	end
 
 Route44_Text_BirdKeeperVanceBirds::
-    .string "Articuno, Zapdos and Moltres are\n"
-    .string "the three legendary bird Pokémon.\p"
-    .string "I heard there are other legendary\n"
-    .string "birds, though.$"
+    .string "Articuno, Zapdos y Moltres son las\n"
+    .string "tres aves legendarias.\p"
+    .string "Aunque dicen que hay otras.$"
 
 Route44_EventScript_RematchVance::
 	trainerbattle_rematch TRAINER_VANCE_HNS, Route44_Text_VanceRematchIntro, Route44_Text_VanceRematchDefeat
@@ -143,17 +136,16 @@ Route44_EventScript_RematchVance::
 	end
 
 Route44_Text_VancePostRematch::
-    .string "Articuno, Zapdos and Moltres are\n"
-    .string "the three legendary bird Pokémon.\p"
-    .string "I heard there are other legendary\n"
-    .string "birds, though.$"
+    .string "Articuno, Zapdos y Moltres son las\n"
+    .string "tres aves legendarias.\p"
+    .string "Aunque dicen que hay otras.$"
 
 Route44_Text_VanceRematchDefeat::
-    .string "Whew! You're hot stuff.$"
+    .string "¡Uf! Eres una pasada.$"
 
 Route44_Text_VanceRematchIntro::
-    .string "Do you know about the legendary\n"
-    .string "bird Pokémon?$"
+    .string "¿Conoces a los Pokémon ave\n"
+    .string "legendarios?$"
 
 Route44_EventScript_RegisterVance::
 	special PlayerFaceTrainerAfterBattle
@@ -164,30 +156,29 @@ Route44_EventScript_RegisterVance::
 	end
 
 Route44_Text_VanceRegister::
-    .string "Articuno, Zapdos and Moltres are\n"
-    .string "the three legendary bird Pokémon.\p"
-    .string "I heard there are other legendary\n"
-    .string "birds, though.$"
+    .string "Articuno, Zapdos y Moltres son las\n"
+    .string "tres aves legendarias.\p"
+    .string "Aunque dicen que hay otras.$"
 
 Route44_Text_BirdKeeperVance1Beaten::
-    .string "Whew! You're hot stuff.$"
+    .string "¡Uf! Eres una pasada.$"
 
 Route44_Text_BirdKeeperVance1Seen::
-    .string "Do you know about the legendary\n"
-    .string "bird Pokémon?$"
+    .string "¿Conoces a los Pokémon ave\n"
+    .string "legendarios?$"
 
 Route44_EventScript_Sign1::
 	msgbox Route44_Text_Sign1, MSGBOX_SIGN
 	end
 
 Route44_Text_Sign1::
-    .string "Route 44\n"
-    .string "Ice Path AHEAD$"
+    .string "Ruta 44\n"
+    .string "Ruta Helada MÁS ADELANTE$"
 
 Route44_EventScript_Sign2::
 	msgbox Route44_Text_Sign2, MSGBOX_SIGN
 	end
 
 Route44_Text_Sign2::
-    .string "Route 44\p"
-    .string "Mahogany Town - Blackthorn City$"
+    .string "Ruta 44\p"
+    .string "Pueblo Caoba - Ciudad Endrino$"

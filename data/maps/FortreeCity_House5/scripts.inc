@@ -20,16 +20,18 @@ FortreeCity_House5_EventScript_Zigzagoon::
 	end
 
 FortreeCity_House5_Text_TreeHousesAreGreat:
-	.string "The tree houses of Fortree are great!\p"
-	.string "I think it's the number one town for\n"
-	.string "living together with Pokémon.$"
+	.string "¡Las casas en los árboles de Arborada\n"
+	.string "son geniales!\p"
+	.string "Creo que es la mejor ciudad para vivir\n"
+	.string "junto a los Pokémon.$"
 
 FortreeCity_House5_Text_AdaptedToNature:
-	.string "Pokémon and people have adapted to\n"
-	.string "nature for survival.\p"
-	.string "There's no need to make nature\n"
-	.string "conform to the way we want to live.$"
+	.string "Los Pokémon y las personas se\n"
+	.string "han adaptado a la naturaleza para\l"
+	.string "sobrevivir.\p"
+	.string "No hace falta obligar a la naturaleza a\n"
+	.string "adaptarse a como queremos vivir.$"
 
 FortreeCity_House5_Text_Zigzagoon:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zigzagoon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bufuu!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zigzagoon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Bufuu!$"
 

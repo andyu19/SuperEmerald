@@ -10,11 +10,11 @@ SunyshoreCity_House3_EventScript_PtNpc1::
 	end
 
 SunyshoreCity_House3_Text_PtNpc1_0::
-	.string "Have you gone underground lately?\p"
-	.string "Depending on where you go down, you\n"
-	.string "end up in different places.\p"
-	.string "That's why I use my Explorer Kit in as\n"
-	.string "many places as I can.$"
+	.string "¿Has bajado al subsuelo últimamente?\p"
+	.string "Según por dónde bajes, acabas en\n"
+	.string "un sitio distinto.\p"
+	.string "Por eso uso mi Kit de Exploración en\n"
+	.string "todos los lugares que puedo.$"
 
 SunyshoreCity_House3_EventScript_PtNpc2::
 	lock
@@ -24,10 +24,9 @@ SunyshoreCity_House3_EventScript_PtNpc2::
 	end
 
 SunyshoreCity_House3_Text_PtNpc2_0::
-	.string "The Spheres found in the underground\n"
-	.string "tunnels are like gems.\p"
-	.string "You can obtain goodies by trading the\n"
-	.string "Spheres away.$"
+	.string "Las Esferas de los túneles del\n"
+	.string "subsuelo son como gemas.\p"
+	.string "Puedes cambiarlas por cosas buenas.$"
 
 SunyshoreCity_House3_EventScript_PtNpc3::
 	lock
@@ -37,9 +36,9 @@ SunyshoreCity_House3_EventScript_PtNpc3::
 	end
 
 SunyshoreCity_House3_Text_PtNpc3_0::
-	.string "Some underground Traps need to be\n"
-	.string "defused by touch or by using the\p"
-	.string "microphone!$"
+	.string "Algunas Trampas del subsuelo hay que\n"
+	.string "desactivarlas tocándolas o con el\p"
+	.string "micrófono.$"
 
 SunyshoreCity_House3_EventScript_PtNpc4::
 	lock
@@ -49,10 +48,11 @@ SunyshoreCity_House3_EventScript_PtNpc4::
 	end
 
 SunyshoreCity_House3_Text_PtNpc4_0::
-	.string "The UNDERGROUND Man in Eterna and\n"
-	.string "Byron of Canalave are related.\p"
-	.string "Add Byron's son Roark, and you have a\n"
-	.string "trio of dedicated diggers.$"
+	.string "El Hombre del SUBSUELO, de Vetusta,\n"
+	.string "y Acerón, de Canal, son familia.\p"
+	.string "Si sumas a Roco, el hijo de Acerón,\n"
+	.string "tienes un trío de excavadores\l"
+	.string "de primera.$"
 
 SunyshoreCity_House3_EventScript_PtNpc5::
 	lock
@@ -62,11 +62,11 @@ SunyshoreCity_House3_EventScript_PtNpc5::
 	end
 
 SunyshoreCity_House3_Text_PtNpc5_0::
-	.string "If you bury Spheres, they grow a little\n"
-	.string "every day.\p"
-	.string "They're really weird that way.\p"
-	.string "Oh, right! I'd better dig mine up! I\n"
-	.string "forgot I had some buried!$"
+	.string "Si entierras Esferas, crecen un\n"
+	.string "poco cada día.\p"
+	.string "Así de raras son.\p"
+	.string "¡Ah, es verdad! ¡Voy a desenterrar las\n"
+	.string "mías! ¡Me había olvidado!$"
 
 SunyshoreCity_House3_EventScript_PtNpc6::
 	lock
@@ -76,10 +76,10 @@ SunyshoreCity_House3_EventScript_PtNpc6::
 	end
 
 SunyshoreCity_House3_Text_PtNpc6_0::
-	.string "My cousin in Hoenn has a SECRET BASE\n"
-	.string "hidden in a tree!\p"
-	.string "There's no such thing here in Sinnoh.\n"
-	.string "I'm so jealous!$"
+	.string "¡Mi primo de Hoenn tiene una BASE\n"
+	.string "SECRETA escondida en un árbol!\p"
+	.string "Aquí, en Sinnoh, no hay nada así.\n"
+	.string "¡Qué envidia!$"
 
 SunyshoreCity_House3_EventScript_PtNpc7::
 	lock
@@ -89,5 +89,5 @@ SunyshoreCity_House3_EventScript_PtNpc7::
 	end
 
 SunyshoreCity_House3_Text_PtNpc7_0::
-	.string "Go underground and have fun down\n"
-	.string "there. Make it an adventure!$"
+	.string "Baja al subsuelo y diviértete.\n"
+	.string "¡Que sea toda una aventura!$"

@@ -1793,7 +1793,7 @@ SPECIES_SLOWBRO
 Level: 51
 
 === TRAINER_GRUNT_11_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -1808,7 +1808,7 @@ SPECIES_WEEZING
 Level: 58
 
 === TRAINER_GRUNT_20_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -1823,7 +1823,7 @@ SPECIES_ARBOK
 Level: 58
 
 === TRAINER_GRUNT_10_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -1868,7 +1868,7 @@ SPECIES_WEEZING
 Level: 57
 
 === TRAINER_GRUNT_27_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -1889,7 +1889,7 @@ SPECIES_HONCHKROW
 Level: 58
 
 === TRAINER_GRUNT_12_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -1907,7 +1907,7 @@ SPECIES_HYPNO
 Level: 57
 
 === TRAINER_GRUNT_19_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -1997,7 +1997,7 @@ SPECIES_SPRITZEE
 Level: 51
 
 === TRAINER_GRUNT_3_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2012,7 +2012,7 @@ SPECIES_MUK
 Level: 57
 
 === TRAINER_GRUNT_5_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2027,7 +2027,7 @@ SPECIES_HYPNO
 Level: 57
 
 === TRAINER_GRUNT_26_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Female
@@ -2042,7 +2042,7 @@ SPECIES_VILEPLUME
 Level: 57
 
 === TRAINER_GRUNT_4_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2072,7 +2072,7 @@ SPECIES_OMASTAR
 Level: 58
 
 === TRAINER_GRUNT_6_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2090,7 +2090,7 @@ SPECIES_FORRETRESS
 Level: 57
 
 === TRAINER_GRUNT_7_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2105,7 +2105,7 @@ SPECIES_VENOMOTH
 Level: 57
 
 === TRAINER_GRUNT_8_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2132,7 +2132,7 @@ SPECIES_PORYGON_Z
 Level: 59
 
 === TRAINER_GRUNT_9_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2150,7 +2150,7 @@ SPECIES_ELECTIVIRE
 Level: 57
 
 === TRAINER_GRUNT_28_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Female
@@ -2171,7 +2171,7 @@ SPECIES_VILEPLUME
 Level: 58
 
 === TRAINER_PROTON_2_HNS ===
-Name: Proton
+Name: Protón
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2221,7 +2221,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Slide
 
 === TRAINER_ARIANA_2_HNS ===
-Name: Ariana
+Name: Atenea
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Female
@@ -2979,7 +2979,7 @@ SPECIES_POLIWRATH
 Level: 55
 
 === TRAINER_GRUNT_21_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2994,7 +2994,7 @@ SPECIES_RATICATE
 Level: 50
 
 === TRAINER_GRUNT_22_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Female
@@ -3294,7 +3294,7 @@ SPECIES_PORYGON_Z
 Level: 55
 
 === TRAINER_GRUNT_13_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -3306,7 +3306,7 @@ SPECIES_KANGASKHAN
 Level: 55
 
 === TRAINER_GRUNT_14_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -3318,7 +3318,7 @@ SPECIES_CROBAT
 Level: 55
 
 === TRAINER_GRUNT_15_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -3336,7 +3336,7 @@ SPECIES_CROBAT
 Level: 54
 
 === TRAINER_GRUNT_16_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -3348,7 +3348,7 @@ SPECIES_VENOMOTH
 Level: 56
 
 === TRAINER_GRUNT_29_HNS ===
-Name: Grunt
+Name: Soldado
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Female

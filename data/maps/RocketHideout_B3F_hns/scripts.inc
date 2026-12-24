@@ -39,8 +39,9 @@ RocketHideout_B3F_EventScript_Item_FullHeal::
 	end
 
 RocketHideout_B3F_Text_B3FLockedDoorNeedsPassword::
-    .string "The door's closed…\p"
-    .string "It needs two passwords to open.$"
+    .string "La puerta está cerrada…\p"
+    .string "Hacen falta dos contraseñas\n"
+    .string "para abrirla.$"
 
 SE_J_RocketHideout_B3F_hns_RocketHideout_B3F_EventScript_Door::
 	goto_if_ge VAR_SE_ROCKET_QUEST, 4, RocketHideout_B3F_EventScript_DoorOpen

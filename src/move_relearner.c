@@ -773,18 +773,18 @@ static void Task_MoveRelearner_HandleInput(u8 taskId)
         if (SE_UsingExtendedLists() && gMoveRelearnerState == MOVE_RELEARNER_TUTOR_MOVES)
         {
             const struct SeTutorOffer *offer = &sSeTutorOffers[sSeSelectedOffer];
-            u8 *dst = StringCopy(gStringVar3, COMPOUND_STRING("Teach {STR_VAR_2}?\n"));
+            u8 *dst = StringCopy(gStringVar3, COMPOUND_STRING("¿Enseñar {STR_VAR_2}?\n"));
             if (offer->bp != 0)
             {
                 dst = SE_AppendCost(dst, offer);
-                dst = StringCopy(dst, COMPOUND_STRING(" will be paid."));
+                dst = StringCopy(dst, COMPOUND_STRING(" a pagar."));
             }
             else if (offer->cost[0].item != ITEM_NONE)
-                dst = StringCopy(dst, COMPOUND_STRING("The shards shown will be paid."));
+                dst = StringCopy(dst, COMPOUND_STRING("Pagarás las partes indicadas."));
             else if (offer->onceFlag != 0)
-                dst = StringCopy(dst, COMPOUND_STRING("It's free, but only once."));
+                dst = StringCopy(dst, COMPOUND_STRING("Es gratis, pero solo una vez."));
             else
-                dst = StringCopy(dst, COMPOUND_STRING("It's free."));
+                dst = StringCopy(dst, COMPOUND_STRING("Es gratis."));
             *dst = EOS;
             message = gStringVar3;
         }
@@ -1443,7 +1443,7 @@ static u8 *SE_AppendCost(u8 *dst, const struct SeTutorOffer *offer)
     if (offer->bp != 0)
     {
         dst = ConvertIntToDecimalStringN(dst, offer->bp, STR_CONV_MODE_LEFT_ALIGN, 3);
-        return StringCopy(dst, COMPOUND_STRING(" BP"));
+        return StringCopy(dst, COMPOUND_STRING(" PB"));
     }
     for (i = 0; i < ARRAY_COUNT(offer->cost); i++)
     {
@@ -1457,10 +1457,10 @@ static u8 *SE_AppendCost(u8 *dst, const struct SeTutorOffer *offer)
         *dst++ = CHAR_SPACE;
         switch (item)
         {
-        case ITEM_RED_SHARD:    dst = StringCopy(dst, COMPOUND_STRING("Red")); break;
-        case ITEM_BLUE_SHARD:   dst = StringCopy(dst, COMPOUND_STRING("Blue")); break;
-        case ITEM_YELLOW_SHARD: dst = StringCopy(dst, COMPOUND_STRING("Yellow")); break;
-        case ITEM_GREEN_SHARD:  dst = StringCopy(dst, COMPOUND_STRING("Green")); break;
+        case ITEM_RED_SHARD:    dst = StringCopy(dst, COMPOUND_STRING("Roja")); break;
+        case ITEM_BLUE_SHARD:   dst = StringCopy(dst, COMPOUND_STRING("Azul")); break;
+        case ITEM_YELLOW_SHARD: dst = StringCopy(dst, COMPOUND_STRING("Amarilla")); break;
+        case ITEM_GREEN_SHARD:  dst = StringCopy(dst, COMPOUND_STRING("Verde")); break;
         default:
             shards = FALSE;
             dst = StringCopy(dst, GetItemName(item));
@@ -1468,9 +1468,9 @@ static u8 *SE_AppendCost(u8 *dst, const struct SeTutorOffer *offer)
         }
     }
     if (any && shards)
-        dst = StringCopy(dst, COMPOUND_STRING(" Shards"));
+        dst = StringCopy(dst, COMPOUND_STRING(" (Partes)"));
     if (!any)
-        dst = StringCopy(dst, offer->onceFlag != 0 ? COMPOUND_STRING("free, only once") : COMPOUND_STRING("free"));
+        dst = StringCopy(dst, offer->onceFlag != 0 ? COMPOUND_STRING("gratis, solo una vez") : COMPOUND_STRING("gratis"));
     return dst;
 }
 
@@ -1495,52 +1495,52 @@ static void SE_PrintEntryStatus(s32 index)
     switch (gMoveRelearnerState)
     {
     case MOVE_RELEARNER_LEVEL_UP_MOVES:
-        dst = StringCopy(dst, COMPOUND_STRING("Learned by level: Free.\n{SELECT_BUTTON} TM, EGG and TUTOR moves"));
+        dst = StringCopy(dst, COMPOUND_STRING("Por nivel: gratis.\n{SELECT_BUTTON} Mov. de MT, HUEVO y TUTOR"));
         break;
     case MOVE_RELEARNER_EGG_MOVES:
         if (status == SE_ENTRY_KNOWN)
-            dst = StringCopy(dst, COMPOUND_STRING("{STR_VAR_1} already\nknows this move."));
+            dst = StringCopy(dst, COMPOUND_STRING("{STR_VAR_1} ya conoce\neste movimiento."));
         else
-            dst = StringCopy(dst, COMPOUND_STRING("Egg move: Breed it or visit\nthe Move Tutor in Fallarbor."));
+            dst = StringCopy(dst, COMPOUND_STRING("Mov. huevo: por crianza o con\nel tutor de Pueblo Pardal."));
         break;
     case MOVE_RELEARNER_TM_MOVES:
         dst = StringCopy(dst, GetItemName(GetTMHMItemId(sMoveRelearnerStruct->seAux[index])));
         if (status == SE_ENTRY_KNOWN)
-            dst = StringCopy(dst, COMPOUND_STRING(": {STR_VAR_1}\nalready knows this move."));
+            dst = StringCopy(dst, COMPOUND_STRING(": {STR_VAR_1}\nya conoce este movimiento."));
         else if (status == SE_ENTRY_TM_MISSING)
-            dst = StringCopy(dst, COMPOUND_STRING(" is not in your BAG.\nFind it to teach this move."));
+            dst = StringCopy(dst, COMPOUND_STRING(" no está en tu MOCHILA.\nEncuéntrala para enseñarlo."));
         else
-            dst = StringCopy(dst, COMPOUND_STRING(" is in your BAG.\n{A_BUTTON} Teach it"));
+            dst = StringCopy(dst, COMPOUND_STRING(" está en tu MOCHILA.\n{A_BUTTON} Enseñar"));
         break;
     case MOVE_RELEARNER_TUTOR_MOVES:
         if (status == SE_ENTRY_KNOWN)
         {
-            dst = StringCopy(dst, COMPOUND_STRING("{STR_VAR_1} already\nknows this move."));
+            dst = StringCopy(dst, COMPOUND_STRING("{STR_VAR_1} ya conoce\neste movimiento."));
             break;
         }
         if (status == SE_ENTRY_LOCKED)
         {
-            dst = StringCopy(dst, COMPOUND_STRING("Talk to the tutor at\n"));
+            dst = StringCopy(dst, COMPOUND_STRING("Habla antes con el tutor de\n"));
             dst = StringCopy(dst, sSeMoveTutors[offer->tutor].place);
-            dst = StringCopy(dst, COMPOUND_STRING(" first."));
+            dst = StringCopy(dst, COMPOUND_STRING("."));
             break;
         }
         dst = StringCopy(dst, sSeMoveTutors[offer->tutor].place);
         if (status == SE_ENTRY_POOR && offer->bp != 0)
         {
-            dst = StringCopy(dst, COMPOUND_STRING(" (you have "));
+            dst = StringCopy(dst, COMPOUND_STRING(" (tienes "));
             dst = ConvertIntToDecimalStringN(dst, gSaveBlock2Ptr->frontier.battlePoints, STR_CONV_MODE_LEFT_ALIGN, 5);
-            dst = StringCopy(dst, COMPOUND_STRING(" BP)"));
+            dst = StringCopy(dst, COMPOUND_STRING(" PB)"));
         }
         else if (status == SE_ENTRY_POOR)
         {
-            dst = StringCopy(dst, COMPOUND_STRING(" (not enough)"));
+            dst = StringCopy(dst, COMPOUND_STRING(" (no te llega)"));
         }
         dst = StringCopy(dst, COMPOUND_STRING(":\n"));
         if (status == SE_ENTRY_USED)
-            dst = StringCopy(dst, COMPOUND_STRING("taught already (only once)."));
+            dst = StringCopy(dst, COMPOUND_STRING("ya enseñado (solo una vez)."));
         else if (status == SE_ENTRY_FRIEND)
-            dst = StringCopy(dst, COMPOUND_STRING("only to a very friendly POKéMON."));
+            dst = StringCopy(dst, COMPOUND_STRING("solo a un POKéMON muy amistoso."));
         else
         {
             dst = SE_AppendCost(dst, offer);
@@ -1576,10 +1576,10 @@ const u8 *SE_RelearnerListTitle(void)
         return gText_MoveRelearnerBattleMoves;
     switch (gMoveRelearnerState)
     {
-    case MOVE_RELEARNER_EGG_MOVES:   return COMPOUND_STRING("EGG MOVES");
-    case MOVE_RELEARNER_TM_MOVES:    return COMPOUND_STRING("TM MOVES");
-    case MOVE_RELEARNER_TUTOR_MOVES: return COMPOUND_STRING("TUTOR MOVES");
-    default:                         return COMPOUND_STRING("LEVEL MOVES");
+    case MOVE_RELEARNER_EGG_MOVES:   return COMPOUND_STRING("MOV. HUEVO");
+    case MOVE_RELEARNER_TM_MOVES:    return COMPOUND_STRING("MOV. DE MT");
+    case MOVE_RELEARNER_TUTOR_MOVES: return COMPOUND_STRING("MOV. TUTOR");
+    default:                         return COMPOUND_STRING("MOV. NIVEL");
     }
 }
 

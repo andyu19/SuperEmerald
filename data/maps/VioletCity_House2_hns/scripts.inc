@@ -11,10 +11,9 @@ VioletCity_House2_EventScript_Teacher::
 	end
 
 VioletCity_NicknameHouse_Text_Teacher::
-	.string "She uses the names of her\n"
-	.string "favorite things to eat.\p"
-	.string "For the nicknames she gives to\n"
-	.string "her Pokémon, I mean.$"
+	.string "Les pone los nombres de lo que más\n"
+	.string "le gusta comer.\p"
+	.string "Los motes de sus Pokémon, digo.$"
 
 VioletCity_House2_EventScript_Lass::
 	lock
@@ -25,7 +24,7 @@ VioletCity_House2_EventScript_Lass::
 	end
 
 VioletCity_NicknameHouse_Text_Lass::
-	.string "I call my Pidgey STRAWBERRY!$"
+	.string "¡A mi Pidgey lo llamo FRESITA!$"
 
 VioletCity_House2_EventScript_Pidgey::
 	lock
@@ -38,4 +37,4 @@ VioletCity_House2_EventScript_Pidgey::
 	end
 
 VioletCity_NicknameHouse_Text_Bird::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Strawberry:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pijji!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fresita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Piyi!$"

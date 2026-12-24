@@ -1367,430 +1367,435 @@ LilycoveCity_ContestLobby_EventScript_DelayForRSPlayer::
 	return
 
 LilycoveCity_ContestLobby_Text_ReceptionDontHavePokeblockCase:
-	.string "Hello!\p"
-	.string "This is the reception counter for\n"
-	.string "Pokémon contests.\p"
-	.string "Oh? It appears that you don't have\n"
-	.string "a {POKEBLOCK} CASE yet.\p"
-	.string "In that case, we need to provide you\n"
-	.string "with this!$"
+	.string "¡Hola!\p"
+	.string "Esta es la recepción de los\n"
+	.string "concursos Pokémon.\p"
+	.string "¿Oh? Parece que aún no tienes el\n"
+	.string "TUBO DE {POKEBLOCK}S.\p"
+	.string "En ese caso, ¡tenemos que darte esto!$"
 
 LilycoveCity_ContestLobby_Text_NowThatWeveClearedThatUp:
-	.string "Okay, now that we've cleared that\n"
-	.string "up…\p"
-	.string "Hello!\p"
-	.string "This is the reception counter for\n"
-	.string "Pokémon contests.$"
+	.string "Muy bien, ahora que está solucionado…\p"
+	.string "¡Hola!\p"
+	.string "Esta es la recepción de los\n"
+	.string "concursos Pokémon.$"
 
 LilycoveCity_ContestLobby_Text_ContestReception:
-	.string "Hello!\p"
-	.string "This is the reception counter for\n"
-	.string "Pokémon contests.$"
+	.string "¡Hola!\p"
+	.string "Esta es la recepción de los\n"
+	.string "concursos Pokémon.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_CounterOnlyFor4PlayerContests:
-	.string "Hello!\p"
-	.string "This reception counter is only\n"
-	.string "for 4-player Pokémon contests.$"
+	.string "¡Hola!\p"
+	.string "Esta recepción es solo para concursos\n"
+	.string "Pokémon de 4 participantes.$"
 
 LilycoveCity_ContestLobby_Text_EnterContest1:
-	.string "Would you like to enter your Pokémon\n"
-	.string "in our contests?$"
+	.string "¿Quieres inscribir a tu Pokémon en\n"
+	.string "nuestros concursos?$"
 
 LilycoveCity_ContestLobby_Text_WhichTopic1:
-	.string "Which topic would you like?$"
+	.string "¿Qué tema te interesa?$"
 
 LilycoveCity_ContestLobby_Text_ExplainContests:
-	.string "A Pokémon contest involves four\n"
-	.string "trainers entering one Pokémon each\l"
-	.string "in competitive judging.\p"
-	.string "A contest has two stages of judging,\n"
-	.string "primary and secondary.\p"
-	.string "Primary judging is a popularity poll\n"
-	.string "involving the audience.\p"
-	.string "Secondary judging features appeals\n"
-	.string "by the Pokémon using their moves.\p"
-	.string "Plan appeals carefully to earn the\n"
-	.string "most attention of the JUDGE and\l"
-	.string "excite the audience.\l"
-	.string "Do your best to stand out.\p"
-	.string "The primary and secondary scores are\n"
-	.string "added at the end.\p"
-	.string "The Pokémon garnering the highest\n"
-	.string "score is declared the winner.$"
+	.string "En un concurso Pokémon, cuatro\n"
+	.string "Entrenadores presentan un Pokémon\l"
+	.string "cada uno para que lo valoren.\p"
+	.string "El concurso tiene dos fases:\n"
+	.string "la primera ronda y la segunda ronda.\p"
+	.string "La primera ronda es una votación\n"
+	.string "de popularidad en la que participa\l"
+	.string "el público.\p"
+	.string "En la segunda ronda, los Pokémon hacen\n"
+	.string "exhibiciones con sus movimientos.\p"
+	.string "Planea bien las exhibiciones para llamar\n"
+	.string "la atención del JURADO y entusiasmar al\l"
+	.string "público. ¡Haz lo posible por destacar!\p"
+	.string "Al final se suman las puntuaciones\n"
+	.string "de las dos rondas.\p"
+	.string "El Pokémon con la puntuación más\n"
+	.string "alta gana el concurso.$"
 
 LilycoveCity_ContestLobby_Text_ExplainContestTypes:
-	.string "There are five kinds of contests.\p"
-	.string "COOL, BEAUTY, CUTE, SMART, and\n"
-	.string "TOUGH are the five categories.\p"
-	.string "Choose the contest that is right for\n"
-	.string "the Pokémon you plan to enter.$"
+	.string "Hay cinco tipos de concurso.\p"
+	.string "Las cinco categorías son CARISMA,\n"
+	.string "BELLEZA, DULZURA, INGENIO y DUREZA.\p"
+	.string "Elige el concurso más adecuado para el\n"
+	.string "Pokémon que quieras presentar.$"
 
 LilycoveCity_ContestLobby_Text_ExplainContestRanks:
-	.string "There are four ranks of Pokémon\n"
-	.string "contests.\p"
-	.string "NORMAL, SUPER, HYPER, and MASTER\n"
-	.string "are the four ranks.\p"
-	.string "In the NORMAL Rank, any Pokémon may\n"
-	.string "enter.\p"
-	.string "Any Pokémon that won a NORMAL Rank\n"
-	.string "contest may move up to the SUPER Rank\l"
-	.string "in the same category.\p"
-	.string "In the same way, a SUPER Rank winner\n"
-	.string "can move up to the HYPER Rank, and\l"
-	.string "a HYPER Rank winner can advance to\l"
-	.string "the MASTER Rank in the same category.\p"
-	.string "A Pokémon that won in the MASTER Rank\n"
-	.string "may compete in the MASTER Rank as\l"
-	.string "often as its trainer wants.$"
+	.string "Hay cuatro rangos de concurso Pokémon.\p"
+	.string "Los cuatro rangos son NORMAL,\n"
+	.string "SUPERIOR, EXPERTO y MAESTRO.\p"
+	.string "En el Rango NORMAL puede participar\n"
+	.string "cualquier Pokémon.\p"
+	.string "Un Pokémon que gane un concurso de\n"
+	.string "Rango NORMAL puede pasar al Rango\l"
+	.string "SUPERIOR de la misma categoría.\p"
+	.string "Del mismo modo, quien gane en el Rango\n"
+	.string "SUPERIOR puede pasar al Rango EXPERTO,\l"
+	.string "y de ahí al Rango MAESTRO de la\l"
+	.string "misma categoría.\p"
+	.string "Un Pokémon que haya ganado en el Rango\n"
+	.string "MAESTRO puede volver a competir en él\l"
+	.string "tantas veces como quieras.$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichRank:
-	.string "Which Rank would you like to enter?$"
+	.string "¿En qué Rango quieres participar?$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichContest1:
-	.string "Which contest would you like to enter?$"
+	.string "¿En qué concurso quieres participar?$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichPokemon1:
-	.string "Which Pokémon would you like to enter?$"
+	.string "¿Qué Pokémon quieres presentar?$"
 
 LilycoveCity_ContestLobby_Text_MonNotQualifiedForRank:
-	.string "I'm terribly sorry, but your Pokémon\n"
-	.string "is not qualified to compete at this\l"
-	.string "Rank yet…$"
+	.string "Lo siento muchísimo, pero tu\n"
+	.string "Pokémon todavía no puede competir\l"
+	.string "en este Rango…$"
 
 LilycoveCity_ContestLobby_Text_EggCannotTakePart:
-	.string "I'm sorry, but an egg cannot take part\n"
-	.string "in a Pokémon contest.$"
+	.string "Lo siento, pero un huevo no puede\n"
+	.string "participar en un concurso Pokémon.$"
 
 LilycoveCity_ContestLobby_Text_MonInNoConditionForContest:
-	.string "Your Pokémon appears to be in no\n"
-	.string "condition to take part in a contest…$"
+	.string "Parece que tu Pokémon no está\n"
+	.string "en condiciones de participar en\l"
+	.string "un concurso…$"
 
 LilycoveCity_ContestLobby_Text_AlreadyWonEnterAnyway:
-	.string "Oh, but that ribbon…\p"
-	.string "Your Pokémon has won this contest\n"
-	.string "before, hasn't it?\p"
-	.string "Would you like to enter it in this\n"
-	.string "contest anyway?$"
+	.string "Oh, pero esa cinta…\p"
+	.string "Tu Pokémon ya ha ganado este concurso,\n"
+	.string "¿verdad?\p"
+	.string "¿Quieres presentarlo de todos modos?$"
 
 LilycoveCity_ContestLobby_Text_ConfirmContestMon:
-	.string "Is that your contest Pokémon?$"
+	.string "¿Es ese tu Pokémon de concurso?$"
 
 LilycoveCity_ContestLobby_Text_YourMonIsEntryNum4:
-	.string "Okay, your Pokémon will be entered\n"
-	.string "in this contest.\p"
-	.string "Your Pokémon is Entry No. 4.\n"
-	.string "The contest will begin shortly.$"
+	.string "De acuerdo, tu Pokémon queda inscrito\n"
+	.string "en este concurso.\p"
+	.string "Tu Pokémon es el participante n.º 4.\n"
+	.string "El concurso empezará en breve.$"
 
 LilycoveCity_ContestLobby_Text_ComeThroughHere:
-	.string "Please come in through here.\n"
-	.string "Good luck!$"
+	.string "Pasa por aquí, por favor. ¡Buena suerte!$"
 
 LilycoveCity_ContestLobby_Text_PokemonWonWeHavePrize:
-	.string "Congratulations! Your Pokémon is the\n"
-	.string "contest winner!\p"
-	.string "We have your prize right here.\n"
-	.string "Please, right this way!$"
+	.string "¡Enhorabuena!\n"
+	.string "¡Tu Pokémon ha ganado el concurso!\p"
+	.string "Aquí tenemos tu premio.\n"
+	.string "¡Por aquí, por favor!$"
 
 LilycoveCity_ContestLobby_Text_ComeBackForPrizeLater:
-	.string "Please come back for your prize\n"
-	.string "later on.$"
+	.string "Vuelve más tarde a por tu premio,\n"
+	.string "por favor.$"
 
 ContestHall_Text_GettingStartedParticipantsAsFollows:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello! We're just getting started\n"
-	.string "with a {STR_VAR_3} Rank Pokémon\l"
-	.string "{STR_VAR_2}!\p"
-	.string "The participating trainers and their\n"
-	.string "Pokémon are as follows:$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presentador:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola! ¡Estamos a punto\n"
+	.string "de empezar un {STR_VAR_2} Pokémon\l"
+	.string "de Rango {STR_VAR_3}!\p"
+	.string "Los Entrenadores participantes y sus\n"
+	.string "Pokémon son los siguientes:$"
 
 ContestHall_Text_GettingStartedParticipantsAsFollowsLink:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello! We're just getting started\n"
-	.string "with a 4-player linked Pokémon\l"
-	.string "{STR_VAR_2}!\p"
-	.string "The participating trainers and their\n"
-	.string "Pokémon are as follows:$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presentador:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola! ¡Estamos a punto\n"
+	.string "de empezar un {STR_VAR_2} Pokémon\l"
+	.string "conectado de 4 participantes!\p"
+	.string "Los Entrenadores participantes y sus\n"
+	.string "Pokémon son los siguientes:$"
 
 ContestHall_Text_EntryXTrainersMon:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Entry No. {STR_VAR_2}!\n"
-	.string "{STR_VAR_1}'s {STR_VAR_3}!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presentador:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Participante n.º\n"
+	.string "{STR_VAR_2}!\p"
+	.string "¡{STR_VAR_3}, de {STR_VAR_1}!$"
 
 ContestHall_Text_SeenContestantsAudienceWillVote:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We've just seen the four Pokémon\n"
-	.string "contestants.\p"
-	.string "Now it's time for primary judging!\p"
-	.string "The audience will vote on their\n"
-	.string "favorite Pokémon contestants.\p"
-	.string "Without any further ado, let the\n"
-	.string "voting begin!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presentador:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Acabamos de ver a los\n"
+	.string "cuatro Pokémon participantes.\p"
+	.string "¡Es la hora de la primera ronda!\p"
+	.string "El público votará a sus Pokémon\n"
+	.string "favoritos.\p"
+	.string "Sin más preámbulos, ¡que empiece\n"
+	.string "la votación!$"
 
 ContestHall_Text_VotingUnderWay:
-	.string "Voting under way…$"
+	.string "Votación en curso…$"
 
 ContestHall_Text_VotingCompleteLetsAppeal:
-	.string "Voting is now complete!\p"
-	.string "While the votes are being tallied,\n"
-	.string "let's move on to secondary judging!\p"
-	.string "The second stage of judging is the\n"
-	.string "much anticipated appeal time!\p"
-	.string "May the contestants amaze us with\n"
-	.string "superb appeals of dazzling moves!\p"
-	.string "Let's see a little enthusiasm!\n"
-	.string "Let's appeal!$"
+	.string "¡La votación ha terminado!\p"
+	.string "Mientras se cuentan los votos,\n"
+	.string "¡pasemos a la segunda ronda!\p"
+	.string "¡La segunda ronda es el esperado\n"
+	.string "momento de las exhibiciones!\p"
+	.string "¡Que nos asombren con magníficas\n"
+	.string "exhibiciones de movimientos\l"
+	.string "deslumbrantes!\p"
+	.string "¡Un poco de entusiasmo!\n"
+	.string "¡Que empiecen las exhibiciones!$"
 
 ContestHall_Text_ThatsItForJudging:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That's it for judging!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presentador:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Y hasta aquí las\n"
+	.string "valoraciones!$"
 
 ContestHall_Text_ThankYouForAppeals:
-	.string "Thank you all for a most wonderful\n"
-	.string "display of quality appeals!\p"
-	.string "This concludes all judging!\n"
-	.string "Thank you for your fine efforts!$"
+	.string "¡Gracias por unas exhibiciones tan\n"
+	.string "maravillosas y de tanta calidad!\p"
+	.string "¡Con esto terminan las valoraciones!\n"
+	.string "¡Gracias por su gran esfuerzo!$"
 
 ContestHall_Text_JudgeLooksReady:
-	.string "Now, all that remains is the pulse-\n"
-	.string "pounding proclamation of the winner.\p"
-	.string "The JUDGE looks ready to make\n"
-	.string "the announcement!$"
+	.string "Ahora solo queda el emocionante\n"
+	.string "anuncio del resultado.\p"
+	.string "¡El JURADO parece listo para anunciarlo!$"
 
 ContestHall_Text_WeWillNowDeclareWinner:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Judge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We will now declare the winner!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jurado:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vamos a anunciar quién\n"
+	.string "ha ganado!$"
 
 ContestHall_Text_CongratsTrainerXandMon:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Entry No. {STR_VAR_2}!\p"
-	.string "{STR_VAR_3} and {STR_VAR_1},\n"
-	.string "congratulations!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presentador:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Participante n.º\n"
+	.string "{STR_VAR_2}!\p"
+	.string "¡{STR_VAR_3} y {STR_VAR_1},\n"
+	.string "enhorabuena!$"
 
 ContestHall_Text_CongratsPleaseCompeteAgain:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Congratulations!\n"
-	.string "Please do compete again!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presentador:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Enhorabuena!\n"
+	.string "¡Vuelve a competir cuando quieras!$"
 
 ContestHall_Text_AcceptYourPrize:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Here you are!\n"
-	.string "Please accept your prize!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presentador:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Aquí tienes!\n"
+	.string "¡Acepta tu premio, por favor!$"
 
 ContestHall_Text_ConferRibbonAsPrize:
-	.string "We confer on you this ribbon\n"
-	.string "as your prize!$"
+	.string "¡Te concedemos esta cinta como premio!$"
 
 ContestHall_Text_ReceivedRibbon:
-	.string "{PLAYER} received a ribbon.$"
+	.string "{PLAYER} recibió una cinta.$"
 
 ContestHall_Text_PutRibbonOnMon:
-	.string "{PLAYER} put the ribbon on\n"
-	.string "{STR_VAR_1}.$"
+	.string "{PLAYER} le puso la cinta a {STR_VAR_1}.$"
 
 ContestHall_Text_PickUpPrizeAtCounterLater:
-	.string "Please pick up your prize at\n"
-	.string "the reception counter later.\l"
-	.string "Please do compete again!$"
+	.string "Recoge tu premio más\n"
+	.string "tarde en la recepción.\l"
+	.string "¡Vuelve a competir cuando quieras!$"
 
 @ Unused
 ContestHall_Text_OnlyRegister4Players:
-	.string "I only register four players for\n"
-	.string "Pokémon contests.\p"
-	.string "If three other players link up, all\n"
-	.string "four may enter the same contest.\p"
-	.string "Would you like to take part?$"
+	.string "Yo solo inscribo a grupos de cuatro\n"
+	.string "para los concursos Pokémon.\p"
+	.string "Si se conectan otras tres personas,\n"
+	.string "las cuatro podrán participar en el\l"
+	.string "mismo concurso.\p"
+	.string "¿Quieres participar?$"
 
 LilycoveCity_ContestLobby_Text_ProgressWillBeSaved:
-	.string "Before entering a contest, your\n"
-	.string "progress will be saved.$"
+	.string "Antes de participar en un concurso,\n"
+	.string "se guardará tu progreso.$"
 
 LilycoveCity_ContestLobby_Text_ParticipateAnotherTime:
-	.string "We hope you will participate another\n"
-	.string "time.$"
+	.string "Esperamos que participes en otra\n"
+	.string "ocasión.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_EnterContest2:
-	.string "Would you like to enter a contest?$"
+	.string "¿Quieres participar en un concurso?$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_Explain4PlayerContest:
-	.string "When four players are ready, connect\n"
-	.string "over a Game Link cable, and register\l"
-	.string "with me, please.\p"
-	.string "Please choose the same contest\n"
-	.string "as your fellow contestants.\p"
-	.string "The contest begins as soon as all\n"
-	.string "players register their entry.\p"
-	.string "After that, the usual contest rules\n"
-	.string "apply.$"
+	.string "Cuando estén las cuatro personas,\n"
+	.string "conéctense con el Cable Game Link\l"
+	.string "e inscríbanse aquí.\p"
+	.string "Elige el mismo concurso que el resto\n"
+	.string "de participantes.\p"
+	.string "El concurso empezará en cuanto se\n"
+	.string "hayan inscrito todos.\p"
+	.string "A partir de ahí se aplican las\n"
+	.string "reglas habituales.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_EnterWhichContest2:
-	.string "Which contest would you like to enter?$"
+	.string "¿En qué concurso quieres participar?$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_EnterWhichPokemon2:
-	.string "Which Pokémon would you like to enter?$"
+	.string "¿Qué Pokémon quieres presentar?$"
 
 LilycoveCity_ContestLobby_Text_Transmitting:
-	.string "Transmitting…$"
+	.string "Transmitiendo…$"
 
 LilycoveCity_ContestLobby_Text_TransmissionError:
-	.string "Transmission error…$"
+	.string "Error de transmisión…$"
 
 LilycoveCity_ContestLobby_Text_PlayersChoseDifferentContest:
-	.string "You may have chosen a different\n"
-	.string "contest than another player.$"
+	.string "Puede que hayas elegido un concurso\n"
+	.string "distinto al de otro jugador.$"
 
 LilycoveCity_ContestLobby_Text_PlayersMadeDifferentChoice:
-	.string "You may have made a different\n"
-	.string "choice than another player.$"
+	.string "Puede que hayas elegido una opción\n"
+	.string "distinta a la de otro jugador.$"
 
 LilycoveCity_ContestLobby_Text_PleaseWaitBButtonCancel:
-	.string "Please wait.\n"
-	.string "… … B Button: Cancel$"
+	.string "Espera, por favor.\n"
+	.string "… … Botón B: Cancelar$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_ParticipateAnotherTime2:
-	.string "We hope you will participate another\n"
-	.string "time.$"
+	.string "Esperamos que participes en otra\n"
+	.string "ocasión.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_TransmissionErrorTryAgain:
-	.string "Transmission error.\n"
-	.string "Please try again.$"
+	.string "Error de transmisión.\n"
+	.string "Inténtalo de nuevo.$"
 
 LilycoveCity_ContestLobby_Text_YourMonIsEntryNumX:
-	.string "Your Pokémon will be entered in\n"
-	.string "the contest.\p"
-	.string "Your Pokémon is Entry No. {STR_VAR_2}.$"
+	.string "Tu Pokémon participará en el concurso.\p"
+	.string "Tu Pokémon tiene el n.º de inscripción\n"
+	.string "{STR_VAR_2}.$"
 
 LilycoveCity_ContestLobby_Text_ContestBeginShortly:
-	.string "The contest will begin shortly.$"
+	.string "El concurso empezará enseguida.$"
 
 LilycoveCity_ContestLobby_Text_LinkContestReception:
-	.string "Welcome! This is the Pokémon contest\n"
-	.string "link reception counter.\p"
-	.string "You may enter contests together with\n"
-	.string "one or more friends.$"
+	.string "¡Te damos la bienvenida!\n"
+	.string "Este es el mostrador de recepción de\l"
+	.string "concursos Pokémon por conexión.\p"
+	.string "Puedes participar en concursos junto\n"
+	.string "a una o más amistades.$"
 
 LilycoveCity_ContestLobby_Text_WhichTopic2:
-	.string "Which topic would you like?$"
+	.string "¿Sobre qué tema quieres saber?$"
 
 LilycoveCity_ContestLobby_Text_EnterContest3:
-	.string "Would you like to enter a contest?$"
+	.string "¿Quieres participar en un concurso?$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichContest3:
-	.string "Which contest would you like to enter?$"
+	.string "¿En qué concurso quieres participar?$"
 
 LilycoveCity_ContestLobby_Text_MonInNoCondition2:
-	.string "Your Pokémon appears to be in no\n"
-	.string "condition to take part in a contest…$"
+	.string "Parece que tu Pokémon no está\n"
+	.string "en condiciones de participar en\l"
+	.string "un concurso…$"
 
 LilycoveCity_ContestLobby_Text_EggCannotTakePart2:
-	.string "I'm sorry, but an egg cannot take part\n"
-	.string "in a Pokémon contest.$"
+	.string "Lo siento, pero un huevo no puede\n"
+	.string "participar en un concurso Pokémon.$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichPokemon3:
-	.string "Which Pokémon would you like to enter?$"
+	.string "¿Qué Pokémon quieres inscribir?$"
 
 LilycoveCity_ContestLobby_Text_PleaseDecideLinkLeader:
-	.string "Please decide which of you will\n"
-	.string "become the group leader.\p"
-	.string "The other players must then choose\n"
-	.string "“JOIN GROUP.”$"
+	.string "Decidan quién de ustedes será\n"
+	.string "líder del grupo.\p"
+	.string "Los demás jugadores deberán elegir\n"
+	.string "“UNIRSE AL GRUPO”.$"
 
 LilycoveCity_ContestLobby_Text_PlayerAt4PCounterUseGMode:
-	.string "At least one player has entered using\n"
-	.string "the 4-player reception counter.\p"
-	.string "There must be four players connected\n"
-	.string "using a GBA Game Link cable.\p"
-	.string "When the four players are ready,\n"
-	.string "select G-MODE (GLOBAL MODE),\l"
-	.string "then register to enter again, please.$"
+	.string "Al menos un jugador se ha inscrito\n"
+	.string "en el mostrador de recepción para\l"
+	.string "4 jugadores.\p"
+	.string "Deben conectarse cuatro jugadores\n"
+	.string "con un cable Game Link de GBA.\p"
+	.string "Cuando los cuatro estén listos,\n"
+	.string "elijan el MODO G (MODO GLOBAL) y vuelvan\l"
+	.string "a inscribirse, por favor.$"
 
 LilycoveCity_ContestLobby_Text_ExplainLinkContest:
-	.string "This is a contest for two to four\n"
-	.string "players linked using a Wireless\l"
-	.string "Adapter or a GBA Game Link cable.\p"
-	.string "Participants are first asked to choose\n"
-	.string "the mode they wish to enter.\p"
-	.string "There are two different modes.\p"
-	.string "E-MODE (EMERALD MODE) is for\n"
-	.string "two to four players, each with a\l"
-	.string "Pokémon Emerald Game Pak.\p"
-	.string "G-MODE (GLOBAL MODE) is only for\n"
-	.string "four players, each with a Pokémon\l"
-	.string "Emerald, Ruby, or Sapphire Game Pak.\p"
-	.string "The players should discuss which mode\n"
-	.string "they want, then choose the same mode.\p"
-	.string "Once all the players have chosen\n"
-	.string "the same contest in the same mode,\l"
-	.string "the entry registration is complete.\p"
-	.string "After that, a contest will start in\n"
-	.string "the usual manner.$"
+	.string "Este es un concurso para dos a cuatro\n"
+	.string "jugadores conectados con un adaptador\l"
+	.string "inalámbrico o un cable Game Link de GBA.\p"
+	.string "Primero, cada participante debe elegir\n"
+	.string "el modo en el que quiere participar.\p"
+	.string "Hay dos modos distintos.\p"
+	.string "El MODO E (MODO ESMERALDA) es para dos\n"
+	.string "a cuatro jugadores con un cartucho\l"
+	.string "de Pokémon Esmeralda cada uno.\p"
+	.string "El MODO G (MODO GLOBAL) es solo\n"
+	.string "para cuatro jugadores con un\l"
+	.string "cartucho de Pokémon Esmeralda,\l"
+	.string "Rubí o Zafiro cada uno.\p"
+	.string "Los jugadores deben ponerse de\n"
+	.string "acuerdo y elegir el mismo modo.\p"
+	.string "Cuando todos hayan elegido el\n"
+	.string "mismo concurso en el mismo modo,\l"
+	.string "la inscripción estará completa.\p"
+	.string "Después, el concurso empezará de\n"
+	.string "la forma habitual.$"
 
 LilycoveCity_ContestLobby_Text_ExplainEMode:
-	.string "In E-MODE (EMERALD MODE),\n"
-	.string "a link contest can be held with\l"
-	.string "two to four players. Each player must\l"
-	.string "have a Pokémon Emerald Game Pak.\p"
-	.string "The players must be linked with each\n"
-	.string "other using Wireless Adapters or\l"
-	.string "GBA Game Link cables.\p"
-	.string "If there are fewer than four players,\n"
-	.string "trainers in the hall will join to fill\l"
-	.string "the 4-player contest lineup.\p"
-	.string "Please be aware that E-MODE is not\n"
-	.string "available in Pokémon Ruby or Sapphire.$"
+	.string "En el MODO E (MODO ESMERALDA) se\n"
+	.string "puede celebrar un concurso por\l"
+	.string "conexión de dos a cuatro jugadores.\l"
+	.string "Cada uno necesita un cartucho de\l"
+	.string "Pokémon Esmeralda.\p"
+	.string "Los jugadores deben conectarse entre\n"
+	.string "sí con adaptadores inalámbricos o\l"
+	.string "cables Game Link de GBA.\p"
+	.string "Si hay menos de cuatro jugadores,\n"
+	.string "gente de la sala se unirá para completar\l"
+	.string "el concurso de 4 participantes.\p"
+	.string "Ten en cuenta que el MODO E no está\n"
+	.string "disponible en Pokémon Rubí ni Zafiro.$"
 
 LilycoveCity_ContestLobby_Text_ExplainGMode:
-	.string "G-MODE (GLOBAL MODE) is specifically\n"
-	.string "for four players who are linked using\l"
-	.string "GBA Game Link cables.\p"
-	.string "Each player must have a Pokémon\n"
-	.string "Emerald, Ruby, or Sapphire Game Pak.\p"
-	.string "The contest starts after all players\n"
-	.string "choose G-MODE (Pokémon Emerald) or\l"
-	.string "enter through the 4-player reception\l"
-	.string "counter (Pokémon Ruby or Sapphire).$"
+	.string "El MODO G (MODO GLOBAL) es solo para\n"
+	.string "cuatro jugadores conectados con\l"
+	.string "cables Game Link de GBA.\p"
+	.string "Cada uno necesita un cartucho de\n"
+	.string "Pokémon Esmeralda, Rubí o Zafiro.\p"
+	.string "El concurso empieza cuando todos\n"
+	.string "eligen el MODO G (Pokémon Esmeralda)\l"
+	.string "o se inscriben en el mostrador para 4\l"
+	.string "jugadores (Pokémon Rubí o Zafiro).$"
 
 LilycoveCity_ContestLobby_Text_NoWirelessAdapterInGMode:
-	.string "I'm terribly sorry.\p"
-	.string "G-MODE does not function\n"
-	.string "with Wireless Adapters.\p"
-	.string "Please select E-MODE or try\n"
-	.string "again using a GBA Game Link cable.$"
+	.string "Lo siento muchísimo.\p"
+	.string "El MODO G no funciona con adaptadores\n"
+	.string "inalámbricos.\p"
+	.string "Elige el MODO E o vuelve a intentarlo\n"
+	.string "con un cable Game Link de GBA.$"
 
 LilycoveCity_ContestLobby_Text_WhichContestMode:
-	.string "Which contest MODE would you like\n"
-	.string "to enter?$"
+	.string "¿En qué MODO de concurso quieres\n"
+	.string "participar?$"
 
 ContestHall_Text_GettingStartedWireless:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello! We're just getting started\n"
-	.string "with a 4-player linked Pokémon\l"
-	.string "{STR_VAR_2}!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presentador:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola! ¡Estamos a punto\n"
+	.string "de empezar un {STR_VAR_2} Pokémon\l"
+	.string "conectado de 4 participantes!$"
 
 ContestHall_Text_ParticipantsAsFollows:
-	.string "The participating trainers and their\n"
-	.string "Pokémon are as follows:$"
+	.string "Los Entrenadores participantes y sus\n"
+	.string "Pokémon son los siguientes:$"
 
 ContestHall_Text_WeveSeenContestants:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We've just seen the four Pokémon\n"
-	.string "contestants.\p"
-	.string "Now it's time for primary judging!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presentador:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Acabamos de ver a los\n"
+	.string "cuatro Pokémon participantes.\p"
+	.string "¡Es la hora de la primera ronda!$"
 
 ContestHall_Text_AudienceWillVote:
-	.string "The audience will vote on their\n"
-	.string "favorite Pokémon contestants.$"
+	.string "El público votará a sus Pokémon\n"
+	.string "favoritos.$"
 
 ContestHall_Text_LetVotingBegin:
-	.string "Without any further ado,\n"
-	.string "let the voting begin!$"
+	.string "Sin más preámbulos, ¡que empiece\n"
+	.string "la votación!$"
 
 ContestHall_Text_VotingComplete:
-	.string "Voting is now complete!\p"
-	.string "While the votes are being tallied,\n"
-	.string "let's move on to secondary judging!$"
+	.string "¡La votación ha terminado!\p"
+	.string "Mientras se cuentan los votos,\n"
+	.string "¡pasemos a la segunda ronda!$"
 
 ContestHall_Text_SecondStageOfJudging:
-	.string "The second stage of judging is\n"
-	.string "the much-anticipated appeal time!\p"
-	.string "May the contestants amaze us with\n"
-	.string "superb appeals of dazzling moves!$"
+	.string "¡La segunda ronda es el esperado\n"
+	.string "momento de las exhibiciones!\p"
+	.string "¡Que nos asombren con magníficas\n"
+	.string "exhibiciones de movimientos\l"
+	.string "deslumbrantes!$"
 
 ContestHall_Text_LetsAppeal:
-	.string "Let's see a little enthusiasm!\n"
-	.string "Let's appeal!$"
+	.string "¡Un poco de entusiasmo!\n"
+	.string "¡Que empiecen las exhibiciones!$"

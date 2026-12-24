@@ -323,229 +323,236 @@ BattleFrontier_BattleFactoryLobby_EventScript_ExitRules::
 	end
 
 BattleFrontier_BattleFactoryLobby_Text_WelcomeForSingleBattle:
-	.string "Where the intelligence of trainers\n"
-	.string "is put to the test!\p"
-	.string "Welcome to the Battle Factory!\p"
-	.string "I am your guide to the Battle Swap\n"
-	.string "Single Tournament.$"
+	.string "¡Donde se pone a prueba la inteligencia\n"
+	.string "de quienes entrenan!\p"
+	.string "¡Te damos la bienvenida a la Fábrica\n"
+	.string "Batalla!\p"
+	.string "Soy tu guía para el Torneo Individual\n"
+	.string "de Intercambio Batalla.$"
 
 BattleFrontier_BattleFactoryLobby_Text_TakeSinglesChallenge:
-	.string "Would you like to take the Battle\n"
-	.string "Swap Single challenge?$"
+	.string "¿Quieres aceptar el desafío Individual\n"
+	.string "de Intercambio Batalla?$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSinglesChallenge:
-	.string "The Battle Swap Single Tournament\n"
-	.string "is a Single Battle competition using\l"
-	.string "only rental Pokémon.\p"
-	.string "First, you will be loaned three\n"
-	.string "Pokémon specifically for this event.\p"
-	.string "Using the supplied rental Pokémon,\n"
-	.string "you must conduct a Single Battle.\p"
-	.string "If you win, you are permitted to trade\n"
-	.string "one of your rental Pokémon.\p"
-	.string "Repeat this cycle of battling and\n"
-	.string "trading--if you win seven times in\l"
-	.string "a row, you will earn Battle Points.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save, you will be\n"
-	.string "disqualified from your challenge.$"
+	.string "El Torneo Individual de Intercambio\n"
+	.string "Batalla es una competición de Combates\l"
+	.string "Individuales en la que solo se usan\l"
+	.string "Pokémon de alquiler.\p"
+	.string "Primero, se te prestarán tres Pokémon\n"
+	.string "especialmente para este evento.\p"
+	.string "Con los Pokémon de alquiler que\n"
+	.string "te demos, debes librar un Combate\l"
+	.string "Individual.\p"
+	.string "Si ganas, puedes cambiar uno de tus\n"
+	.string "Pokémon de alquiler.\p"
+	.string "Repite este ciclo de combatir y cambiar:\n"
+	.string "si ganas siete veces seguidas,\l"
+	.string "obtendrás Puntos Batalla.\p"
+	.string "Si quieres interrumpir el desafío,\n"
+	.string "guarda la partida, por favor.\p"
+	.string "Si no guardas, se te descalificará\n"
+	.string "del desafío.$"
 
 BattleFrontier_BattleFactoryLobby_Text_LookForwardToNextVisit:
-	.string "We look forward to your next visit.$"
+	.string "Esperamos tu próxima visita.$"
 
 BattleFrontier_BattleFactoryLobby_Text_WhichLevelMode:
-	.string "Which level do you wish to challenge?\n"
-	.string "Level 50 or Open Level?$"
+	.string "¿Qué nivel quieres desafiar?\n"
+	.string "¿Nivel 50 o Nivel Libre?$"
 
 BattleFrontier_BattleFactoryLobby_Text_OkayToSaveBeforeChallenge:
-	.string "Before you begin your challenge,\n"
-	.string "I need to save the game. Is that okay?$"
+	.string "Antes de empezar el desafío,\n"
+	.string "debo guardar la partida. ¿De acuerdo?$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_WillHoldMonsForSafekeeping:
-	.string "Okay, I will hold your Pokémon for\n"
-	.string "safekeeping while you compete.$"
+	.string "Bien, guardaré tus Pokémon mientras\n"
+	.string "compites.$"
 
 BattleFrontier_BattleFactoryLobby_Text_StepThisWay:
-	.string "Please step this way.$"
+	.string "Por aquí, por favor.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ReturnMonsSaveResults:
-	.string "Thank you for participating!\p"
-	.string "I will return your Pokémon in exchange\n"
-	.string "for our rental Pokémon.\p"
-	.string "I must also save the event results.\n"
-	.string "Please wait.$"
+	.string "¡Gracias por participar!\p"
+	.string "Te devolveré tus Pokémon a cambio de\n"
+	.string "nuestros Pokémon de alquiler.\p"
+	.string "También debo guardar los resultados\n"
+	.string "del evento. Espera, por favor.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_ReturnMons:
-	.string "I will return your Pokémon in exchange\n"
-	.string "for our rental Pokémon.$"
+	.string "Te devolveré tus Pokémon a cambio de\n"
+	.string "nuestros Pokémon de alquiler.$"
 
 BattleFrontier_BattleFactoryLobby_Text_CongratsSevenWins:
-	.string "Congratulations! You've won seven\n"
-	.string "straight Battle Swap matches!$"
+	.string "¡Enhorabuena!\n"
+	.string "¡Has ganado siete enfrentamientos de\l"
+	.string "Intercambio Batalla seguidos!$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_AwardBattlePointsForStreak:
-	.string "In recognition of your 7-win streak,\n"
-	.string "we award you these Battle Point(s).$"
+	.string "En reconocimiento a tu racha de\n"
+	.string "7 victorias, te concedemos estos\l"
+	.string "Puntos Batalla.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_MaxBattlePoints:
-	.string "Oh, oh, oh!\p"
-	.string "Your Battle Points are maxed.\p"
-	.string "Please come back after using\n"
-	.string "some Battle Points.$"
+	.string "¡Oh, oh, oh!\p"
+	.string "Tienes el máximo de Puntos Batalla.\p"
+	.string "Vuelve cuando hayas gastado algunos\n"
+	.string "Puntos Batalla, por favor.$"
 
 BattleFrontier_BattleFactoryLobby_Text_WaitingForYouToResume:
-	.string "We've been waiting for you!\p"
-	.string "Before we resume your challenge,\n"
-	.string "I must save the game.$"
+	.string "¡Te estábamos esperando!\p"
+	.string "Antes de reanudar tu desafío,\n"
+	.string "debo guardar la partida.$"
 
 BattleFrontier_BattleFactoryLobby_Text_DidntSaveBeforeQuitting:
-	.string "I'm sorry to say this, but you didn't\n"
-	.string "save before you quit playing last time.\p"
-	.string "As a result, you have been disqualified\n"
-	.string "from your challenge.$"
+	.string "Siento decírtelo, pero la última vez no\n"
+	.string "guardaste antes de dejar de jugar.\p"
+	.string "Por eso, se te ha descalificado\n"
+	.string "del desafío.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_WellReturnMons:
-	.string "We'll return your personal Pokémon.$"
+	.string "Te devolveremos tus propios Pokémon.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_ReceivedPrizeItem:
-	.string "{PLAYER} received the prize\n"
-	.string "{STR_VAR_1}.$"
+	.string "¡{PLAYER} ha recibido el premio\n"
+	.string "{STR_VAR_1}!$"
 
 BattleFrontier_BattleFactoryLobby_Text_WelcomeForDoubleBattle:
-	.string "Where the intelligence of trainers\n"
-	.string "is put to the test!\p"
-	.string "Welcome to the Battle Factory!\p"
-	.string "I am your guide to the Battle Swap\n"
-	.string "Double Tournament.$"
+	.string "¡Donde se pone a prueba la inteligencia\n"
+	.string "de quienes entrenan!\p"
+	.string "¡Te damos la bienvenida a la Fábrica\n"
+	.string "Batalla!\p"
+	.string "Soy tu guía para el Torneo Doble de\n"
+	.string "Intercambio Batalla.$"
 
 BattleFrontier_BattleFactoryLobby_Text_TakeDoublesChallenge:
-	.string "Would you like to take the Battle\n"
-	.string "Swap Double challenge?$"
+	.string "¿Quieres aceptar el desafío Doble\n"
+	.string "de Intercambio Batalla?$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainDoublesChallenge:
-	.string "The Battle Swap Double Tournament\n"
-	.string "is a Double Battle competition using\l"
-	.string "only rental Pokémon.\p"
-	.string "First, you will be loaned three\n"
-	.string "Pokémon specifically for this event.\p"
-	.string "Using the supplied rental Pokémon,\n"
-	.string "you must conduct a Double Battle.\p"
-	.string "If you win, you are permitted to trade\n"
-	.string "one of your rental Pokémon.\p"
-	.string "Repeat this cycle of battling and\n"
-	.string "trading--if you win seven times in\l"
-	.string "a row, you will earn Battle Points.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "El Torneo Doble de Intercambio\n"
+	.string "Batalla es una competición de\l"
+	.string "Combates Dobles en la que solo se\l"
+	.string "usan Pokémon de alquiler.\p"
+	.string "Primero, se te prestarán tres Pokémon\n"
+	.string "especialmente para este evento.\p"
+	.string "Con los Pokémon de alquiler que te\n"
+	.string "demos, debes librar un Combate Doble.\p"
+	.string "Si ganas, puedes cambiar uno de tus\n"
+	.string "Pokémon de alquiler.\p"
+	.string "Repite este ciclo de combatir y cambiar:\n"
+	.string "si ganas siete veces seguidas,\l"
+	.string "obtendrás Puntos Batalla.\p"
+	.string "Si quieres interrumpir el desafío,\n"
+	.string "guarda la partida, por favor.\p"
+	.string "Si no guardas antes de interrumpirlo,\n"
+	.string "se te descalificará.$"
 
 BattleFrontier_BattleFactoryLobby_Text_CongratsForDefeatingHead:
-	.string "Congratulations for defeating\n"
-	.string "the FACTORY HEAD and winning\l"
-	.string "seven matches in a row!$"
+	.string "¡Enhorabuena por vencer al AMO\n"
+	.string "DE LA FÁBRICA y ganar siete\l"
+	.string "enfrentamientos seguidos!$"
 
 BattleFrontier_BattleFactoryLobby_Text_AwardBattlePoints:
-	.string "In recognition of your wealth of\n"
-	.string "knowledge and keen intelligence,\l"
-	.string "we award you these Battle Point(s).$"
+	.string "En reconocimiento a tu gran\n"
+	.string "conocimiento y tu aguda inteligencia,\l"
+	.string "te concedemos estos Puntos Batalla.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExchangeMonsAndSave:
-	.string "Let me exchange your Pokémon\n"
-	.string "for our rental Pokémon.\p"
-	.string "I need to save the battle data,\n"
-	.string "so please wait.$"
+	.string "Deja que cambie tus Pokémon por\n"
+	.string "nuestros Pokémon de alquiler.\p"
+	.string "Tengo que guardar los datos del\n"
+	.string "combate, así que espera, por favor.$"
 
 BattleFrontier_BattleFactoryLobby_Text_RecordLastMatch:
-	.string "Would you like to record your last\n"
-	.string "Battle Factory match on your\l"
-	.string "FRONTIER PASS?$"
+	.string "¿Quieres registrar tu último\n"
+	.string "enfrentamiento de la Fábrica Batalla\l"
+	.string "en tu PASE FRENTE?$"
 
 BattleFrontier_BattleFactoryLobby_Text_NeedKnowledgeOfMonsMoves:
-	.string "Hi!\n"
-	.string "You, there!\p"
-	.string "Are you thinking that the events here\n"
-	.string "are easy since you don't need to have\l"
-	.string "a raised team of Pokémon?\p"
-	.string "I wouldn't be too sure about winning\n"
-	.string "that easily.\p"
-	.string "If you don't have thorough knowledge\n"
-	.string "about Pokémon and their moves,\l"
-	.string "it will be tough to keep winning.$"
+	.string "¡Hola! ¡Eh, tú!\p"
+	.string "¿Crees que los eventos de aquí son\n"
+	.string "fáciles porque no hace falta un equipo\l"
+	.string "de Pokémon entrenados?\p"
+	.string "Yo no estaría tan seguro de ganar\n"
+	.string "con tanta facilidad.\p"
+	.string "Si no conoces a fondo a los\n"
+	.string "Pokémon y sus movimientos,\l"
+	.string "te costará seguir ganando.$"
 
 BattleFrontier_BattleFactoryLobby_Text_SwappedForWeakMon:
-	.string "I swapped for a weak Pokémon…\n"
-	.string "I thought it was a good kind to have…\p"
-	.string "They wiped the floor with us…$"
+	.string "Cambié a un Pokémon débil…\n"
+	.string "Creía que era de los buenos…\p"
+	.string "Nos dieron una buena paliza…$"
 
 BattleFrontier_BattleFactoryLobby_Text_NeedToCheckOpponentsMons:
-	.string "Things haven't been going my way\n"
-	.string "at all.\p"
-	.string "You need to check your opponent's\n"
-	.string "Pokémon during battle to see if\l"
-	.string "they're any good.$"
+	.string "Las cosas no me han salido nada bien.\p"
+	.string "Tienes que observar los Pokémon\n"
+	.string "del rival durante el combate para\l"
+	.string "ver si son buenos.$"
 
 BattleFrontier_BattleFactoryLobby_Text_CantFigureOutStaffHints:
-	.string "You know how the staff here give you\n"
-	.string "a few hints about your next opponent?\p"
-	.string "Well, I'm a full-grown man, but I have\n"
-	.string "trouble figuring out their hints.$"
+	.string "¿Sabes que el personal de aquí te da\n"
+	.string "algunas pistas sobre tu próximo rival?\p"
+	.string "Pues yo, con lo mayor que soy,\n"
+	.string "no consigo descifrar sus pistas.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_RentalMonsAreVaried:
-	.string "Like, I'm really tough, but I get bored\n"
-	.string "really easily, so I just kept swapping\l"
-	.string "and battling over and over.\p"
-	.string "So anyway, when I kept entering\n"
-	.string "Battle Swap events, I noticed they\l"
-	.string "varied the rental Pokémon.$"
+	.string "O sea, tengo mucho nivel, pero me aburro\n"
+	.string "enseguida, así que no paraba de cambiar\l"
+	.string "y combatir una y otra vez.\p"
+	.string "Bueno, el caso es que, de tanto\n"
+	.string "participar en Intercambio Batalla,\l"
+	.string "me di cuenta de que los Pokémon de\l"
+	.string "alquiler iban variando.$"
 
 BattleFrontier_BattleFactoryLobby_Text_RulesAreListed:
-	.string "The Battle Swap rules are listed.$"
+	.string "Aquí figuran las reglas del Cambio\n"
+	.string "Batalla.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+	.string "¿Qué apartado quieres leer?$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainBasicRules:
-	.string "In a Battle Swap event, you may use\n"
-	.string "only three Pokémon.\p"
-	.string "Whether you are renting or swapping,\n"
-	.string "your team may not have two or more\l"
-	.string "of the same Pokémon.$"
+	.string "En un evento de Intercambio Batalla\n"
+	.string "solo puedes usar tres Pokémon.\p"
+	.string "Tanto si alquilas como si cambias,\n"
+	.string "tu equipo no puede tener dos o más\l"
+	.string "Pokémon iguales.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapPartnerRules:
-	.string "You may swap Pokémon only with\n"
-	.string "the trainer you have just defeated.\p"
-	.string "You may swap for only those Pokémon\n"
-	.string "used by the beaten trainer.$"
+	.string "Solo puedes cambiar Pokémon con\n"
+	.string "quien acabas de vencer.\p"
+	.string "Solo puedes cambiar por los Pokémon\n"
+	.string "que usó esa persona.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNumberRules:
-	.string "After every battle you win, you may\n"
-	.string "swap for one of your defeated\l"
-	.string "opponent's Pokémon.\p"
-	.string "You will not be able to swap Pokémon\n"
-	.string "with the seventh trainer in the event.$"
+	.string "Después de cada combate que ganes,\n"
+	.string "puedes cambiar uno de tus Pokémon\l"
+	.string "por uno del rival derrotado.\p"
+	.string "No podrás cambiar Pokémon con el\n"
+	.string "séptimo rival del evento.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNotesRules:
-	.string "There are two key points to be aware\n"
-	.string "of when swapping Pokémon.\p"
-	.string "First, when swapping, you can't check\n"
-	.string "the stats of the Pokémon you are\l"
-	.string "about to receive.\p"
-	.string "Second, the Pokémon on your team\n"
-	.string "are lined up in sequence, depending on\l"
-	.string "the order in which you rented them.\p"
-	.string "This sequence remains unchanged\n"
-	.string "even when swaps are made.$"
+	.string "Hay dos puntos clave que tener en\n"
+	.string "cuenta al cambiar Pokémon.\p"
+	.string "Primero, al cambiar no puedes ver\n"
+	.string "las características del Pokémon\l"
+	.string "que vas a recibir.\p"
+	.string "Segundo, los Pokémon de tu equipo\n"
+	.string "se colocan en el orden en que los\l"
+	.string "alquilaste.\p"
+	.string "Ese orden no cambia aunque hagas\n"
+	.string "intercambios.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainOpenLvRules:
-	.string "In the Open Level, the rental Pokémon\n"
-	.string "and the opposing trainers' Pokémon\l"
-	.string "are all Level 100.$"
+	.string "En el Nivel Libre, los Pokémon de\n"
+	.string "alquiler y los de los rivales son\l"
+	.string "todos de nivel 100.$"

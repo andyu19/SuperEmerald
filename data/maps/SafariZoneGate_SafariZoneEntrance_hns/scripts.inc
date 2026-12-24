@@ -4,9 +4,8 @@ SafariZoneGate_SafariZoneEntrance_hns_MapScripts::
 
 
 SafariZoneGate_SafariZoneEntrance_Text_Baoba::
-	.string "Hi {PLAYER}!\p"
-	.string "How are you enjoying the SAFARI\n"
-	.string "ZONE?$"
+	.string "¡Hola, {PLAYER}!\p"
+	.string "¿Qué tal lo pasas en la ZONA SAFARI?$"
 
 SE_J_SafariZoneGate_SafariZoneEntrance_hns_SafariZoneGate_SafariZoneEntrance_EventScript_Baoba::
 	msgbox SafariZoneGate_SafariZoneEntrance_Text_Baoba, MSGBOX_NPC
@@ -17,10 +16,11 @@ SafariZoneGate_SafariZoneEntrance_EventScript_WelcomeAttendant::
 	end
 
 SafariZoneGate_SafariZoneEntrance_Text_Welcome:
-	.string "Welcome to Johto's Safari Zone!\p"
-	.string "There are six habitats here. Look\n"
-	.string "around to find different Pokémon\l"
-	.string "in the grass and water.$"
+	.string "¡Te damos la bienvenida a la Zona\n"
+	.string "Safari de Johto!\p"
+	.string "Aquí hay seis hábitats.\n"
+	.string "Explora para encontrar Pokémon\l"
+	.string "distintos en la hierba y en el agua.$"
 
 SafariZoneGate_SafariZoneEntrance_EventScript_Boy::
 	lock
@@ -36,12 +36,12 @@ SafariZoneGate_SafariZoneEntrance_EventScript_BoyExplain:
 	end
 
 SafariZoneGate_SafariZoneEntrance_Text_BoyGiveCase:
-	.string "Here, you seem like you need this.$"
+	.string "Toma, parece que te hace falta esto.$"
 
 SafariZoneGate_SafariZoneEntrance_Text_Boy:
-	.string "Have you read the charts on the wall?\p"
-	.string "One explains the Safari Game, and\n"
-	.string "the other gives catching tips.$"
+	.string "¿Has leído los carteles de la pared?\p"
+	.string "Uno explica el Juego Safari, y el otro\n"
+	.string "da consejos para atrapar Pokémon.$"
 
 SE_J_SafariZoneGate_SafariZoneEntrance_hns_SafariZoneGate_SafariZoneEntrance_EventScript_Chart1::
 	msgbox SafariZoneGate_SafariZoneEntrance_Text_Rules, MSGBOX_SIGN
@@ -52,18 +52,19 @@ SE_J_SafariZoneGate_SafariZoneEntrance_hns_SafariZoneGate_SafariZoneEntrance_Eve
 	end
 
 SafariZoneGate_SafariZoneEntrance_Text_Rules:
-	.string "Safari Game Rules\p"
-	.string "Entry costs ¥500. Each game gives\n"
-	.string "you 30 Safari Balls and 500 steps.\p"
-	.string "The game ends when you run out of\n"
-	.string "Safari Balls or steps.$"
+	.string "Reglas del Juego Safari\p"
+	.string "La entrada cuesta ¥500. Cada partida\n"
+	.string "te da 30 Safari Balls y 500 pasos.\p"
+	.string "La partida termina cuando te quedas\n"
+	.string "sin Safari Balls o sin pasos.$"
 
 SafariZoneGate_SafariZoneEntrance_Text_CatchingTips:
-	.string "Safari Catching Tips\p"
-	.string "Throw a Pokéblock the Pokémon\n"
-	.string "likes to make it less likely to flee.\p"
-	.string "Going closer makes them easier to\n"
-	.string "catch, but more likely to flee.$"
+	.string "Consejos de captura Safari\p"
+	.string "Lanza un Pokécubo que le guste\n"
+	.string "al Pokémon para que sea menos\l"
+	.string "probable que huya.\p"
+	.string "Acercarte hace que sean más fáciles de\n"
+	.string "atrapar, pero también que huyan más.$"
 
 SafariZoneGate_SafariZoneEntrance_EventScript_Engineer::
 	lock
@@ -74,6 +75,5 @@ SafariZoneGate_SafariZoneEntrance_EventScript_Engineer::
 	end
 
 SafariZoneGate_SafariZoneEntrance_Text_Engineer::
-	.string "Sorry trainer, this area is still\n"
-	.string "under construction. Check back\l"
-	.string "later!$"
+	.string "Lo siento, esta zona sigue en obras.\n"
+	.string "¡Vuelve más tarde!$"

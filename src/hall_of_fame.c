@@ -358,10 +358,10 @@ u16 SE_GetHallOfFameDisplaySpecies(const struct HallofFameMon *record)
 void SE_FormatHallOfFameNumber(u8 *out, const struct HallofFameTeam *team)
 {
     static const u8 *const regionalTitles[] = {
-        [HOF_LEAGUE_HOENN] = COMPOUND_STRING("Hoenn League {STR_VAR_1}"),
-        [HOF_LEAGUE_JOHTO] = COMPOUND_STRING("Johto League {STR_VAR_1}"),
-        [HOF_LEAGUE_KANTO] = COMPOUND_STRING("Kanto League {STR_VAR_1}"),
-        [HOF_LEAGUE_SINNOH] = COMPOUND_STRING("Sinnoh League {STR_VAR_1}"),
+        [HOF_LEAGUE_HOENN] = COMPOUND_STRING("Liga de Hoenn {STR_VAR_1}"),
+        [HOF_LEAGUE_JOHTO] = COMPOUND_STRING("Liga de Johto {STR_VAR_1}"),
+        [HOF_LEAGUE_KANTO] = COMPOUND_STRING("Liga de Kanto {STR_VAR_1}"),
+        [HOF_LEAGUE_SINNOH] = COMPOUND_STRING("Liga de Sinnoh {STR_VAR_1}"),
     };
     u32 league = team->mon[0].league;
     StringExpandPlaceholders(out, league >= HOF_LEAGUE_HOENN && league <= HOF_LEAGUE_SINNOH

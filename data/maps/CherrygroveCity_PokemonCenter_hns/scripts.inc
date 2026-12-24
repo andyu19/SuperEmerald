@@ -19,7 +19,7 @@ CherryGrove_Pokecenter_Chansey::
 	end
 
 CherryGrove_Pokecenter_Text_Chansey::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chansey:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Chaan! Sii!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chansey:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Chaan! ¡Sii!$"
 
 CherryGrove_Pokecenter_EventScript_Lass::
 	lock
@@ -30,9 +30,9 @@ CherryGrove_Pokecenter_EventScript_Lass::
 	end
 
 CherryGrove_Pokecenter_Text_Lass::
-	.string "They say a watched pot never\n"
-	.string "boils. But watching the clock\l"
-	.string "in the POKéCENTER makes time fly!$"
+	.string "Dicen que quien espera, desespera.\n"
+	.string "¡Pero en el CENTRO POKéMON el\l"
+	.string "tiempo vuela!$"
 
 CherryGrove_Pokecenter_EventScript_Fisher::
 	lock
@@ -43,8 +43,8 @@ CherryGrove_Pokecenter_EventScript_Fisher::
 	end
 
 CherryGrove_Pokecenter_Text_Fisher::
-	.string "It's great. I can store any number\n"
-	.string "of Pokémon, and it's all free.$"
+	.string "Es genial. Puedo guardar un montón\n"
+	.string "de Pokémon, y todo gratis.$"
 
 CherryGrove_Pokecenter_EventScript_Gentleman::
 	lock
@@ -55,5 +55,5 @@ CherryGrove_Pokecenter_EventScript_Gentleman::
 	end
 
 CherryGrove_Pokecenter_Text_Gentleman::
-	.string "That PC is free for any\n"
-	.string "trainer to use.$"
+	.string "Cualquiera que entrene Pokémon\n"
+	.string "puede usar ese PC gratis.$"

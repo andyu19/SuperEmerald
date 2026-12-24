@@ -13,10 +13,10 @@ Route26_House1_EventScript_HealWoman::
 	end
 
 Route26_Text_HealHouseKeepAtIt::
-    .string "There!\p"
-    .string "Your Pokémon are looking good!\p"
-    .string "Keep at it!$"
+    .string "¡Ya está!\p"
+    .string "¡Tus Pokémon tienen buen aspecto!\p"
+    .string "¡Sigue así!$"
 
 Route26_Text_HealHouseRest::
-    .string "Your Pokémon look a little tired.\p"
-    .string "You should rest them a while.$"
+    .string "Tus Pokémon parecen algo cansados.\p"
+    .string "Deberías dejarlos descansar un rato.$"

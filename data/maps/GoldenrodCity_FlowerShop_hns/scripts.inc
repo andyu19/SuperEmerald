@@ -3,12 +3,11 @@ GoldenrodCity_FlowerShop_hns_MapScripts::
 
 
 GoldenrodCity_FlowerShop_Text_Owner1::
-	.string "Have you heard? There was an odd\n"
-	.string "tree on Route 36.\p"
-	.string "They say it danced when someone\n"
-	.string "watered it…\p"
-	.string "It turned out to be a Pokémon!\n"
-	.string "Can you believe it?$"
+	.string "¿Te has enterado?\n"
+	.string "Había un árbol raro en la Ruta 36.\p"
+	.string "Dicen que bailaba cuando lo regaban…\p"
+	.string "¡Y resultó ser un Pokémon!\n"
+	.string "¿Te lo puedes creer?$"
 
 SE_J_GoldenrodCity_FlowerShop_hns_GoldenrodCity_FlowerShop_EventScript_Owner::
 	msgbox GoldenrodCity_FlowerShop_Text_Owner1, MSGBOX_NPC
@@ -76,8 +75,8 @@ GoldenrodCity_FlowerShop_EventScript_MintClerkNotReady::
 	end
 
 GoldenrodCity_FlowerShop_Text_MintClerkNotReady::
-	.string "We are currently out of stock.\p"
-	.string "Please come back later.$"
+	.string "Ahora mismo no nos queda nada.\p"
+	.string "Vuelve más tarde, por favor.$"
 
 	.align 2
 
@@ -92,10 +91,10 @@ GoldenrodCity_FlowerShop_EventScript_Floria1::
 	end
 
 GoldenrodCity_FlowerShop_Text_Floria::
-	.string "When I told my sis about the jiggly\n"
-	.string "tree, she said it's dangerous.\p"
-	.string "If I beat Whitney, I wonder if\n"
-	.string "she'll lend me her water bottle…$"
+	.string "Cuando le hablé a mi hermana del árbol\n"
+	.string "que se menea, dijo que es peligroso.\p"
+	.string "Si venzo a Blanca, ¿me prestará\n"
+	.string "su regadera?$"
 
 GoldenrodCity_FlowerShop_EventScript_Floria2::
 	msgbox GoldenrodCity_FlowerShop_Text_FloriaYouBeatWhitney, MSGBOX_DEFAULT
@@ -104,7 +103,8 @@ GoldenrodCity_FlowerShop_EventScript_Floria2::
 	end
 
 GoldenrodCity_FlowerShop_Text_FloriaYouBeatWhitney::
-    .string "Wow, you beat Whitney? Cool!$"
+    .string "Vaya, ¿has vencido a Blanca?\n"
+    .string "¡Qué pasada!$"
 
 GoldenrodCity_FlowerShop_EventScript_Floria3::
 	msgbox GoldenrodCity_FlowerShop_Text_FloriaItWasAMon, MSGBOX_DEFAULT
@@ -113,4 +113,4 @@ GoldenrodCity_FlowerShop_EventScript_Floria3::
 	end
 
 GoldenrodCity_FlowerShop_Text_FloriaItWasAMon::
-    .string "So it really was a Pokémon!$"
+    .string "¡Así que de verdad era un Pokémon!$"

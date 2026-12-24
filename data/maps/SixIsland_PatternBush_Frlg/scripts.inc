@@ -78,158 +78,148 @@ SixIsland_PatternBush_EventScript_Layton::
 	end
 
 SixIsland_PatternBush_Text_BethanyIntro::
-	.string "I'm curious, how do you raise your\n"
+	.string "Tengo curiosidad, ¿cómo crías a tus\n"
 	.string "Pokémon?$"
 
 SixIsland_PatternBush_Text_BethanyDefeat::
-	.string "You raise your Pokémon with a\n"
-	.string "whole lot of love!$"
+	.string "¡Crías a tus Pokémon con muchísimo\n"
+	.string "amor!$"
 
 SixIsland_PatternBush_Text_BethanyPostBattle::
-	.string "In the same way your mother raised\n"
-	.string "you full of love, you should raise\l"
-	.string "your Pokémon.$"
+	.string "Cría a tus Pokémon con el mismo amor\n"
+	.string "con el que te crió tu madre.$"
 
 SixIsland_PatternBush_Text_AllisonIntro::
-	.string "I'm working to preserve the natural\n"
-	.string "ecology of Pokémon here.$"
+	.string "Trabajo para conservar la ecología\n"
+	.string "natural de los Pokémon de aquí.$"
 
 SixIsland_PatternBush_Text_AllisonDefeat::
-	.string "Oh, for someone so young, you are\n"
-	.string "tremendous!$"
+	.string "¡Oh, qué nivel tan tremendo para\n"
+	.string "tu edad!$"
 
 SixIsland_PatternBush_Text_AllisonPostBattle::
-	.string "I'm not saying that you shouldn't\n"
-	.string "catch Pokémon.\p"
-	.string "I just want people to raise their\n"
-	.string "Pokémon responsibly.$"
+	.string "No digo que no se deban atrapar\n"
+	.string "Pokémon.\p"
+	.string "Solo quiero que la gente los críe\n"
+	.string "con responsabilidad.$"
 
 SixIsland_PatternBush_Text_GarretIntro::
-	.string "I caught a BUG Pokémon that lives\n"
-	.string "only around here!$"
+	.string "¡He atrapado un Pokémon BICHO que\n"
+	.string "solo vive por aquí!$"
 
 SixIsland_PatternBush_Text_GarretDefeat::
-	.string "Heheh…\n"
-	.string "Isn't my Pokémon awesome?$"
+	.string "Je, je…\n"
+	.string "¿A que mi Pokémon es genial?$"
 
 SixIsland_PatternBush_Text_GarretPostBattle::
-	.string "There's a girl near the BUSH who\n"
-	.string "measures Pinsir for trainers.$"
+	.string "Cerca del BOSQUE hay una chica\n"
+	.string "que mide Pinsir.$"
 
 SixIsland_PatternBush_Text_JonahIntro::
-	.string "You know, it just doesn't feel right\n"
-	.string "if I don't use BUG Pokémon.$"
+	.string "¿Sabes? Si no uso Pokémon BICHO,\n"
+	.string "no me siento a gusto.$"
 
 SixIsland_PatternBush_Text_JonahDefeat::
-	.string "It's okay, losing is a fun part of\n"
-	.string "Pokémon's appeal, too.$"
+	.string "No pasa nada, perder también es parte\n"
+	.string "del atractivo de los Pokémon.$"
 
 SixIsland_PatternBush_Text_JonahPostBattle::
-	.string "By the way, “appeal” is a weird\n"
-	.string "word, if you think about it.\p"
-	.string "Like, is it like an orange peel?\n"
-	.string "Or like a ringing bell?$"
+	.string "Por cierto, “atractivo” es una palabra\n"
+	.string "rara, si lo piensas.\p"
+	.string "¿Viene de tractor? ¿O de atraco?$"
 
 SixIsland_PatternBush_Text_VanceIntro::
-	.string "Yeah, yeah, yeah!\n"
-	.string "Look at all the BUG Pokémon!$"
+	.string "¡Sí, sí, sí!\n"
+	.string "¡Mira cuántos Pokémon BICHO!$"
 
 SixIsland_PatternBush_Text_VanceDefeat::
-	.string "I got beat while I was still busy\n"
-	.string "celebrating!$"
+	.string "¡He perdido mientras aún lo celebraba!$"
 
 SixIsland_PatternBush_Text_VancePostBattle::
-	.string "I'm going to bring my little brother\n"
-	.string "here next time.$"
+	.string "La próxima vez traeré a mi hermanito.$"
 
 SixIsland_PatternBush_Text_NashIntro::
-	.string "Look, look! There are funny\n"
-	.string "patterns on the ground.$"
+	.string "¡Mira, mira!\n"
+	.string "En el suelo hay dibujos raros.$"
 
 SixIsland_PatternBush_Text_NashDefeat::
-	.string "Super awesome!$"
+	.string "¡Superalucinante!$"
 
 SixIsland_PatternBush_Text_NashPostBattle::
-	.string "The funny patterns on the ground…\p"
-	.string "They look like the patterns on my\n"
-	.string "grandpa's clothes.$"
+	.string "Los dibujos raros del suelo…\p"
+	.string "Se parecen a los de la ropa de mi abuelo.$"
 
 SixIsland_PatternBush_Text_CordellIntro::
-	.string "I bet you think I'm just some guy,\n"
-	.string "don't you, eh?$"
+	.string "Seguro que piensas que soy un tipo\n"
+	.string "cualquiera, ¿eh?$"
 
 SixIsland_PatternBush_Text_CordellDefeat::
-	.string "I bet you think I'm weak,\n"
-	.string "don't you, eh?$"
+	.string "Seguro que piensas que soy flojo, ¿eh?$"
 
 SixIsland_PatternBush_Text_CordellPostBattle::
-	.string "Ayup, you townies come around all\n"
-	.string "so dandy with a hat that flashy…\p"
-	.string "How about giving me that?$"
+	.string "La gente de ciudad viene siempre\n"
+	.string "tan elegante, con esos gorros tan\l"
+	.string "llamativos…\p"
+	.string "¿Y si me das el tuyo?$"
 
 SixIsland_PatternBush_Text_DaliaIntro::
-	.string "Take a deep breath.\n"
-	.string "Isn't the air delicious?$"
+	.string "Respira hondo.\n"
+	.string "¿A que es delicioso este aire?$"
 
 SixIsland_PatternBush_Text_DaliaDefeat::
-	.string "If you'd like, I can teach you how\n"
-	.string "to breathe properly.$"
+	.string "Si quieres, te enseño a respirar bien.$"
 
 SixIsland_PatternBush_Text_DaliaPostBattle::
-	.string "First, exhale.\n"
-	.string "Blow everything out.\p"
-	.string "When you can't exhale anymore,\n"
-	.string "inhale the clean air!\p"
-	.string "Isn't it refreshing?$"
+	.string "Primero, espira. Échalo todo fuera.\p"
+	.string "Cuando ya no quede nada,\n"
+	.string "¡inspira aire puro!\p"
+	.string "¿A que es refrescante?$"
 
 SixIsland_PatternBush_Text_JoanaIntro::
-	.string "I love BUG Pokémon.\n"
-	.string "That's why I'm here all the time.\p"
-	.string "Am I the only girl like that?$"
+	.string "Me encantan los Pokémon BICHO.\n"
+	.string "Por eso siempre estoy aquí.\p"
+	.string "¿Seré la única chica así?$"
 
 SixIsland_PatternBush_Text_JoanaDefeat::
-	.string "I lost, but I'm still laughing.\n"
-	.string "Am I the only girl like that?$"
+	.string "He perdido, pero me sigo riendo.\n"
+	.string "¿Seré la única chica así?$"
 
 SixIsland_PatternBush_Text_JoanaPostBattle::
-	.string "I'm going to keep on collecting\n"
-	.string "BUG Pokémon.\p"
-	.string "Am I the only girl like that?$"
+	.string "Voy a seguir coleccionando\n"
+	.string "Pokémon BICHO.\p"
+	.string "¿Seré la única chica así?$"
 
 SixIsland_PatternBush_Text_RileyIntro::
-	.string "This is a good spot.\n"
-	.string "I'll pitch my tent here.$"
+	.string "Este es un buen sitio.\n"
+	.string "Plantaré aquí mi tienda.$"
 
 SixIsland_PatternBush_Text_RileyDefeat::
-	.string "Wimped out…$"
+	.string "Me he acobardado…$"
 
 SixIsland_PatternBush_Text_RileyPostBattle::
-	.string "I'm going to observe the night sky\n"
-	.string "here.$"
+	.string "Voy a observar el cielo nocturno\n"
+	.string "desde aquí.$"
 
 SixIsland_PatternBush_Text_MarcyIntro::
-	.string "Oh, yuck!\n"
-	.string "I think a bug stung me!$"
+	.string "¡Ay, qué asco!\n"
+	.string "¡Creo que me ha picado un bicho!$"
 
 SixIsland_PatternBush_Text_MarcyDefeat::
-	.string "It wasn't a bug.\n"
-	.string "I cut my shin on some grass.$"
+	.string "No era un bicho.\n"
+	.string "Me he cortado con una hierba.$"
 
 SixIsland_PatternBush_Text_MarcyPostBattle::
-	.string "A little cut like that…\n"
-	.string "A little spit's enough to cure it!$"
+	.string "Un cortecito así…\n"
+	.string "¡Con un poco de saliva se cura!$"
 
 SixIsland_PatternBush_Text_LaytonIntro::
-	.string "Have you noticed something odd\n"
-	.string "about these parts?$"
+	.string "¿Has notado algo raro por aquí?$"
 
 SixIsland_PatternBush_Text_LaytonDefeat::
-	.string "Have you taken a good look around\n"
-	.string "your feet?$"
+	.string "¿Has mirado bien a tus pies?$"
 
 SixIsland_PatternBush_Text_LaytonPostBattle::
-	.string "There are places here in PATTERN\n"
-	.string "BUSH where grass won't grow.\p"
-	.string "What could be the cause of such\n"
-	.string "a phenomenon?$"
+	.string "En el BOSQUE TRAZADO hay sitios\n"
+	.string "donde no crece la hierba.\p"
+	.string "¿Cuál será la causa de ese fenómeno?$"
 

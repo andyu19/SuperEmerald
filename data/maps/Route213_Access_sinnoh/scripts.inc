@@ -7,10 +7,10 @@ Route213_Access_EventScript_PtNpc1::
 	end
 
 Route213_Access_Text_PtNpc1::
-	.string "Footprints are left in the sand when\n"
-	.string "you walk on a beach.\p"
-	.string "Pokémon seem to enjoy leaving\n"
-	.string "footprints as much as people.$"
+	.string "Al andar por la playa dejas huellas\n"
+	.string "en la arena.\p"
+	.string "Parece que a los Pokémon les gusta\n"
+	.string "dejarlas tanto como a las personas.$"
 
 Route213_Access_EventScript_PtNpc2::
 	lock
@@ -22,11 +22,10 @@ Route213_Access_EventScript_PtNpc2::
 	end
 
 Route213_Access_Text_PtNpc2_Yes::
-	.string "I guess you're someone who's in the\n"
-	.string "know.\p"
-	.string "I hear it's a fun place with facilities\n"
-	.string "for battling through under different\l"
-	.string "sets of rules.$"
+	.string "Ya veo que estás al tanto.\p"
+	.string "Dicen que es un sitio divertido,\n"
+	.string "con instalaciones para luchar con\l"
+	.string "distintas reglas.$"
 
 Route213_Access_EventScript_PtNpc2_No::
 	msgbox Route213_Access_Text_PtNpc2_No, MSGBOX_DEFAULT
@@ -34,12 +33,11 @@ Route213_Access_EventScript_PtNpc2_No::
 	end
 
 Route213_Access_Text_PtNpc2_No::
-	.string "I guess you're someone who's kind of\n"
-	.string "out of the loop.\p"
-	.string "I hear it's a fun place with facilities\n"
-	.string "for battling consecutively under\l"
-	.string "different sets of rules.$"
+	.string "Ya veo que no estás muy al tanto.\p"
+	.string "Dicen que es un sitio divertido,\n"
+	.string "con instalaciones para luchar sin\l"
+	.string "descanso con distintas reglas.$"
 
 Route213_Access_Text_PtNpc2::
-	.string "Listen, do you know about the battle\n"
-	.string "FRONTIER?$"
+	.string "Oye, ¿conoces el FRENTE\n"
+	.string "Batalla?$"

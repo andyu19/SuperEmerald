@@ -11,9 +11,10 @@ Gate_RuinsOfAlph_Route36_EventScript_Officer::
 	end
 
 Gate_RuinsOfAlph_Route36_Text_Officer::
-	.string "Ruins of Alph\p"
-	.string "A Look-and-Touch Tourist Site\p"
-	.string "Try the sliding stone panels!$"
+	.string "Ruinas Alfa\p"
+	.string "Un lugar turístico para ver y tocar\p"
+	.string "¡Pruebe los paneles deslizantes\n"
+	.string "de piedra!$"
 
 Gate_RuinsOfAlph_Route36_EventScript_PokefanM::
 	lock
@@ -24,8 +25,8 @@ Gate_RuinsOfAlph_Route36_EventScript_PokefanM::
 	end
 
 Gate_RuinsOfAlph_Route36_Text_PokefanM::
-	.string "You're studying the RUINS?\p"
-	.string "I see a scientist in the making.$"
+	.string "¿Estudias las RUINAS?\p"
+	.string "Veo que tienes madera de científico.$"
 
 Gate_RuinsOfAlph_Route36_EventScript_Youngster::
 	lock
@@ -36,7 +37,5 @@ Gate_RuinsOfAlph_Route36_EventScript_Youngster::
 	end
 
 Gate_RuinsOfAlph_Route36_Text_Youngster::
-	.string "There are drawings on stone\n"
-	.string "panels.\p"
-	.string "I tried moving them.\n"
-	.string "I wonder what they are.$"
+	.string "Hay dibujos en unos paneles de piedra.\p"
+	.string "He intentado moverlos. ¿Qué serán?$"

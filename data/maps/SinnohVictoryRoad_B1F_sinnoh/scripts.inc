@@ -8,16 +8,17 @@ SinnohVictoryRoad_B1F_EventScript_JoPat::
 	end
 
 SinnohVictoryRoad_B1F_Text_JoPatPost::
-	.string "That was a good battle.$"
+	.string "Ha sido un buen combate.$"
 
 SinnohVictoryRoad_B1F_Text_JoPatNotEnough::
-	.string "You need two Pokémon to battle us!$"
+	.string "¡Necesitas dos Pokémon para luchar\n"
+	.string "con nosotros!$"
 
 SinnohVictoryRoad_B1F_Text_JoPatDefeat::
-	.string "I lost!$"
+	.string "¡He perdido!$"
 
 SinnohVictoryRoad_B1F_Text_JoPatIntro::
-	.string "Let's battle!$"
+	.string "¡Luchemos!$"
 
 SinnohVictoryRoad_B1F_EventScript_Ondrej::
 	trainerbattle_single TRAINER_WINSTON_5_SINNOH, SinnohVictoryRoad_B1F_Text_OndrejIntro, SinnohVictoryRoad_B1F_Text_OndrejDefeat
@@ -25,16 +26,16 @@ SinnohVictoryRoad_B1F_EventScript_Ondrej::
 	end
 
 SinnohVictoryRoad_B1F_Text_OndrejPost::
-	.string "How should I teach the most powerful\n"
-	.string "of the Dragon-type moves…?$"
+	.string "¿Cómo debería enseñar el más poderoso\n"
+	.string "de los movimientos de tipo Dragón…?$"
 
 SinnohVictoryRoad_B1F_Text_OndrejDefeat::
-	.string "There's no way I could have won!$"
+	.string "¡Era imposible que ganara!$"
 
 SinnohVictoryRoad_B1F_Text_OndrejIntro::
-	.string "I take Pokémon that are tough to begin\n"
-	.string "with and toughen them up even more.\p"
-	.string "You can help me!$"
+	.string "Tomo Pokémon que ya son fuertes y\n"
+	.string "los fortalezco aún más.\p"
+	.string "¡Tú puedes ayudarme!$"
 
 SinnohVictoryRoad_B1F_EventScript_Valencia::
 	trainerbattle_single TRAINER_STEVE_1_SINNOH, SinnohVictoryRoad_B1F_Text_ValenciaIntro, SinnohVictoryRoad_B1F_Text_ValenciaDefeat
@@ -42,14 +43,14 @@ SinnohVictoryRoad_B1F_EventScript_Valencia::
 	end
 
 SinnohVictoryRoad_B1F_Text_ValenciaPost::
-	.string "Let me guess. Have you met any\n"
-	.string "legendary Pokémon?$"
+	.string "Déjame adivinar.\n"
+	.string "¿Has visto algún Pokémon legendario?$"
 
 SinnohVictoryRoad_B1F_Text_ValenciaDefeat::
-	.string "Your past… You've been through a lot…$"
+	.string "Tu pasado… Has vivido muchas cosas…$"
 
 SinnohVictoryRoad_B1F_Text_ValenciaIntro::
-	.string "I am a PSYCHIC! I can see your past!$"
+	.string "¡Soy MÉDIUM! ¡Veo tu pasado!$"
 
 SinnohVictoryRoad_B1F_EventScript_Henry::
 	trainerbattle_single TRAINER_THALIA_1_SINNOH, SinnohVictoryRoad_B1F_Text_HenryIntro, SinnohVictoryRoad_B1F_Text_HenryDefeat
@@ -57,17 +58,17 @@ SinnohVictoryRoad_B1F_EventScript_Henry::
 	end
 
 SinnohVictoryRoad_B1F_Text_HenryPost::
-	.string "If you don't give up, you can reach\n"
-	.string "your goal.\p"
-	.string "That perseverance is what's important\n"
-	.string "to trainers. That's in my book, too.$"
+	.string "Si no te rindes, puedes alcanzar\n"
+	.string "tu meta.\p"
+	.string "La perseverancia es lo importante al\n"
+	.string "entrenar. También lo pone en mi libro.$"
 
 SinnohVictoryRoad_B1F_Text_HenryDefeat::
-	.string "That wasn't how I planned the final\n"
-	.string "chapter to go in my writing class…$"
+	.string "No era así como planeé el capítulo\n"
+	.string "final en mi clase de escritura…$"
 
 SinnohVictoryRoad_B1F_Text_HenryIntro::
-	.string "Victory Road… Somehow, it feels as if\n"
-	.string "my journey is now coming to an end.\p"
-	.string "But, before the final chapter is\n"
-	.string "written, I must pen your defeat!$"
+	.string "La Calle Victoria…\n"
+	.string "Siento como si mi viaje llegara a su fin.\p"
+	.string "¡Pero, antes de escribir el capítulo\n"
+	.string "final, debo narrar tu derrota!$"

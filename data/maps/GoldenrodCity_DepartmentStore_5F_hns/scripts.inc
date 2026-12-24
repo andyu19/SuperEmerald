@@ -4,7 +4,7 @@ GoldenrodCity_DepartmentStore_5F_hns_MapScripts::
 
 
 GoldenrodDeptStore_Text_5FReceptionistOhYourMon::
-    .string "Hello. Oh, your Pokémon…$"
+    .string "Hola. Oh, tu Pokémon…$"
 
 SE_J_GoldenrodCity_DepartmentStore_5F_hns_GoldenrodDeptStore5_EventScript_Receptionist::
 	lock
@@ -42,21 +42,21 @@ GoldenrodDeptStore5_EventScript_ReceptionistDone::
 	end
 
 GoldenrodDeptStore_Text_5FReceptionistNotYet::
-	.string "It's still getting used to you.\p"
-	.string "Come back when you two are closer.\n"
-	.string "I may have something for you then.$"
+	.string "Aún se está acostumbrando a ti.\p"
+	.string "Vuelve cuando se lleven mejor.\n"
+	.string "Quizá tenga algo para ti.$"
 
 GoldenrodDeptStore_Text_5FReceptionistLovesYou::
-	.string "It loves you very much!\n"
-	.string "This TM is perfect for it.$"
+	.string "¡Te quiere muchísimo!\n"
+	.string "Esta MT le irá perfecta.$"
 
 GoldenrodDeptStore_Text_5FReceptionistUnhappy::
-	.string "It looks rather unhappy…\n"
-	.string "Maybe this TM suits it better.$"
+	.string "Parece bastante descontento…\n"
+	.string "Quizá le vaya mejor esta MT.$"
 
 GoldenrodDeptStore_Text_5FReceptionistDone::
-	.string "I hope you and your Pokémon\n"
-	.string "grow even closer.$"
+	.string "Ojalá tú y tu Pokémon se lleven\n"
+	.string "aún mejor.$"
 
 GoldenrodDeptStore5_EventScript_Girl::
 	lock
@@ -67,8 +67,8 @@ GoldenrodDeptStore5_EventScript_Girl::
 	end
 
 GoldenrodDeptStore_Text_Girl::
-	.string "The lady gave me RETURN!\n"
-	.string "My Pokémon must really like me!$"
+	.string "¡La señora me dio RETRIBUCIÓN!\n"
+	.string "¡Mi Pokémon debe de quererme mucho!$"
 
 GoldenrodDeptStore5_EventScript_Lass::
 	lock
@@ -79,9 +79,9 @@ GoldenrodDeptStore5_EventScript_Lass::
 	end
 
 GoldenrodDeptStore_Text_5FLass::
-    .string "During the day, a lady comes to check\n"
-    .string "out Pokémon.\p"
-    .string "She even gives away TMs!$"
+    .string "Durante el día viene una señora a\n"
+    .string "ver a los Pokémon.\p"
+    .string "¡Y hasta regala MT!$"
 
 GoldenrodDeptStore5_EventScript_PokefanM::
 	lock
@@ -92,10 +92,10 @@ GoldenrodDeptStore5_EventScript_PokefanM::
 	end
 
 GoldenrodDeptStore_Text_5FPokefanM::
-    .string "You can't rename a Pokémon you get\n"
-    .string "in a trade.\p"
-    .string "The name is a reflection of the\n"
-    .string "original TRAINER's feelings for it.$"
+    .string "A un Pokémon recibido en un intercambio\n"
+    .string "no se le puede cambiar el nombre.\p"
+    .string "El nombre refleja los sentimientos\n"
+    .string "de su ENTRENADOR original.$"
 
 SE_J_GoldenrodCity_DepartmentStore_5F_hns_GoldenrodDeptStore5_EventScript_Clerk::
 	lock
@@ -127,5 +127,5 @@ GoldenrodDeptStore5_EventScript_Sign::
 	end
 
 GoldenrodDeptStore_Text_5FDirectory::
-    .string "Customize Your POKéMON\p"
-    .string "5F TM CORNER$"
+    .string "Personaliza a tus POKéMON\p"
+    .string "5P RINCÓN DE LAS MT$"

@@ -9,8 +9,8 @@ Route227_EventScript_Saul::
 	end
 
 Route227_Text_SaulPost::
-	.string "So long as my partner's alongside me,\n"
-	.string "I'm willing to take on the world!$"
+	.string "¡Con mi compañero a mi lado,\n"
+	.string "me enfrento a todo el mundo!$"
 
 Route227_EventScript_Saul_Rematch::
 	trainerbattle_rematch TRAINER_MAY_ROUTE_110_MUDKIP_SINNOH, Route227_Text_SaulIntro, Route227_Text_SaulDefeat
@@ -18,12 +18,12 @@ Route227_EventScript_Saul_Rematch::
 	end
 
 Route227_Text_SaulDefeat::
-	.string "I shouldn't have paid attention to my\n"
-	.string "urge…$"
+	.string "No tendría que haber hecho caso\n"
+	.string "a mis ganas…$"
 
 Route227_Text_SaulIntro::
-	.string "I've got the urge to battle with you.\n"
-	.string "Hope you're willing to oblige!$"
+	.string "Me han entrado ganas de luchar contigo.\n"
+	.string "¡Espero que me concedas el gusto!$"
 
 Route227_EventScript_Felicia::
 	trainerbattle_single TRAINER_MAY_ROUTE_119_MUDKIP_SINNOH, Route227_Text_FeliciaIntro, Route227_Text_FeliciaDefeat
@@ -31,19 +31,19 @@ Route227_EventScript_Felicia::
 	end
 
 Route227_Text_FeliciaPost::
-	.string "Look around you at this wildly\n"
-	.string "contorted terrain.\p"
-	.string "It's no wonder that Pokémon would\n"
-	.string "grow tough in a place like this.$"
+	.string "Mira a tu alrededor, qué terreno\n"
+	.string "tan retorcido.\p"
+	.string "No me extraña que los Pokémon se\n"
+	.string "hagan duros en un sitio así.$"
 
 Route227_Text_FeliciaDefeat::
-	.string "You're really tough, aren't you?!$"
+	.string "¡Cuánta fuerza tienes!$"
 
 Route227_Text_FeliciaIntro::
-	.string "We've grown strong together in nature\n"
-	.string "and in the concrete jungle.\p"
-	.string "We make everywhere we go our\n"
-	.string "playground!$"
+	.string "Nos hemos hecho fuertes en la\n"
+	.string "naturaleza y en la jungla de asfalto.\p"
+	.string "¡Convertimos cualquier lugar en\n"
+	.string "nuestro patio de juegos!$"
 
 Route227_EventScript_Griffin::
 	trainerbattle_single TRAINER_MAY_ROUTE_103_TREECKO_SINNOH, Route227_Text_GriffinIntro, Route227_Text_GriffinDefeat
@@ -51,16 +51,16 @@ Route227_EventScript_Griffin::
 	end
 
 Route227_Text_GriffinPost::
-	.string "All that time under the waterfall…\n"
-	.string "Seems I've caught a cold.$"
+	.string "Tanto tiempo bajo la cascada…\n"
+	.string "Creo que me he resfriado.$"
 
 Route227_Text_GriffinDefeat::
-	.string "Ha-choo! Sniffle…$"
+	.string "¡A-chís! Snif…$"
 
 Route227_Text_GriffinIntro::
-	.string "I have meditated under a waterfall to\n"
-	.string "temper my spirit.\p"
-	.string "Allow me to demonstrate its strength!$"
+	.string "He meditado bajo una cascada para\n"
+	.string "templar mi espíritu.\p"
+	.string "¡Permite que te muestre su fuerza!$"
 
 Route227_EventScript_Mikayla::
 	trainerbattle_single TRAINER_MAY_ROUTE_110_TREECKO_SINNOH, Route227_Text_MikaylaIntro, Route227_Text_MikaylaDefeat
@@ -68,24 +68,22 @@ Route227_EventScript_Mikayla::
 	end
 
 Route227_Text_MikaylaPost::
-	.string "There is always something to like\n"
-	.string "about any Pokémon.\p"
-	.string "It's so hard to decide which ones I\n"
-	.string "should raise.$"
+	.string "Todos los Pokémon tienen algo\n"
+	.string "que gusta.\p"
+	.string "Es tan difícil decidir a cuáles criar…$"
 
 Route227_Text_MikaylaDefeat::
-	.string "Wow, there are Pokémon that\n"
-	.string "wonderful!$"
+	.string "¡Vaya, hay Pokémon así de maravillosos!$"
 
 Route227_Text_MikaylaIntro::
-	.string "The world is huge, and there are so\n"
-	.string "many different Pokémon!\p"
-	.string "What kinds of Pokémon are with you?\n"
-	.string "Please, I want to have a look!$"
+	.string "¡El mundo es enorme y hay tantísimos\n"
+	.string "Pokémon distintos!\p"
+	.string "¿Qué Pokémon llevas?\n"
+	.string "¡Por favor, quiero verlos!$"
 
 Route227_EventScript_PtSign1::
 	msgbox Route227_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route227_Text_PtSign1::
-	.string "Rt. 227 Stark Mountain$"
+	.string "Rt. 227 Monte Riguroso$"

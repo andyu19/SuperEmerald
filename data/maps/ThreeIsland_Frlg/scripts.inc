@@ -382,172 +382,160 @@ ThreeIsland_EventScript_Biker6::
 	end
 
 ThreeIsland_Text_IslandSign::
-	.string "Three Island\n"
-	.string "Kin Island of Family Bonding$"
+	.string "Isla Tera Isla Parentesco,\n"
+	.string "la de los lazos familiares$"
 
 ThreeIsland_Text_IslandBelongsToUs::
-	.string "Hyahoo!\p"
-	.string "From this day on, this island\n"
-	.string "belongs to us!$"
+	.string "¡Yujuuu!\p"
+	.string "¡Desde hoy, esta isla es nuestra!$"
 
 ThreeIsland_Text_GoBackToKanto::
-	.string "We don't need you people bringing\n"
-	.string "your noise and trouble here!\p"
-	.string "We're asking you to go back to\n"
-	.string "Kanto!$"
+	.string "¡No nos hace falta su ruido ni sus\n"
+	.string "problemas!\p"
+	.string "¡Vuélvanse a Kanto, por favor!$"
 
 ThreeIsland_Text_BossIsOnHisWay::
-	.string "Hey, go cry somewhere else.\n"
-	.string "Our boss is on his way.\p"
-	.string "When he gets here, we'll give you\n"
-	.string "a k-rad motorbike show you won't\l"
-	.string "soon forget!$"
+	.string "Eh, vete a llorar a otra parte.\n"
+	.string "Nuestro jefe está en camino.\p"
+	.string "¡Cuando llegue, daremos un espectáculo\n"
+	.string "de motos que no olvidarán!$"
 
 ThreeIsland_Text_GetOffIslandNow::
-	.string "W-what!? Not on your life!\n"
-	.string "Get off the island now!$"
+	.string "¿¡Q-qué!? ¡Ni hablar!\n"
+	.string "¡Fuera de la isla ahora mismo!$"
 
 ThreeIsland_Text_WhosGonnaMakeMe::
-	.string "Who's gonna make me?$"
+	.string "¿Y quién me va a echar?$"
 
 ThreeIsland_Text_AreYouBossGoBackToKanto::
-	.string "Are you the boss?\n"
-	.string "Go back to Kanto right now!$"
+	.string "¿Eres el jefe?\n"
+	.string "¡Vuélvete a Kanto ya mismo!$"
 
 ThreeIsland_Text_JustGotHerePal::
-	.string "Hah?\p"
-	.string "I just got here, pal.\p"
-	.string "What's with the hostile attitude?\n"
-	.string "It's mighty cold of you!$"
+	.string "¿Eh?\p"
+	.string "Acabo de llegar, colega.\p"
+	.string "¿A qué vienen esas formas?\n"
+	.string "¡Qué frialdad!$"
 
 ThreeIsland_Text_FollowersRaisingHavoc::
-	.string "Your gang of followers have been\n"
-	.string "raising havoc on their bikes.\p"
-	.string "Do you have any idea how much\n"
-	.string "trouble they've caused us on the\l"
-	.string "island?$"
+	.string "Tu panda está causando estragos\n"
+	.string "con las motos.\p"
+	.string "¿Tienes idea de los problemas que\n"
+	.string "nos han dado en la isla?$"
 
 ThreeIsland_Text_OughtToBeThankingUs::
-	.string "No, man, I don't get it at all.\p"
-	.string "Look at this place.\n"
-	.string "What do you do for entertainment?\p"
-	.string "You ought to be thanking us for\n"
-	.string "livening up this sleepy village.\p"
-	.string "But hey, if you insist, you can try\n"
-	.string "making us leave.$"
+	.string "No, tío, no lo pillo.\p"
+	.string "Mira este sitio.\n"
+	.string "¿Cómo se divierten aquí?\p"
+	.string "Deberían darnos las gracias por\n"
+	.string "animar este pueblo dormido.\p"
+	.string "Pero oye, si insistes, prueba a\n"
+	.string "echarnos.$"
 
 ThreeIsland_Text_YouCowardsToughInPack::
-	.string "Grr… You cowards…\n"
-	.string "So tough in a pack…$"
+	.string "Grr… Cobardes…\n"
+	.string "Qué valientes en grupo…$"
 
 ThreeIsland_Text_WannaMakeSomethingOfYourStaring::
-	.string "You, what are you staring at?\n"
-	.string "Don't you know it's not polite?\p"
-	.string "You wanna make something of it\n"
-	.string "or what?$"
+	.string "Tú, ¿qué miras?\n"
+	.string "¿No sabes que es de mala educación?\p"
+	.string "¿Quieres bronca o qué?$"
 
 ThreeIsland_Text_ThatsSmart::
-	.string "That's smart.\n"
-	.string "Keep your nose out of this.$"
+	.string "Bien pensado.\n"
+	.string "No metas las narices en esto.$"
 
 ThreeIsland_Text_Biker1Intro::
-	.string "Heh, I like your guts.\n"
-	.string "You'll be losing money to me, but…$"
+	.string "Je, me gustan tus agallas.\n"
+	.string "Vas a perder tu dinero, pero…$"
 
 ThreeIsland_Text_Biker1Defeat::
-	.string "Wha…\n"
-	.string "What is this kid?!$"
+	.string "¿Pero qué…?\n"
+	.string "¿¡De dónde has salido!?$"
 
 ThreeIsland_Text_Biker1PostBattle::
-	.string "Aww, man…\n"
-	.string "Don't you dare laugh!$"
+	.string "Jo, tío…\n"
+	.string "¡Ni se te ocurra reírte!$"
 
 ThreeIsland_Text_Biker2Intro::
-	.string "Aren't you from Kanto?\n"
-	.string "You should be on our side!$"
+	.string "¿Tú no vienes de Kanto?\n"
+	.string "¡Deberías estar de nuestra parte!$"
 
 ThreeIsland_Text_Biker2Defeat::
-	.string "Stop fooling around!$"
+	.string "¡Deja de hacer el tonto!$"
 
 ThreeIsland_Text_Biker2PostBattle::
-	.string "What's the matter with you,\n"
-	.string "getting all hot like that?\p"
-	.string "Totally uncool, man!$"
+	.string "¿Qué te pasa, por qué te pones así?\p"
+	.string "¡Eso no mola nada, tío!$"
 
 ThreeIsland_Text_Biker3Intro::
-	.string "We invited the boss out here,\n"
-	.string "but you had to mess it up!\p"
-	.string "You embarrassed us, man!$"
+	.string "¡Invitamos al jefe y lo has\n"
+	.string "fastidiado todo!\p"
+	.string "¡Nos has dejado en ridículo, tío!$"
 
 ThreeIsland_Text_Biker3Defeat::
-	.string "… … …   … … …$"
+	.string "… … … … … …$"
 
 ThreeIsland_Text_Biker3PostBattle::
-	.string "Boss, I'm telling you, you've gotta\n"
-	.string "do something about this kid!$"
+	.string "¡Jefe, en serio, tienes que hacer algo!$"
 
 ThreeIsland_Text_PaxtonIntro::
-	.string "I've been watching you, and I'd say\n"
-	.string "you've done enough.\p"
-	.string "What are you, their friend or\n"
-	.string "something?\p"
-	.string "Then I guess you'll be battling me\n"
-	.string "in their place.$"
+	.string "Te he estado mirando, y diría que\n"
+	.string "ya basta.\p"
+	.string "¿Qué pasa, son tus amigos o qué?\p"
+	.string "Entonces lucharás conmigo en su lugar.$"
 
 ThreeIsland_Text_PaxtonDefeat::
-	.string "All right, enough!\n"
-	.string "We'll leave like you wanted!\p"
-	.string "We'll be happy to see the last of\n"
-	.string "this boring island!$"
+	.string "¡Vale, ya basta!\n"
+	.string "¡Nos vamos, como querías!\p"
+	.string "¡Estaremos encantados de perder de\n"
+	.string "vista esta isla aburrida!$"
 
 ThreeIsland_Text_PaxtonPostBattle::
-	.string "Humph! Yeah, go right on hanging\n"
-	.string "around with these hayseeds!$"
+	.string "¡Bah! ¡Sí, quédate aquí con estos\n"
+	.string "paletos!$"
 
 ThreeIsland_Text_ThankYouOhYourMonGotHurt::
-	.string "Thank you! Those goons were\n"
-	.string "nothing but bad trouble.\p"
-	.string "Oh, look, your Pokémon got hurt\n"
-	.string "on my account.$"
+	.string "¡Gracias! Esos matones no traían\n"
+	.string "más que problemas.\p"
+	.string "Oh, mira, tus Pokémon se han hecho\n"
+	.string "daño por mi culpa.$"
 
 ThreeIsland_Text_GivenFullRestore::
-	.string "{PLAYER} was given\n"
-	.string "a FULL RESTORE.$"
+	.string "{PLAYER} recibió un RESTAURAR TODO.$"
 
 ThreeIsland_Text_OhYourBagIsFull::
-	.string "Oh?\n"
-	.string "Your Bag is full.$"
+	.string "¿Oh?\n"
+	.string "Tu Mochila está llena.$"
 
 ThreeIsland_Text_YouveGotImpressiveMons::
-	.string "You've got seriously impressive\n"
-	.string "Pokémon with you.$"
+	.string "Llevas unos Pokémon realmente\n"
+	.string "impresionantes.$"
 
 ThreeIsland_Text_LostelleWentOffTowardsBondBridge::
-	.string "It'd be fantastic if someone as\n"
-	.string "strong as you lived here.\p"
-	.string "I hope you'll at least stay here\n"
-	.string "a while.\p"
-	.string "…I beg your pardon?\n"
-	.string "You're looking for Lostelle?\p"
-	.string "Lostelle went off towards BOND\n"
-	.string "BRIDGE a while ago.$"
+	.string "Sería fantástico que alguien tan\n"
+	.string "fuerte como tú viviera aquí.\p"
+	.string "Espero que al menos te quedes\n"
+	.string "un tiempo.\p"
+	.string "…¿Perdona? ¿Buscas a Lostelle?\p"
+	.string "Lostelle se fue hace un rato hacia\n"
+	.string "el PUENTE UNIÓN.$"
 
 ThreeIsland_Text_WouldntWantToSeeBikersHereAgain::
-	.string "Three Island is actually the most\n"
-	.string "populous of the islands here.\p"
-	.string "Still, it could be less sleepy.\p"
-	.string "Those BIKERS were awful when they\n"
-	.string "first showed up. At least they've\l"
-	.string "calmed down now.$"
+	.string "Isla Tera es la más poblada de\n"
+	.string "estas islas.\p"
+	.string "Aun así, podría ser menos aburrida.\p"
+	.string "Esos MOTORISTAS eran horribles cuando\n"
+	.string "llegaron. Al menos ya se han calmado.$"
 
 ThreeIsland_Text_WhenDodouEvolvesGoingToPlayGame::
-	.string "I'm going to train my Doduo in the\n"
-	.string "Berry Forest.\p"
-	.string "When it evolves, I'm going to play\n"
-	.string "a game on Two Island.$"
+	.string "Voy a entrenar a mi Doduo en el\n"
+	.string "Bosque Baya.\p"
+	.string "Cuando evolucione, iré a jugar a\n"
+	.string "Isla Secunda.$"
 
 ThreeIsland_Text_Doduo::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Doduo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gigiih!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Doduo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Guiguiih!$"
 
 
 @ Super Emerald: the bikers stay on Three Island as ordinary trainers
@@ -572,48 +560,49 @@ SE_ThreeIsland_EventScript_Paxton::
 	end
 
 SE_ThreeIsland_Text_Biker1Intro:
-	.string "We ride all the way from Kanto\n"
-	.string "just to race on these roads!\p"
-	.string "You look like a tough one.\n"
-	.string "Let's see what you've got!$"
+	.string "¡Venimos desde Kanto solo para correr\n"
+	.string "por estas carreteras!\p"
+	.string "Pareces un hueso duro.\n"
+	.string "¡A ver qué tienes!$"
 
 SE_ThreeIsland_Text_Biker1Defeat:
-	.string "Whoa! You're the real deal!$"
+	.string "¡Vaya! ¡Tú vas en serio!$"
 
 SE_ThreeIsland_Text_Biker1PostBattle:
-	.string "The folks here weren't happy to see\n"
-	.string "us at first. We're behaving now.$"
+	.string "Al principio la gente no se alegró de\n"
+	.string "vernos. Ahora nos portamos bien.$"
 
 SE_ThreeIsland_Text_Biker2Intro:
-	.string "Hey, quit staring at my bike!\n"
-	.string "You want a battle or what?$"
+	.string "¡Eh, deja de mirar mi moto!\n"
+	.string "¿Quieres pelea o qué?$"
 
 SE_ThreeIsland_Text_Biker2Defeat:
-	.string "Ugh… My Pokémon ran out of gas.$"
+	.string "Uf… Mis Pokémon se han quedado\n"
+	.string "sin gasolina.$"
 
 SE_ThreeIsland_Text_Biker2PostBattle:
-	.string "This island's quiet, but the sea\n"
-	.string "breeze is great for riding.$"
+	.string "Esta isla es tranquila, pero la brisa\n"
+	.string "del mar es ideal para ir en moto.$"
 
 SE_ThreeIsland_Text_Biker3Intro:
-	.string "Out of the way!\n"
-	.string "…Unless you want to battle!$"
+	.string "¡Quita de en medio!\n"
+	.string "…¡A no ser que quieras luchar!$"
 
 SE_ThreeIsland_Text_Biker3Defeat:
-	.string "Wiped out!$"
+	.string "¡Derrapé!$"
 
 SE_ThreeIsland_Text_Biker3PostBattle:
-	.string "Our boss is up by the Pokémon\n"
-	.string "CENTER. He's tougher than me.$"
+	.string "Nuestro jefe está junto al CENTRO\n"
+	.string "Pokémon. Es más duro que yo.$"
 
 SE_ThreeIsland_Text_PaxtonIntro:
-	.string "I'm Paxton, leader of this gang.\p"
-	.string "You beat my boys? Then you'll\n"
-	.string "have to deal with me!$"
+	.string "Soy Paxton, el líder de esta banda.\p"
+	.string "¿Has ganado a mis chicos?\n"
+	.string "¡Pues ahora te las verás conmigo!$"
 
 SE_ThreeIsland_Text_PaxtonDefeat:
-	.string "Hmph… Fine. You win this time.$"
+	.string "Bah… Vale. Esta vez ganas tú.$"
 
 SE_ThreeIsland_Text_PaxtonPostBattle:
-	.string "We'll keep it down on Three Island.\n"
-	.string "A trainer like you earns respect.$"
+	.string "No haremos tanto ruido en Isla Tera.\n"
+	.string "Te has ganado nuestro respeto.$"

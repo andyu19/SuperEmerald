@@ -165,35 +165,32 @@ PokemonLeague_LancesRoom_Movement_LanceMoveOutOfWayRight::
 	step_end
 
 PokemonLeague_LancesRoom_Text_Intro::
-	.string "I'm Karen of the Elite Four.\p"
-	.string "You're {PLAYER}? How amusing.\p"
-	.string "I love dark-type Pokémon.\p"
-	.string "I find their wild, tough image\n"
-	.string "so appealing. And they're so\l"
-	.string "strong.\p"
-	.string "Think you can take them?\n"
-	.string "Just try to entertain me.{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "Soy Karen, del Alto Mando.\p"
+	.string "¿Tú eres {PLAYER}? Qué divertido.\p"
+	.string "Adoro a los Pokémon de tipo Siniestro.\p"
+	.string "Me atrae su aire salvaje y duro.\n"
+	.string "Y son tan fuertes…\p"
+	.string "¿Crees que podrás con ellos?\n"
+	.string "A ver si me entretienes.{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_LancesRoom_Text_RematchIntro::
-	.string "Well, well. {PLAYER} again.\p"
-	.string "Strong Pokémon. Weak Pokémon.\n"
-	.string "That is only the selfish\l"
-	.string "perception of people.\p"
-	.string "Truly skilled trainers should try\n"
-	.string "to win with their favorites.\p"
-	.string "Show me how far you have come!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "Vaya, vaya. Otra vez {PLAYER}.\p"
+	.string "Pokémon fuertes. Pokémon débiles. Eso\n"
+	.string "solo es una visión egoísta de la gente.\p"
+	.string "Los buenos Entrenadores deberían\n"
+	.string "intentar ganar con sus favoritos.\p"
+	.string "¡Enséñame hasta dónde has llegado!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_LancesRoom_Text_Defeat::
-	.string "Well, aren't you good.\n"
-	.string "I like that in a trainer.$"
+	.string "Vaya, tienes talento.\n"
+	.string "Me gusta eso.$"
 
 PokemonLeague_LancesRoom_Text_PostBattle::
-	.string "Strong Pokémon. Weak Pokémon.\n"
-	.string "That is only the selfish\l"
-	.string "perception of people.\p"
-	.string "Truly skilled trainers should try\n"
-	.string "to win with their favorites.\p"
-	.string "I like your style. You understand\n"
-	.string "what's important.\p"
-	.string "Go on--the champion is waiting.$"
+	.string "Pokémon fuertes. Pokémon débiles. Eso\n"
+	.string "solo es una visión egoísta de la gente.\p"
+	.string "Los buenos Entrenadores deberían\n"
+	.string "intentar ganar con sus favoritos.\p"
+	.string "Me gusta tu estilo.\n"
+	.string "Entiendes lo que importa.\p"
+	.string "Sigue adelante: el Campeón te espera.$"
 

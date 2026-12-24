@@ -63,113 +63,111 @@ SSTidalRooms_EventScript_Naomi::
 	end
 
 SSTidalRooms_Text_TakeRestOnBed:
-	.string "There's a bed…\n"
-	.string "Let's take a rest.$"
+	.string "Hay una cama… Vamos a descansar.$"
 
 SSTidalRooms_Text_ColtonIntro:
-	.string "I often sail to Lilycove City.\p"
-	.string "I enjoy attending contests,\n"
-	.string "you see.$"
+	.string "Suelo navegar hasta Ciudad Calagua.\p"
+	.string "Es que me encanta ir a los concursos.$"
 
 SSTidalRooms_Text_ColtonDefeat:
-	.string "That was an enjoyable match!$"
+	.string "¡Ha sido un combate muy agradable!$"
 
 SSTidalRooms_Text_ColtonPostBattle:
-	.string "I get so excited imagining what kinds\n"
-	.string "of Pokémon I'll get to see in the next\l"
-	.string "contest. The anticipation of it thrills!$"
+	.string "Me emociono imaginando qué Pokémon\n"
+	.string "veré en el próximo concurso.\l"
+	.string "¡La expectación me encanta!$"
 
 SSTidalRooms_Text_MicahIntro:
-	.string "Are your friends strong?$"
+	.string "¿Tus amigos son fuertes?$"
 
 SSTidalRooms_Text_MicahDefeat:
-	.string "Your friends are, indeed, strong.$"
+	.string "Tus amigos son, sin duda, fuertes.$"
 
 SSTidalRooms_Text_MicahPostBattle:
-	.string "Friends need not be human.\n"
-	.string "For me, Pokémon are treasured friends!$"
+	.string "Los amigos no tienen por qué ser\n"
+	.string "humanos. ¡Para mí, los Pokémon son\l"
+	.string "amigos muy queridos!$"
 
 SSTidalRooms_Text_ThomasIntro:
-	.string "Child…\n"
-	.string "Did you knock on the door?$"
+	.string "Criatura… ¿Has llamado a la puerta?$"
 
 SSTidalRooms_Text_ThomasDefeat:
-	.string "A loss is to be accepted without haste\n"
-	.string "or panic.$"
+	.string "Una derrota se acepta sin prisa\n"
+	.string "ni pánico.$"
 
 SSTidalRooms_Text_ThomasPostBattle:
-	.string "To be never ruffled in any situation is\n"
-	.string "the GENTLEMAN's code of conduct.$"
+	.string "No perder nunca la compostura es el\n"
+	.string "código de conducta del CABALLERO.$"
 
 SSTidalRooms_Text_JedIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I feel a little shy about this, but…\n"
-	.string "We'll show you our lovey-dovey power!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me da un poco de vergüenza, pero…\n"
+	.string "¡Te enseñaremos el poder de\l"
+	.string "nuestro amor!$"
 
 SSTidalRooms_Text_JedDefeat:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sigh…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Aaah…$"
 
 SSTidalRooms_Text_JedPostBattle:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It's the first time that our lovey-\n"
-	.string "dovey power couldn't prevail!\l"
-	.string "You must be an awesome trainer!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Es la primera vez que el\n"
+	.string "poder de nuestro amor no gana!\l"
+	.string "¡Tienes un talento increíble!$"
 
 SSTidalRooms_Text_JedNotEnoughMons:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You only have one Pokémon?\n"
-	.string "Isn't that just too lonesome?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jed:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Solo tienes un Pokémon?\n"
+	.string "¿No es demasiado solitario?$"
 
 SSTidalRooms_Text_LeaIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I feel a little silly, but…\n"
-	.string "We'll show you our lovey-dovey power!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me siento un poco tonta, pero… ¡Te\n"
+	.string "enseñaremos el poder de nuestro amor!$"
 
 SSTidalRooms_Text_LeaDefeat:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, boo!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh, jo!$"
 
 SSTidalRooms_Text_LeaPostBattle:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I can't believe it!\n"
-	.string "Our lovey-dovey power failed…\l"
-	.string "You must be an awesome trainer!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡No me lo creo!\n"
+	.string "El poder de nuestro amor ha fallado…\l"
+	.string "¡Tienes un talento increíble!$"
 
 SSTidalRooms_Text_LeaNotEnoughMons:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I wanted to battle…\n"
-	.string "But you don't even have two Pokémon…$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Quería combatir…\n"
+	.string "Pero ni siquiera tienes dos Pokémon…$"
 
 SSTidalRooms_Text_GarretIntro:
-	.string "Ah, you've come just in time.\p"
-	.string "I'm bored, you see.\n"
-	.string "You may entertain me.$"
+	.string "Ah, llegas justo a tiempo.\p"
+	.string "Es que me aburro. Puedes entretenerme.$"
 
 SSTidalRooms_Text_GarretDefeat:
-	.string "…That will do.$"
+	.string "…Con eso bastará.$"
 
 SSTidalRooms_Text_GarretPostBattle:
-	.string "Perhaps I shall get Father to acquire\n"
-	.string "a yacht for me.\l"
-	.string "A yacht for me and Pokémon!$"
+	.string "Quizá le pida a Padre que me compre un\n"
+	.string "yate. ¡Un yate para mí y mis Pokémon!$"
 
 SSTidalRooms_Text_NaomiIntro:
-	.string "Oh, you're such an adorable trainer.\n"
-	.string "Would you like to have tea?\l"
-	.string "Or would you rather battle?$"
+	.string "Oh, qué adorable eres. ¿Te apetece un\n"
+	.string "té? ¿O prefieres combatir?$"
 
 SSTidalRooms_Text_NaomiDefeat:
-	.string "I see.\n"
-	.string "You're the active sort.$"
+	.string "Ya veo. Eres de las personas activas.$"
 
 SSTidalRooms_Text_NaomiPostBattle:
-	.string "A world cruise on a luxury liner has its\n"
-	.string "charms, I must say…\p"
-	.string "But, I will admit there is an appealing\n"
-	.string "side to touring Hoenn by ferry.$"
+	.string "Debo decir que un crucero por el\n"
+	.string "mundo en un transatlántico de lujo\l"
+	.string "tiene su encanto…\p"
+	.string "Pero reconozco que recorrer Hoenn en\n"
+	.string "ferri también tiene su atractivo.$"
 
 SSTidalRooms_Text_NotSuspiciousTakeThis:
-	.string "Uh… Hi! I… I'm not acting suspicious!\n"
-	.string "Uh… You can have this! For free!\p"
-	.string "It… Honestly, I didn't SNATCH it from\n"
-	.string "someone! I'd never do such a thing!\l"
-	.string "It's clean! You can use it!$"
+	.string "Eh… ¡Hola! Y-yo…\n"
+	.string "¡No estoy haciendo nada sospechoso!\l"
+	.string "Eh… ¡Toma esto! ¡Gratis!\p"
+	.string "De… De verdad, ¡no se lo he ROBADO\n"
+	.string "a nadie! ¡Yo nunca haría algo así!\l"
+	.string "¡Está limpio! ¡Puedes usarlo!$"
 
 SSTidalRooms_Text_ExplainSnatch:
-	.string "SNATCH steals the beneficial effects\n"
-	.string "of certain moves before they can be\l"
-	.string "used by a foe or ally.$"
+	.string "ROBO se apropia de los efectos\n"
+	.string "beneficiosos de ciertos movimientos\l"
+	.string "antes de que los use un rival o\l"
+	.string "un aliado.$"
 

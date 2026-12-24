@@ -27,16 +27,17 @@ Route206_EventScript_Axel::
 	end
 
 Route206_Text_AxelPost::
-	.string "This Cycling Road is one fine place--\n"
-	.string "great bikes, superb Pokémon, and\l"
-	.string "awesome trainers all around!$"
+	.string "Este Camino Ciclista es un\n"
+	.string "sitio estupendo: ¡buenas bicis,\l"
+	.string "magníficos Pokémon y Entrenadores\l"
+	.string "geniales por todas partes!$"
 
 Route206_Text_AxelDefeat::
-	.string "Hey, not bad, you!$"
+	.string "¡Eh, no lo haces nada mal!$"
 
 Route206_Text_AxelIntro::
-	.string "Yo! Cycling and Pokémon! Which do you\n"
-	.string "prefer?$"
+	.string "¡Eh! ¡Ciclismo o Pokémon!\n"
+	.string "¿Qué prefieres?$"
 
 Route206_EventScript_Megan::
 	trainerbattle_single TRAINER_GRUNT_SEAFLOOR_CAVERN_1_SINNOH, Route206_Text_MeganIntro, Route206_Text_MeganDefeat
@@ -44,16 +45,16 @@ Route206_EventScript_Megan::
 	end
 
 Route206_Text_MeganPost::
-	.string "I like spinning the pedals backward\n"
-	.string "while sailing downhill.$"
+	.string "Me gusta pedalear hacia atrás\n"
+	.string "mientras bajo la cuesta.$"
 
 Route206_Text_MeganDefeat::
-	.string "Whew! You worked us over.$"
+	.string "¡Uf! Nos has dado una buena.$"
 
 Route206_Text_MeganIntro::
-	.string "Cycling feels great!\p"
-	.string "It will feel even better when I beat\n"
-	.string "you in a battle!$"
+	.string "¡Qué bien sienta ir en bici!\p"
+	.string "¡Y sentará aún mejor cuando te\n"
+	.string "gane en combate!$"
 
 Route206_EventScript_James::
 	trainerbattle_single TRAINER_ISABELLA_SINNOH, Route206_Text_JamesIntro, Route206_Text_JamesDefeat
@@ -61,17 +62,17 @@ Route206_EventScript_James::
 	end
 
 Route206_Text_JamesPost::
-	.string "I might try racing through Cycling\n"
-	.string "Road in one long shot.$"
+	.string "Quizá intente bajar el Camino\n"
+	.string "Ciclista de un tirón.$"
 
 Route206_Text_JamesDefeat::
-	.string "Despite all the effort, I'm just\n"
-	.string "spinning my wheels…\p"
-	.string "It's always that way with me!$"
+	.string "Tanto esfuerzo y solo pedaleo\n"
+	.string "en el aire…\p"
+	.string "¡Siempre me pasa igual!$"
 
 Route206_Text_JamesIntro::
-	.string "Ding-ding! Watch out, you! Or, did you\n"
-	.string "want to battle?$"
+	.string "¡Rin, rin! ¡Cuidado!\n"
+	.string "¿O es que quieres luchar?$"
 
 Route206_EventScript_Nicole::
 	trainerbattle_single TRAINER_JONATHAN_SINNOH, Route206_Text_NicoleIntro, Route206_Text_NicoleDefeat
@@ -79,17 +80,17 @@ Route206_EventScript_Nicole::
 	end
 
 Route206_Text_NicolePost::
-	.string "I should have challenged you to a\n"
-	.string "race, not a battle!$"
+	.string "¡Tendría que haberte retado a una\n"
+	.string "carrera, no a un combate!$"
 
 Route206_Text_NicoleDefeat::
-	.string "Oh, geez… I seem to have fallen off my\n"
-	.string "Bike.$"
+	.string "Oh, vaya… Parece que me he caído de\n"
+	.string "la Bici.$"
 
 Route206_Text_NicoleIntro::
-	.string "The both of us are on Bikes, and we\n"
-	.string "both have Pokémon!\p"
-	.string "I can't let you get the better of me!$"
+	.string "¡Los dos vamos en Bici y los dos\n"
+	.string "tenemos Pokémon!\p"
+	.string "¡No puedo dejar que me superes!$"
 
 Route206_EventScript_John::
 	trainerbattle_single TRAINER_GRUNT_WEATHER_INST_1_SINNOH, Route206_Text_JohnIntro, Route206_Text_JohnDefeat
@@ -99,9 +100,9 @@ Route206_EventScript_John::
 	end
 
 Route206_Text_JohnPost::
-	.string "The 3-speed makes for easy turning,\n"
-	.string "and the 4-speed's for going fast.\p"
-	.string "I love them both!$"
+	.string "La 3.ª marcha es buena para girar\n"
+	.string "y la 4.ª para correr.\p"
+	.string "¡Me encantan las dos!$"
 
 Route206_EventScript_John_Rematch::
 	trainerbattle_rematch TRAINER_GRUNT_WEATHER_INST_1_SINNOH, Route206_Text_JohnIntro, Route206_Text_JohnDefeat
@@ -109,13 +110,13 @@ Route206_EventScript_John_Rematch::
 	end
 
 Route206_Text_JohnDefeat::
-	.string "Crash! Tinkle…$"
+	.string "¡Cataplum! Clinc…$"
 
 Route206_Text_JohnIntro::
-	.string "That BIKE you've got there…it's the\n"
-	.string "type that can change gears!\p"
-	.string "You gotta love that! Sure, I'll give\n"
-	.string "you a battle!$"
+	.string "Esa BICI que llevas…\n"
+	.string "¡es de las que cambian de marcha!\p"
+	.string "¡Qué pasada!\n"
+	.string "¡Claro que lucharé contigo!$"
 
 Route206_EventScript_Kayla::
 	trainerbattle_single TRAINER_GRUNT_MUSEUM_1_SINNOH, Route206_Text_KaylaIntro, Route206_Text_KaylaDefeat
@@ -125,9 +126,9 @@ Route206_EventScript_Kayla::
 	end
 
 Route206_Text_KaylaPost::
-	.string "Aww! Why did you beat me?!\p"
-	.string "I hope you get so lost in Wayward Cave\n"
-	.string "you cry! Boo-hoo-hoo!$"
+	.string "¡Jo! ¿¡Por qué me has ganado!?\p"
+	.string "¡Ojalá te pierdas en la Cueva Extravío\n"
+	.string "y llores! ¡Bua, bua, bua!$"
 
 Route206_EventScript_Kayla_Rematch::
 	trainerbattle_rematch TRAINER_GRUNT_MUSEUM_1_SINNOH, Route206_Text_KaylaIntro, Route206_Text_KaylaDefeat
@@ -135,11 +136,11 @@ Route206_EventScript_Kayla_Rematch::
 	end
 
 Route206_Text_KaylaDefeat::
-	.string "Kerrrash!$"
+	.string "¡Cataplum!$"
 
 Route206_Text_KaylaIntro::
-	.string "If you beat me, you can count on\n"
-	.string "something rotten coming your way!$"
+	.string "Si me ganas, ¡ten por seguro que te\n"
+	.string "pasará algo malo!$"
 
 Route206_EventScript_Ryan::
 	trainerbattle_single TRAINER_GRUNT_SPACE_CENTER_1_SINNOH, Route206_Text_RyanIntro, Route206_Text_RyanDefeat
@@ -147,16 +148,16 @@ Route206_EventScript_Ryan::
 	end
 
 Route206_Text_RyanPost::
-	.string "My Pokémon and I are plumb worn out.\n"
-	.string "We should be getting home to rest…$"
+	.string "Mis Pokémon y yo estamos hechos polvo.\n"
+	.string "Deberíamos ir a casa a descansar…$"
 
 Route206_Text_RyanDefeat::
-	.string "Gasp… Gasp… Gasp…$"
+	.string "Uf… Uf… Uf…$"
 
 Route206_Text_RyanIntro::
-	.string "A bike will carry you a long way.\p"
-	.string "The only thing that limits you is your\n"
-	.string "own endurance!$"
+	.string "Con una bici se llega muy lejos.\p"
+	.string "¡El único límite es tu propia\n"
+	.string "resistencia!$"
 
 Route206_EventScript_Rachel::
 	trainerbattle_single TRAINER_GRUNT_MT_PYRE_1_SINNOH, Route206_Text_RachelIntro, Route206_Text_RachelDefeat
@@ -164,17 +165,17 @@ Route206_EventScript_Rachel::
 	end
 
 Route206_Text_RachelPost::
-	.string "I enjoy the scenery.\p"
-	.string "Don't you think the area below Cycling\n"
-	.string "Road looks nice?$"
+	.string "Disfruto del paisaje.\p"
+	.string "¿No crees que la zona de debajo del\n"
+	.string "Camino Ciclista es bonita?$"
 
 Route206_Text_RachelDefeat::
-	.string "You're a speedy technician!$"
+	.string "¡Qué rapidez y qué técnica!$"
 
 Route206_Text_RachelIntro::
-	.string "Some people compete over speed, and\n"
-	.string "some compete over technique.\p"
-	.string "Which kind are you?$"
+	.string "Hay quien compite en velocidad y hay\n"
+	.string "quien compite en técnica.\p"
+	.string "¿Y tú?$"
 
 Route206_EventScript_Theodore::
 	trainerbattle_single TRAINER_GRUNT_AQUA_HIDEOUT_6_SINNOH, Route206_Text_TheodoreIntro, Route206_Text_TheodoreDefeat
@@ -184,8 +185,8 @@ Route206_EventScript_Theodore::
 	end
 
 Route206_Text_TheodorePost::
-	.string "We Hikers are bighearted guys! Losing\n"
-	.string "doesn't bother us!$"
+	.string "¡Los Montañeros tenemos un gran\n"
+	.string "corazón! ¡Perder no nos molesta!$"
 
 Route206_EventScript_Theodore_Rematch::
 	trainerbattle_rematch TRAINER_GRUNT_AQUA_HIDEOUT_6_SINNOH, Route206_Text_TheodoreIntro, Route206_Text_TheodoreDefeat
@@ -193,20 +194,20 @@ Route206_EventScript_Theodore_Rematch::
 	end
 
 Route206_Text_TheodoreDefeat::
-	.string "Your power startles me!$"
+	.string "¡Tu poder me asombra!$"
 
 Route206_Text_TheodoreIntro::
-	.string "Whoa! You startled me! Well, we may as\n"
-	.string "well battle!$"
+	.string "¡Hala! ¡Qué susto!\n"
+	.string "Bueno, ¡ya que estamos, luchemos!$"
 
 Route206_EventScript_PtNpc1::
 	msgbox Route206_Text_PtNpc1, MSGBOX_NPC
 	end
 
 Route206_Text_PtNpc1::
-	.string "This is odd… I heard there were two\n"
-	.string "caves on Route 206.\p"
-	.string "But I can only find one entrance.$"
+	.string "Qué raro… Me dijeron que en la Ruta\n"
+	.string "206 había dos cuevas.\p"
+	.string "Pero solo encuentro una entrada.$"
 
 Route206_EventScript_SNHoneyTree::
 	lock
@@ -250,4 +251,4 @@ Route206_EventScript_PtSign1::
 	end
 
 Route206_Text_PtSign1::
-	.string "Rt. 206 Oreburgh City$"
+	.string "Rt. 206 Ciudad Pirita$"

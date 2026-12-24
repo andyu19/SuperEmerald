@@ -9,5 +9,5 @@ BattleFrontier_ShowCaughtBannedSpeciesEnd:
 
 
 BattleFrontier_DoYouWantToSeeTheListOfCaughtBannedSpecies:
-	.string "Do you want to see the list of\n"
-	.string "Pokémon species you can't bring?$"
+	.string "¿Quieres ver la lista de especies\n"
+	.string "Pokémon que no puedes traer?$"

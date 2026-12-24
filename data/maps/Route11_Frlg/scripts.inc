@@ -6,115 +6,115 @@ Route11_EventScript_DiglettsCaveSign::
 	end
 
 Route11_Text_HugoIntro::
-	.string "Win, lose, or draw!$"
+	.string "¡Victoria, derrota o empate!$"
 
 Route11_Text_HugoDefeat::
-	.string "Atcha!\n"
-	.string "Didn't go my way!$"
+	.string "¡Atchá!\n"
+	.string "¡No me ha salido bien!$"
 
 Route11_Text_HugoPostBattle::
-	.string "Pokémon is life!\n"
-	.string "And to live is to play games!$"
+	.string "¡Los Pokémon son vida!\n"
+	.string "¡Y vivir es jugar!$"
 
 Route11_Text_JasperIntro::
-	.string "Competition!\n"
-	.string "I can't get enough!$"
+	.string "¡La competición!\n"
+	.string "¡Nunca me canso!$"
 
 Route11_Text_JasperDefeat::
-	.string "I had a chance!$"
+	.string "¡Tenía una oportunidad!$"
 
 Route11_Text_JasperPostBattle::
-	.string "You can't be a coward in the world\n"
-	.string "of Pokémon!$"
+	.string "¡En el mundo Pokémon no hay sitio\n"
+	.string "para la cobardía!$"
 
 Route11_Text_EddieIntro::
-	.string "Let's go, but don't cheat!$"
+	.string "¡Vamos, pero sin trampas!$"
 
 Route11_Text_EddieDefeat::
-	.string "Huh?\n"
-	.string "That's not right!$"
+	.string "¿Eh?\n"
+	.string "¡No puede ser!$"
 
 Route11_Text_EddiePostBattle::
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "Hice lo que pude.\n"
+	.string "No me arrepiento.$"
 
 Route11_Text_BraxtonIntro::
-	.string "Careful!\n"
-	.string "I'm laying down some cables!$"
+	.string "¡Cuidado!\n"
+	.string "¡Estoy tendiendo cables!$"
 
 Route11_Text_BraxtonDefeat::
-	.string "That was electric!$"
+	.string "¡Eso ha sido electrizante!$"
 
 Route11_Text_BraxtonPostBattle::
-	.string "Spread the word to save energy!$"
+	.string "¡Corre la voz: hay que ahorrar energía!$"
 
 Route11_Text_DillonIntro::
-	.string "I just became a trainer.\n"
-	.string "But, I think I can win.$"
+	.string "Acabo de empezar como Entrenador,\n"
+	.string "pero creo que puedo ganar.$"
 
 Route11_Text_DillonDefeat::
-	.string "My Pokémon couldn't win…\n"
-	.string "Haven't they grown enough?$"
+	.string "Mis Pokémon no han podido ganar…\n"
+	.string "¿Les falta crecer?$"
 
 Route11_Text_DillonPostBattle::
-	.string "What now?\n"
-	.string "Leave me alone!$"
+	.string "¿Y ahora qué?\n"
+	.string "¡Déjame en paz!$"
 
 Route11_Text_DirkIntro::
-	.string "Fwahaha!\n"
-	.string "I have never lost!$"
+	.string "¡Juajajá!\n"
+	.string "¡Nunca he perdido!$"
 
 Route11_Text_DirkDefeat::
-	.string "My first loss!$"
+	.string "¡Mi primera derrota!$"
 
 Route11_Text_DirkPostBattle::
-	.string "You were just lucky, that's all.$"
+	.string "Has tenido suerte, nada más.$"
 
 Route11_Text_DarianIntro::
-	.string "I have never won before…$"
+	.string "Nunca he ganado…$"
 
 Route11_Text_DarianDefeat::
-	.string "I saw this coming…$"
+	.string "Lo veía venir…$"
 
 Route11_Text_DarianPostBattle::
-	.string "I was unlucky, as always.$"
+	.string "Mala suerte, como siempre.$"
 
 Route11_Text_YasuIntro::
-	.string "I'm the best in my class.\n"
-	.string "I train every morning.$"
+	.string "Soy el mejor de mi clase.\n"
+	.string "Entreno todas las mañanas.$"
 
 Route11_Text_YasuDefeat::
-	.string "Darn!\n"
-	.string "My Pokémon need to be stronger!$"
+	.string "¡Porras! ¡Mis Pokémon tienen que\n"
+	.string "ser más fuertes!$"
 
 Route11_Text_YasuPostBattle::
-	.string "There's a fat Pokémon that comes\n"
-	.string "down from the mountains.\p"
-	.string "I bet it'd be strong if you can\n"
-	.string "catch it.$"
+	.string "Hay un Pokémon gordo que baja de\n"
+	.string "las montañas.\p"
+	.string "Seguro que es fuerte, si logras\n"
+	.string "atraparlo.$"
 
 Route11_Text_BernieIntro::
-	.string "Watch out for live wires!$"
+	.string "¡Cuidado con los cables pelados!$"
 
 Route11_Text_BernieDefeat::
-	.string "Whoa!\n"
-	.string "You spark plug!$"
+	.string "¡Vaya!\n"
+	.string "¡Echas chispas!$"
 
 Route11_Text_BerniePostBattle::
-	.string "Well, better get back to work.$"
+	.string "Bueno, mejor vuelvo al trabajo.$"
 
 Route11_Text_DaveIntro::
-	.string "I raised my Pokémon carefully.\n"
-	.string "They should be ready by now!$"
+	.string "He criado a mis Pokémon con mimo.\n"
+	.string "¡Ya deberían estar listos!$"
 
 Route11_Text_DaveDefeat::
-	.string "Bye-bye!\n"
-	.string "Thank you, and good-bye!$"
+	.string "¡Adiós!\n"
+	.string "¡Gracias y adiós!$"
 
 Route11_Text_DavePostBattle::
 	.string "Tch…\n"
-	.string "I better go find stronger ones!$"
+	.string "¡Tendré que buscar otros más fuertes!$"
 
 Route11_Text_DiglettsCave::
-	.string "Diglett's Cave$"
+	.string "Cueva Diglett$"
 

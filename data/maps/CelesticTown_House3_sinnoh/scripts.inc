@@ -10,10 +10,10 @@ CelesticTown_House3_EventScript_PtNpc1::
 	end
 
 CelesticTown_House3_Text_PtNpc1_0::
-	.string "Mt. Coronet towers at the center of\n"
-	.string "Sinnoh.\p"
-	.string "In a way, it's the closest place to the\n"
-	.string "sky, and to space, in this region.$"
+	.string "El Monte Corona se alza en el\n"
+	.string "centro de Sinnoh.\p"
+	.string "En cierto modo, es el lugar de la región\n"
+	.string "más cercano al cielo y al espacio.$"
 
 CelesticTown_House3_EventScript_PtNpc2::
 	lock
@@ -23,5 +23,5 @@ CelesticTown_House3_EventScript_PtNpc2::
 	end
 
 CelesticTown_House3_Text_PtNpc2_0::
-	.string "If I climb on top of Mt. Coronet, will I\n"
-	.string "be able to see all of Sinnoh?$"
+	.string "Si subo a la cima del Monte Corona,\n"
+	.string "¿podré ver todo Sinnoh?$"

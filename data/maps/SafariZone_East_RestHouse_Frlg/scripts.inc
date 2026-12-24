@@ -14,14 +14,14 @@ SafariZone_East_RestHouse_EventScript_BaldingMan::
 	end
 
 SafariZone_East_Text_HowManyDidYouCatch::
-	.string "How many did you catch?\n"
-	.string "I'm bushed from the effort!$"
+	.string "¿Cuántos has atrapado?\n"
+	.string "¡Estoy agotado del esfuerzo!$"
 
 SafariZone_East_Text_CaughtChanseyAllWorthwhile::
-	.string "I caught a Chansey!\p"
-	.string "That makes this all worthwhile.$"
+	.string "¡He atrapado un Chansey!\p"
+	.string "Con eso ya ha merecido la pena.$"
 
 SafariZone_East_Text_TiredFromAllTheFun::
-	.string "Whew!\n"
-	.string "I'm tired from all the fun!$"
+	.string "¡Uf! ¡Estoy agotada de tanto\n"
+	.string "divertirme!$"
 

@@ -16,30 +16,29 @@ FloaromaTown_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 FloaromaTown_PokemonCenter_1F_Text_PtNpc1::
-	.string "The Valley Windworks keeps the power\n"
-	.string "running smoothly these days.\p"
-	.string "There was some trouble there once,\n"
-	.string "but it's all fixed now.$"
+	.string "Últimamente el Valle Eólico da energía\n"
+	.string "sin ningún problema.\p"
+	.string "Una vez hubo jaleo por allí,\n"
+	.string "pero ya está todo arreglado.$"
 
 FloaromaTown_PokemonCenter_1F_EventScript_PtNpc2::
 	msgbox FloaromaTown_PokemonCenter_1F_Text_PtNpc2, MSGBOX_NPC
 	end
 
 FloaromaTown_PokemonCenter_1F_Text_PtNpc2::
-	.string "I had a battle the other day, and my\n"
-	.string "Pokémon's HP got low.\p"
-	.string "I thought we were done for.\p"
-	.string "And then, all of a sudden, my Pokémon\n"
-	.string "ate the Berry it was holding! Whew!$"
+	.string "El otro día, en un combate,\n"
+	.string "a mi Pokémon le quedaban pocos PS.\p"
+	.string "Pensé que estábamos acabados.\p"
+	.string "Y, de repente, ¡se comió la Baya\n"
+	.string "que llevaba! ¡Uf!$"
 
 FloaromaTown_PokemonCenter_1F_EventScript_PtNpc3::
 	msgbox FloaromaTown_PokemonCenter_1F_Text_PtNpc3, MSGBOX_NPC
 	end
 
 FloaromaTown_PokemonCenter_1F_Text_PtNpc3::
-	.string "If you've got Pokémon with you, it's\n"
-	.string "safe for even a kid like you to go off\l"
-	.string "traveling alone.$"
+	.string "Con Pokémon a tu lado, puedes viajar\n"
+	.string "sin peligro aunque seas joven.$"
 
 SE_FloaromaTown_PC_OnTransition::
 	setrespawn HEAL_LOCATION_FLOAROMA_TOWN_SINNOH

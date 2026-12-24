@@ -23,14 +23,13 @@ DarkCave2_EventScript_BlackGlasses::
 	end
 
 DarkCave2_Text_Nerd::
-    .string "Whoa! You startled me there!\p"
-    .string "I had my BLACK-GLASSES on, so I\n"
-    .string "didn't notice you at all.\p"
-    .string "What am I doing here?\p"
-    .string "Hey, don't you worry about it.\p"
-    .string "I'll give you a pair of BLACK-\n"
-    .string "GLASSES, so forget you saw me,\n"
-    .string "OK?$"
+    .string "¡Ay! ¡Qué susto me has dado!\p"
+    .string "Llevaba puestas las GAFAS DE SOL\n"
+    .string "y no te había visto.\p"
+    .string "¿Que qué hago aquí?\p"
+    .string "Eh, no es asunto tuyo.\p"
+    .string "Te doy unas GAFAS DE SOL y tú olvidas\n"
+    .string "que me has visto, ¿vale?$"
 
 DarkCave2_EventScript_BlackGlassesGot::
 	msgbox DarkCave2_Text_Nerd2, MSGBOX_DEFAULT
@@ -39,5 +38,5 @@ DarkCave2_EventScript_BlackGlassesGot::
 	end
 
 DarkCave2_Text_Nerd2::
-    .string "BLACK-GLASSES ups the power of\n"
-    .string "DARK-type moves.$"
+    .string "Las GAFAS DE SOL potencian los\n"
+    .string "movimientos de tipo SINIESTRO.$"

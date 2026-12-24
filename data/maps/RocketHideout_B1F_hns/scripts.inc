@@ -18,10 +18,11 @@ RocketHideout_B1F_EventScript_DummyPanel::
 	end
 
 RocketHideout_B1F_Text_NothingThere::
-	.string "A strange panel… Nothing here.$"
+	.string "Un panel extraño… Aquí no hay nada.$"
 
 RocketHideout_B1F_Text_SecretSwitch::
-    .string "A secret switch! Better press it.$"
+    .string "¡Un interruptor secreto!\n"
+    .string "Mejor lo pulsas.$"
 
 SE_J_RocketHideout_B1F_hns_RocketHideout_B1F_EventScript_Switch::
 	msgbox RocketHideout_B1F_Text_SecretSwitch, MSGBOX_SIGN
@@ -32,4 +33,4 @@ RocketHideout_B1F_EventScript_Persian::
 	end
 
 RocketHideout_B1F_Text_SecurityCameraStatue::
-    .string "It's a Persian statue…$"
+    .string "Es una estatua de Persian…$"

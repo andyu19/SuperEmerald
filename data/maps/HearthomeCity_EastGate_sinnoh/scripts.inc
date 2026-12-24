@@ -10,8 +10,8 @@ HearthomeCity_EastGate_EventScript_PtNpc1::
 	end
 
 HearthomeCity_EastGate_Text_PtNpc1_0::
-	.string "You can take a cute Pokémon out for a\n"
-	.string "stroll in Amity Square.$"
+	.string "Puedes pasear con un Pokémon lindo\n"
+	.string "por la Plaza Amistad.$"
 
 HearthomeCity_EastGate_EventScript_PtNpc2::
 	lock
@@ -21,7 +21,7 @@ HearthomeCity_EastGate_EventScript_PtNpc2::
 	end
 
 HearthomeCity_EastGate_Text_PtNpc2_0::
-	.string "I'm appalled! They refused entry to my\n"
-	.string "Pokémon!\p"
-	.string "Oh, my poor Gyarados and Steelix! This\n"
-	.string "is discrimination!$"
+	.string "¡Qué indignación!\n"
+	.string "¡No han dejado entrar a mis Pokémon!\p"
+	.string "¡Oh, mis pobres Gyarados y Steelix!\n"
+	.string "¡Esto es discriminación!$"

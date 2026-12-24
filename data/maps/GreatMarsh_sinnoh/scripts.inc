@@ -10,11 +10,11 @@ GreatMarsh_EventScript_PtNpc1::
 	end
 
 GreatMarsh_Text_PtNpc1_0::
-	.string "Go upstairs in the Observatory before\n"
-	.string "you start your Safari Game.\p"
-	.string "Check the marsh with the binoculars to\n"
-	.string "see where the Pokémon you want\p"
-	.string "happen to be. That's how you win!$"
+	.string "Sube al Mirador antes de empezar\n"
+	.string "el Safari.\p"
+	.string "Mira el pantano con los prismáticos\n"
+	.string "para ver dónde están los Pokémon que\p"
+	.string "quieres. ¡Así se triunfa!$"
 
 GreatMarsh_EventScript_PtNpc2::
 	lock
@@ -24,9 +24,8 @@ GreatMarsh_EventScript_PtNpc2::
 	end
 
 GreatMarsh_Text_PtNpc2_0::
-	.string "The Pokémon you see here are\n"
-	.string "different from day to day. Don't you\l"
-	.string "think so?$"
+	.string "Los Pokémon que se ven aquí cambian\n"
+	.string "de un día para otro. ¿No crees?$"
 
 GreatMarsh_EventScript_PtNpc3::
 	lock
@@ -36,15 +35,15 @@ GreatMarsh_EventScript_PtNpc3::
 	end
 
 GreatMarsh_Text_PtNpc3_0::
-	.string "Throwing food at Pokémon makes them\n"
-	.string "more likely to bolt.\p"
-	.string "But when they're eating, it makes them\n"
-	.string "easier to catch.\p"
-	.string "If you throw mud at them, they get\n"
-	.string "harder to catch…\p"
-	.string "But they also get less likely to bolt\n"
-	.string "out of anger.\p"
-	.string "Urgh, what to do…?$"
+	.string "Si lanzas comida a los Pokémon,\n"
+	.string "es más fácil que huyan.\p"
+	.string "Pero mientras comen cuesta menos\n"
+	.string "atraparlos.\p"
+	.string "Si les lanzas barro, cuesta más\n"
+	.string "atraparlos…\p"
+	.string "Pero, del enfado, también es menos\n"
+	.string "probable que huyan.\p"
+	.string "Uf, ¿qué hago…?$"
 
 GreatMarsh_EventScript_PtNpc4::
 	lock
@@ -54,10 +53,9 @@ GreatMarsh_EventScript_PtNpc4::
 	end
 
 GreatMarsh_Text_PtNpc4_0::
-	.string "When you're walking on boggy parts,\n"
-	.string "sometimes you get sucked down.\p"
-	.string "Pokémon may appear while you're\n"
-	.string "struggling to get out, too.$"
+	.string "Al andar por el lodo, a veces te hundes.\p"
+	.string "Y mientras intentas salir pueden\n"
+	.string "aparecer Pokémon.$"
 
 GreatMarsh_EventScript_PtNpc5::
 	lock
@@ -67,17 +65,17 @@ GreatMarsh_EventScript_PtNpc5::
 	end
 
 GreatMarsh_Text_PtNpc5_0::
-	.string "Quick, quick, out in the sticks. To and\n"
-	.string "fro we go, we're quick~?\p"
-	.string "If you're thinking about going deep\n"
-	.string "into the marsh, I recommend you take\p"
-	.string "the Great Marsh Quick Trams.$"
+	.string "Venga, venga, por el barro.\n"
+	.string "De aquí para allá, ¡qué rápido va~!\p"
+	.string "Si piensas ir al fondo del pantano,\n"
+	.string "te recomiendo el\p"
+	.string "Tranvía del Gran Pantano.$"
 
 GreatMarsh_EventScript_PtNpc6::
 	msgbox GreatMarsh_Text_PtNpc6, MSGBOX_NPC
 	end
 
 GreatMarsh_Text_PtNpc6::
-	.string "Do those Shards turn into something\n"
-	.string "good if you collect them?\p"
-	.string "I'll try finding more tomorrow.$"
+	.string "¿Esas Partes se convierten en algo\n"
+	.string "bueno si las reúnes?\p"
+	.string "Mañana intentaré encontrar más.$"

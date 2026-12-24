@@ -14,10 +14,10 @@ MahoganyTown_Shop_EventScript_SetStairs::
 
 
 MahoganyTown_Shop_Text_Granny::
-	.string "I'm sorry, dear. The shop is closed\n"
-	.string "for now.\p"
-	.string "Strange folks used to hang around\n"
-	.string "in the back. It gave me the creeps.$"
+	.string "Lo siento, cielo.\n"
+	.string "La tienda está cerrada por ahora.\p"
+	.string "Antes rondaba por la trastienda gente\n"
+	.string "extraña. Me daba escalofríos.$"
 
 SE_J_MahoganyTown_Shop_hns_MahoganyTown_Shop_EventScript_Granny::
 	msgbox MahoganyTown_Shop_Text_Granny, MSGBOX_NPC

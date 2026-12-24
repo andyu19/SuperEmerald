@@ -6,5 +6,5 @@ TohjoFalls_GiovanniRoom_EventScript_Radio::
 	end
 
 TohjoFalls_GiovanniRoom_Text_RadioObject::
-	.string "A radio…\n"
-	.string "The battery is dead…$"
+	.string "Una radio…\n"
+	.string "No tiene pilas…$"

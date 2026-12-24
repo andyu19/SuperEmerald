@@ -21,14 +21,13 @@ CherryGroveCity_EventScript_Fisherman2::
 	end
 
 CherrygroveCity_Text_MysticWaterGuyAfter::
-	.string "Back to fishing for me, then.$"
+	.string "Pues vuelvo a la pesca.$"
 
 CherrygroveCity_Text_MysticWaterGuyBefore::
-	.string "A Pokémon I caught had an\n"
-	.string "item.\p"
-	.string "I think it's MYSTIC WATER.\p"
-	.string "I don't need it, so do you\n"
-	.string "want it?$"
+	.string "Un Pokémon que atrapé llevaba\n"
+	.string "un objeto.\p"
+	.string "Creo que es AGUA MÍSTICA.\p"
+	.string "A mí no me hace falta, ¿lo quieres?$"
 
 CherryGroveCity_EventScript_Boy::
 	lock
@@ -40,8 +39,8 @@ CherryGroveCity_EventScript_Boy::
 	end
 
 CherrygroveCity_Text_YoungsterNoPokedex::
-	.string "Mr. Pokémon's house is still\n"
-	.string "farther up ahead.$"
+	.string "La casa del Sr.\n"
+	.string "Pokémon está más adelante.$"
 
 CherryGroveCity_EventScript_Boy2::
 	msgbox CherrygroveCity_Text_YoungsterHavePokedex, MSGBOX_DEFAULT
@@ -50,11 +49,11 @@ CherryGroveCity_EventScript_Boy2::
 	end
 
 CherrygroveCity_Text_YoungsterHavePokedex::
-	.string "I battled the trainers on the\n"
-	.string "road.\p"
-	.string "My Pokémon lost. They're a\n"
-	.string "mess! I must take them to a\l"
-	.string "Pokémon CENTER.$"
+	.string "He luchado contra los Entrenadores\n"
+	.string "del camino.\p"
+	.string "¡Mis Pokémon han perdido y están\n"
+	.string "hechos polvo! Tengo que llevarlos\l"
+	.string "a un CENTRO Pokémon.$"
 
 CherryGroveCity_EventScript_Lass::
 	lock
@@ -65,8 +64,8 @@ CherryGroveCity_EventScript_Lass::
 	end
 
 CherrygroveCity_Text_TeacherHaveMapCard::
-	.string "When you're with Pokémon,\n"
-	.string "going anywhere is fun.$"
+	.string "Con los Pokémon, cualquier viaje\n"
+	.string "es divertido.$"
 
 CherryGroveCity_EventScript_Corsola::
 	lock
@@ -79,7 +78,7 @@ CherryGroveCity_EventScript_Corsola::
 	end
 
 CherryGroveCity_Text_Corsola::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Corsola:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Corsola! La!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Corsola:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Corsola! ¡La!$"
 
 CherryGroveCity_EventScript_Staryu::
 	lock
@@ -105,7 +104,7 @@ CherryGroveCity_EventScript_Krabby::
 	end
 
 CherryGroveCity_Text_Krabby::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Krabby:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} KOOOOKEEE!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Krabby:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡COOOOQUIII!$"
 
 CherryGroveCity_EventScript_Sign::
 	lock
@@ -115,6 +114,6 @@ CherryGroveCity_EventScript_Sign::
 	end	
 
 CherrygroveCity_Text_CitySign::
-	.string "Cherrygrove City\p"
-	.string "The City of Cute, Fragrant\n"
-	.string "Flowers$"
+	.string "Ciudad Cerezo\p"
+	.string "La ciudad de las flores lindas\n"
+	.string "y fragantes$"

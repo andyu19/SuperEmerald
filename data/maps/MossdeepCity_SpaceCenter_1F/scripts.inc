@@ -277,149 +277,159 @@ MossdeepCity_SpaceCenter_1F_Movement_MoveGruntFromStairs:
 	step_end
 
 MossdeepCity_SpaceCenter_1F_Text_RocketLaunchImminent:
-	.string "The rocket's launch is imminent!$"
+	.string "¡El lanzamiento del cohete es\n"
+	.string "inminente!$"
 
 MossdeepCity_SpaceCenter_1F_Text_SuccessfulLaunchNumber:
-	.string "The rocket launched safely!\n"
-	.string "That's successful launch no. {STR_VAR_1}!$"
+	.string "¡El cohete ha despegado sin problemas!\n"
+	.string "¡Es el lanzamiento con éxito n.º\l"
+	.string "{STR_VAR_1}!$"
 
 MossdeepCity_SpaceCenter_1F_Text_HaywireButRocketLaunchImminent:
-	.string "I know that things are a little\n"
-	.string "haywire right now, but…\p"
-	.string "The rocket's launch is imminent!$"
+	.string "Sé que ahora mismo las cosas están\n"
+	.string "un poco revueltas, pero…\p"
+	.string "¡El lanzamiento del cohete es\n"
+	.string "inminente!$"
 
 MossdeepCity_SpaceCenter_1F_Text_HaywireButSuccessfulLaunchNumber:
-	.string "I know that things are a little\n"
-	.string "haywire right now, but…\p"
-	.string "The rocket launched safely!\n"
-	.string "That's successful launch no. {STR_VAR_1}!$"
+	.string "Sé que ahora mismo las cosas están\n"
+	.string "un poco revueltas, pero…\p"
+	.string "¡El cohete ha despegado sin problemas!\n"
+	.string "¡Es el lanzamiento con éxito n.º\l"
+	.string "{STR_VAR_1}!$"
 
 MossdeepCity_SpaceCenter_1F_Text_RocketLaunchDemandsPerfection:
-	.string "A rocket launch demands perfection.\n"
-	.string "Not even a 1% margin of error is allowed.\p"
-	.string "Even if it's 99% okay, the whole thing\n"
-	.string "is useless if 1% happens to be no good.\p"
-	.string "Despite that, we never stop trying.\n"
-	.string "Why? It's a dream that never ends.$"
+	.string "El lanzamiento de un\n"
+	.string "cohete exige perfección.\l"
+	.string "No se permite ni un 1 % de error.\p"
+	.string "Aunque el 99 % esté bien,\n"
+	.string "todo es inútil si el 1 % falla.\p"
+	.string "Aun así, nunca dejamos de intentarlo.\n"
+	.string "¿Por qué? Porque es un sueño que\l"
+	.string "nunca acaba.$"
 
 MossdeepCity_SpaceCenter_1F_Text_MagmaHaveSightsOnSpaceCenter:
-	.string "Those Magma thugs have their sights\n"
-	.string "set on our Space Center.\p"
-	.string "But we can't allow anything that minor\n"
-	.string "to interfere with our rocket launch!$"
+	.string "Esos matones del Magma tienen puesto\n"
+	.string "el ojo en nuestro Centro Espacial.\p"
+	.string "¡Pero no podemos dejar que algo\n"
+	.string "tan insignificante interfiera en\l"
+	.string "el lanzamiento!$"
 
 MossdeepCity_SpaceCenter_1F_Text_FoundThisYouCanHaveIt:
-	.string "I was taking a stroll down the beach\n"
-	.string "when I found this.\p"
-	.string "It's not anything I need, so you can\n"
-	.string "have it.$"
+	.string "Estaba paseando por la playa cuando\n"
+	.string "encontré esto.\p"
+	.string "No me hace falta, así que te lo\n"
+	.string "puedes quedar.$"
 
 MossdeepCity_SpaceCenter_1F_Text_HoennFamousForMeteorShowers:
-	.string "The Hoenn region has been famous for \n"
-	.string "its meteor showers for a long time.$"
+	.string "La región de Hoenn es famosa desde\n"
+	.string "hace mucho por sus lluvias de estrellas.$"
 
 MossdeepCity_SpaceCenter_1F_Text_MagmaCantStealFuelTakeThis:
-	.string "Team Magma can't be allowed to steal\n"
-	.string "the rocket fuel.\p"
-	.string "Oh, by the way, you can have this stone\n"
-	.string "I found on the beach.$"
+	.string "No podemos permitir que el Equipo Magma\n"
+	.string "robe el combustible del cohete.\p"
+	.string "Ah, por cierto, puedes quedarte esta\n"
+	.string "piedra que encontré en la playa.$"
 
 MossdeepCity_SpaceCenter_1F_Text_CantStrollOnBeachWithMagma:
-	.string "With Team Magma around, I guess\n"
-	.string "strolls on the beach aren't safe.$"
+	.string "Con el Equipo Magma por aquí, supongo\n"
+	.string "que pasear por la playa no es seguro.$"
 
 MossdeepCity_SpaceCenter_1F_Text_DidPokemonComeFromSpace:
-	.string "Some people claim that Pokémon came\n"
-	.string "from space. Could it be true?$"
+	.string "Hay quien dice que los Pokémon vinieron\n"
+	.string "del espacio. ¿Será verdad?$"
 
 MossdeepCity_SpaceCenter_1F_Text_AquaShouldBeatMagma:
-	.string "Team Aqua should take care of\n"
-	.string "Team Magma!\p"
-	.string "But if they did that, Team Aqua will\n"
-	.string "become bold and brazen, won't they?$"
+	.string "¡El Equipo Aqua debería encargarse\n"
+	.string "del Equipo Magma!\p"
+	.string "Pero, si lo hicieran, el Equipo Aqua se\n"
+	.string "volvería más atrevido y descarado,\l"
+	.string "¿no?$"
 
 MossdeepCity_SpaceCenter_1F_Text_RocketsBoggleMyMind:
-	.string "A giant chunk of metal bursts through\n"
-	.string "the skies and flies into space…\p"
-	.string "It boggles my mind!$"
+	.string "Un pedazo de metal gigante atraviesa\n"
+	.string "el cielo y vuela al espacio…\p"
+	.string "¡Me deja alucinado!$"
 
 MossdeepCity_SpaceCenter_1F_Text_MagmaWantsToSpoilMyDream:
-	.string "A giant chunk of metal bursts through\n"
-	.string "the skies and flies into space…\p"
-	.string "But Team Magma wants to spoil\n"
-	.string "that dream of mine!\p"
-	.string "I'm not having any of that!$"
+	.string "Un pedazo de metal gigante atraviesa\n"
+	.string "el cielo y vuela al espacio…\p"
+	.string "¡Pero el Equipo Magma quiere arruinar\n"
+	.string "ese sueño mío!\p"
+	.string "¡No pienso permitirlo!$"
 
 MossdeepCity_SpaceCenter_1F_Text_StevenMagmaCantBeAllowedToTakeFuel:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}, have you read that\n"
-	.string "proclamation already?\p"
-	.string "Team Magma is coming after the rocket\n"
-	.string "fuel on this island.\p"
-	.string "I don't know what they'd need it for,\n"
-	.string "but they can't be allowed to take it.\p"
-	.string "I'll keep an eye on things for\n"
-	.string "a while longer.\p"
-	.string "In the meantime, why don't you go\n"
-	.string "check out the town?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, ¿ya has leído\n"
+	.string "ese comunicado?\p"
+	.string "El Equipo Magma viene a por el\n"
+	.string "combustible para cohetes de esta isla.\p"
+	.string "No sé para qué lo querrán, pero no\n"
+	.string "podemos permitir que se lo lleven.\p"
+	.string "Yo vigilaré un rato más.\p"
+	.string "Mientras tanto, ¿por qué no vas a\n"
+	.string "ver la ciudad?$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt3Intro:
-	.string "As promised, we've come for\n"
-	.string "the rocket fuel!$"
+	.string "¡Como prometimos, hemos venido a por\n"
+	.string "el combustible del cohete!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt3Defeat:
-	.string "Ran out of fuel…$"
+	.string "Me he quedado sin combustible…$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt3PostBattle:
-	.string "Don't think you're on a roll just\n"
-	.string "because you've beaten me!$"
+	.string "¡No te creas imparable solo porque\n"
+	.string "me hayas ganado!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt1Intro:
-	.string "We gave you fair warning!\n"
-	.string "There's nothing sneaky about us!$"
+	.string "¡Te avisamos como es debido!\n"
+	.string "¡No tenemos nada de traicioneros!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt1Defeat:
-	.string "Grrr…\n"
-	.string "We should've used sneaky treachery…$"
+	.string "Grrr… Deberíamos haber usado\n"
+	.string "alguna traición…$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt1PostBattle:
-	.string "Okay, I get it already! The next time,\n"
-	.string "we'll come unannounced.$"
+	.string "¡Vale, ya lo pillo!\n"
+	.string "La próxima vez vendremos sin avisar.$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt4Intro:
-	.string "The rocket fuel the Space Center has\n"
-	.string "in storage--that's what we're after.\p"
-	.string "We mean to take every last bit of it!$"
+	.string "El combustible para cohetes\n"
+	.string "que guarda el Centro Espacial:\l"
+	.string "eso es lo que buscamos.\p"
+	.string "¡Pensamos llevárnoslo hasta la\n"
+	.string "última gota!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt4Defeat:
-	.string "Please, can you spare some fuel?\n"
-	.string "Even a chintzy cup will do!$"
+	.string "Por favor, ¿nos das un\n"
+	.string "poco de combustible?\l"
+	.string "¡Aunque sea un vasito de nada!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt4PostBattle:
-	.string "What are we going to do with\n"
-	.string "the rocket fuel?\p"
-	.string "How would I know?\n"
-	.string "Ask our leader upstairs!$"
+	.string "¿Qué vamos a hacer con el combustible\n"
+	.string "del cohete?\p"
+	.string "¿Y yo qué sé?\n"
+	.string "¡Pregúntale a nuestro líder, arriba!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt2Intro:
-	.string "Our leader said no one, but no one,\n"
-	.string "gets past me!$"
+	.string "¡Nuestro líder dijo que nadie,\n"
+	.string "pero nadie, pasa de aquí!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt2Defeat:
-	.string "Ack! Ack! Aaack!$"
+	.string "¡Ay! ¡Ay! ¡Aaay!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt2PostBattle:
-	.string "Please, tell our leader that\n"
-	.string "I never abandoned my post.\l"
-	.string "That I stayed to the bitter end…$"
+	.string "Por favor, dile a nuestro líder\n"
+	.string "que nunca abandoné mi puesto.\l"
+	.string "Que me quedé hasta el amargo final…$"
 
 MossdeepCity_SpaceCenter_1F_Text_MagmaIntentToStealNotice:
-	.string "This is…\n"
-	.string "An intent-to-steal notice?\p"
-	.string "“To the staff of the Space Center:\n"
-	.string "How are you? We are doing fine.\p"
-	.string "“We will soon visit you to take your\n"
-	.string "rocket fuel.\p"
-	.string "“Please don't try to stop us.\n"
-	.string "We will take the fuel no matter what.\p"
-	.string "“Let there be more land!\n"
-	.string "                                          Team Magma”$"
+	.string "Esto es… ¿Un aviso de robo?\p"
+	.string "“Al personal del Centro Espacial:\n"
+	.string "¿Cómo están? Nosotros, bien.\p"
+	.string "“Pronto iremos a llevarnos su\n"
+	.string "combustible para cohetes.\p"
+	.string "“Por favor, no intenten detenernos.\n"
+	.string "Nos llevaremos el combustible pase\l"
+	.string "lo que pase.\p"
+	.string "“¡Que haya más tierra!\n"
+	.string "                                Equipo Magma”$"

@@ -22,54 +22,53 @@ MagmaHideout_2F_1R_EventScript_Grunt5::
 	end
 
 MagmaHideout_2F_1R_Text_Grunt14Intro:
-	.string "What, what, what?\p"
-	.string "Only Team Magma members are supposed\n"
-	.string "to be in here!\p"
-	.string "But you're not dressed in Team Magma's\n"
-	.string "uniform…\p"
-	.string "You rouse my suspicion!\n"
-	.string "Battle with me!$"
+	.string "¿Qué, qué, qué?\p"
+	.string "¡Aquí solo pueden estar los miembros\n"
+	.string "del Equipo Magma!\p"
+	.string "Pero no llevas el uniforme del\n"
+	.string "Equipo Magma…\p"
+	.string "¡Me resultas sospechoso!\n"
+	.string "¡Combate conmigo!$"
 
 MagmaHideout_2F_1R_Text_Grunt14Defeat:
-	.string "Aiyiyi…\n"
-	.string "My pride as a Team Magma member…$"
+	.string "Ayayay… Mi orgullo de miembro del\n"
+	.string "Equipo Magma…$"
 
 MagmaHideout_2F_1R_Text_Grunt14PostBattle:
-	.string "If you suffer from chills, you should\n"
-	.string "join Team Magma.$"
+	.string "Si te afecta el frío, deberías unirte\n"
+	.string "al Equipo Magma.$"
 
 MagmaHideout_2F_1R_Text_Grunt3Intro:
-	.string "Hold it right there!\p"
-	.string "You don't really expect me to keep\n"
-	.string "my trap shut and let you waltz by me?$"
+	.string "¡Alto ahí!\p"
+	.string "¿De verdad esperas que me quede\n"
+	.string "callado y te deje pasar tan\l"
+	.string "tranquilamente?$"
 
 MagmaHideout_2F_1R_Text_Grunt3Defeat:
-	.string "Ooh wow!\n"
-	.string "I concede!$"
+	.string "¡Uau! ¡Me rindo!$"
 
 MagmaHideout_2F_1R_Text_Grunt3PostBattle:
-	.string "Maybe it would've been better if I did\n"
-	.string "just let you go unchallenged…$"
+	.string "Quizá habría sido mejor dejarte\n"
+	.string "pasar sin más…$"
 
 MagmaHideout_2F_1R_Text_Grunt4Intro:
-	.string "Ahah!\n"
-	.string "An intruder!$"
+	.string "¡Ajá! ¡Alguien se ha colado!$"
 
 MagmaHideout_2F_1R_Text_Grunt4Defeat:
-	.string "Graaah!$"
+	.string "¡Graaah!$"
 
 MagmaHideout_2F_1R_Text_Grunt4PostBattle:
-	.string "I've already lost.\p"
-	.string "Do I really need to keep running\n"
-	.string "around in a circle?$"
+	.string "Ya he perdido.\p"
+	.string "¿De verdad tengo que seguir dando\n"
+	.string "vueltas en círculo?$"
 
 MagmaHideout_2F_1R_Text_Grunt5Intro:
-	.string "Oh, oh!\n"
-	.string "An intruder!$"
+	.string "¡Oh, oh! ¡Alguien se ha colado!$"
 
 MagmaHideout_2F_1R_Text_Grunt5Defeat:
-	.string "Mutter…$"
+	.string "Grrr…$"
 
 MagmaHideout_2F_1R_Text_Grunt5PostBattle:
-	.string "Actually, I'm no expert at battling…$"
+	.string "La verdad es que no soy muy bueno\n"
+	.string "combatiendo…$"
 

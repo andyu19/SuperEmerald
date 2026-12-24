@@ -8,32 +8,28 @@ Route38_EventScript_Harry::
 	end
 
 Route38_Text_SailorHarryAfter::
-	.string "All kinds of people around\n"
-	.string "the world live happily with\l"
-	.string "Pokémon.$"
+	.string "En todo el mundo, gente de todo tipo\n"
+	.string "vive feliz con los Pokémon.$"
 
 Route38_Text_SailorHarryBeaten::
-	.string "Your skill is world class!$"
+	.string "¡Tu habilidad es de talla mundial!$"
 
 Route38_Text_SailorHarrySeen::
-	.string "I've been overseas, so I\n"
-	.string "know about all sorts of\l"
-	.string "Pokémon!$"
+	.string "¡He estado en el extranjero, así que\n"
+	.string "conozco Pokémon de\l"
+	.string "todo tipo!$"
 
 Route38_Text_LassDana1Seen::
-	.string "You seem to be good at\n"
-	.string "Pokémon.\p"
-	.string "If you are, how about\n"
-	.string "giving me some advice?$"
+	.string "Parece que se te dan bien los Pokémon.\p"
+	.string "Si es así, ¿me das algún consejo?$"
 
 Route38_Text_LassDana1Beaten::
-	.string "I see. So you can battle\n"
-	.string "that way.$"
+	.string "Ya veo. Así también se puede luchar.$"
 
 Route38_Text_LassDanaAfter::
-	.string "I know something good!\p"
-	.string "Moomoo FARM's milk is\n"
-	.string "famous for its flavor.$"
+	.string "¡Yo sé algo bueno!\p"
+	.string "La leche de la GRANJA Mu-mu es\n"
+	.string "famosa por su sabor.$"
 
 SE_J_Route38_hns_Route38_EventScript_Dana::
 	trainerbattle_single TRAINER_DANA_HNS, Route38_Text_LassDana1Seen, Route38_Text_LassDana1Beaten
@@ -47,25 +43,24 @@ Route38_EventScript_Olivia::
 	end
 
 Route38_Text_BeautyOliviaAfter::
-	.string "I brought my empty bottles, but the\n"
-	.string "farmer says Moomoo is sick.\p"
-	.string "I hope she's back on her feet soon.$"
+	.string "Traje mis botellas vacías, pero el\n"
+	.string "granjero dice que Mu-mu está enferma.\p"
+	.string "Ojalá se recupere pronto.$"
 
 Route38_EventScript_OliviaFarmOpen::
 	msgbox Route38_Text_BeautyOliviaFarmOpen, MSGBOX_AUTOCLOSE
 	end
 
 Route38_Text_BeautyOliviaFarmOpen::
-	.string "Moomoo's well again! I bought enough\n"
-	.string "milk to last me all the way home.$"
+	.string "¡Mu-mu ya está bien! He comprado leche\n"
+	.string "de sobra para todo el camino a casa.$"
 
 Route38_Text_BeautyOliviaBeaten::
-	.string "We drink MOOMOO MILK every\n"
-	.string "day.$"
+	.string "Bebemos LECHE MU-MU todos los días.$"
 
 Route38_Text_BeautyOliviaSeen::
-	.string "Don't you think my Pokémon\n"
-	.string "and I are beautiful?$"
+	.string "¿No crees que mis Pokémon y yo\n"
+	.string "somos hermosos?$"
 
 Route38_EventScript_Toby::
 	trainerbattle_single TRAINER_TOBY_HNS, Route38_Text_BirdKeeperTobySeen, Route38_Text_BirdKeeperTobyBeaten
@@ -73,16 +68,16 @@ Route38_EventScript_Toby::
 	end
 
 Route38_Text_BirdKeeperTobyAfter::
-	.string "I plan to train in Cianwood City\n"
-	.string "to teach my Pokémon how to FLY.$"
+	.string "Pienso entrenar en Ciudad Orquídea\n"
+	.string "para enseñar VUELO a mis Pokémon.$"
 
 Route38_Text_BirdKeeperTobyBeaten::
-	.string "I feel like just flying\n"
-	.string "away now.$"
+	.string "Me dan ganas de irme volando\n"
+	.string "ahora mismo.$"
 
 Route38_Text_BirdKeeperTobySeen::
-	.string "Fly high into the sky,\n"
-	.string "my beloved bird Pokémon!$"
+	.string "¡Vuelen alto por el cielo,\n"
+	.string "mis queridos Pokémon ave!$"
 
 Route38_EventScript_Chad::
 	trainerbattle_single TRAINER_CHAD_HNS, Route38_Text_SchoolboyChad1Seen, Route38_Text_SchoolboyChad1Beaten, Route38_EventScript_RegisterChad
@@ -92,11 +87,10 @@ Route38_EventScript_Chad::
 	end
 
 Route38_Text_SchoolboyChadAfter::
-	.string "I have to take so many\n"
-	.string "tests, I don't have much\l"
-	.string "time for Pokémon.\p"
-	.string "So when I do get to play,\n"
-	.string "I really concentrate.$"
+	.string "Tengo tantos exámenes que me queda\n"
+	.string "poco tiempo para los Pokémon.\p"
+	.string "Por eso, cuando puedo jugar,\n"
+	.string "me concentro mucho.$"
 
 Route38_EventScript_RematchChad::
 	trainerbattle_rematch TRAINER_CHAD_HNS, Route38_Text_ChadRematchIntro, Route38_Text_ChadRematchDefeat
@@ -104,19 +98,18 @@ Route38_EventScript_RematchChad::
 	end
 
 Route38_Text_ChadPostRematch::
-	.string "I have to take so many\n"
-	.string "tests, I don't have much\l"
-	.string "time for Pokémon.\p"
-	.string "So when I do get to play,\n"
-	.string "I really concentrate.$"
+	.string "Tengo tantos exámenes que me queda\n"
+	.string "poco tiempo para los Pokémon.\p"
+	.string "Por eso, cuando puedo jugar,\n"
+	.string "me concentro mucho.$"
 
 Route38_Text_ChadRematchDefeat::
-	.string "I didn't study enough,\n"
-	.string "I guess.$"
+	.string "Supongo que no he\n"
+	.string "estudiado bastante.$"
 
 Route38_Text_ChadRematchIntro::
-	.string "Let me try something\n"
-	.string "I learned today.$"
+	.string "Déjame probar algo que\n"
+	.string "he aprendido hoy.$"
 
 Route38_EventScript_RegisterChad::
 	special PlayerFaceTrainerAfterBattle
@@ -127,19 +120,18 @@ Route38_EventScript_RegisterChad::
 	end
 
 Route38_Text_ChadRegister::
-	.string "I have to take so many\n"
-	.string "tests, I don't have much\l"
-	.string "time for Pokémon.\p"
-	.string "So when I do get to play,\n"
-	.string "I really concentrate.$"
+	.string "Tengo tantos exámenes que me queda\n"
+	.string "poco tiempo para los Pokémon.\p"
+	.string "Por eso, cuando puedo jugar,\n"
+	.string "me concentro mucho.$"
 
 Route38_Text_SchoolboyChad1Beaten::
-	.string "I didn't study enough,\n"
-	.string "I guess.$"
+	.string "Supongo que no he\n"
+	.string "estudiado bastante.$"
 
 Route38_Text_SchoolboyChad1Seen::
-	.string "Let me try something\n"
-	.string "I learned today.$"
+	.string "Déjame probar algo que\n"
+	.string "he aprendido hoy.$"
 
 Route38_EventScript_Valerie::
 	trainerbattle_single TRAINER_VALERIE_HNS, Route38_Text_BeautyValerieSeen, Route38_Text_BeautyValerieBeaten
@@ -147,17 +139,14 @@ Route38_EventScript_Valerie::
 	end
 
 Route38_Text_BeautyValerieAfter::
-	.string "When I see Pokémon, it\n"
-	.string "seems to soothe my nerves.$"
+	.string "Ver Pokémon me calma los nervios.$"
 
 Route38_Text_BeautyValerieBeaten::
-	.string "I'm glad I got to see\n"
-	.string "your Pokémon!$"
+	.string "¡Qué bien haber visto tus Pokémon!$"
 
 Route38_Text_BeautyValerieSeen::
-	.string "Hi! Aren't you a cute\n"
-	.string "trainer!\p"
-	.string "May I see your Pokémon?$"
+	.string "¡Hola! ¡Qué ricura!\p"
+	.string "¿Puedo ver tus Pokémon?$"
 
 Route38_EventScript_Item_LaxIncense::
 	finditem ITEM_LAX_INCENSE
@@ -171,8 +160,8 @@ Route38_EventScript_Sign1::
 	end
 
 Route38_Text_Sign::
-	.string "Route 38\p"
-	.string "Olivine City - Ecruteak City$"
+	.string "Ruta 38\p"
+	.string "Ciudad Olivo - Ciudad Iris$"
 
 Route38_EventScript_Sign2::
 	lock
@@ -182,6 +171,6 @@ Route38_EventScript_Sign2::
 	end
 
 Route38_Text_WaterSign::
-	.string "NO SWIMMING OR FISHING.\n"
-	.string "WATER FOR FARMING ONLY.\p"
-	.string "-Ecruteak COUNCIL$"
+	.string "PROHIBIDO NADAR O PESCAR.\n"
+	.string "AGUA SOLO PARA RIEGO.\p"
+	.string "-AYUNTAMIENTO de Iris$"

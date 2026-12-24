@@ -44,12 +44,10 @@ Route18_EastEntrance_2F_EventScript_AlreadyTraded::
 	end
 
 Route18_EastEntrance_2F_Text_PalletTownInWest::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "Pallet Town is in the west.$"
+	.string "A ver qué se ve por los prismáticos…\p"
+	.string "Pueblo Paleta está al oeste.$"
 
 Route18_EastEntrance_2F_Text_PeopleSwimming::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "There are people swimming.$"
+	.string "A ver qué se ve por los prismáticos…\p"
+	.string "Hay gente nadando.$"
 

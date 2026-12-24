@@ -35,27 +35,28 @@ static int BerryFix_TrySetScene(int);
 static void BerryFix_SetScene(int);
 static void BerryFix_HideScene(void);
 
-static const u8 sText_BerryProgramUpdate[] = _("Berry Program Update");
-static const u8 sText_RubySapphire[] = _("Ruby/Sapphire");
-static const u8 sText_Emerald[] = _("Emerald");
-static const u8 sText_BerryProgramWillBeUpdatedPressA[] = _("The Berry Program on your POKéMON\n"
-                                                            "Ruby/Sapphire Game Pak will be updated.\n"
-                                                            "{COLOR RED}{SHADOW LIGHT_RED}Press the A Button.");
-static const u8 sText_EnsureGBAConnectionMatches[] = _("Please ensure the connection of your\n"
-                                                       "Game Boy Advance system matches this.\n"
-                                                       "{COLOR RED}{SHADOW LIGHT_RED}YES: Press the A Button.\n"
-                                                       "NO: Turn off the power and try again.");
-static const u8 sText_TurnOffPowerHoldingStartSelect[] = _("Please turn on the power of POKéMON\n"
-                                                           "Ruby/Sapphire while holding START and\n"
-                                                           "SELECT simultaneously. Then, ensure\n"
-                                                           "the picture above appears.");
-static const u8 sText_TransmittingPleaseWait[] = _("Transmitting. Please wait.\n"
-                                                   "{COLOR RED}{SHADOW LIGHT_RED}Please do not turn off the power or\n"
-                                                   "unplug the Game Boy Advance Game\nLink Cable.");
-static const u8 sText_PleaseFollowInstructionsOnScreen[] = _("Please follow the instructions on your\n"
-                                                             "POKéMON Ruby/Sapphire screen.");
-static const u8 sText_TransmissionFailureTryAgain[] = _("Transmission failure.\n"
-                                                        "{COLOR RED}{SHADOW LIGHT_RED}Please try again.");
+static const u8 sText_BerryProgramUpdate[] = _("Actualización del Programa Bayas");
+static const u8 sText_RubySapphire[] = _("Rubí/Zafiro");
+static const u8 sText_Emerald[] = _("Esmeralda");
+static const u8 sText_BerryProgramWillBeUpdatedPressA[] = _("Se va a actualizar el Programa Bayas\n"
+                                                            "de tu cartucho POKéMON Rubí/Zafiro.\n"
+                                                            "{COLOR RED}{SHADOW LIGHT_RED}Pulsa el Botón A.");
+static const u8 sText_EnsureGBAConnectionMatches[] = _("Comprueba que la conexión de tu Game\n"
+                                                       "Boy Advance es como la de la imagen.\n"
+                                                       "{COLOR RED}{SHADOW LIGHT_RED}SÍ: pulsa el Botón A.\n"
+                                                       "NO: apaga la consola y repite.");
+static const u8 sText_TurnOffPowerHoldingStartSelect[] = _("Enciende POKéMON Rubí/Zafiro\n"
+                                                           "manteniendo pulsados START y SELECT\n"
+                                                           "a la vez. Comprueba que aparece la\n"
+                                                           "imagen de arriba.");
+static const u8 sText_TransmittingPleaseWait[] = _("Transmitiendo. Espera, por favor.\n"
+                                                   "{COLOR RED}{SHADOW LIGHT_RED}No apagues la consola ni desconectes\n"
+                                                   "el cable Game Link de Game Boy\n"
+                                                   "Advance.");
+static const u8 sText_PleaseFollowInstructionsOnScreen[] = _("Sigue las instrucciones de la pantalla\n"
+                                                             "de POKéMON Rubí/Zafiro.");
+static const u8 sText_TransmissionFailureTryAgain[] = _("Fallo en la transmisión.\n"
+                                                        "{COLOR RED}{SHADOW LIGHT_RED}Inténtalo de nuevo.");
 
 static const struct BgTemplate sBerryFixBgTemplates[] = {
     {

@@ -109,69 +109,64 @@ EventScript_GiveProfile:
 	end
 
 Text_IdLoveToHearYourProfile:
-	.string "Hi, glad to meet you!\p"
-	.string "…That's unfriendly of you.\n"
-	.string "How about saying hi back?\p"
-	.string "So, come on, tell me about\n"
-	.string "yourself.\p"
-	.string "I'd love to hear your profile!$"
+	.string "¡Hola, qué alegría conocerte!\p"
+	.string "…Qué poca simpatía.\n"
+	.string "¿Qué tal si me devuelves el saludo?\p"
+	.string "Venga, háblame de ti.\p"
+	.string "¡Me encantaría oír tu perfil!$"
 
 Text_TellMeWhatsYourProfile:
-	.string "Tell me something good about\n"
-	.string "yourself. What's your profile?$"
+	.string "Cuéntame algo bueno de ti.\n"
+	.string "¿Cuál es tu perfil?$"
 
 Text_ExplainProfile:
-	.string "A profile is written using four\n"
-	.string "words or phrases.\p"
-	.string "There're plenty of words to choose\n"
-	.string "from for your profile.\p"
-	.string "The words and phrases are placed\n"
-	.string "in several convenient groups.\p"
-	.string "First, choose a group, then choose\n"
-	.string "a word or phrase.\p"
-	.string "…It's easier than it sounds.\n"
-	.string "Why don't you try it?$"
+	.string "Un perfil se escribe con cuatro\n"
+	.string "palabras o expresiones.\p"
+	.string "Hay muchísimas palabras entre las\n"
+	.string "que elegir para tu perfil.\p"
+	.string "Las palabras y expresiones están\n"
+	.string "organizadas en grupos muy prácticos.\p"
+	.string "Primero elige un grupo y, después,\n"
+	.string "una palabra o expresión.\p"
+	.string "…Es más fácil de lo que parece.\n"
+	.string "¿Por qué no lo pruebas?$"
 
 Text_WhatsYourProfile:
-	.string "What's your profile?$"
+	.string "¿Cuál es tu perfil?$"
 
 Text_DontBeLikeThat:
-	.string "Aww… Don't be like that.\n"
-	.string "You can tell me your profile.$"
+	.string "Jo… No seas así.\n"
+	.string "Puedes contarme tu perfil.$"
 
 Text_DecidedNotTo:
-	.string "Oh, you've decided not to?\n"
-	.string "You're fickle, aren't you?$"
+	.string "Oh, ¿has decidido que no?\n"
+	.string "Qué poco te duran las ideas, ¿eh?$"
 
 Text_HiWeMeetAgain:
-	.string "Hi!\n"
-	.string "We meet again!$"
+	.string "¡Hola! ¡Volvemos a vernos!$"
 
 Text_ChangeYourProfile:
-	.string "Would you like to change your\n"
-	.string "profile?$"
+	.string "¿Quieres cambiar tu perfil?$"
 
 Text_WhatAreYouLikeNow:
-	.string "What are you like now?\n"
-	.string "I'd really like to know.$"
+	.string "¿Cómo eres ahora?\n"
+	.string "Me encantaría saberlo.$"
 
 Text_LikeProfileWayItIs:
-	.string "Okay, you like your profile the\n"
-	.string "way it is.\p"
-	.string "I think so, too.$"
+	.string "Vale, te gusta tu perfil tal y como está.\p"
+	.string "Yo pienso lo mismo.$"
 
 Text_ProfileSaysSomethingAboutYou:
-	.string "Hmhm…\p"
-	.string "Your profile really says something\n"
-	.string "about who you are.\p"
-	.string "Now that I know you better, it \n"
-	.string "makes us better friends than ever!$"
+	.string "Mmm, mmm…\p"
+	.string "Tu perfil dice mucho sobre cómo eres.\p"
+	.string "¡Ahora que te conozco mejor, nuestra\n"
+	.string "amistad es más fuerte que nunca!$"
 
 Text_HeardThatBefore:
-	.string "Oh, I've heard that before…\p"
-	.string "My cousin, who lives far away,\n"
-	.string "always used to say that, I think.$"
+	.string "Oh, eso ya lo había oído antes…\p"
+	.string "Creo que mi prima, que vive muy lejos,\n"
+	.string "lo decía siempre.$"
 
 Text_TellMoreNextTime:
-	.string "Please tell me more about\n"
-	.string "yourself next time!$"
+	.string "¡Cuéntame más cosas de ti la\n"
+	.string "próxima vez!$"

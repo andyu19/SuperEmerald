@@ -7,10 +7,10 @@ Route208_House_EventScript_PtNpc2::
 	end
 
 Route208_House_Text_PtNpc2::
-	.string "Did you know? Soft soil turns dark\n"
-	.string "when it has plenty of water.\p"
-	.string "That's how you know your Berries\n"
-	.string "are growing happily!$"
+	.string "¿Lo sabías? La tierra blanda se\n"
+	.string "oscurece cuando tiene mucha agua.\p"
+	.string "¡Así sabes que tus Bayas crecen\n"
+	.string "a gusto!$"
 
 Route208_House_EventScript_SNMulch::
 	lock
@@ -24,7 +24,7 @@ Route208_House_EventScript_SNMulch::
 	.align 2
 
 Route208_House_Text_SNMulchBye::
-	.string "Grow lots of Berries!$"
+	.string "¡Cultiva muchas Bayas!$"
 
 Route208_House_Mart_SNMulch::
 	.2byte ITEM_GROWTH_MULCH
@@ -34,9 +34,8 @@ Route208_House_Mart_SNMulch::
 	pokemartlistend
 
 Route208_House_Text_SNMulch::
-	.string "Um… Would you like some Mulch? If\n"
-	.string "you're going to grow Berries, Mulch is a\l"
-	.string "good fertilizer.$"
+	.string "Esto… ¿Quieres un poco de Abono?\n"
+	.string "Si vas a cultivar Bayas, te irá muy bien.$"
 
 Route208_House_EventScript_BerryMaster::
 	lock
@@ -55,6 +54,6 @@ Route208_House_EventScript_BerryMaster::
 	end
 
 Route208_House_Text_VisitFloaromaFlowerShop::
-	.string "Be sure to visit the flower shop in\n"
-	.string "Floaroma Town.\p"
-	.string "Let flowers fill the world!$"
+	.string "Pásate por la floristería de Pueblo\n"
+	.string "Aromaflor.\p"
+	.string "¡Que las flores llenen el mundo!$"

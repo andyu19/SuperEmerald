@@ -10,13 +10,13 @@ GoldenrodCity_RadioTower_4F4_EventScript_Fisher::
 	end
 
 GoldenrodCity_RadioTower_4F4_Text_Fisher::
-	.string "I listened to the radio while I was\n"
-	.string "at the RUINS.\p"
-	.string "I heard a strange broadcast there.$"
+	.string "Escuché la radio mientras estaba\n"
+	.string "en las RUINAS.\p"
+	.string "Oí una emisión muy extraña.$"
 
 GoldenrodCity_RadioTower_4F4_Text_DJMaryAfter::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Please tune into me on prof.\n"
-	.string "Oak's Pokémon TALK show!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡No te pierdas la CHARLA\n"
+	.string "Pokémon del Prof. Oak!$"
 
 SE_J_GoldenrodCity_RadioTower_4F_hns_GoldenrodCity_RadioTower_4F4_EventScript_Mary::
 	msgbox GoldenrodCity_RadioTower_4F4_Text_DJMaryAfter, MSGBOX_NPC
@@ -33,7 +33,7 @@ GoldenrodCity_RadioTower_4F4_EventScript_Meowth::
 	end
 
 GoldenrodCity_RadioTower_4F4_Text_Meowth::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Meowth:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Meowth…$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Meowth:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Miau…$"
 
 GoldenrodCity_RadioTower_4F4_EventScript_Sign2::
 	lock
@@ -43,7 +43,7 @@ GoldenrodCity_RadioTower_4F4_EventScript_Sign2::
 	end
 
 GoldenrodCity_RadioTower_4F4_Text_ProductionSign::
-	.string "4F PRODUCTION$"
+	.string "4P PRODUCCIÓN$"
 
 GoldenrodCity_RadioTower_4F4_EventScript_Sign1::
 	lock
@@ -53,4 +53,4 @@ GoldenrodCity_RadioTower_4F4_EventScript_Sign1::
 	end
 
 GoldenrodCity_RadioTower_4F4_Text_Studio2Sign::
-	.string "4F STUDIO 2$"
+	.string "4P ESTUDIO 2$"

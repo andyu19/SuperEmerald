@@ -22,8 +22,7 @@ PokemonLeague_FlintRoom_Text_Defeat::
 	.string "… …\p"
 	.string "… …\p"
 	.string "… …\p"
-	.string "…Whew… …Burnt right down to\n"
-	.string "cinders…$"
+	.string "…Uf… …Reducido a cenizas…$"
 
 PokemonLeague_FlintRoom_EventScript_SNRematchBattle::
 	trainerbattle_no_intro TRAINER_SE_ELITE_FOUR_FLINT_REMATCH, PokemonLeague_FlintRoom_Text_Defeat
@@ -37,13 +36,13 @@ PokemonLeague_FlintRoom_EventScript_Defeated::
 	end
 
 PokemonLeague_FlintRoom_Text_PostBattleSpeech::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Flint:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} … …\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fausto:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} … …\p"
 	.string "… …\p"
 	.string "… …\p"
-	.string "…Keep going…$"
+	.string "…Sigue adelante…$"
 
 PokemonLeague_FlintRoom_Text_IntroSpeech::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Flint:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fausto:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …$"
 
 PokemonLeague_FlintRoom_EventScript_PostBattleSpeech::
 	msgbox PokemonLeague_FlintRoom_Text_PostBattleSpeech, MSGBOX_DEFAULT

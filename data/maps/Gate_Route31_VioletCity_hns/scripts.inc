@@ -11,8 +11,8 @@ Gate_Route31_VioletCity_EventScript_Policeman::
 	end
 
 Gate_Route31_VioletCity_Text_Policeman::
-	.string "Hi there! Did you visit\n"
-	.string "Sprout Tower?$"
+	.string "¡Hola! ¿Has visitado la\n"
+	.string "Torre Bellsprout?$"
 
 Gate_Route31_VioletCity_EventScript_CooltrainerF::
 	lock
@@ -23,6 +23,6 @@ Gate_Route31_VioletCity_EventScript_CooltrainerF::
 	end
 
 Gate_Route31_VioletCity_Text_CooltrainerF::
-	.string "I saw the cutest Pokémon out\n"
-	.string "there.\p"
-	.string "It looked a lot like Pikachu!$"
+	.string "He visto un Pokémon lindísimo\n"
+	.string "ahí fuera.\p"
+	.string "¡Se parecía mucho a Pikachu!$"

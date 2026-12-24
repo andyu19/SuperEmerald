@@ -206,75 +206,70 @@ FuchsiaCity_SafariZone_Entrance_EventScript_ExplainSafariZone::
 	end
 
 FuchsiaCity_SafariZone_Entrance_Text_WelcomeToSafariZone::
-	.string "Welcome to the Safari Zone!$"
+	.string "¡Esta es la Zona Safari!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_PlaySafariGameFor500::
-	.string "For just ¥500, you can play the\n"
-	.string "SAFARI GAME.\p"
-	.string "You can roam the wide-open safari\n"
-	.string "and catch what you like.\p"
-	.string "Would you like to play?$"
+	.string "Por solo 500 ¥ puedes jugar al\n"
+	.string "JUEGO SAFARI.\p"
+	.string "Podrás recorrer el safari y atrapar\n"
+	.string "lo que quieras.\p"
+	.string "¿Quieres jugar?$"
 
 FuchsiaCity_SafariZone_Entrance_Text_ThatllBe500WeOnlyUseSpecialBalls::
-	.string "That'll be ¥500, please!\p"
-	.string "We only use a special kind of \n"
-	.string "Poké Balls here.$"
+	.string "¡Son 500 ¥, por favor!\p"
+	.string "Aquí solo usamos un tipo especial\n"
+	.string "de Poké Ball.$"
 
 FuchsiaCity_SafariZone_Entrance_Text_PlayerReceived30SafariBalls::
-	.string "{PLAYER} received 30 SAFARI BALLS\n"
-	.string "from the attendant.$"
+	.string "¡{PLAYER} recibió 30 SAFARI BALLS\n"
+	.string "del encargado!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_CallYouOnPAWhenYouRunOut::
-	.string "We'll call you on the PA when you\n"
-	.string "run out of time or SAFARI BALLS.\p"
-	.string "Well, I'll wish you the best of\n"
-	.string "luck!$"
+	.string "Te avisaremos por megafonía cuando se\n"
+	.string "te acaben el tiempo o las SAFARI BALLS.\p"
+	.string "¡Te deseo mucha suerte!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_OkayPleaseComeAgain::
-	.string "Okay.\n"
-	.string "Please come again!$"
+	.string "De acuerdo.\n"
+	.string "¡Vuelve cuando quieras!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_OopsNotEnoughMoney::
-	.string "Oops!\n"
-	.string "Not enough money!$"
+	.string "¡Vaya!\n"
+	.string "¡No tienes dinero suficiente!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_GoingToLeaveSafariZoneEarly::
-	.string "Are you going to leave the\n"
-	.string "Safari Zone early?$"
+	.string "¿Vas a salir ya de la Zona Safari?$"
 
 FuchsiaCity_SafariZone_Entrance_Text_PleaseReturnSafariBalls::
-	.string "Please return any SAFARI BALLS\n"
-	.string "you may have left.$"
+	.string "Devuelve las SAFARI BALLS que te\n"
+	.string "queden, por favor.$"
 
 FuchsiaCity_SafariZone_Entrance_Text_GoodLuck::
-	.string "Good luck!$"
+	.string "¡Buena suerte!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_CatchFairShareComeAgain::
-	.string "Did you catch your fair share?\n"
-	.string "Come again!$"
+	.string "¿Has atrapado muchos?\n"
+	.string "¡Vuelve otro día!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_FirstTimeAtSafariZone::
-	.string "Hi! Is it your first time here at\n"
-	.string "the Safari Zone?$"
+	.string "¡Hola! ¿Es tu primera vez en la\n"
+	.string "Zona Safari?$"
 
 FuchsiaCity_SafariZone_Entrance_Text_ExplainSafariZone::
-	.string "The Safari Zone actually has\n"
-	.string "four zones in it.\p"
-	.string "Each zone has different kinds of\n"
-	.string "Pokémon, even some rare ones.\p"
-	.string "Use the supplied SAFARI BALLS to\n"
-	.string "catch them.\p"
-	.string "You can also throw BAIT or ROCKS\n"
-	.string "besides the SAFARI BALLS.\p"
-	.string "If you throw BAIT, the Pokémon\n"
-	.string "becomes less likely to flee, but\l"
-	.string "harder to catch.\p"
-	.string "If you throw ROCKS, the Pokémon\n"
-	.string "becomes more likely to flee, but\l"
-	.string "easier to catch.\p"
-	.string "When you run out of time or SAFARI\n"
-	.string "BALLS, it's game over for you!$"
+	.string "La Zona Safari tiene en realidad\n"
+	.string "cuatro zonas.\p"
+	.string "En cada una hay Pokémon distintos,\n"
+	.string "algunos raros.\p"
+	.string "Usa las SAFARI BALLS para atraparlos.\p"
+	.string "También puedes lanzar CEBO o ROCAS.\p"
+	.string "Si lanzas CEBO, es menos probable\n"
+	.string "que el Pokémon huya, pero cuesta\l"
+	.string "más atraparlo.\p"
+	.string "Si lanzas ROCAS, es más probable que\n"
+	.string "huya, pero cuesta menos atraparlo.\p"
+	.string "¡Cuando se te acaben el tiempo o las\n"
+	.string "SAFARI BALLS, se acabó el juego!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_SorryYoureARegularHere::
-	.string "Sorry, you're a regular here!$"
+	.string "¡Perdona, si vienes mucho por aquí!$"
 

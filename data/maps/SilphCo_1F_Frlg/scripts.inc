@@ -15,11 +15,11 @@ SilphCo_1F_EventScript_FloorSign::
 	end
 
 SilphCo_1F_Text_WelcomePresidentInBoardroom::
-	.string "Welcome.\p"
-	.string "The PRESIDENT is in the boardroom\n"
-	.string "on 11F.$"
+	.string "Hola.\p"
+	.string "El PRESIDENTE está en la sala de\n"
+	.string "juntas, en la 11P.$"
 
 SilphCo_1F_Text_FloorSign::
-	.string "Silph Co. Head Office\n"
-	.string "1F$"
+	.string "Sede central de Silph S.A.\n"
+	.string "1P$"
 

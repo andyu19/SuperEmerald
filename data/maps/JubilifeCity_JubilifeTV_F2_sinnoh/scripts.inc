@@ -7,48 +7,48 @@ JubilifeCity_JubilifeTV_F2_EventScript_PtNpc1::
 	end
 
 JubilifeCity_JubilifeTV_F2_Text_PtNpc1::
-	.string "La la la! I'm practicing for my\n"
-	.string "big performance today!$"
+	.string "¡La la la! ¡Estoy ensayando para mi\n"
+	.string "gran actuación de hoy!$"
 
 JubilifeCity_JubilifeTV_F2_EventScript_PtNpc2::
 	msgbox JubilifeCity_JubilifeTV_F2_Text_PtNpc2, MSGBOX_NPC
 	end
 
 JubilifeCity_JubilifeTV_F2_Text_PtNpc2::
-	.string "The room at the back is our dreamy\n"
-	.string "fitting room.\p"
-	.string "It's closed for redecorating, though.\n"
-	.string "Such a dreamy shame!$"
+	.string "La sala del fondo es nuestro\n"
+	.string "probador de ensueño.\p"
+	.string "Pero está cerrada por reformas.\n"
+	.string "¡Qué lástima de ensueño!$"
 
 JubilifeCity_JubilifeTV_F2_EventScript_PtNpc3::
 	msgbox JubilifeCity_JubilifeTV_F2_Text_PtNpc3, MSGBOX_NPC
 	end
 
 JubilifeCity_JubilifeTV_F2_Text_PtNpc3::
-	.string "I don't know what to do.\p"
-	.string "What Accessories will go well with my\n"
-	.string "dress today?$"
+	.string "No sé qué hacer.\p"
+	.string "¿Qué Accesorios me irán bien hoy\n"
+	.string "con el vestido?$"
 
 JubilifeCity_JubilifeTV_F2_EventScript_PtNpc4::
 	msgbox JubilifeCity_JubilifeTV_F2_Text_PtNpc4, MSGBOX_NPC
 	end
 
 JubilifeCity_JubilifeTV_F2_Text_PtNpc4::
-	.string "That's a fine look!\p"
-	.string "I hope you get into collecting\n"
-	.string "Accessories for your Pokémon!$"
+	.string "¡Qué buen aspecto!\p"
+	.string "¡Espero que te animes a coleccionar\n"
+	.string "Accesorios para tus Pokémon!$"
 
 JubilifeCity_JubilifeTV_F2_EventScript_PtNpc5::
 	msgbox JubilifeCity_JubilifeTV_F2_Text_PtNpc5, MSGBOX_NPC
 	end
 
 JubilifeCity_JubilifeTV_F2_Text_PtNpc5::
-	.string "Ooh, your Pokémon are so very\n"
-	.string "charming! How enchanting!\p"
-	.string "I would love to dress them up in my\n"
-	.string "boudoir and snap a photo…\p"
-	.string "But alas, it is being redecorated!\n"
-	.string "What a shame, don't you think?$"
+	.string "¡Oh, tus Pokémon son tan encantadores!\n"
+	.string "¡Qué delicia!\p"
+	.string "Me encantaría vestirlos en mi tocador\n"
+	.string "y hacerles una foto…\p"
+	.string "Pero, ay, ¡está en reformas!\n"
+	.string "Qué pena, ¿no crees?$"
 
 JubilifeCity_JubilifeTV_F2_EventScript_PtNpc6::
 	lock
@@ -58,7 +58,7 @@ JubilifeCity_JubilifeTV_F2_EventScript_PtNpc6::
 	end
 
 JubilifeCity_JubilifeTV_F2_Text_PtNpc6_0::
-	.string "They display photos from trainers you\n"
-	.string "been mixin' records with, right?\p"
-	.string "I hope you collect yerself some good\n"
-	.string "photos of dressed-up Pokémon!$"
+	.string "Ahí ponen las fotos de la gente con la\n"
+	.string "que has mezclao récords, ¿verdad?\p"
+	.string "¡A ver si reúnes buenas fotos de\n"
+	.string "Pokémon arreglaos!$"

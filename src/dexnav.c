@@ -184,16 +184,16 @@ static const u32 sHiddenMonIconGfx[] = INCGFX_U32("graphics/dexnav/hidden.png", 
 
 // strings
 static const u8 sText_DexNav_NoInfo[] = _("--------");
-static const u8 sText_DexNav_CaptureToSee[] = _("Capture first!");
-static const u8 sText_DexNav_PressRToRegister[] = _("{R_BUTTON}REG. {SELECT_BUTTON}ITEMS");
-static const u8 sText_DexNav_SearchForRegisteredSpecies[] = _("Search {STR_VAR_1}");
-static const u8 sText_DexNav_NotFoundHere[] = _("This Pokémon cannot be found here!");
+static const u8 sText_DexNav_CaptureToSee[] = _("¡Captura antes!");
+static const u8 sText_DexNav_PressRToRegister[] = _("{R_BUTTON}REG. {SELECT_BUTTON}OBJ.");
+static const u8 sText_DexNav_SearchForRegisteredSpecies[] = _("Buscar {STR_VAR_1}");
+static const u8 sText_DexNav_NotFoundHere[] = _("¡Este Pokémon no está aquí!");
 static const u8 sText_ThreeQmarks[] = _("???");
-static const u8 sText_SearchLevel[] = _("SEARCH {LV}. {STR_VAR_1}");
+static const u8 sText_SearchLevel[] = _("BUSCA: {LV}. {STR_VAR_1}");
 static const u8 sText_MonLevel[] = _("{LV}. {STR_VAR_1}");
-static const u8 sText_EggMove[] = _("MOVE: {STR_VAR_1}");
+static const u8 sText_EggMove[] = _("MOV.: {STR_VAR_1}");
 static const u8 sText_HeldItem[] = _("{STR_VAR_1}");
-static const u8 sText_StartExit[] = _("{START_BUTTON} EXIT");
+static const u8 sText_StartExit[] = _("{START_BUTTON} SALIR");
 static const u8 sText_DexNavChain[] = _("{NO} {STR_VAR_1}");
 static const u8 sText_DexNavChainLong[] = _("{NO}{STR_VAR_1}");
 
@@ -2782,13 +2782,13 @@ static void PrintSpeciesHeldItems(enum Species species, bool32 caught)
     FillWindowPixelRect(WINDOW_INFO, PIXEL_FILL(TEXT_COLOR_TRANSPARENT), 0, HA_INFO_Y - 9, 80, CHAIN_BONUS_Y + 14 - (HA_INFO_Y - 9));
     if (common != ITEM_NONE && common == rare)
     {
-        PrintItemLabel(HA_INFO_Y, COMPOUND_STRING("ALWAYS HOLDS"));
-        PrintItemLabel(CHAIN_BONUS_Y, COMPOUND_STRING("ITEMS ON SPECIES"));
+        PrintItemLabel(HA_INFO_Y, COMPOUND_STRING("SIEMPRE LLEVA"));
+        PrintItemLabel(CHAIN_BONUS_Y, COMPOUND_STRING("OBJETOS QUE LLEVA"));
     }
     else
     {
-        PrintItemLabel(HA_INFO_Y, COMPOUND_STRING("MAY HOLD (50%)"));
-        PrintItemLabel(CHAIN_BONUS_Y, COMPOUND_STRING("RARELY (5%)"));
+        PrintItemLabel(HA_INFO_Y, COMPOUND_STRING("A VECES (50%)"));
+        PrintItemLabel(CHAIN_BONUS_Y, COMPOUND_STRING("RARO (5%)"));
     }
     if (species == SPECIES_NONE)
     {

@@ -53,17 +53,17 @@ OreburghCity_Mart_EventScript_PtNpc1::
 	end
 
 OreburghCity_Mart_Text_PtNpc1::
-	.string "The badges that Pokémon gyms give\n"
-	.string "you are a measure of a TRAINER's worth.\p"
-	.string "By getting more badges, you get to\n"
-	.string "buy more items in POKé MARTs.$"
+	.string "Las Medallas que dan los Gimnasios\n"
+	.string "miden la valía de un ENTRENADOR.\p"
+	.string "Cuantas más tengas, más objetos podrás\n"
+	.string "comprar en las TIENDAS POKé.$"
 
 OreburghCity_Mart_EventScript_PtNpc2::
 	msgbox OreburghCity_Mart_Text_PtNpc2, MSGBOX_NPC
 	end
 
 OreburghCity_Mart_Text_PtNpc2::
-	.string "The POKÉ MART is staffed by a lady and\n"
-	.string "a young fellow.\p"
-	.string "They offer different kinds of\n"
-	.string "merchandise. Did you know?$"
+	.string "En la TIENDA POKé atienden una\n"
+	.string "señora y un joven.\p"
+	.string "Cada cual vende cosas distintas.\n"
+	.string "¿Lo sabías?$"

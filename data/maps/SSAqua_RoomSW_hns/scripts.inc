@@ -8,17 +8,17 @@ SSAqua_RoomSW_EventScript_Cassie::
 	end
 
 SSAqua_RoomSW_Text_BeautyCassieAfterBattle::
-    .string "A voyage is best for getting over\n"
-    .string "a broken heart.\p"
-    .string "But a FAST SHIP trip is too short\n"
-    .string "for grieving.$"
+    .string "No hay nada como viajar en barco para\n"
+    .string "curar un corazón roto.\p"
+    .string "Pero un viaje en FERRY es demasiado\n"
+    .string "corto para llorar las penas.$"
 
 SSAqua_RoomSW_Text_BeautyCassieBeaten::
-    .string "My heart weeps…$"
+    .string "Me llora el corazón…$"
 
 SSAqua_RoomSW_Text_BeautyCassieSeen::
-    .string "I'm trying to forget my woes.\n"
-    .string "Let's battle!$"
+    .string "Intento olvidar mis penas.\n"
+    .string "¡Luchemos!$"
 
 SSAqua_RoomSW_EventScript_Clyde::
 	trainerbattle_single TRAINER_CLYDE_HNS, SSAqua_RoomSW_Text_GuitaristClydeSeen, SSAqua_RoomSW_Text_GuitaristClydeBeaten
@@ -26,12 +26,12 @@ SSAqua_RoomSW_EventScript_Clyde::
 	end
 
 SSAqua_RoomSW_Text_GuitaristClydeAfterBattle::
-    .string "Speaking of the RADIO STATION,\n"
-    .string "what's this week's lucky number?$"
+    .string "Hablando de la EMISORA, ¿cuál es el\n"
+    .string "número de la suerte esta semana?$"
 
 SSAqua_RoomSW_Text_GuitaristClydeBeaten::
-    .string "Yowza! Total distortion!$"
+    .string "¡Yuju! ¡Distorsión total!$"
 
 SSAqua_RoomSW_Text_GuitaristClydeSeen::
-    .string "I'm going to audition my songs\n"
-    .string "at Goldenrod's RADIO STATION.$"
+    .string "Voy a presentar mis canciones en\n"
+    .string "la EMISORA de Trigal.$"

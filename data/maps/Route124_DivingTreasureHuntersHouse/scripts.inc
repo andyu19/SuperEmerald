@@ -284,55 +284,54 @@ Route124_DivingTreasureHuntersHouse_EventScript_ShardTradeBoard::
 	end
 
 Route124_DivingTreasureHuntersHouse_Text_Greeting:
-	.string "I'm the DIVING TREASURE HUNTER!\p"
-	.string "I'm the awesome dude who makes\n"
-	.string "deep-sea dives to gather treasures\l"
-	.string "resting at the bottom.$"
+	.string "¡Soy el CAZATESOROS SUBMARINO!\p"
+	.string "El tipo genial que bucea hasta las\n"
+	.string "profundidades para recoger los tesoros\l"
+	.string "que descansan en el fondo.$"
 
 Route124_DivingTreasureHuntersHouse_Text_HaveYouSeenAnyShards:
-	.string "Tell me, have you seen any SHARDS of\n"
-	.string "tools made in ancient times?$"
+	.string "Dime, ¿has visto alguna PARTE de\n"
+	.string "herramientas hechas en la antigüedad?$"
 
 Route124_DivingTreasureHuntersHouse_Text_YouHaventGotAnyShards:
-	.string "You haven't got any treasures\n"
-	.string "for me…\p"
-	.string "If you see any SHARDS, like the Red\n"
-	.string "SHARD, you've got to trade it with me!$"
+	.string "No tienes ningún tesoro para mí…\p"
+	.string "Si ves alguna PARTE, como la PARTE ROJA,\n"
+	.string "¡tienes que cambiármela!$"
 
 Route124_DivingTreasureHuntersHouse_Text_ThatsAShardIllTradeYou:
-	.string "Oh, hey! That…\n"
-	.string "That's a SHARD! I'm looking for those!\p"
-	.string "Oh, man, you've got to trade that\n"
-	.string "with me! I'll give you something good!$"
+	.string "¡Oh, eh! Eso… ¡Eso es una PARTE!\n"
+	.string "¡Las estoy buscando!\p"
+	.string "¡Ay, tienes que cambiármela!\n"
+	.string "¡Te daré algo bueno!$"
 
 Route124_DivingTreasureHuntersHouse_Text_WhatDoYouWantToTrade:
-	.string "What do you want to trade?$"
+	.string "¿Qué quieres cambiar?$"
 
 Route124_DivingTreasureHuntersHouse_Text_YoullTradeShardForStone:
-	.string "You'll trade your {STR_VAR_1} for\n"
-	.string "my {STR_VAR_2}, then?$"
+	.string "Entonces, ¿me cambias tu\n"
+	.string "{STR_VAR_1}\l"
+	.string "por mi {STR_VAR_2}?$"
 
 Route124_DivingTreasureHuntersHouse_Text_ItsADeal:
-	.string "It's a done deal!\n"
-	.string "Use that wisely!$"
+	.string "¡Trato hecho! ¡Úsala con cabeza!$"
 
 Route124_DivingTreasureHuntersHouse_Text_TradeSomethingElse:
-	.string "Do you want to trade something else?$"
+	.string "¿Quieres cambiar algo más?$"
 
 Route124_DivingTreasureHuntersHouse_Text_BagFull:
-	.string "Whoops, your Bag's full.\n"
-	.string "Get rid of some items, friend!$"
+	.string "Uy, tu Mochila está llena.\n"
+	.string "¡Deshazte de algunos objetos!$"
 
 Route124_DivingTreasureHuntersHouse_Text_ComeBackIfYouChangeMind:
-	.string "No? That's a downer.\n"
-	.string "Well, if you change your mind, come back.$"
+	.string "¿No? Qué bajón.\n"
+	.string "Bueno, si cambias de idea, vuelve.$"
 
 Route124_DivingTreasureHuntersHouse_Text_ShardTradeBoard:
-	.string "{CLEAR_TO 10}Wanted item{CLEAR_TO 124}Trade item\n"
-	.string "{CLEAR_TO 15}RED SHARD{CLEAR_TO 89}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 123}FIRE STONE{CLEAR_TO 200}\p"
-	.string "{CLEAR_TO 10}Wanted item{CLEAR_TO 124}Trade item\n"
-	.string "{CLEAR_TO 6}YELLOW SHARD{CLEAR_TO 89}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 115}THUNDERSTONE{CLEAR_TO 200}\p"
-	.string "{CLEAR_TO 10}Wanted item{CLEAR_TO 124}Trade item\n"
-	.string "{CLEAR_TO 12}BLUE SHARD{CLEAR_TO 89}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 121}WATER STONE{CLEAR_TO 200}\p"
-	.string "{CLEAR_TO 10}Wanted item{CLEAR_TO 124}Trade item\n"
-	.string "{CLEAR_TO 8}GREEN SHARD{CLEAR_TO 89}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 123}LEAF STONE$"
+	.string "{CLEAR_TO 10}Busco{CLEAR_TO 124}Ofrezco\n"
+	.string "{CLEAR_TO 6}Parte Roja{CLEAR_TO 89}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 112}Piedra Fuego{CLEAR_TO 200}\p"
+	.string "{CLEAR_TO 10}Busco{CLEAR_TO 124}Ofrezco\n"
+	.string "{CLEAR_TO 2}Parte Amarilla{CLEAR_TO 89}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 108}Piedra Trueno{CLEAR_TO 200}\p"
+	.string "{CLEAR_TO 10}Busco{CLEAR_TO 124}Ofrezco\n"
+	.string "{CLEAR_TO 6}Parte Azul{CLEAR_TO 89}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 112}Piedra Agua{CLEAR_TO 200}\p"
+	.string "{CLEAR_TO 10}Busco{CLEAR_TO 124}Ofrezco\n"
+	.string "{CLEAR_TO 6}Parte Verde{CLEAR_TO 89}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 112}Piedra Hoja$"

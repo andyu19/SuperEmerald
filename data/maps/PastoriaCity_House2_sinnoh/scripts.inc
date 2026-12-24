@@ -12,9 +12,9 @@ PastoriaCity_House2_EventScript_SNScarfGuy::
 	end
 
 PastoriaCity_House2_Text_SNScarf::
-	.string "Howdy, there!\p"
-	.string "Let me examine your Pokémon to see if\n"
-	.string "it's worthy of a scarf!$"
+	.string "¡Muy buenas!\p"
+	.string "¡Déjame examinar a tu Pokémon,\n"
+	.string "a ver si merece un pañuelo!$"
 
 PastoriaCity_House2_EventScript_PtNpc2::
 	lock
@@ -24,10 +24,10 @@ PastoriaCity_House2_EventScript_PtNpc2::
 	end
 
 PastoriaCity_House2_Text_PtNpc2_0::
-	.string "My brother's girlfriend is the Massage\n"
-	.string "Girl in Veilstone City.\p"
-	.string "They stay in touch by having Pokémon\n"
-	.string "hold Mail for each other.$"
+	.string "La novia de mi hermano es la Masajista\n"
+	.string "de Ciudad Rocavelo.\p"
+	.string "Se escriben Cartas y las llevan\n"
+	.string "sus Pokémon.$"
 
 PastoriaCity_House2_EventScript_PtNpc3::
 	lock
@@ -38,4 +38,4 @@ PastoriaCity_House2_EventScript_PtNpc3::
 	end
 
 PastoriaCity_House2_Text_PtNpc3_0::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Suuu pasuu!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Suuu pasuu!$"

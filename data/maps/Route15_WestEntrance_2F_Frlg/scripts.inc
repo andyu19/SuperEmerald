@@ -53,42 +53,39 @@ Route15_WestEntrance_2F_EventScript_GetAideRequestInfo::
 	return
 
 Route15_WestEntrance_2F_Text_GiveItemIfCaughtEnough::
-	.string "Hello! I help Prof. Oak survey\n"
-	.string "the Pokémon of Kanto.\p"
-	.string "If your Kanto Pokédex has data\n"
-	.string "on {STR_VAR_1} species, I'm supposed to\l"
-	.string "give you a reward.\p"
-	.string "Prof. Oak entrusted me with the\n"
-	.string "{STR_VAR_2} for you.\p"
-	.string "So, {PLAYER}, let me ask you.\p"
-	.string "Have you gathered data on at least\n"
-	.string "{STR_VAR_1} kinds of Pokémon?$"
+	.string "¡Hola! Ayudo al Prof.\n"
+	.string "Oak a estudiar los Pokémon de Kanto.\p"
+	.string "Si tu Pokédex de Kanto tiene\n"
+	.string "datos de {STR_VAR_1} especies,\l"
+	.string "debo darte un premio.\p"
+	.string "El Prof. Oak me confió esto para ti:\n"
+	.string "{STR_VAR_2}.\p"
+	.string "Así que dime, {PLAYER}.\p"
+	.string "¿Has reunido datos de al menos\n"
+	.string "{STR_VAR_1} especies de Pokémon?$"
 
 Route15_WestEntrance_2F_Text_GreatHereYouGo::
-	.string "Great! You have caught or owned\n"
-	.string "{STR_VAR_3} kinds of Pokémon!\p"
-	.string "Congratulations!\n"
-	.string "Here you go!$"
+	.string "¡Genial! ¡Has atrapado o tenido\n"
+	.string "{STR_VAR_3} especies de Pokémon!\p"
+	.string "¡Enhorabuena! ¡Aquí tienes!$"
 
 Route15_WestEntrance_2F_Text_ReceivedItemFromAide::
-	.string "{PLAYER} received the {STR_VAR_2}\n"
-	.string "from the AIDE.$"
+	.string "¡{PLAYER} recibió {STR_VAR_2}\n"
+	.string "del AYUDANTE!$"
 
 Route15_WestEntrance_2F_Text_ExplainExpShare::
-	.string "You can turn the EXP. SHARE on or\n"
-	.string "off from your KEY ITEMS pocket.\p"
-	.string "While it's on, Pokémon in your party\n"
-	.string "share EXP. even if they don't battle.$"
+	.string "Puedes encender o apagar el REPARTIR\n"
+	.string "EXP desde el bolsillo de OBJETOS CLAVE.\p"
+	.string "Encendido, los Pokémon de tu equipo\n"
+	.string "ganan EXP. aunque no combatan.$"
 
 Route15_WestEntrance_2F_Text_LargeShiningBird::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "A large, shining bird is flying\n"
-	.string "toward the sea.$"
+	.string "A ver qué se ve por los prismáticos…\p"
+	.string "Un ave grande y brillante vuela\n"
+	.string "hacia el mar.$"
 
 Route15_WestEntrance_2F_Text_SmallIslandOnHorizon::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "It looks like a small island on\n"
-	.string "the horizon!$"
+	.string "A ver qué se ve por los prismáticos…\p"
+	.string "¡Parece que hay una islita en el\n"
+	.string "horizonte!$"
 

@@ -43,32 +43,34 @@ VerdanturfTown_BattleTentCorridor_Movement_AttendantEnterDoor:
 @ Leftover text from when this was a Contest Hall in R/S
 @ Unused
 VerdanturfTown_ContestHall_Text_WhichContestYouEntering:
-	.string "Which contest are you entering?\n"
-	.string "Want a piece of advice?\p"
-	.string "In any contest, for example, a CUTE\n"
-	.string "contest, I don't think they judge you\l"
-	.string "only on cuteness in the first round.\p"
-	.string "You need to work out ways for raising\n"
-	.string "Pokémon better.$"
+	.string "¿En qué concurso vas a participar?\n"
+	.string "¿Quieres un consejo?\p"
+	.string "En cualquier concurso, por ejemplo\n"
+	.string "uno de DULZURA, no creo que en la\l"
+	.string "primera ronda te juzguen solo por\l"
+	.string "lo dulce que seas.\p"
+	.string "Tienes que buscar formas de criar\n"
+	.string "mejor a tus Pokémon.$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_RaisedMonToBeCute:
-	.string "I raised my Pokémon to be cute.\p"
-	.string "I found out you can put Pokémon in\n"
-	.string "a contest for cuteness!\p"
-	.string "I'm so glad I raised my Pokémon with\n"
-	.string "loving care…$"
+	.string "He criado a mi Pokémon para que\n"
+	.string "sea dulce.\p"
+	.string "¡Y he descubierto que se puede\n"
+	.string "presentar a un concurso de dulzura!\p"
+	.string "Me alegro tanto de haberlo criado\n"
+	.string "con tanto cariño…$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_MyMonRules:
-	.string "My Pokémon rules!\p"
-	.string "It's cool, tough yet beautiful, cute,\n"
-	.string "and smart. It's complete!\p"
-	.string "I may as well go for wins in every\n"
-	.string "single contest.$"
+	.string "¡Mi Pokémon es lo más!\p"
+	.string "Es carismático, duro y además bello,\n"
+	.string "dulce e ingenioso. ¡Es completo!\p"
+	.string "Ya puestos, voy a ganar todos los\n"
+	.string "concursos.$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_NormalRankStage:
-	.string "Pokémon contests\n"
-	.string "NORMAL RANK STAGE!$"
+	.string "Concursos Pokémon\n"
+	.string "ESCENARIO DE RANGO NORMAL$"
 

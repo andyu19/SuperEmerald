@@ -185,16 +185,16 @@ SE_EventScript_SlateportShips::
 	end
 
 SE_Text_ShipWhere:
-	.string "Where would you like to sail?$"
+	.string "¿Adónde quieres zarpar?$"
 
 SE_Text_ChoiceSevii:
-	.string "Sevii Islands$"
+	.string "Islas Sete$"
 
 SE_Text_ChoiceLilycove:
-	.string "Lilycove$"
+	.string "Calagua$"
 
 SE_Text_ChoiceFrontier:
-	.string "Battle Frontier$"
+	.string "Frente Batalla$"
 
 SE_Text_ChoiceExit:
-	.string "EXIT$"
+	.string "SALIR$"

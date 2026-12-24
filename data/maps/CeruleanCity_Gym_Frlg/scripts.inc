@@ -70,94 +70,89 @@ CeruleanCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 CeruleanCity_Gym_Text_MistyIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Misty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi, you're a new face!\p"
-	.string "Only those trainers who have a\n"
-	.string "policy about Pokémon can turn pro.\p"
-	.string "What is your approach when you\n"
-	.string "catch and train Pokémon?\p"
-	.string "My policy is an all-out offensive\n"
-	.string "with WATER-type Pokémon!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Misty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, tu cara no me suena!\p"
+	.string "Solo llega a profesional quien tiene\n"
+	.string "una táctica con los Pokémon.\p"
+	.string "¿Cuál es la tuya al atraparlos y\n"
+	.string "entrenarlos?\p"
+	.string "¡La mía es atacar a lo loco con\n"
+	.string "Pokémon de tipo AGUA!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 CeruleanCity_Gym_Text_ExplainTM03::
-	.string "TM03 teaches WATER PULSE.\p"
-	.string "Use it on an aquatic Pokémon!$"
+	.string "La MT03 enseña HIDROPULSO.\p"
+	.string "¡Úsala con un Pokémon acuático!$"
 
 CeruleanCity_Gym_Text_ExplainCascadeBadge::
-	.string "The CASCADEBADGE makes all\n"
-	.string "Pokémon up to Lv. 30 obey.\p"
-	.string "That includes even outsiders you\n"
-	.string "got in trades.\p"
-	.string "There's more. You can now use CUT\n"
-	.string "anytime, even out of battle.\p"
-	.string "You can CUT down small trees to\n"
-	.string "open new pathways.\p"
-	.string "You can also have my favorite TM.$"
+	.string "Con la MEDALLA CASCADA te obedecerán\n"
+	.string "todos los Pokémon hasta el Nv. 30.\p"
+	.string "Incluso los que recibas en\n"
+	.string "intercambios.\p"
+	.string "Y hay más. Ya puedes usar CORTE cuando\n"
+	.string "quieras, también fuera del combate.\p"
+	.string "Puedes CORTAR arbolitos y abrir\n"
+	.string "nuevos caminos.\p"
+	.string "Te doy también mi MT favorita.$"
 
 CeruleanCity_Gym_Text_ReceivedTM03FromMisty::
-	.string "{PLAYER} received TM03\n"
-	.string "from Misty.$"
+	.string "¡{PLAYER} recibió la MT03\n"
+	.string "de Misty!$"
 
 CeruleanCity_Gym_Text_BetterMakeRoomForThis::
-	.string "You better make room for this!$"
+	.string "¡Más vale que hagas sitio!$"
 
 CeruleanCity_Gym_Text_MistyDefeat::
-	.string "Wow!\n"
-	.string "You're too much!\p"
-	.string "All right!\p"
-	.string "You can have the CASCADEBADGE to\n"
-	.string "show you beat me.$"
+	.string "¡Vaya! ¡Eres demasiado!\p"
+	.string "¡Muy bien!\p"
+	.string "Toma la MEDALLA CASCADA como prueba\n"
+	.string "de que me has ganado.$"
 
 CeruleanCity_Gym_Text_DianaIntro::
-	.string "What? You?\n"
-	.string "I'm more than good enough for you!\p"
-	.string "Misty won't have to be bothered.$"
+	.string "¿Qué? ¿Tú? ¡Yo me basto y me sobro!\p"
+	.string "No hará falta molestar a Misty.$"
 
 CeruleanCity_Gym_Text_DianaDefeat::
-	.string "You overwhelmed me!$"
+	.string "¡Me has superado!$"
 
 CeruleanCity_Gym_Text_DianaPostBattle::
-	.string "You have to face other trainers\n"
-	.string "to see how good you really are.$"
+	.string "Para saber lo que vales, tienes que\n"
+	.string "medirte con otros Entrenadores.$"
 
 CeruleanCity_Gym_Text_LuisIntro::
-	.string "Splash!\p"
-	.string "I'm first up!\n"
-	.string "Let's do it!$"
+	.string "¡Splash!\p"
+	.string "¡Yo voy primero!\n"
+	.string "¡Vamos allá!$"
 
 CeruleanCity_Gym_Text_LuisDefeat::
-	.string "That can't be!$"
+	.string "¡No puede ser!$"
 
 CeruleanCity_Gym_Text_LuisPostBattle::
-	.string "Misty is a trainer who's going to\n"
-	.string "keep improving.\p"
-	.string "She won't lose to someone like you!$"
+	.string "Misty es una Entrenadora que no\n"
+	.string "deja de mejorar.\p"
+	.string "¡No perderá contra alguien como tú!$"
 
 CeruleanCity_Gym_Text_GymGuyAdvice::
-	.string "Yo!\n"
-	.string "Hey there, champion!\p"
-	.string "Let me give you some advice!\p"
-	.string "The leader, Misty, is a pro who\n"
-	.string "uses WATER-type Pokémon.\p"
-	.string "You can drain all their water with\n"
-	.string "GRASS-type Pokémon.\p"
-	.string "Or, you might use ELECTRIC-type\n"
-	.string "Pokémon and zap them!$"
+	.string "¡Eh! ¡Hola, futura leyenda!\p"
+	.string "¡Te daré un consejo!\p"
+	.string "La Líder, Misty, es una experta en\n"
+	.string "Pokémon de tipo AGUA.\p"
+	.string "Puedes dejarlos secos con Pokémon\n"
+	.string "de tipo PLANTA.\p"
+	.string "¡O freírlos con Pokémon de tipo\n"
+	.string "ELÉCTRICO!$"
 
 CeruleanCity_Gym_Text_WeMakePrettyGoodTeam::
-	.string "You beat Misty!\n"
-	.string "See, what'd I tell ya?\p"
-	.string "You and me, kid, we make a pretty\n"
-	.string "darn-good team!$"
+	.string "¡Has vencido a Misty! ¿Qué te dije?\p"
+	.string "¡Tú y yo hacemos un equipo estupendo!$"
 
 CeruleanCity_Gym_Text_GymStatue::
-	.string "Cerulean POKéMON GYM\n"
-	.string "Leader: Misty\p"
-	.string "Winning Trainers:\n"
-	.string "Red, {RIVAL}$"
+	.string "GIMNASIO POKéMON de Celeste\n"
+	.string "Líder: Misty\p"
+	.string "Entrenadores ganadores:\n"
+	.string "Rojo, {RIVAL}$"
 
 CeruleanCity_Gym_Text_GymStatuePlayerWon::
-	.string "Cerulean POKéMON GYM\n"
-	.string "Leader: Misty\p"
-	.string "Winning Trainers:\n"
-	.string "Red, {RIVAL}, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Celeste Líder:\n"
+	.string "Misty\p"
+	.string "Entrenadores ganadores: Rojo,\n"
+	.string "{RIVAL}, {PLAYER}$"
 

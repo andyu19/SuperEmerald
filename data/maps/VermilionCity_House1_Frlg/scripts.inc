@@ -35,36 +35,36 @@ VermilionCity_House1_EventScript_NoRoomForOldRod::
 	end
 
 VermilionCity_House1_Text_ImFishingGuruDoYouLikeToFish::
-	.string "I'm the FISHING GURU!\p"
-	.string "I simply looove fishing!\n"
-	.string "I can't bear to go without.\p"
-	.string "Tell me, do you like to fish?$"
+	.string "¡Soy el GURÚ DE LA PESCA!\p"
+	.string "¡Me encaaanta pescar!\n"
+	.string "No puedo vivir sin ello.\p"
+	.string "Dime, ¿te gusta la pesca?$"
 
 VermilionCity_House1_Text_TakeThisAndFish::
-	.string "Grand! I like your style.\n"
-	.string "I think we can be friends.\p"
-	.string "Take this and fish, young friend!$"
+	.string "¡Estupendo! Me caes bien.\n"
+	.string "Creo que nos llevaremos bien.\p"
+	.string "¡Toma esto y a pescar!$"
 
 VermilionCity_House1_Text_ReceivedOldRodFromFishingGuru::
-	.string "{PLAYER} received an OLD ROD from\n"
-	.string "the FISHING GURU.$"
+	.string "¡{PLAYER} recibió una CAÑA VIEJA\n"
+	.string "del GURÚ DE LA PESCA!$"
 
 VermilionCity_House1_Text_FishingIsAWayOfLife::
-	.string "Fishing is a way of life!\n"
-	.string "It is like the finest poetry.\p"
-	.string "From the seas to rivers, go out\n"
-	.string "and land the big one, my friend.$"
+	.string "¡La pesca es una forma de vida!\n"
+	.string "Es como la poesía más fina.\p"
+	.string "De los mares a los ríos,\n"
+	.string "sal y captura un buen pez.$"
 
 VermilionCity_House1_Text_OhThatsSoDisappointing::
 	.string "Oh…\n"
-	.string "That's so disappointing…$"
+	.string "Qué decepción…$"
 
 VermilionCity_House1_Text_HowAreTheFishBiting::
-	.string "Hello there, {PLAYER}!\p"
-	.string "How are the fish biting?$"
+	.string "¡Hola, {PLAYER}!\p"
+	.string "¿Qué tal pican los peces?$"
 
 VermilionCity_House1_Text_NoRoomForNiceGift::
-	.string "Oh, no!\p"
-	.string "I had a nice gift for you, but you\n"
-	.string "have no room for it!$"
+	.string "¡Oh, no!\p"
+	.string "¡Tenía un regalo para ti,\n"
+	.string "pero no te cabe!$"
 

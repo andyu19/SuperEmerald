@@ -87,54 +87,50 @@ Route11_EastEntrance_2F_EventScript_GetAideRequestInfo::
 	return
 
 Route11_EastEntrance_2F_Text_GiveItemfinderIfCaught30::
-	.string "Hello! I help Prof. Oak survey\n"
-	.string "the Pokémon of Kanto.\p"
-	.string "If your Kanto Pokédex has data\n"
-	.string "on {STR_VAR_1} species, I'm supposed to\l"
-	.string "give you a reward.\p"
-	.string "Prof. Oak entrusted me with the\n"
-	.string "{STR_VAR_2} for you.\p"
-	.string "So, {PLAYER}, let me ask you.\p"
-	.string "Have you gathered data on at least\n"
-	.string "{STR_VAR_1} kinds of Pokémon?$"
+	.string "¡Hola! Ayudo al Prof.\n"
+	.string "Oak a estudiar los Pokémon de Kanto.\p"
+	.string "Si tu Pokédex de Kanto tiene\n"
+	.string "datos de {STR_VAR_1} especies,\l"
+	.string "debo darte un premio.\p"
+	.string "El Prof. Oak me confió esto para ti:\n"
+	.string "{STR_VAR_2}.\p"
+	.string "Así que dime, {PLAYER}.\p"
+	.string "¿Has reunido datos de al menos\n"
+	.string "{STR_VAR_1} especies de Pokémon?$"
 
 Route11_EastEntrance_2F_Text_GreatHereYouGo::
-	.string "Great! You have caught or owned\n"
-	.string "{STR_VAR_3} kinds of Pokémon!\p"
-	.string "Congratulations!\n"
-	.string "Here you go!$"
+	.string "¡Genial! ¡Has atrapado o tenido\n"
+	.string "{STR_VAR_3} especies de Pokémon!\p"
+	.string "¡Enhorabuena! ¡Aquí tienes!$"
 
 Route11_EastEntrance_2F_Text_ReceivedItemfinderFromAide::
-	.string "{PLAYER} received the {STR_VAR_2}\n"
-	.string "from the AIDE.$"
+	.string "¡{PLAYER} recibió {STR_VAR_2}\n"
+	.string "del AYUDANTE!$"
 
 Route11_EastEntrance_2F_Text_ExplainItemfinder::
-	.string "There are items on the ground that\n"
-	.string "may be hidden from view.\p"
-	.string "Use the DOWSING MACHINE to find\n"
-	.string "hidden items close to you.\p"
-	.string "The machine is a bit limited.\n"
-	.string "It can't pinpoint item locations.\p"
-	.string "What it does is show the direction\n"
-	.string "where the item is.\p"
-	.string "Use it to get your bearings, then\n"
-	.string "search the suspect area by hand.$"
+	.string "En el suelo hay objetos que quizá\n"
+	.string "no se vean.\p"
+	.string "Usa el ZAHORÍ para encontrar los\n"
+	.string "que tengas cerca.\p"
+	.string "La máquina es algo limitada:\n"
+	.string "no indica el lugar exacto.\p"
+	.string "Lo que hace es mostrar en qué\n"
+	.string "dirección está el objeto.\p"
+	.string "Oriéntate con ella y luego busca a\n"
+	.string "mano por la zona.$"
 
 Route11_EastEntrance_2F_Text_BigMonAsleepOnRoad::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "A big Pokémon is asleep on a road!$"
+	.string "A ver qué se ve por los prismáticos…\p"
+	.string "¡Un Pokémon enorme duerme en un camino!$"
 
 Route11_EastEntrance_2F_Text_WhatABreathtakingView::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "What a breathtaking view!$"
+	.string "A ver qué se ve por los prismáticos…\p"
+	.string "¡Qué vista tan impresionante!$"
 
 Route11_EastEntrance_2F_Text_RockTunnelGoodRouteToLavender::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "To get to Lavender Town from\n"
-	.string "Cerulean City…\p"
-	.string "Rock Tunnel appears to be a good\n"
-	.string "route to take.$"
+	.string "A ver qué se ve por los prismáticos…\p"
+	.string "Para ir de Ciudad Celeste a Pueblo\n"
+	.string "Lavanda…\p"
+	.string "Parece que el Túnel Roca es un\n"
+	.string "buen camino.$"
 

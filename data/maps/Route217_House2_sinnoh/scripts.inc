@@ -21,15 +21,15 @@ Route217_House2_EventScript_PtNpc1_IFoundIciclePlate::
 	end
 
 Route217_House2_Text_PtNpc1_1::
-	.string "That ICICLE PLATE, I found that under\n"
-	.string "the snow as well.\p"
-	.string "I'm no expert, but it looks to be of\n"
-	.string "ancient origin.\p"
-	.string "Even as old as the time when Sinnoh\n"
-	.string "came into being…$"
+	.string "Esa TABLA HELADA también la encontré\n"
+	.string "bajo la nieve.\p"
+	.string "No soy ningún experto, pero parece\n"
+	.string "muy antigua.\p"
+	.string "Quizá tanto como la época en que\n"
+	.string "nació Sinnoh…$"
 
 Route217_House2_Text_PtNpc1_2::
-	.string "While I was fighting my way through the\n"
-	.string "blizzard, I found this under the snow.\p"
-	.string "I have no use for it, though.\n"
-	.string "You can have it, my friend.$"
+	.string "Encontré esto bajo la nieve mientras\n"
+	.string "luchaba contra la ventisca.\p"
+	.string "Pero no me sirve de nada.\n"
+	.string "Puedes quedártelo.$"

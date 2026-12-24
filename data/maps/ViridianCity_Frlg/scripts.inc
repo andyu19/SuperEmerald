@@ -236,127 +236,118 @@ ViridianCity_EventScript_DoTutorialBattle::
 	return
 
 ViridianCity_Text_CanCarryMonsAnywhere::
-	.string "Those Poké Balls at your waist!\n"
-	.string "You have Pokémon, don't you?\p"
-	.string "It's great that you can carry and\n"
-	.string "use Pokémon anytime, anywhere.$"
+	.string "¡Esas Poké Balls en tu cintura!\n"
+	.string "Tienes Pokémon, ¿verdad?\p"
+	.string "Es genial poder llevarlos y usarlos en\n"
+	.string "cualquier momento y lugar.$"
 
 ViridianCity_Text_GymClosedWonderWhoLeaderIs::
-	.string "This Pokémon gym is always closed.\p"
-	.string "I wonder who the leader is?$"
+	.string "Este Gimnasio Pokémon siempre\n"
+	.string "está cerrado.\p"
+	.string "¿Quién será el Líder?$"
 
 ViridianCity_Text_ViridiansGymLeaderReturned::
-	.string "Viridian GYM's leader returned!$"
+	.string "¡Ha vuelto el Líder del GIMNASIO\n"
+	.string "de Verde!$"
 
 ViridianCity_Text_WantToKnowAboutCaterpillarMons::
-	.string "You want to know about the two\n"
-	.string "kinds of caterpillar Pokémon?$"
+	.string "¿Quieres saber algo de los dos\n"
+	.string "Pokémon oruga?$"
 
 ViridianCity_Text_OhOkayThen::
-	.string "Oh, okay then!$"
+	.string "¡Ah, pues vale!$"
 
 ViridianCity_Text_ExplainCaterpieWeedle::
-	.string "Caterpie has no poison,\n"
-	.string "but Weedle does.\p"
-	.string "Watch that your Pokémon aren't\n"
-	.string "stabbed by Weedle's POISON STING.$"
+	.string "Caterpie no tiene veneno,\n"
+	.string "pero Weedle sí.\p"
+	.string "Cuidado con su PICOTAZO VENENOSO.$"
 
 ViridianCity_Text_GrandpaHasntHadCoffeeYet::
-	.string "Oh, Grandpa!\n"
-	.string "Don't be so mean!\p"
-	.string "I'm so sorry.\n"
-	.string "He hasn't had his coffee yet.$"
+	.string "¡Oh, abuelo! ¡No seas malo!\p"
+	.string "Lo siento mucho.\n"
+	.string "Todavía no se ha tomado el café.$"
 
 ViridianCity_Text_GoShoppingInPewterOccasionally::
-	.string "I go shopping in Pewter City\n"
-	.string "occasionally.\p"
-	.string "I have to take the winding trail in\n"
-	.string "Viridian Forest when I go.$"
+	.string "A veces voy de compras a Ciudad\n"
+	.string "Plateada.\p"
+	.string "Tengo que cruzar el sendero\n"
+	.string "serpenteante del Bosque Verde.$"
 
 ViridianCity_Text_ThisIsPrivateProperty::
-	.string "I absolutely forbid you from\n"
-	.string "going through here!\p"
-	.string "This is private property!$"
+	.string "¡Te prohíbo terminantemente\n"
+	.string "pasar por aquí!\p"
+	.string "¡Es propiedad privada!$"
 
 ViridianCity_Text_ShowYouHowToCatchMons::
-	.string "Well, now, I've had my coffee, and\n"
-	.string "that's what I need to get going!\p"
-	.string "Hm?\n"
-	.string "What is that red box you have?\p"
-	.string "Ah, so you're working on your\n"
-	.string "Pokédex.\p"
-	.string "Then let me give you a word of\n"
-	.string "advice.\p"
-	.string "Whenever you catch a Pokémon,\n"
-	.string "the Pokédex automatically updates\l"
-	.string "its data.\p"
-	.string "…You don't know how to catch\n"
-	.string "a Pokémon?\p"
-	.string "I suppose I had better show you\n"
-	.string "then!$"
+	.string "¡Bueno, ya me he tomado el café,\n"
+	.string "que es lo que me pone en marcha!\p"
+	.string "¿Mmm? ¿Qué es esa caja roja que llevas?\p"
+	.string "Ah, estás completando la Pokédex.\p"
+	.string "Deja que te dé un consejo.\p"
+	.string "Cada vez que atrapas un Pokémon,\n"
+	.string "sus datos se actualizan solos.\p"
+	.string "…¿No sabes cómo atrapar Pokémon?\p"
+	.string "¡Entonces será mejor que te lo enseñe!$"
 
 ViridianCity_Text_ThatWasEducationalTakeThis::
-	.string "There! Now tell me, that was\n"
-	.string "educational, was it not?\p"
-	.string "And here, take this, too.$"
+	.string "¡Ya está! Ha sido instructivo, ¿verdad?\p"
+	.string "Toma, llévate también esto.$"
 
 ViridianCity_Text_WatchThatToLearnBasics::
-	.string "If there's something you don't\n"
-	.string "understand, watch that.\p"
-	.string "It will teach you about the basics\n"
-	.string "of being a Pokémon trainer.$"
+	.string "Si hay algo que no entiendas, mira eso.\p"
+	.string "Te enseñará lo básico para ser\n"
+	.string "Entrenador Pokémon.$"
 
 ViridianCity_Text_WeakenMonsFirstToCatch::
-	.string "Well, now, I've had my coffee, and\n"
-	.string "that's what I need to get going!\p"
-	.string "But I made it too strong.\n"
-	.string "It gave me a headache…\p"
-	.string "Incidentally, are you filling your\n"
-	.string "Pokédex?\p"
-	.string "At first, focus on weakening the\n"
-	.string "Pokémon before trying to catch it.$"
+	.string "¡Bueno, ya me he tomado el café,\n"
+	.string "que es lo que me pone en marcha!\p"
+	.string "Pero estaba demasiado fuerte.\n"
+	.string "Me duele la cabeza…\p"
+	.string "Por cierto, ¿estás completando\n"
+	.string "la Pokédex?\p"
+	.string "Al principio, céntrate en debilitar a\n"
+	.string "los Pokémon antes de atraparlos.$"
 
 ViridianCity_Text_HowsTeachyTVHelping::
-	.string "Well, now, I've had my coffee, and\n"
-	.string "that's what I need to get going!\p"
-	.string "But I made it too strong.\n"
-	.string "It gave me a headache…\p"
-	.string "Incidentally, is my old TEACHY TV\n"
-	.string "helping you?$"
+	.string "¡Bueno, ya me he tomado el café,\n"
+	.string "que es lo que me pone en marcha!\p"
+	.string "Pero estaba demasiado fuerte.\n"
+	.string "Me duele la cabeza…\p"
+	.string "Por cierto, ¿te sirve mi vieja\n"
+	.string "POKé TELE?$"
 
 ViridianCity_Text_MyGrandsonOnTheShow::
-	.string "Wahaha!\n"
-	.string "It's my grandson on the show!\p"
-	.string "Since he's the one doing the\n"
-	.string "teaching, you're bound to learn.$"
+	.string "¡Juajajá! ¡El del programa es mi nieto!\p"
+	.string "Como enseña él, seguro que aprendes.$"
 
 ViridianCity_Text_TooBusyForTeachyTV::
-	.string "Hm… You're too busy to not even\n"
-	.string "have the time for TEACHY TV…\p"
-	.string "Time is money, and neither should\n"
-	.string "be ill spent…$"
+	.string "Mmm… ¿Ni siquiera tienes tiempo\n"
+	.string "para la POKé TELE?…\p"
+	.string "El tiempo es oro, y ninguno de los\n"
+	.string "dos se debe malgastar…$"
 
 ViridianCity_Text_CitySign::
-	.string "Viridian City \n"
-	.string "The Eternally Green Paradise$"
+	.string "Ciudad Verde \n"
+	.string "El paraíso eternamente verde$"
 
 ViridianCity_Text_CatchMonsForEasierBattles::
-	.string "TRAINER TIPS\p"
-	.string "Catch POKéMON and expand your\n"
-	.string "collection.\p"
-	.string "The more you have, the easier it\n"
-	.string "is to battle.$"
+	.string "PISTAS PARA ENTRENADORES\p"
+	.string "Atrapa POKéMON y amplía tu colección.\p"
+	.string "Cuantos más tengas, más fácil\n"
+	.string "será combatir.$"
 
 ViridianCity_Text_MovesLimitedByPP::
-	.string "TRAINER TIPS\p"
-	.string "The battle moves of POKéMON are\n"
-	.string "limited by their POWER POINTS, PP.\p"
-	.string "To replenish PP, rest your tired\n"
-	.string "POKéMON at a POKéMON CENTER.$"
+	.string "PISTAS PARA ENTRENADORES\p"
+	.string "Los movimientos de los POKéMON están\n"
+	.string "limitados por sus PUNTOS DE PODER,\l"
+	.string "los PP.\p"
+	.string "Para recuperarlos, deja descansar a\n"
+	.string "tus POKéMON en un CENTRO POKéMON.$"
 
 ViridianCity_Text_GymSign::
-	.string "Viridian City POKéMON GYM$"
+	.string "GIMNASIO POKéMON de Ciudad Verde$"
 
 ViridianCity_Text_GymDoorsAreLocked::
-	.string "Viridian GYM's doors are locked…$"
+	.string "Las puertas del GIMNASIO están\n"
+	.string "cerradas…$"
 

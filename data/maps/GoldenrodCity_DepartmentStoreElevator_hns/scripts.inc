@@ -7,5 +7,5 @@ GoldenrodCity_DepartmentStoreElevator_EventScript_Panel::
 	end
 
 GoldenrodCity_DepartmentStoreElevator_Text_Panel::
-	.string "It's the elevator's floor panel.\n"
-	.string "The floor buttons are by each door.$"
+	.string "Es el panel de plantas del ascensor.\n"
+	.string "Los botones están junto a cada puerta.$"

@@ -9,15 +9,15 @@ BlackthornGym_EventScript_Mike::
 	end
 
 BlackthornGym_Text_CooltrainermMikeAfterBattleText::
-    .string "I know my short-comings now.\p"
-    .string "Thanks for showing me!$"
+    .string "Ahora conozco mis defectos.\p"
+    .string "¡Gracias por mostrármelos!$"
 
 BlackthornGym_Text_CooltrainermMikeBeatenText::
-    .string "That's odd.$"
+    .string "Qué raro.$"
 
 BlackthornGym_Text_CooltrainermMikeSeenText::
-    .string "My chance of losing? Not even one\n"
-    .string "percent!$"
+    .string "¿Que yo pierda? ¡No hay ni un uno por\n"
+    .string "ciento de posibilidades!$"
 
 BlackthornGym_EventScript_Paul::
 	trainerbattle_single TRAINER_PAUL_HNS, BlackthornGym_Text_CooltrainermPaulSeenText, BlackthornGym_Text_CooltrainermPaulBeatenText
@@ -25,16 +25,16 @@ BlackthornGym_EventScript_Paul::
 	end
 
 BlackthornGym_Text_CooltrainermPaulAfterBattleText::
-	.string "You know Lance, Clair's cousin?\n"
-	.string "Don't think that gets you any\l"
-	.string "special treatment here!$"
+	.string "¿Conoces a Lance, el primo de Débora?\n"
+	.string "¡No creas que por eso tendrás un\l"
+	.string "trato especial!$"
 
 BlackthornGym_Text_CooltrainermPaulBeatenText::
-    .string "My dragon Pokémon lost?$"
+    .string "¿Han perdido mis Pokémon dragón?$"
 
 BlackthornGym_Text_CooltrainermPaulSeenText::
-    .string "Your first battle against dragons?\p"
-    .string "I'll show you how tough they are!$"
+    .string "¿Es tu primer combate contra dragones?\p"
+    .string "¡Te mostraré lo duros que son!$"
 
 BlackthornGym_EventScript_Lola::
 	trainerbattle_single TRAINER_LOLA_HNS, BlackthornGym_Text_CooltrainerfLolaSeenText, BlackthornGym_Text_CooltrainerfLolaBeatenText
@@ -42,27 +42,26 @@ BlackthornGym_EventScript_Lola::
 	end
 
 BlackthornGym_Text_CooltrainerfLolaAfterBattleText::
-    .string "Dragons are weak against DRAGON-\n"
-    .string "type moves.$"
+    .string "Los dragones son débiles contra los\n"
+    .string "movimientos de tipo DRAGÓN.$"
 
 BlackthornGym_Text_CooltrainerfLolaBeatenText::
-    .string "Way to go!$"
+    .string "¡Así se hace!$"
 
 BlackthornGym_Text_CooltrainerfLolaSeenText::
-    .string "Dragons are sacred Pokémon.\p"
-    .string "They are full of life energy.\p"
-    .string "If you're not serious, you won't\n"
-    .string "be able to beat them.$"
+    .string "Los dragones son Pokémon sagrados.\p"
+    .string "Están llenos de energía vital.\p"
+    .string "Si no vas en serio, no podrás vencerlos.$"
 
 BlackthornGym_Text_ClairIntroText::
-    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clair:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I am Clair.\p"
-    .string "The world's best dragon master.\p"
-    .string "I can hold my own against even the\n"
-    .string "Pokémon League's Elite Four.\p"
-    .string "Do you still want to take me on?\p"
-    .string "…Fine. Let's do it!\p"
-    .string "As a gym leader, I will use my full\n"
-    .string "power against any opponent!$"
+    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Débora:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Soy Débora.\p"
+    .string "La mejor maestra dragón del mundo.\p"
+    .string "Puedo plantarle cara hasta al Alto\n"
+    .string "Mando de la Liga Pokémon.\p"
+    .string "¿Aún quieres enfrentarte a mí?\p"
+    .string "…Bien. ¡Empecemos!\p"
+    .string "¡Como Líder de Gimnasio, usaré todo mi\n"
+    .string "poder contra cualquier rival!$"
 
 SE_J_BlackthornCity_Gym_hns_BlackthornGym_EventScript_Clair::
 	msgbox BlackthornGym_Text_ClairIntroText, MSGBOX_NPC
@@ -78,11 +77,13 @@ BlackthornGym_EventScript_GymGuy::
 	end
 
 BlackthornGym_Text_GuideText::
-	.string "Clair's dragons come from the sea,\n"
-	.string "the land, and the sky.\p"
-	.string "ICE moves work well on Garchomp,\n"
-	.string "but Kingdra can take the cold.\p"
-	.string "Try a DRAGON or FAIRY move on it!$"
+	.string "Los dragones de Débora vienen del mar,\n"
+	.string "de la tierra y del cielo.\p"
+	.string "Los movimientos de HIELO van bien\n"
+	.string "contra Garchomp, pero Kingdra\l"
+	.string "aguanta el frío.\p"
+	.string "¡Prueba con un movimiento de\n"
+	.string "DRAGÓN o de HADA!$"
 
 BlackthornGym_EventScript_GymGuy3::
 	msgbox BlackthornGym_Text_GuideWinText, MSGBOX_DEFAULT
@@ -90,9 +91,8 @@ BlackthornGym_EventScript_GymGuy3::
 	end	
 
 BlackthornGym_Text_GuideWinText::
-	.string "Clair gave you the RISINGBADGE!\p"
-	.string "See that dragon on it? She doesn't\n"
-	.string "give those out lightly.$"
+	.string "¡Débora te ha dado la MEDALLA DRAGÓN!\p"
+	.string "¿Ves ese dragón? No la da así como así.$"
 
 BlackthornGym_EventScript_Fran::
 	trainerbattle_single TRAINER_FRAN_HNS, BlackthornGym_Text_CooltrainerfFranSeenText, BlackthornGym_Text_CooltrainerfFranBeatenText
@@ -100,15 +100,15 @@ BlackthornGym_EventScript_Fran::
 	end
 
 BlackthornGym_Text_CooltrainerfFranAfterBattleText::
-    .string "Uh-oh… Clair is going to be mad…$"
+    .string "Oh, oh… Débora se va a enfadar…$"
 
 BlackthornGym_Text_CooltrainerfFranBeatenText::
-    .string "Awww… I lost…$"
+    .string "Jo… He perdido…$"
 
 BlackthornGym_Text_CooltrainerfFranSeenText::
-    .string "I can't allow a nameless trainer\n"
-    .string "past me!\p"
-    .string "Clair would be livid if I did!$"
+    .string "¡No puedo dejar pasar a alguien\n"
+    .string "sin nombre!\p"
+    .string "¡Débora se pondría furiosa!$"
 
 BlackthornGym_EventScript_Cody::
 	trainerbattle_single TRAINER_CODY_HNS, BlackthornGym_Text_CooltrainermCodySeenText, BlackthornGym_Text_CooltrainermCodyBeatenText
@@ -116,16 +116,16 @@ BlackthornGym_EventScript_Cody::
 	end
 
 BlackthornGym_Text_CooltrainermCodyAfterBattleText::
-    .string "Members of our dragon-user clan\n"
-    .string "can use dragon Pokémon only after\l"
-    .string "our MASTER allows it.$"
+    .string "Los de nuestro clan solo podemos\n"
+    .string "usar Pokémon dragón cuando nuestro\l"
+    .string "MAESTRO lo permite.$"
 
 BlackthornGym_Text_CooltrainermCodyBeatenText::
-    .string "Rats! If only I had a Dragonite!$"
+    .string "¡Porras! ¡Si tuviera un Dragonite…!$"
 
 BlackthornGym_Text_CooltrainermCodySeenText::
-    .string "I just got access to use DRAGON-\n"
-    .string "type Pokémon!$"
+    .string "¡Acaban de darme permiso para usar\n"
+    .string "Pokémon de tipo DRAGÓN!$"
 
 BlackthornGym_EventScript_Statue::
 	lock
@@ -136,9 +136,9 @@ BlackthornGym_EventScript_Statue::
 	end
 
 BlackthornGym_Text_GymStatue::
-	.string "Blackthorn City POKéMON GYM\p"
-	.string "Clair's Certified Trainers:\n"
-	.string "Gold$"
+	.string "GIMNASIO POKéMON de Ciudad Endrino\p"
+	.string "Entrenadores certificados por Débora:\n"
+	.string "Oro$"
 
 BlackthornGym_EventScript_Statue2::
 	msgbox BlackthornGym_Text_GymStatueCertified, MSGBOX_DEFAULT
@@ -147,9 +147,9 @@ BlackthornGym_EventScript_Statue2::
 	end
 
 BlackthornGym_Text_GymStatueCertified::
-	.string "Blackthorn City POKéMON GYM\p"
-	.string "Clair's Certified Trainers:\n"
-	.string "Gold, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Ciudad Endrino\p"
+	.string "Entrenadores certificados por Débora:\n"
+	.string "Oro, {PLAYER}$"
 
 @ Super Emerald: gym puzzle from Heart & Soul
 BlackthornGym_OnLoad::

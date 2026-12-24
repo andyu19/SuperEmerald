@@ -10,166 +10,160 @@ OneIsland_KindleRoad_EventScript_EmberSpaSign::
 	end
 
 OneIsland_KindleRoad_Text_MariaIntro::
-	.string "The weather's gorgeous!\n"
-	.string "Perfect for a battle!$"
+	.string "¡Hace un tiempo precioso!\n"
+	.string "¡Perfecto para combatir!$"
 
 OneIsland_KindleRoad_Text_MariaDefeat::
-	.string "Aiyeeeeh!$"
+	.string "¡Aiiiiih!$"
 
 OneIsland_KindleRoad_Text_MariaPostBattle::
-	.string "Please don't splash my face!\n"
-	.string "You'll ruin the makeup.$"
+	.string "¡No me salpiques la cara!\n"
+	.string "Me estropearás el maquillaje.$"
 
 OneIsland_KindleRoad_Text_AbigailIntro::
-	.string "I'm beginning to get a sunburn…$"
+	.string "Me estoy quemando con este sol…$"
 
 OneIsland_KindleRoad_Text_AbigailDefeat::
-	.string "Oh, you're so awful.$"
+	.string "Oh, qué malas pulgas.$"
 
 OneIsland_KindleRoad_Text_AbigailPostBattle::
-	.string "I like that cap you have.\n"
-	.string "Maybe I should wear one, too…$"
+	.string "Me gusta esa gorra.\n"
+	.string "Quizá debería ponerme una…$"
 
 OneIsland_KindleRoad_Text_FinnIntro::
-	.string "Seen from here, Mt. Ember towers\n"
-	.string "into the sky.$"
+	.string "Desde aquí se ve el Monte Ascuas\n"
+	.string "alzarse hasta el cielo.$"
 
 OneIsland_KindleRoad_Text_FinnDefeat::
-	.string "Well, aren't you tough?$"
+	.string "Vaya, ¿eres fuerte, no?$"
 
 OneIsland_KindleRoad_Text_FinnPostBattle::
-	.string "The sky is immense around these\n"
-	.string "parts.$"
+	.string "El cielo es inmenso por aquí.$"
 
 OneIsland_KindleRoad_Text_GarrettIntro::
-	.string "I took a break from swimming,\n"
-	.string "only to have you challenge me?$"
+	.string "¿Dejo de nadar un momento y ya\n"
+	.string "me desafías?$"
 
 OneIsland_KindleRoad_Text_GarrettDefeat::
-	.string "Hey, what the…\n"
-	.string "You're good, you!$"
+	.string "Eh, ¿pero qué…?\n"
+	.string "¡Eres muy buen rival!$"
 
 OneIsland_KindleRoad_Text_GarrettPostBattle::
-	.string "Instead of using SURF all the time,\n"
-	.string "you should swim some.$"
+	.string "En vez de usar SURF todo el rato,\n"
+	.string "deberías nadar un poco.$"
 
 OneIsland_KindleRoad_Text_TommyIntro::
-	.string "Wait! Wait a second!\n"
-	.string "I think I've hooked a big one!$"
+	.string "¡Espera! ¡Espera un segundo!\n"
+	.string "¡Creo que ha picado uno grande!$"
 
 OneIsland_KindleRoad_Text_TommyDefeat::
-	.string "I've lost it all again…$"
+	.string "Lo he vuelto a perder todo…$"
 
 OneIsland_KindleRoad_Text_TommyPostBattle::
-	.string "Not only did I lose, the big one\n"
-	.string "got away from me, too!$"
+	.string "¡No solo he perdido, encima se me ha\n"
+	.string "escapado el pez gordo!$"
 
 OneIsland_KindleRoad_Text_SharonIntro::
-	.string "Could you help me out with my\n"
-	.string "training?$"
+	.string "¿Me ayudas con mi entrenamiento?$"
 
 OneIsland_KindleRoad_Text_SharonDefeat::
-	.string "You were a cut above me.$"
+	.string "Estabas un escalón por encima.$"
 
 OneIsland_KindleRoad_Text_SharonPostBattle::
-	.string "It's clear that you're skilled.\n"
-	.string "I like you!$"
+	.string "Se nota que tienes destreza.\n"
+	.string "¡Me caes bien!$"
 
 OneIsland_KindleRoad_Text_TanyaIntro::
-	.string "There isn't a day in which we don't\n"
-	.string "train!$"
+	.string "¡No pasa un día sin que entrenemos!$"
 
 OneIsland_KindleRoad_Text_TanyaDefeat::
-	.string "I'm such a fool!$"
+	.string "¡Qué tonto soy!$"
 
 OneIsland_KindleRoad_Text_TanyaPostBattle::
-	.string "I'll train even harder from now on!$"
+	.string "¡A partir de ahora entrenaré aún más!$"
 
 OneIsland_KindleRoad_Text_SheaIntro::
-	.string "Every morning, before breakfast,\n"
-	.string "I swim around this island.$"
+	.string "Todas las mañanas, antes de desayunar,\n"
+	.string "doy la vuelta a la isla nadando.$"
 
 OneIsland_KindleRoad_Text_SheaDefeat::
-	.string "Gasp…\n"
-	.string "Gasp…$"
+	.string "Uf…\n"
+	.string "Uf…$"
 
 OneIsland_KindleRoad_Text_SheaPostBattle::
-	.string "I lost because I'm pooped from all\n"
-	.string "the running I did…$"
+	.string "He perdido porque estoy sin fuerzas\n"
+	.string "de tanto correr…$"
 
 OneIsland_KindleRoad_Text_HughIntro::
-	.string "Dress appropriately for battle!\n"
-	.string "Lose that frivolous outfit!$"
+	.string "¡Vístete como es debido para luchar!\n"
+	.string "¡Fuera esa ropa tan frívola!$"
 
 OneIsland_KindleRoad_Text_HughDefeat::
-	.string "Why me?!$"
+	.string "¿¡Por qué yo!?$"
 
 OneIsland_KindleRoad_Text_HughPostBattle::
-	.string "Even martial artists are becoming\n"
-	.string "fashion conscious these days…$"
+	.string "Hoy en día hasta los de las artes\n"
+	.string "marciales se preocupan por la moda…$"
 
 OneIsland_KindleRoad_Text_BryceIntro::
-	.string "You know, everything tastes great\n"
-	.string "when you're out in the wild.$"
+	.string "¿Sabes? Al aire libre todo está\n"
+	.string "más rico.$"
 
 OneIsland_KindleRoad_Text_BryceDefeat::
-	.string "Awww, blown!$"
+	.string "¡Jooo, qué desastre!$"
 
 OneIsland_KindleRoad_Text_BrycePostBattle::
-	.string "The water in volcanic regions is\n"
-	.string "delicious.$"
+	.string "El agua de las zonas volcánicas\n"
+	.string "es deliciosa.$"
 
 OneIsland_KindleRoad_Text_ClaireIntro::
-	.string "My lunch filled us up, so will you\n"
-	.string "battle us for some exercise?$"
+	.string "El almuerzo nos ha llenado.\n"
+	.string "¿Luchas con nosotros para bajarlo?$"
 
 OneIsland_KindleRoad_Text_ClaireDefeat::
-	.string "That made me all sweaty.$"
+	.string "He acabado sudando.$"
 
 OneIsland_KindleRoad_Text_ClairePostBattle::
-	.string "What should I do?\n"
-	.string "I feel famished again.$"
+	.string "¿Qué hago?\n"
+	.string "Vuelvo a tener hambre.$"
 
 OneIsland_KindleRoad_Text_KiaIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My big brother and I make\n"
-	.string "an awesome combination!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Mi hermano mayor y yo hacemos\n"
+	.string "un equipo genial!$"
 
 OneIsland_KindleRoad_Text_KiaDefeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Huh?!\n"
-	.string "I can't believe it!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿¡Eh!?\n"
+	.string "¡No me lo puedo creer!$"
 
 OneIsland_KindleRoad_Text_KiaPostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} How could there be anyone\n"
-	.string "better than my big brother?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Cómo puede haber alguien mejor\n"
+	.string "que mi hermano?$"
 
 OneIsland_KindleRoad_Text_KiaNotEnoughMons::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you want to battle with\n"
-	.string "us, you have to bring at least two\l"
-	.string "Pokémon with you.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si quieres luchar contra nosotros,\n"
+	.string "trae al menos dos Pokémon.$"
 
 OneIsland_KindleRoad_Text_MikIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Together with Kia, I'm afraid\n"
-	.string "of nothing!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Con Kia a mi lado no le temo a nada!$"
 
 OneIsland_KindleRoad_Text_MikDefeat::
-	.string "Mik: Whoa!\n"
-	.string "That's too much!$"
+	.string "Mik: ¡Vaya!\n"
+	.string "¡Qué pasada!$"
 
 OneIsland_KindleRoad_Text_MikPostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} How could my combination\n"
-	.string "with Kia fail?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Cómo ha podido fallar mi\n"
+	.string "combinación con Kia?$"
 
 OneIsland_KindleRoad_Text_MikNotEnoughMons::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, do you want to battle\n"
-	.string "with us two?\p"
-	.string "Bring two or more Pokémon with\n"
-	.string "you, then.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mik:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oye, ¿quieres luchar contra\n"
+	.string "los dos?\p"
+	.string "Entonces trae dos Pokémon o más.$"
 
 OneIsland_KindleRoad_Text_RouteSign::
-	.string "This is Kindle Road.\p"
-	.string "Go straight for Mt. Ember.$"
+	.string "Este es el Camino Candente.\p"
+	.string "Todo recto se va al Monte Ascuas.$"
 
 OneIsland_KindleRoad_Text_EmberSpaSign::
-	.string "Light the Fire in Your Heart!\n"
-	.string "Ember Spa$"
+	.string "¡Enciende la llama de tu corazón!\n"
+	.string "Termas Ascuas$"
 

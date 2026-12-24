@@ -11,9 +11,8 @@ OlivineCity_EventScript_Trainer1::
 	end
 
 OlivineCity_Text_MartCooltrainerF::
-	.string "Do your Pokémon already know\n"
-	.string "the move for carrying people\l"
-	.string "across water?$"
+	.string "¿Tus Pokémon conocen ya el movimiento\n"
+	.string "para llevar gente por el agua?$"
 
 OlivineCity_EventScript_Lass::
 	lock
@@ -24,12 +23,11 @@ OlivineCity_EventScript_Lass::
 	end
 
 OlivineCity_Text_MartLass::
-	.string "My Butterfree came from my\n"
-	.string "boyfriend overseas.\p"
-	.string "It carried some MAIL from him.\p"
-	.string "Want to know what it says?\p"
-	.string "Let's see… Nope! It's a\n"
-	.string "secret!$"
+	.string "Mi Butterfree me lo mandó mi novio\n"
+	.string "desde el extranjero.\p"
+	.string "Traía una CARTA suya.\p"
+	.string "¿Quieres saber qué dice?\p"
+	.string "A ver… ¡No! ¡Es un secreto!$"
 
 SE_J_OlivineCity_Mart_hns_Cherrygrove_Pokemart_EventScript_Clerk::
 	goto SE_EventScript_JohtoMartClerk

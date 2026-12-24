@@ -76,62 +76,62 @@ SE_EventScript_PlatesResonateNoRoom::
 	return
 
 SE_Text_PlatesCynthiaIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There's one more thing the\n"
-	.string "painting tells us.\p"
-	.string "The Original One shaped the world\n"
-	.string "with seventeen Plates.\p"
-	.string "Sixteen of them are scattered\n"
-	.string "across Sinnoh.\p"
-	.string "The seventeenth was found here, in\n"
-	.string "these ruins. Please, take it.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hay algo más que nos cuenta\n"
+	.string "la pintura.\p"
+	.string "El Ser Original dio forma al mundo\n"
+	.string "con diecisiete Tablas.\p"
+	.string "Dieciséis están repartidas por Sinnoh.\p"
+	.string "La decimoséptima apareció aquí,\n"
+	.string "en estas ruinas. Toma, quédatela.$"
 
 SE_Text_PlatesCynthiaGoal:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you gather all seventeen,\n"
-	.string "take them to the Hall of Origin.\p"
-	.string "They say the Plates answer each\n"
-	.string "other there. I'd love to know if\l"
-	.string "it's true.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si reúnes las diecisiete,\n"
+	.string "llévalas a la Sala del Origen.\p"
+	.string "Dicen que allí las Tablas\n"
+	.string "se responden unas a otras.\l"
+	.string "Me encantaría saber si es cierto.$"
 
 SE_Text_PlatesCynthiaBagFull:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Bag is full. Make some\n"
-	.string "room and come back.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tienes la Mochila llena.\n"
+	.string "Haz sitio y vuelve.$"
 
 SE_Text_PlatesCynthiaProgress:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You have {STR_VAR_1} of the\n"
-	.string "seventeen Plates.\p"
-	.string "They can be anywhere in Sinnoh,\n"
-	.string "even in places you've already been.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tienes {STR_VAR_1} de las\n"
+	.string "diecisiete Tablas.\p"
+	.string "Pueden estar en cualquier lugar de\n"
+	.string "Sinnoh, incluso donde ya hayas estado.$"
 
 SE_Text_PlatesCynthiaAll:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} All seventeen Plates!\p"
-	.string "Take them to the Hall of Origin,\n"
-	.string "beyond the altar of Spear Pillar.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Las diecisiete Tablas!\p"
+	.string "Llévalas a la Sala del Origen,\n"
+	.string "más allá del altar de la Columna Lanza.$"
 
 SE_Text_PlatesCynthiaDone:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The Plates answered in the Hall\n"
-	.string "of Origin? Then the legend is true…\p"
-	.string "Thank you. I'll write this one\n"
-	.string "down too.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Las Tablas respondieron\n"
+	.string "en la Sala del Origen?\l"
+	.string "Entonces la leyenda es cierta…\p"
+	.string "Gracias. También anotaré esta.$"
 
 SE_Text_HallOfOriginSilent:
-	.string "A faint light lingers here.\n"
-	.string "Nothing happens.$"
+	.string "Queda aquí una luz tenue.\n"
+	.string "No ocurre nada.$"
 
 SE_Text_PlatesResonate:
-	.string "The seventeen Plates began to glow…\p"
-	.string "They rose and circled the hall,\n"
-	.string "shining brighter and brighter…\p"
-	.string "…A voice echoed in your mind.\p"
-	.string "“The three who keep time, space\n"
-	.string "and the other side…\p"
-	.string "Show them the forms they had\n"
-	.string "at the beginning.”$"
+	.string "Las diecisiete Tablas empezaron\n"
+	.string "a brillar…\p"
+	.string "Se elevaron y dieron vueltas por la\n"
+	.string "sala, cada vez más brillantes…\p"
+	.string "…Una voz resonó en tu mente.\p"
+	.string "“Los tres que custodian el tiempo,\n"
+	.string "el espacio y el otro lado…\p"
+	.string "Muéstrales las formas que tenían\n"
+	.string "en el principio”.$"
 
 SE_Text_PlatesReturned:
-	.string "The light faded, and the Plates\n"
-	.string "came back to you.$"
+	.string "La luz se apagó y las Tablas\n"
+	.string "volvieron a ti.$"
 
 SE_Text_PlatesNoRoom:
-	.string "The Plates glowed faintly…\n"
-	.string "Make room in your Bag.$"
+	.string "Las Tablas brillaron débilmente…\n"
+	.string "Haz sitio en la Mochila.$"
 

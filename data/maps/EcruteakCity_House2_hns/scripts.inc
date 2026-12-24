@@ -15,7 +15,7 @@ EcruteakCity_House2_EventScript_ItemFinderMan::
 	end
 
 Ecruteak_Text_ItemfinderToEachHisOwn::
-	.string "Oh… To each his own, I suppose…$"
+	.string "Oh… Hay gustos para todo, supongo…$"
 
 EcruteakCity_House2_EventScript_GiveItemFinder::
 	msgbox Ecruteak_Text_ItemfinderTrueSpirit, MSGBOX_DEFAULT
@@ -24,16 +24,16 @@ EcruteakCity_House2_EventScript_GiveItemFinder::
 	goto EcruteakCity_House2_EventScript_AlreadyGotItemfinder
 
 Ecruteak_Text_ItemfinderTrueSpirit::
-	.string "Good! You understand the true\n"
-	.string "spirit of adventure.\p"
-	.string "I like that! Take this with you.$"
+	.string "¡Bien! Entiendes el verdadero\n"
+	.string "espíritu de la aventura.\p"
+	.string "¡Eso me gusta! Llévate esto.$"
 
 Ecruteak_Text_ItemfinderAdventure::
-	.string "Ah. You're on an adventure with\n"
-	.string "your Pokémon?\p"
-	.string "Well, what's an adventure without\n"
-	.string "treasure hunting?\p"
-	.string "Am I right, or am I right?$"
+	.string "Ah. ¿Estás de aventuras con tus\n"
+	.string "Pokémon?\p"
+	.string "¿Y qué es una aventura sin buscar\n"
+	.string "tesoros?\p"
+	.string "¿Tengo razón o tengo razón?$"
 
 EcruteakCity_House2_EventScript_AlreadyGotItemfinder::
 	msgbox Ecruteak_Text_ItemfinderExplanation, MSGBOX_DEFAULT
@@ -42,14 +42,14 @@ EcruteakCity_House2_EventScript_AlreadyGotItemfinder::
 	end
 
 Ecruteak_Text_ItemfinderExplanation::
-	.string "There are many items lying about\n"
-	.string "that aren't obvious.\p"
-	.string "Use DOWSING MACHINE to check if there\n"
-	.string "is an item on the ground near you.\p"
-	.string "It doesn't show the exact spot,\n"
-	.string "so you'll have to look yourself.\p"
-	.string "Oh yeah--I heard there are items\n"
-	.string "in Ecruteak's Burned Tower.$"
+	.string "Hay muchos objetos tirados que no\n"
+	.string "se ven a simple vista.\p"
+	.string "Usa el ZAHORÍ para saber si hay\n"
+	.string "alguno cerca.\p"
+	.string "No indica el lugar exacto, así que\n"
+	.string "tendrás que buscarlo tú.\p"
+	.string "Ah, sí: dicen que hay objetos en la\n"
+	.string "Torre Quemada de Iris.$"
 
 EcruteakCity_House2_EventScript_Book::
 	lock
@@ -72,25 +72,26 @@ EcruteakCity_House2_EventScript_Book3::
 	end
 
 Ecruteak_Text_ThreeMon::
-	.string "Ecruteak was also home to three\n"
-	.string "Pokémon that raced around the town.\p"
-	.string "They were said to have been born\n"
-	.string "of water, lightning and fire.\p"
-	.string "But they could not contain their\n"
-	.string "excessive power.\p"
-	.string "So they say the three ran like the\n"
-	.string "wind off into the grassland.$"
+	.string "Iris también fue el hogar de tres\n"
+	.string "Pokémon que corrían por la ciudad.\p"
+	.string "Se decía que habían nacido del agua,\n"
+	.string "del rayo y del fuego.\p"
+	.string "Pero no podían contener su\n"
+	.string "enorme poder.\p"
+	.string "Así que, según cuentan,\n"
+	.string "los tres huyeron como el viento\l"
+	.string "hacia las praderas.$"
 
 Ecruteak_Text_TwoTowers::
-	.string "In Ecruteak, there were two towers.\p"
-	.string "Each tower was the roost of\n"
-	.string "powerful flying Pokémon.\p"
-	.string "But one of the towers burned to\n"
-	.string "the ground.\p"
-	.string "The two Pokémon haven't been seen\n"
-	.string "since…\p"
-	.string "Keep reading?$"
+	.string "En Iris había dos torres.\p"
+	.string "En cada una se posaba un poderoso\n"
+	.string "Pokémon volador.\p"
+	.string "Pero una de las torres ardió hasta\n"
+	.string "los cimientos.\p"
+	.string "Desde entonces no se ha visto a\n"
+	.string "los dos Pokémon…\p"
+	.string "¿Sigues leyendo?$"
 
 Ecruteak_Text_HistoryBook::
-	.string "HISTORY OF Ecruteak\p"
-	.string "Want to read it?$"
+	.string "HISTORIA DE Ciudad Iris\p"
+	.string "¿Quieres leerla?$"

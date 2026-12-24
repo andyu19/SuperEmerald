@@ -12,11 +12,11 @@ GoldenrodCity_Gym_EventScript_Gym_Guy::
 	end
 
 GoldenrodCity_Gym_Text_GymGuide::
-	.string "Whitney switched to FAIRY types.\p"
-	.string "If you came ready for NORMAL types,\n"
-	.string "you might want to rethink your team.\p"
-	.string "Try POISON or STEEL moves against\n"
-	.string "her Clefable!$"
+	.string "Blanca se ha pasado al tipo HADA.\p"
+	.string "Si venías a por el tipo NORMAL,\n"
+	.string "quizá debas replantearte el equipo.\p"
+	.string "¡Prueba con movimientos de VENENO o\n"
+	.string "de ACERO contra su Clefable!$"
 
 GoldenrodCity_Gym_EventScript_Gym_Guy_After::
 	msgbox GoldenrodCity_Gym_Text_GymGuideWin, MSGBOX_DEFAULT
@@ -25,8 +25,8 @@ GoldenrodCity_Gym_EventScript_Gym_Guy_After::
 	end
 
 GoldenrodCity_Gym_Text_GymGuideWin::
-    .string "You won? Great! I was busy admiring\n"
-    .string "the ladies here.$"
+    .string "¿Has ganado? ¡Genial! Yo estaba\n"
+    .string "embobado mirando a las chicas.$"
 
 GoldenrodCity_Gym_EventScript_Carrie::
 	trainerbattle_single TRAINER_CARRIE_HNS, GoldenrodCity_Gym_Text_LassCarrieSeen, GoldenrodCity_Gym_Text_LassCarrieBeaten
@@ -34,15 +34,15 @@ GoldenrodCity_Gym_EventScript_Carrie::
 	end
 
 GoldenrodCity_Gym_Text_LassCarrieAfter::
-    .string "Do my Pokémon think I'm cute?$"
+    .string "¿Mis Pokémon me verán linda?$"
 
 GoldenrodCity_Gym_Text_LassCarrieBeaten::
-    .string "Darn… I thought you were weak…$"
+    .string "Porras… Creía que eras más débil…$"
 
 GoldenrodCity_Gym_Text_LassCarrieSeen::
-    .string "Don't let my Pokémon's cute looks\n"
-    .string "fool you.\p"
-    .string "They can whip you!$"
+    .string "No te dejes engañar por lo lindos\n"
+    .string "que son mis Pokémon.\p"
+    .string "¡Pueden darte una paliza!$"
 
 GoldenrodCity_Gym_EventScript_Victoria::
 	trainerbattle_single TRAINER_VICTORIA_HNS, GoldenrodCity_Gym_Text_BeautyVictoriaSeen, GoldenrodCity_Gym_Text_BeautyVictoriaBeaten
@@ -50,23 +50,23 @@ GoldenrodCity_Gym_EventScript_Victoria::
 	end
 
 GoldenrodCity_Gym_Text_BeautyVictoriaAfter::
-    .string "Wow, you must be good to beat me!\n"
-    .string "Keep it up!$"
+    .string "¡Vaya, hay que ser muy buen rival\n"
+    .string "para ganarme! ¡Sigue así!$"
 
 GoldenrodCity_Gym_Text_BeautyVictoriaBeaten::
-    .string "Let's see… Oops, it's over?$"
+    .string "A ver… Uy, ¿ya se ha acabado?$"
 
 GoldenrodCity_Gym_Text_BeautyVictoriaSeen::
-    .string "Oh, you are a cute little trainer!\p"
-    .string "I like you, but I won't hold back!$"
+    .string "¡Oh, qué ricura!\p"
+    .string "¡Me caes bien, pero no me contendré!$"
 
 GoldenrodCity_Gym_Text_WhitneyBefore::
-    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Whitney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! I'm Whitney!\p"
-    .string "Everyone was into Pokémon, so I got\n"
-    .string "into it too!\p"
-    .string "Pokémon are super-cute!\p"
-    .string "You want to battle? I'm warning\n"
-    .string "you- I'm good!$"
+    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blanca:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola! ¡Soy Blanca!\p"
+    .string "Todo el mundo andaba loco con\n"
+    .string "los Pokémon, ¡así que yo también\l"
+    .string "me aficioné!\p"
+    .string "¡Son superlindos!\p"
+    .string "¿Quieres luchar? Te aviso: ¡soy buena!$"
 
 SE_J_GoldenrodCity_Gym_hns_GoldenrodCity_Gym_EventScript_Whitney::
 	msgbox GoldenrodCity_Gym_Text_WhitneyBefore, MSGBOX_NPC
@@ -78,15 +78,15 @@ GoldenrodCity_Gym_EventScript_Samantha::
 	end
 
 GoldenrodCity_Gym_Text_BeautySamanthaAfter::
-    .string "I taught Floette moves for taking on\n"
-    .string "any type…$"
+    .string "Le enseñé a Floette movimientos para\n"
+    .string "enfrentarse a cualquier tipo…$"
 
 GoldenrodCity_Gym_Text_BeautySamanthaBeaten::
-    .string "No! Oh, Floette, I'm so sorry!$"
+    .string "¡No! ¡Oh, Floette, lo siento mucho!$"
 
 GoldenrodCity_Gym_Text_BeautySamanthaSeen::
-    .string "Give it your best shot, or I'll take\n"
-    .string "you down!$"
+    .string "¡Hazlo lo mejor que puedas o te\n"
+    .string "aplastaré!$"
 
 GoldenrodCity_Gym_EventScript_Bridget::
 	trainerbattle_single TRAINER_BRIDGET_HNS, GoldenrodCity_Gym_Text_LassBridgetSeen, GoldenrodCity_Gym_Text_LassBridgetBeaten
@@ -94,18 +94,18 @@ GoldenrodCity_Gym_EventScript_Bridget::
 	end
 
 GoldenrodCity_Gym_Text_LassBridgetAfter::
-    .string "I'm trying to beat Whitney, but…\n"
-    .string "It's depressing.\p"
-    .string "I'm okay! If I lose, I'll just try\n"
-    .string "harder next time!$"
+    .string "Intento vencer a Blanca, pero…\n"
+    .string "Qué depresión.\p"
+    .string "¡Estoy bien! ¡Si pierdo, la próxima\n"
+    .string "vez me esforzaré más!$"
 
 GoldenrodCity_Gym_Text_LassBridgetBeaten::
-    .string "Oh, no, no, no!$"
+    .string "¡Oh, no, no, no!$"
 
 GoldenrodCity_Gym_Text_LassBridgetSeen::
-    .string "I like cute Pokémon better than\n"
-    .string "strong Pokémon.\p"
-    .string "But I have strong and cute Pokémon!$"
+    .string "Me gustan más los Pokémon lindos\n"
+    .string "que los fuertes.\p"
+    .string "¡Pero los míos son fuertes y lindos!$"
 
 GoldenrodCity_Gym_EventScript_Statue::
 	lock
@@ -116,9 +116,9 @@ GoldenrodCity_Gym_EventScript_Statue::
 	end
 
 GoldenrodCity_Gym_Text_GymStatue::
-	.string "Goldenrod POKéMON GYM\p"
-	.string "Whitney's Certified Trainers:\n"
-	.string "Gold$"
+	.string "GIMNASIO POKéMON de Trigal\p"
+	.string "Entrenadores certificados por Blanca:\n"
+	.string "Oro$"
 
 GoldenrodCity_Gym_EventScript_Statue2::
 	msgbox GoldenrodCity_Gym_Text_GymStatueCertified, MSGBOX_DEFAULT
@@ -127,6 +127,6 @@ GoldenrodCity_Gym_EventScript_Statue2::
 	end
 
 GoldenrodCity_Gym_Text_GymStatueCertified::
-	.string "Goldenrod City POKéMON GYM\p"
-	.string "Whitney's Certified Trainers:\n"
-	.string "Gold, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Ciudad Trigal\p"
+	.string "Entrenadores certificados por Blanca:\n"
+	.string "Oro, {PLAYER}$"

@@ -8,18 +8,18 @@ Route26_EventScript_Richard::
 	end
 
 Route26_Text_PsychicRichardAfter::
-    .string "People and Pokémon grow from their\n"
-    .string "experiences.\p"
-    .string "Don't get lazy and complacent.$"
+    .string "La gente y los Pokémon crecen con\n"
+    .string "sus experiencias.\p"
+    .string "No caigas en la pereza ni te confíes.$"
 
 Route26_Text_PsychicRichardBeaten::
-    .string "Good battle!$"
+    .string "¡Buen combate!$"
 
 Route26_Text_PsychicRichardSeen::
-    .string "Wow, look at all those badges!\n"
-    .string "I'm impressed.\p"
-    .string "But you're not satisfied by just\n"
-    .string "collecting them, right?$"
+    .string "¡Vaya, cuántas Medallas!\n"
+    .string "Me impresionas.\p"
+    .string "Pero no te conformas con\n"
+    .string "coleccionarlas, ¿verdad?$"
 
 Route26_EventScript_Jake::
 	trainerbattle_single TRAINER_JAKE_HNS, Route26_Text_CooltrainermJakeSeen, Route26_Text_CooltrainermJakeBeaten
@@ -27,18 +27,17 @@ Route26_EventScript_Jake::
 	end
 
 Route26_Text_CooltrainermJakeAfter::
-    .string "It's going to be tough to win at\n"
-    .string "the LEAGUE.\p"
-    .string "I need to do some more training.\p"
-    .string "I hear that the LEAGUE's ELITE\n"
-    .string "Four are tougher than gym leaders.$"
+    .string "Va a ser duro ganar en la LIGA.\p"
+    .string "Tengo que entrenar un poco más.\p"
+    .string "Dicen que el ALTO MANDO es más fuerte\n"
+    .string "que los Líderes de Gimnasio.$"
 
 Route26_Text_CooltrainermJakeBeaten::
-    .string "I blew it!$"
+    .string "¡La he fastidiado!$"
 
 Route26_Text_CooltrainermJakeSeen::
-    .string "I'm making my final preparations\n"
-    .string "for the Pokémon League.$"
+    .string "Estoy con los últimos preparativos\n"
+    .string "para la Liga Pokémon.$"
 
 Route26_EventScript_Joyce::
 	trainerbattle_single TRAINER_JOYCE_HNS, Route26_Text_CooltrainerfJoyceSeen, Route26_Text_CooltrainerfJoyceBeaten
@@ -46,18 +45,18 @@ Route26_EventScript_Joyce::
 	end
 
 Route26_Text_CooltrainerfJoyceAfter::
-    .string "I've defeated eight gym leaders,\n"
-    .string "so I was feeling confident.\p"
-    .string "I'll have to try harder next time.$"
+    .string "He vencido a ocho Líderes de Gimnasio,\n"
+    .string "así que me sentía muy seguro.\p"
+    .string "La próxima vez tendré que\n"
+    .string "esforzarme más.$"
 
 Route26_Text_CooltrainerfJoyceBeaten::
-    .string "No! I don't believe this!$"
+    .string "¡No! ¡No me lo creo!$"
 
 Route26_Text_CooltrainerfJoyceSeen::
-    .string "Since you've come this far,\n"
-    .string "you must be good.\p"
-    .string "I'm going to give this battle\n"
-    .string "everything I've got!$"
+    .string "Si has llegado hasta aquí,\n"
+    .string "algo bueno harás.\p"
+    .string "¡Voy a darlo todo en este combate!$"
 
 Route26_EventScript_Gaven::
 	trainerbattle_single TRAINER_GAVEN_HNS, Route26_Text_CooltrainermGavenSeen, Route26_Text_CooltrainermGavenBeaten, Route26_EventScript_RegisterGaven
@@ -67,10 +66,10 @@ Route26_EventScript_Gaven::
 	end
 
 Route26_Text_CooltrainermGavenAfter::
-    .string "To get to Pokémon League, you have\n"
-    .string "to get through Victory Road.\p"
-    .string "But Victory Road is tough.\p"
-    .string "Practically nobody goes there!$"
+    .string "Para llegar a la Liga Pokémon hay que\n"
+    .string "cruzar la Calle Victoria.\p"
+    .string "Pero la Calle Victoria es dura.\p"
+    .string "¡Casi nadie va por allí!$"
 
 Route26_EventScript_RematchGaven::
 	trainerbattle_rematch TRAINER_GAVEN_HNS, Route26_Text_GavenRematchIntro, Route26_Text_GavenRematchDefeat
@@ -78,17 +77,16 @@ Route26_EventScript_RematchGaven::
 	end
 
 Route26_Text_GavenPostRematch::
-    .string "To get to Pokémon League, you have\n"
-    .string "to get through Victory Road.\p"
-    .string "But Victory Road is tough.\p"
-    .string "Practically nobody goes there!$"
+    .string "Para llegar a la Liga Pokémon hay que\n"
+    .string "cruzar la Calle Victoria.\p"
+    .string "Pero la Calle Victoria es dura.\p"
+    .string "¡Casi nadie va por allí!$"
 
 Route26_Text_GavenRematchDefeat::
-    .string "Gaah! Life is even tougher!$"
+    .string "¡Gaah! ¡La vida es aún más dura!$"
 
 Route26_Text_GavenRematchIntro::
-    .string "By experiencing tough battles, you\n"
-    .string "gain power.$"
+    .string "Los combates duros dan poder.$"
 
 Route26_EventScript_RegisterGaven::
 	special PlayerFaceTrainerAfterBattle
@@ -99,17 +97,16 @@ Route26_EventScript_RegisterGaven::
 	end
 
 Route26_Text_GavenRegister::
-    .string "To get to Pokémon League, you have\n"
-    .string "to get through Victory Road.\p"
-    .string "But Victory Road is tough.\p"
-    .string "Practically nobody goes there!$"
+    .string "Para llegar a la Liga Pokémon hay que\n"
+    .string "cruzar la Calle Victoria.\p"
+    .string "Pero la Calle Victoria es dura.\p"
+    .string "¡Casi nadie va por allí!$"
 
 Route26_Text_CooltrainermGavenBeaten::
-    .string "Gaah! Life is even tougher!$"
+    .string "¡Gaah! ¡La vida es aún más dura!$"
 
 Route26_Text_CooltrainermGavenSeen::
-    .string "By experiencing tough battles, you\n"
-    .string "gain power.$"
+    .string "Los combates duros dan poder.$"
 
 Route26_EventScript_Beth::
 	trainerbattle_single TRAINER_BETH_HNS, Route26_Text_CooltrainerfBethSeen, Route26_Text_CooltrainerfBethBeaten, Route26_EventScript_RegisterBeth
@@ -119,8 +116,8 @@ Route26_EventScript_Beth::
 	end
 
 Route26_Text_CooltrainerfBethAfter::
-    .string "Pokémon are invaluable, lifelong\n"
-    .string "partners.$"
+    .string "Los Pokémon son compañeros\n"
+    .string "valiosísimos para toda la vida.$"
 
 Route26_EventScript_RematchBeth::
 	trainerbattle_rematch TRAINER_BETH_HNS, Route26_Text_BethRematchIntro, Route26_Text_BethRematchDefeat
@@ -128,15 +125,15 @@ Route26_EventScript_RematchBeth::
 	end
 
 Route26_Text_BethPostRematch::
-    .string "Pokémon are invaluable, lifelong\n"
-    .string "partners.$"
+    .string "Los Pokémon son compañeros\n"
+    .string "valiosísimos para toda la vida.$"
 
 Route26_Text_BethRematchDefeat::
-    .string "Pokémon aren't tools of war.$"
+    .string "Los Pokémon no son armas de guerra.$"
 
 Route26_Text_BethRematchIntro::
-    .string "I lost to a red-haired trainer.\p"
-    .string "But I won't lose to you!$"
+    .string "Perdí contra un Entrenador pelirrojo.\p"
+    .string "¡Pero contra ti no perderé!$"
 
 Route26_EventScript_RegisterBeth::
 	special PlayerFaceTrainerAfterBattle
@@ -147,15 +144,15 @@ Route26_EventScript_RegisterBeth::
 	end
 
 Route26_Text_BethRegister::
-    .string "Pokémon are invaluable, lifelong\n"
-    .string "partners.$"
+    .string "Los Pokémon son compañeros\n"
+    .string "valiosísimos para toda la vida.$"
 
 Route26_Text_CooltrainerfBethBeaten::
-    .string "Pokémon aren't tools of war.$"
+    .string "Los Pokémon no son armas de guerra.$"
 
 Route26_Text_CooltrainerfBethSeen::
-    .string "I lost to a red-haired trainer.\p"
-    .string "He was really strong, but…\p"
-    .string "It was as if he absolutely had to\n"
-    .string "win at any cost.\p"
-    .string "I felt sorry for his Pokémon.$"
+    .string "Perdí contra un Entrenador pelirrojo.\p"
+    .string "Era muy fuerte, pero…\p"
+    .string "Parecía que tuviera que ganar a\n"
+    .string "cualquier precio.\p"
+    .string "Sus Pokémon me dieron lástima.$"

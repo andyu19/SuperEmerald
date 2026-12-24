@@ -25,14 +25,14 @@ SilphCo_4F_EventScript_FloorSign::
 	end
 
 SilphCo_4F_Text_CantYouSeeImHiding::
-	.string "Sssh!\n"
-	.string "Can't you see I'm hiding?$"
+	.string "¡Shhh!\n"
+	.string "¿No ves que estoy en mi escondite?$"
 
 SilphCo_4F_Text_TeamRocketIsGone::
-	.string "After the trouble with Team Rocket,\n"
-	.string "we reopened this floor to visitors.$"
+	.string "Tras el lío con el Team Rocket, hemos\n"
+	.string "vuelto a abrir esta planta al público.$"
 
 SilphCo_4F_Text_FloorSign::
-	.string "Silph Co. Head Office\n"
-	.string "4F$"
+	.string "Sede central de Silph S.A.\n"
+	.string "4P$"
 

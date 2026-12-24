@@ -11,10 +11,10 @@ Route36_EventScript_Lass::
 	end
 
 Route36_Text_Lass1::
-	.string "Be careful at night on this route!\p"
-	.string "I saw a Pokémon that looked like\n"
-	.string "Growlithe, but it had a scary aura\l"
-	.string "to it.$"
+	.string "¡Ten cuidado de noche en esta ruta!\p"
+	.string "Vi un Pokémon que se parecía a\n"
+	.string "Growlithe, pero tenía un aura que\l"
+	.string "daba miedo.$"
 
 Route36_EventScript_Lass2::
 	msgbox Route36_Text_Lass2_ClearedSudowoodo, MSGBOX_DEFAULT
@@ -23,25 +23,25 @@ Route36_EventScript_Lass2::
 	end
 
 Route36_Text_Lass2_ClearedSudowoodo::
-	.string "That odd tree disappeared without\n"
-	.string "a trace.\p"
-	.string "Oh! That tree was really a\n"
-	.string "Pokémon?$"
+	.string "Ese árbol raro desapareció sin\n"
+	.string "dejar rastro.\p"
+	.string "¡Oh! ¿De verdad el árbol era un Pokémon?$"
 
 Route36_Text_MeetArthur::
-    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Arthur:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thursday belongs to me.\p"
-    .string "My brothers and sisters each have a\n"
-    .string "favorite spot. Route 36 is mine.$"
+    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Arthur:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El jueves es mío.\p"
+    .string "Cada uno de mis hermanos y\n"
+    .string "hermanas tiene su lugar favorito.\l"
+    .string "El mío es la Ruta 36.$"
 
 SE_J_Route36_hns_Route36_EventScript_Arthur::
 	msgbox Route36_Text_MeetArthur, MSGBOX_NPC
 	end
 
 Route36_Text_RockSmashGuy1::
-	.string "Wa-hey!\p"
-	.string "I was going to snap that tree\n"
-	.string "with my straight-arm punch.\p"
-	.string "But I couldn't! I'm a failure!$"
+	.string "¡Uaaah!\p"
+	.string "Iba a partir ese árbol de un\n"
+	.string "puñetazo directo.\p"
+	.string "¡Pero no pude! ¡Soy un fracaso!$"
 
 SE_J_Route36_hns_Route36_EventScript_RockSmashGuy::
 	msgbox Route36_Text_RockSmashGuy1, MSGBOX_NPC
@@ -53,26 +53,26 @@ Route36_EventScript_Mark::
 	end
 
 Route36_Text_PsychicMarkAfter::
-	.string "I'd be strong if only I could tell\n"
-	.string "what my opponent was thinking.$"
+	.string "Sería fuerte si supiera lo que\n"
+	.string "piensa mi rival.$"
 
 Route36_Text_PsychicMarkBeaten::
-	.string "I misread you!$"
+	.string "¡Te he leído mal!$"
 
 Route36_Text_PsychicMarkSeen::
-	.string "I'm going to read your thoughts!$"
+	.string "¡Voy a leerte la mente!$"
 
 Route36_Text_SchoolboyAlan1Seen::
-	.string "Thanks to my studies, I'm ready\n"
-	.string "for any Pokémon!$"
+	.string "¡Con lo que he estudiado, estoy listo\n"
+	.string "para cualquier Pokémon!$"
 
 Route36_Text_SchoolboyAlan1Beaten::
-	.string "Oops! Computation error?$"
+	.string "¡Uy! ¿Error de cálculo?$"
 
 Route36_Text_SchoolboyAlanAfter::
-	.string "Darn. I study five hours a day too.\p"
-	.string "There's more to learning than just\n"
-	.string "reading books.$"
+	.string "Porras. Y eso que estudio cinco\n"
+	.string "horas al día.\p"
+	.string "Aprender es más que leer libros.$"
 
 SE_J_Route36_hns_Route36_EventScript_Schoolboy::
 	trainerbattle_single TRAINER_ALAN_HNS, Route36_Text_SchoolboyAlan1Seen, Route36_Text_SchoolboyAlan1Beaten
@@ -87,8 +87,8 @@ Route36_EventScript_Sign::
 	end
 
 Route36_Text_Sign_RuinsNorth::
-	.string "Ruins of Alph\n"
-	.string "NORTH ENTRANCE$"
+	.string "Ruinas Alfa\n"
+	.string "ENTRADA NORTE$"
 
 Route36_EventScript_Sign2::
 	lock
@@ -98,9 +98,10 @@ Route36_EventScript_Sign2::
 	end
 
 Route36_Text_Tips1::
-	.string "TRAINER TIPS\n"
-	.string "POKéMON stats vary--even within\l"
-	.string "the same species.\p"
-	.string "Their stats may be similar at first.\p"
-	.string "However, differences will become\n"
-	.string "pronounced as the POKéMON grow.$"
+	.string "PISTAS PARA ENTRENADORES\p"
+	.string "Las características de los POKéMON\n"
+	.string "varían incluso dentro de la misma\l"
+	.string "especie.\p"
+	.string "Al principio pueden ser parecidas.\p"
+	.string "Pero las diferencias se notan cada\n"
+	.string "vez más a medida que crecen.$"

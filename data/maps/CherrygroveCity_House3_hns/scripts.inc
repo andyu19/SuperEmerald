@@ -11,8 +11,8 @@ CherrygroveCity_House3_EventScript_Boy::
 	end
 
 CherrygroveCity_EvolutionHouse_Text_Youngster::
-	.string "Pokémon gain experience in\n"
-	.string "battle and change their form.$"
+	.string "Los Pokémon ganan experiencia en\n"
+	.string "combate y cambian de forma.$"
 
 CherrygroveCity_House3_EventScript_Girl::
 	lock
@@ -23,6 +23,5 @@ CherrygroveCity_House3_EventScript_Girl::
 	end
 
 CherrygroveCity_EvolutionHouse_Text_Lass::
-	.string "Pokémon change?\p"
-	.string "I would be shocked if one did\n"
-	.string "that!$"
+	.string "¿Que los Pokémon cambian?\p"
+	.string "¡Me daría un susto si alguno lo hiciera!$"

@@ -42,97 +42,94 @@ RockTunnel_B1F_EventScript_Winston::
 	end
 
 RockTunnel_B1F_Text_SofiaIntro::
-	.string "Do you know how you can avoid\n"
-	.string "getting lost in the mountains?\p"
-	.string "You can bend twigs as trail\n"
-	.string "markers.$"
+	.string "¿Sabes cómo no perderte en la montaña?\p"
+	.string "Ve doblando ramitas para marcar\n"
+	.string "el camino.$"
 
 RockTunnel_B1F_Text_SofiaDefeat::
-	.string "Ohhh!\n"
-	.string "I did my best!$"
+	.string "¡Ohhh!\n"
+	.string "¡Hice lo que pude!$"
 
 RockTunnel_B1F_Text_SofiaPostBattle::
-	.string "I want to go home!$"
+	.string "¡Quiero irme a casa!$"
 
 RockTunnel_B1F_Text_DudleyIntro::
-	.string "Hahaha!\n"
-	.string "Can you beat my power?$"
+	.string "¡Ja, ja, ja!\n"
+	.string "¿Podrás con mi fuerza?$"
 
 RockTunnel_B1F_Text_DudleyDefeat::
-	.string "Oops!\n"
-	.string "Outmuscled!$"
+	.string "¡Vaya!\n"
+	.string "¡Me has superado!$"
 
 RockTunnel_B1F_Text_DudleyPostBattle::
-	.string "I go for power because I hate\n"
-	.string "thinking.$"
+	.string "Voy a lo bruto porque odio pensar.$"
 
 RockTunnel_B1F_Text_CooperIntro::
-	.string "You have a Pokédex?\n"
-	.string "I want one, too.$"
+	.string "¿Tienes una Pokédex?\n"
+	.string "Yo también quiero una.$"
 
 RockTunnel_B1F_Text_CooperDefeat::
-	.string "Shoot!\n"
-	.string "I am so jealous!$"
+	.string "¡Jo!\n"
+	.string "¡Qué envidia!$"
 
 RockTunnel_B1F_Text_CooperPostBattle::
-	.string "When you finish your Pokédex,\n"
-	.string "can I have it?$"
+	.string "Cuando completes la Pokédex,\n"
+	.string "¿me la das?$"
 
 RockTunnel_B1F_Text_SteveIntro::
-	.string "Um… Do you know about Pokémon\n"
-	.string "cosplay?$"
+	.string "Esto… ¿Sabes qué es el cosplay\n"
+	.string "Pokémon?$"
 
 RockTunnel_B1F_Text_SteveDefeat::
-	.string "Well, that's that.$"
+	.string "Bueno, pues ya está.$"
 
 RockTunnel_B1F_Text_StevePostBattle::
-	.string "Pokémon cosplay is dressing up as\n"
-	.string "Pokémon for fun.\p"
-	.string "Clefairy is a favorite.$"
+	.string "El cosplay Pokémon es disfrazarse\n"
+	.string "de Pokémon por diversión.\p"
+	.string "Clefairy es de los favoritos.$"
 
 RockTunnel_B1F_Text_AllenIntro::
-	.string "My Pokémon techniques will leave\n"
-	.string "you crying!$"
+	.string "¡Mis técnicas Pokémon te harán llorar!$"
 
 RockTunnel_B1F_Text_AllenDefeat::
-	.string "I give!\n"
-	.string "You're a better technician!$"
+	.string "¡Me rindo!\n"
+	.string "¡Tu técnica es mejor!$"
 
 RockTunnel_B1F_Text_AllenPostBattle::
-	.string "In mountains, you'll often find\n"
-	.string "ROCK-type Pokémon.$"
+	.string "En la montaña suele haber Pokémon\n"
+	.string "de tipo ROCA.$"
 
 RockTunnel_B1F_Text_MarthaIntro::
-	.string "I don't often come here, but I will\n"
-	.string "battle you.$"
+	.string "No vengo mucho por aquí,\n"
+	.string "pero lucharé contigo.$"
 
 RockTunnel_B1F_Text_MarthaDefeat::
-	.string "Oh!\n"
-	.string "I lost!$"
+	.string "¡Oh!\n"
+	.string "¡He perdido!$"
 
 RockTunnel_B1F_Text_MarthaPostBattle::
-	.string "I like tiny Pokémon.\n"
-	.string "Big ones are too scary!$"
+	.string "Me gustan los Pokémon pequeñitos.\n"
+	.string "¡Los grandes dan miedo!$"
 
 RockTunnel_B1F_Text_EricIntro::
-	.string "Hit me with your best shot!$"
+	.string "¡Dame con todo lo que tengas!$"
 
 RockTunnel_B1F_Text_EricDefeat::
-	.string "Fired away!$"
+	.string "¡Me has fulminado!$"
 
 RockTunnel_B1F_Text_EricPostBattle::
-	.string "I'll raise my Pokémon to beat\n"
-	.string "yours, kid.$"
+	.string "Criaré a mis Pokémon para vencer\n"
+	.string "a los tuyos.$"
 
 RockTunnel_B1F_Text_WinstonIntro::
-	.string "I draw illustrations of Pokémon\n"
-	.string "when I'm home.$"
+	.string "En casa dibujo ilustraciones de\n"
+	.string "Pokémon.$"
 
 RockTunnel_B1F_Text_WinstonDefeat::
-	.string "Whew…\n"
-	.string "I'm exhausted…$"
+	.string "Uf…\n"
+	.string "Estoy sin fuerzas…$"
 
 RockTunnel_B1F_Text_WinstonPostBattle::
-	.string "I'm an artist, not a fighter.\n"
-	.string "I'll go home to draw.$"
+	.string "Lo mío es dibujar, no luchar.\n"
+	.string "Me voy a casa a dibujar.$"
 

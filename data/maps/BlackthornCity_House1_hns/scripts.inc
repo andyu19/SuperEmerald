@@ -7,11 +7,11 @@ BlackthornCity_House1EventScript_Granny::
 	end
 
 BlackthornCity_House1_Text_Granny::
-	.string "A clan of trainers who can freely\n"
-	.string "command dragons live right here in\l"
-	.string "Blackthorn.\p"
-	.string "As a result, there are many legends\n"
-	.string "about dragons in this town.$"
+	.string "Aquí, en Endrino, vive un clan de\n"
+	.string "Entrenadores capaces de dominar\l"
+	.string "dragones.\p"
+	.string "Por eso en este pueblo hay muchas\n"
+	.string "leyendas sobre ellos.$"
 
 BlackthornCity_House1EventScript_Dratini::
 	lock
@@ -24,4 +24,4 @@ BlackthornCity_House1EventScript_Dratini::
 	end
 
 BlackthornCity_House1_Text_Dratini::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dratini:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Draa!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dratini:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Draa!$"

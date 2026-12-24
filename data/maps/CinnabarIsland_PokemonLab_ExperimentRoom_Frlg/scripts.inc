@@ -285,79 +285,73 @@ CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_CheckRevivedDome::
 	return
 
 Text_MetronomeTeach::
-	.string "Tch-tch-tch!\n"
-	.string "I'll teach you a nifty move.\p"
-	.string "Teach it to a Pokémon, and watch\n"
-	.string "the fun unfold!\p"
-	.string "It's a move called METRONOME.\n"
-	.string "Does it strike your fancy?$"
+	.string "¡Tch, tch, tch!\n"
+	.string "Te enseñaré un movimiento muy chulo.\p"
+	.string "Enséñaselo a un Pokémon y verás\n"
+	.string "qué divertido.\p"
+	.string "Se llama METRÓNOMO. ¿Te apetece?$"
 
 Text_MetronomeDeclined::
-	.string "I tell you, it's a lot of fun!$"
+	.string "¡Te digo que es muy divertido!$"
 
 Text_MetronomeWhichMon::
-	.string "Okay!\n"
-	.string "Which Pokémon should I teach?$"
+	.string "¡Vale!\n"
+	.string "¿A qué Pokémon se lo enseño?$"
 
 Text_MetronomeTaught::
-	.string "Tch-tch-tch!\n"
-	.string "That's the sound of a METRONOME.\p"
-	.string "It tweaks your Pokémon's brain into\n"
-	.string "using moves it doesn't even know.$"
+	.string "¡Tch, tch, tch! Así suena un METRÓNOMO.\p"
+	.string "Estimula el cerebro del Pokémon\n"
+	.string "para que use movimientos que ni\l"
+	.string "siquiera conoce.$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_HaveYouAFossilForMe::
-	.string "Hiya!\p"
-	.string "I am important doctor.\n"
-	.string "Yes, very much so, indeed.\p"
-	.string "Here, I study rare Pokémon fossils.\n"
-	.string "All the time, I study.\p"
-	.string "You!\n"
-	.string "Have you a fossil for me?$"
+	.string "¡Hola!\p"
+	.string "Yo ser doctor importante.\n"
+	.string "Sí, mucho, mucho.\p"
+	.string "Aquí estudiar raros fósiles Pokémon.\n"
+	.string "Todo el rato estudiar.\p"
+	.string "¡Tú! ¿Tener fósil para mí?$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_NoIsTooBad::
-	.string "No!\n"
-	.string "Is too bad!$"
+	.string "¡No!\n"
+	.string "¡Qué pena!$"
 
 @ Unused
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_TakesTimeGoForWalkJP::
-	.string "ちょっと　じかん　かかるよ！\p"
-	.string "そこらへんを　すこし\n"
-	.string "ブラブラ　してくると　よろしー！$"
+	.string "¡Tardar un poquito!\p"
+	.string "Tú dar una vuelta por ahí.$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilMonBackToLife::
-	.string "You late.\n"
-	.string "Where were you?\p"
-	.string "Your fossil is back to life!\n"
-	.string "It was {STR_VAR_1} like I think!$"
+	.string "Llegar tarde. ¿Dónde estar tú?\p"
+	.string "¡Tu fósil vivir otra vez!\n"
+	.string "¡Ser {STR_VAR_1}, como yo pensar!$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_ReceivedMonFromDoctor::
-	.string "{PLAYER} received the {STR_VAR_1}\n"
-	.string "from the doctor.$"
+	.string "¡{PLAYER} recibió a {STR_VAR_1}\n"
+	.string "del doctor!$"
 
 @ Unused
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_NoRoomForPokemon::
-	.string "ポケモン　いっぱいで　もてないね！$"
+	.string "¡Llevar muchos Pokémon! ¡No caber!$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_ThatFossilIsOfMonMakeItLiveAgain::
-	.string "Oh!\n"
-	.string "That is {STR_VAR_2}, it is!\p"
-	.string "It is fossil of {STR_VAR_1},\n"
-	.string "a Pokémon that is already extinct!\p"
-	.string "My Resurrection Machine will make\n"
-	.string "that Pokémon live again!$"
+	.string "¡Oh! ¡Eso ser {STR_VAR_2}!\p"
+	.string "¡Ser fósil de {STR_VAR_1},\n"
+	.string "Pokémon ya extinto!\p"
+	.string "¡Mi Máquina de Resurrección hacer\n"
+	.string "que Pokémon vivir otra vez!$"
 
 @ TODO: Resolve text dump error below?
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_HandedFossilToWeirdDoctor::
-	.string "So!\n"
-	.string "You hurry and give me that!\p"
-	.string "{FONT_NORMAL}{PLAYER} handed over the\n"
-	.string "{STR_VAR_2} to the weird doctor.$"
+	.string "¡Rápido! ¡Tú dar eso a mí!\p"
+	.string "{FONT_NORMAL}{PLAYER} entregó {STR_VAR_2} al\n"
+	.string "extraño doctor.$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_TakesTimeGoForWalk::
-	.string "I take a little time!\n"
-	.string "You go for walk a little while!$"
+	.string "¡Yo tardar un poco!\n"
+	.string "¡Tú dar un paseo!$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_YouComeAgain::
-	.string "Aiyah!\n"
-	.string "You come again!$"
+	.string "¡Ay, ay!\n"
+	.string "¡Volver otro día!$"
 

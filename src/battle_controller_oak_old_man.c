@@ -49,16 +49,16 @@ static void PrintOakText_ForPetesSake(enum BattlerId battler);
 static void PrintOakTextWithMainBgDarkened(enum BattlerId battler, const u8 *text, u8 delay);
 static void HandleInputChooseAction(enum BattlerId battler);
 
-static const u8 sText_ForPetesSake[] = _("Oak: Oh, for Pete's sake…\nSo pushy, as always.\p{B_PLAYER_NAME}.\pYou've never had a POKéMON battle\nbefore, have you?\pA POKéMON battle is when TRAINERS\npit their POKéMON against each\lother.\p");
-static const u8 sText_HowDissapointing[] = _("Oak: Hm…\nHow disappointing…\pIf you win, you earn prize money,\nand your POKéMON grow.\pBut if you lose, {B_PLAYER_NAME}, you end\nup paying prize money…\pHowever, since you had no warning\nthis time, I'll pay for you.\pBut things won't be this way once\nyou step outside these doors.\pThat's why you must strengthen your\nPOKéMON by battling wild POKéMON.\p");
-static const u8 sText_InflictingDamageIsKey[] = _("Oak: Inflicting damage on the foe\nis the key to any battle.\p");
-static const u8 sText_KeepAnEyeOnHP[] = _("Oak: Keep your eyes on your\nPOKéMON's HP.\pIt will faint if the HP drops to\n“0.”\p");
-static const u8 sText_LoweringStats[] = _("Oak: Lowering the foe's stats\nwill put you at an advantage.\p");
-static const u8 sText_OakNoRunningFromATrainer[] = _("Oak: No! There's no running away\nfrom a TRAINER POKéMON battle!\p");
-static const u8 sText_TheTrainerThat[] = _("The TRAINER that makes the other\nTRAINER's POKéMON faint by lowering\ltheir HP to “0,” wins.\p");
-static const u8 sText_TryBattling[] = _("But rather than talking about it,\nyou'll learn more from experience.\pTry battling and see for yourself.\p");
-static const u8 sText_WinEarnsPrizeMoney[] = _("Oak: Hm! Excellent!\pIf you win, you earn prize money,\nand your POKéMON will grow!\pBattle other TRAINERS and make\nyour POKéMON strong!\p");
-static const u8 gText_WhatWillOldManDo[] = _("What will the\nold man do?");
+static const u8 sText_ForPetesSake[] = _("Oak: Ay, por favor…\nSiempre con tanta prisa.\p{B_PLAYER_NAME}.\p¿Verdad que nunca has librado un\ncombate POKéMON?\pEn un combate POKéMON, los\nENTRENADORES enfrentan a sus\lPOKéMON entre sí.\p");
+static const u8 sText_HowDissapointing[] = _("Oak: Mmm…\nQué decepción…\pSi ganas, recibes dinero de premio\ny tus POKéMON crecen.\pPero si pierdes, {B_PLAYER_NAME}, acabas\npagando tú el premio…\pComo esta vez no te había avisado,\npagaré yo por ti.\pPero no será así cuando salgas\npor esa puerta.\pPor eso debes fortalecer a tus\nPOKéMON luchando contra POKéMON\lsalvajes.\p");
+static const u8 sText_InflictingDamageIsKey[] = _("Oak: Hacer daño al rival es la\nclave de cualquier combate.\p");
+static const u8 sText_KeepAnEyeOnHP[] = _("Oak: No pierdas de vista los PS de\ntu POKéMON.\pSe debilitará si sus PS bajan\na “0”.\p");
+static const u8 sText_LoweringStats[] = _("Oak: Bajar las características del\nrival te dará ventaja.\p");
+static const u8 sText_OakNoRunningFromATrainer[] = _("Oak: ¡No! ¡No se puede huir de un\ncombate contra un ENTRENADOR!\p");
+static const u8 sText_TheTrainerThat[] = _("Gana el ENTRENADOR que debilite a\nlos POKéMON del otro bajando sus\lPS a “0”.\p");
+static const u8 sText_TryBattling[] = _("Pero más que hablar de ello,\naprenderás con la experiencia.\pLucha y compruébalo por tu cuenta.\p");
+static const u8 sText_WinEarnsPrizeMoney[] = _("Oak: ¡Mmm! ¡Excelente!\pSi ganas, recibes dinero de premio\n¡y tus POKéMON crecen!\p¡Lucha contra otros ENTRENADORES y\nfortalece a tus POKéMON!\p");
+static const u8 gText_WhatWillOldManDo[] = _("¿Qué hará el\nanciano?");
 
 static void (*const sOakOldManBufferCommands[CONTROLLER_CMDS_COUNT])(enum BattlerId battler) =
 {

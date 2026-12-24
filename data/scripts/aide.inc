@@ -14,17 +14,17 @@ Aide_EventScript_DeclineCheckMons::
 	end
 
 Aide_Text_HaventCaughtEnoughMonsForItem::
-	.string "Let's see…\n"
-	.string "Uh-oh! You have caught only\l"
-	.string "{STR_VAR_3} kinds of Pokémon!\p"
-	.string "You need {STR_VAR_1} kinds\n"
-	.string "if you want the {STR_VAR_2}.$"
+	.string "A ver…\p"
+	.string "¡Vaya! ¡Solo has atrapado {STR_VAR_3}\n"
+	.string "especies de Pokémon!\p"
+	.string "Necesitas {STR_VAR_1} especies si\n"
+	.string "quieres {STR_VAR_2}.$"
 
 Aide_Text_GetEnoughMonsComeBackForItem::
-	.string "…Oh. I see.\p"
-	.string "When you get {STR_VAR_1} kinds of Pokémon,\n"
-	.string "come back for the {STR_VAR_2}.$"
+	.string "…Oh. Ya veo.\p"
+	.string "Cuando tengas {STR_VAR_1} especies de\n"
+	.string "Pokémon, vuelve a por {STR_VAR_2}.$"
 
 Aide_Text_DontHaveAnyRoomForItem::
-	.string "Oh! I see you don't have any\n"
-	.string "room for the {STR_VAR_2}.$"
+	.string "¡Oh! Veo que no tienes sitio para\n"
+	.string "{STR_VAR_2}.$"

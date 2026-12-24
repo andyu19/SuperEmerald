@@ -74,36 +74,35 @@ Route102_EventScript_Allen::
 	end
 
 Route102_Text_WatchMeCatchPokemon:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}…\n"
-	.string "Pokémon hide in tall grass like this,\l"
-	.string "don't they?\p"
-	.string "Please watch me and see if I can\n"
-	.string "catch one properly.\p"
-	.string "…Whoa!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Blasco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}…\n"
+	.string "Los Pokémon se esconden en la hierba\l"
+	.string "alta como esta, ¿verdad?\p"
+	.string "Por favor, mira a ver si consigo\n"
+	.string "atrapar uno como es debido.\p"
+	.string "… ¡Uy!$"
 
 Route102_Text_WallyIDidIt:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I did it… It's my…\n"
-	.string "My Pokémon!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Blasco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Lo conseguí… ¡Es mi…\n"
+	.string "mi Pokémon!$"
 
 Route102_Text_LetsGoBack:
-	.string "{PLAYER}, thank you!\n"
-	.string "Let's go back to the gym!$"
+	.string "¡{PLAYER}, gracias!\n"
+	.string "¡Volvamos al Gimnasio!$"
 
 Route102_Text_ImNotVeryTall:
-	.string "I'm…not very tall, so I sink right\n"
-	.string "into tall grass.\p"
-	.string "The grass goes up my nose and…\n"
-	.string "Fwafwafwafwafwa…\p"
-	.string "Fwatchoo!$"
+	.string "No soy… muy alto, así que me hundo\n"
+	.string "en la hierba alta.\p"
+	.string "La hierba se me mete por la nariz y…\n"
+	.string "Fuafuafuafuafua…\p"
+	.string "¡Fuachís!$"
 
 Route102_Text_CatchWholeBunchOfPokemon:
-	.string "I'm going to catch a whole bunch of\n"
-	.string "Pokémon!$"
+	.string "¡Voy a atrapar un montón de Pokémon!$"
 
 Route102_Text_RouteSignOldale:
-	.string "Route 102\n"
-	.string "{RIGHT_ARROW} Oldale Town$"
+	.string "Ruta 102\n"
+	.string "{RIGHT_ARROW} Pueblo Escaso$"
 
 Route102_Text_RouteSignPetalburg:
-	.string "Route 102\n"
-	.string "{LEFT_ARROW} Petalburg City$"
+	.string "Ruta 102\n"
+	.string "{LEFT_ARROW} Ciudad Petalia$"

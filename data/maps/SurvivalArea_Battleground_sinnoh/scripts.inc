@@ -53,17 +53,17 @@ SurvivalArea_Battleground_EventScript_SNWelcome::
 	end
 
 SurvivalArea_Battleground_Text_SNWelcome::
-	.string "Oh? You must be the champion from\n"
-	.string "Hoenn! The gym leaders have told me\l"
-	.string "all about you.\p"
-	.string "Well, my young friend, you're always\n"
-	.string "welcome here from now on!\p"
-	.string "This is a private club for only Sinnoh's\n"
-	.string "gym leaders, or those vouched for by\l"
-	.string "those selfsame gym leaders.\p"
-	.string "It's a place where the best seek to\n"
-	.string "better themselves.\p"
-	.string "Welcome to the Battleground!$"
+	.string "¿Oh? ¡Tú tienes que ser quien ganó\n"
+	.string "la Liga de Hoenn! Los Líderes me lo\l"
+	.string "han contado todo de ti.\p"
+	.string "Pues bien, ¡desde ahora puedes venir\n"
+	.string "siempre que quieras!\p"
+	.string "Este es un club privado, solo para\n"
+	.string "los Líderes de Sinnoh o para quien\l"
+	.string "venga avalado por ellos.\p"
+	.string "Es un lugar donde los mejores\n"
+	.string "buscan superarse.\p"
+	.string "¡Esto es el Campo de Batalla!$"
 
 
 SurvivalArea_Battleground_EventScript_PtNpc1::
@@ -75,18 +75,17 @@ SurvivalArea_Battleground_EventScript_PtNpc1::
 	end
 
 SurvivalArea_Battleground_Text_PtNpc1_0::
-	.string "What should we talk about today? …Ah,\n"
-	.string "I know.\p"
-	.string "Let me tell you about the volcano\n"
-	.string "named Stark Mountain.\p"
-	.string "That volcano dates to when Sinnoh was\n"
-	.string "made by the melding of time and space.\p"
-	.string "Fiery lava spilled out and pooled, and\n"
-	.string "then it became a Pokémon.\p"
-	.string "It's said the Magma Stone was used to\n"
-	.string "keep the Pokémon pinned down.\p"
-	.string "It kept the Pokémon from rampaging\n"
-	.string "and the volcano from erupting.$"
+	.string "¿De qué hablamos hoy? …Ah, ya sé.\p"
+	.string "Te contaré la historia del volcán\n"
+	.string "llamado Monte Riguroso.\p"
+	.string "Ese volcán es de cuando Sinnoh nació\n"
+	.string "de la fusión del tiempo y el espacio.\p"
+	.string "La lava ardiente se derramó, se acumuló\n"
+	.string "y se convirtió en un Pokémon.\p"
+	.string "Dicen que usaron la Piedra Ígnea\n"
+	.string "para mantenerlo sujeto.\p"
+	.string "Así el Pokémon no arrasaba con todo ni\n"
+	.string "el volcán entraba en erupción.$"
 
 SurvivalArea_Battleground_EventScript_PtNpc1_MakeYourselfAtHome::
 	msgbox SurvivalArea_Battleground_Text_PtNpc1_1, MSGBOX_DEFAULT
@@ -94,8 +93,8 @@ SurvivalArea_Battleground_EventScript_PtNpc1_MakeYourselfAtHome::
 	end
 
 SurvivalArea_Battleground_Text_PtNpc1_1::
-	.string "Welcome to the Battleground! Make\n"
-	.string "yourself at home like always.$"
+	.string "¡Aquí tienes el Campo de Batalla!\n"
+	.string "Ponte a tus anchas, como siempre.$"
 
 SurvivalArea_Battleground_EventScript_SNRoark::
 	lock
@@ -119,10 +118,9 @@ SurvivalArea_Battleground_EventScript_SNRoark_Done::
 	end
 
 SurvivalArea_Battleground_EventScript_SNRoark_Text_DefeatByronPresent::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roark:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} When I became a gym leader, I\n"
-	.string "finally realized how great my dad is.\p"
-	.string "Not that I'd ever admit that to him, of\n"
-	.string "course.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Al hacerme Líder de Gimnasio,\n"
+	.string "por fin vi lo grande que es mi padre.\p"
+	.string "Aunque jamás se lo diría a él, claro.$"
 
 SurvivalArea_Battleground_EventScript_SNRoark_DoneNormal::
 	goto_if_eq VAR_TEMP_4, 1, SurvivalArea_Battleground_EventScript_SNRoark_Done2
@@ -131,9 +129,10 @@ SurvivalArea_Battleground_EventScript_SNRoark_DoneNormal::
 	end
 
 SurvivalArea_Battleground_EventScript_SNRoark_Text_Defeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roark:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …We lost control there.\p"
-	.string "Next time, I'd like to challenge you to\n"
-	.string "a Fossil-digging race underground.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Ahí hemos perdido el control.\p"
+	.string "La próxima vez me gustaría retarte\n"
+	.string "a una carrera de excavar Fósiles\l"
+	.string "bajo tierra.$"
 
 SurvivalArea_Battleground_EventScript_SNRoark_Done2::
 	msgbox SurvivalArea_Battleground_EventScript_SNRoark_Text_Defeat2, MSGBOX_DEFAULT
@@ -141,33 +140,31 @@ SurvivalArea_Battleground_EventScript_SNRoark_Done2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNRoark_Text_Defeat2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roark:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pokémon from ancient times…\p"
-	.string "Fossils that are yet to be\n"
-	.string "discovered…\p"
-	.string "I wonder if I can find new Fossils if I\n"
-	.string "dig all over Sinnoh?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pokémon de tiempos remotos…\p"
+	.string "Fósiles aún por descubrir…\p"
+	.string "¿Encontraré Fósiles nuevos si excavo\n"
+	.string "por todo Sinnoh?$"
 
 SurvivalArea_Battleground_EventScript_SNRoark_Lose::
-	.string "Roark: Well done! That was a great\n"
-	.string "battle!$"
+	.string "Roco: ¡Bien hecho!\n"
+	.string "¡Ha sido un gran combate!$"
 
 SurvivalArea_Battleground_EventScript_SNRoark_Intro2::
 	msgbox SurvivalArea_Battleground_EventScript_SNRoark_Text_Intro2, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNRoark_Text_Intro2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roark:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I've got a Tyranitar I'm going\n"
-	.string "to send out.\p"
-	.string "It's tougher than even my dad's\n"
-	.string "Aggron!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Voy a sacar un Tyranitar.\p"
+	.string "¡Es más duro incluso que el Aggron\n"
+	.string "de mi padre!$"
 
 SurvivalArea_Battleground_EventScript_SNRoark_Intro1::
 	msgbox SurvivalArea_Battleground_EventScript_SNRoark_Text_Intro, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNRoark_Text_Intro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roark:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Here goes! These are my rocking\n"
-	.string "Pokémon, my pride and joy!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Allá voy! ¡Estos son mis Pokémon\n"
+	.string "de roca, mi mayor orgullo!$"
 
 SurvivalArea_Battleground_EventScript_SNRoark_No::
 	setflag FLAG_TEMP_11
@@ -177,14 +174,13 @@ SurvivalArea_Battleground_EventScript_SNRoark_No::
 	end
 
 SurvivalArea_Battleground_EventScript_SNRoark_Text_DeclinedBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roark:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This is another topic, but you\n"
-	.string "know those Spheres you can dig up?\p"
-	.string "Yes, those Spheres. The ones in the\n"
-	.string "UNDERGROUND.\p"
-	.string "Why do you suppose Spheres grow if you\n"
-	.string "leave them buried?\p"
-	.string "It's not a huge issue or anything, but\n"
-	.string "doesn't it strike you as odd?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cambiando de tema, ¿conoces esas\n"
+	.string "Esferas que se desentierran?\p"
+	.string "Sí, esas Esferas. Las del SUBSUELO.\p"
+	.string "¿Por qué crees que crecen si las\n"
+	.string "dejas enterradas?\p"
+	.string "No es que sea muy importante,\n"
+	.string "pero ¿no te parece raro?$"
 
 SurvivalArea_Battleground_EventScript_SNRoark_No2::
 	msgbox SurvivalArea_Battleground_EventScript_SNRoark_Text_DeclinedBattle2, MSGBOX_DEFAULT
@@ -192,8 +188,8 @@ SurvivalArea_Battleground_EventScript_SNRoark_No2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNRoark_Text_DeclinedBattle2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roark:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hmm… That's a heartbreaking\n"
-	.string "answer.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mmm… Esa respuesta me parte\n"
+	.string "el corazón.$"
 
 SurvivalArea_Battleground_EventScript_SNRoark_Ask::
 	goto_if_eq VAR_TEMP_4, 1, SurvivalArea_Battleground_EventScript_SNRoark_Ask2
@@ -202,21 +198,21 @@ SurvivalArea_Battleground_EventScript_SNRoark_Ask::
 	return
 
 SurvivalArea_Battleground_EventScript_SNRoark_Text_AskBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roark:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I went down to the UNDERGROUND\n"
-	.string "every day.\p"
-	.string "I toughened up my Pokémon by digging\n"
-	.string "up Fossils nonstop.\p"
-	.string "Could I show you how tough I made them\n"
-	.string "in a battle?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} He bajado al SUBSUELO todos\n"
+	.string "los días.\p"
+	.string "Fortalecí a mis Pokémon desenterrando\n"
+	.string "Fósiles sin parar.\p"
+	.string "¿Puedo mostrarte en combate lo\n"
+	.string "fuertes que son?$"
 
 SurvivalArea_Battleground_EventScript_SNRoark_AskAgain1::
 	msgbox SurvivalArea_Battleground_EventScript_SNRoark_Text_AskBattleAgain, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNRoark_Text_AskBattleAgain::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roark:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Look, can I have some time?\p"
-	.string "I feel lucky to have run into you here,\n"
-	.string "so can I challenge you to a battle?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oye, ¿tienes un momento?\p"
+	.string "Qué suerte haberte encontrado aquí.\n"
+	.string "¿Puedo desafiarte a un combate?$"
 
 SurvivalArea_Battleground_EventScript_SNRoark_Ask2::
 	goto_if_set FLAG_TEMP_11, SurvivalArea_Battleground_EventScript_SNRoark_AskAgain2
@@ -224,16 +220,16 @@ SurvivalArea_Battleground_EventScript_SNRoark_Ask2::
 	return
 
 SurvivalArea_Battleground_EventScript_SNRoark_Text_AskBattle2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roark:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Would you like to battle?\p"
-	.string "You'll get to see a different me than\n"
-	.string "you saw at my gym.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Quieres luchar?\p"
+	.string "Verás a un Roco distinto del que\n"
+	.string "viste en mi Gimnasio.$"
 
 SurvivalArea_Battleground_EventScript_SNRoark_AskAgain2::
 	msgbox SurvivalArea_Battleground_EventScript_SNRoark_Text_AskBattleAgain2, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNRoark_Text_AskBattleAgain2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roark:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, you do want to battle?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, ¿entonces sí quieres luchar?$"
 
 SurvivalArea_Battleground_EventScript_SNGardenia::
 	lock
@@ -257,12 +253,12 @@ SurvivalArea_Battleground_EventScript_SNGardenia_Done::
 	end
 
 SurvivalArea_Battleground_EventScript_SNGardenia_Text_Defeat::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Out of the gym, a gym leader\n"
-	.string "is just another trainer.\p"
-	.string "But wherever I go, I still try to be as\n"
-	.string "tough as I can.\p"
-	.string "It's not fair to my Pokémon if we were\n"
-	.string "to lose because of me.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fuera del Gimnasio,\n"
+	.string "un Líder es un Entrenador más.\p"
+	.string "Pero, vaya donde vaya, intento ser\n"
+	.string "lo más fuerte que puedo.\p"
+	.string "No sería justo para mis Pokémon que\n"
+	.string "perdiéramos por mi culpa.$"
 
 SurvivalArea_Battleground_EventScript_SNGardenia_Done2::
 	msgbox SurvivalArea_Battleground_EventScript_SNGardenia_Text_Defeat2, MSGBOX_DEFAULT
@@ -270,36 +266,38 @@ SurvivalArea_Battleground_EventScript_SNGardenia_Done2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNGardenia_Text_Defeat2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} By the way… Have you been to\n"
-	.string "the Old Chateau?\p"
-	.string "Me? Uh, well, you know, I have my gym\n"
-	.string "leader job and all, so…\p"
-	.string "Well, actually, I'm here training… …I'm\n"
-	.string "here just for fun…\p"
-	.string "Ahahaha! Don't mind me!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Por cierto…\n"
+	.string "¿Has estado en la Vieja Mansión?\p"
+	.string "¿Yo? Eh, bueno, ya sabes,\n"
+	.string "con mi trabajo de Líder y eso…\p"
+	.string "La verdad es que estoy\n"
+	.string "aquí entrenando…\l"
+	.string "…Estoy aquí solo por gusto…\p"
+	.string "¡Ja, ja, ja! ¡No me hagas caso!$"
 
 SurvivalArea_Battleground_EventScript_SNGardenia_Lose::
-	.string "Gardenia: Well done! That was a great\n"
-	.string "battle!$"
+	.string "Gardenia: ¡Bien hecho!\n"
+	.string "¡Ha sido un gran combate!$"
 
 SurvivalArea_Battleground_EventScript_SNGardenia_Intro2::
 	msgbox SurvivalArea_Battleground_EventScript_SNGardenia_Text_Intro2, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNGardenia_Text_Intro2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I can't deny that Grass-type\n"
-	.string "Pokémon have many weak points.\p"
-	.string "But I'll show you that's not the only\n"
-	.string "factor in deciding who wins!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No niego que los Pokémon\n"
+	.string "de tipo Planta tienen muchos\l"
+	.string "puntos débiles.\p"
+	.string "¡Pero te enseñaré que eso no es lo\n"
+	.string "único que decide quién gana!$"
 
 SurvivalArea_Battleground_EventScript_SNGardenia_Intro1::
 	msgbox SurvivalArea_Battleground_EventScript_SNGardenia_Text_Intro, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNGardenia_Text_Intro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yes, that's right!\p"
-	.string "A battle will tell you if someone you\n"
-	.string "haven't seen's been keeping well!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sí, eso es!\p"
+	.string "¡Un combate te dice si alguien a quien\n"
+	.string "no veías está bien!$"
 
 SurvivalArea_Battleground_EventScript_SNGardenia_No::
 	setflag FLAG_TEMP_12
@@ -309,11 +307,11 @@ SurvivalArea_Battleground_EventScript_SNGardenia_No::
 	end
 
 SurvivalArea_Battleground_EventScript_SNGardenia_Text_DeclinedBattle::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You won't battle? You're not\n"
-	.string "in the mood, huh?\p"
-	.string "Well, why not polish your badges, then?\n"
-	.string "That might put a shine on your day,\l"
-	.string "too.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿No luchas?\n"
+	.string "No tienes ganas, ¿eh?\p"
+	.string "Pues ¿por qué no les sacas\n"
+	.string "brillo a tus Medallas?\l"
+	.string "Quizá también le dé brillo a tu día.$"
 
 SurvivalArea_Battleground_EventScript_SNGardenia_No2::
 	msgbox SurvivalArea_Battleground_EventScript_SNGardenia_Text_DeclinedBattle2, MSGBOX_DEFAULT
@@ -321,9 +319,9 @@ SurvivalArea_Battleground_EventScript_SNGardenia_No2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNGardenia_Text_DeclinedBattle2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Aww, really?\p"
-	.string "My grass Pokémon are growing good and\n"
-	.string "strong, too…$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jo, ¿de verdad?\p"
+	.string "Con lo bien y lo fuertes que crecen\n"
+	.string "mis Pokémon de planta…$"
 
 SurvivalArea_Battleground_EventScript_SNGardenia_Ask::
 	goto_if_eq VAR_TEMP_4, 1, SurvivalArea_Battleground_EventScript_SNGardenia_Ask2
@@ -332,17 +330,15 @@ SurvivalArea_Battleground_EventScript_SNGardenia_Ask::
 	return
 
 SurvivalArea_Battleground_EventScript_SNGardenia_Text_AskBattle::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi, have you been keeping\n"
-	.string "well?\p"
-	.string "Let's cut to the good stuff! Let's get\n"
-	.string "down to battle!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hola, ¿qué tal todo?\p"
+	.string "¡Vayamos a lo bueno! ¡A luchar!$"
 
 SurvivalArea_Battleground_EventScript_SNGardenia_AskAgain1::
 	msgbox SurvivalArea_Battleground_EventScript_SNGardenia_Text_AskBattleAgain, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNGardenia_Text_AskBattleAgain::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? You do want a battle?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Oh? ¿Sí quieres luchar?$"
 
 SurvivalArea_Battleground_EventScript_SNGardenia_Ask2::
 	goto_if_set FLAG_TEMP_12, SurvivalArea_Battleground_EventScript_SNGardenia_AskAgain2
@@ -350,21 +346,20 @@ SurvivalArea_Battleground_EventScript_SNGardenia_Ask2::
 	return
 
 SurvivalArea_Battleground_EventScript_SNGardenia_Text_AskBattle2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My Grass-type Pokémon are\n"
-	.string "growing good and strong.\p"
-	.string "I'm kind of interested in what Pokémon\n"
-	.string "you have, too.\p"
-	.string "Want to battle? A real quick one?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mis Pokémon de tipo Planta\n"
+	.string "crecen sanos y fuertes.\p"
+	.string "También me interesa qué Pokémon\n"
+	.string "tienes tú.\p"
+	.string "¿Luchamos? ¿Uno rapidito?$"
 
 SurvivalArea_Battleground_EventScript_SNGardenia_AskAgain2::
 	msgbox SurvivalArea_Battleground_EventScript_SNGardenia_Text_AskBattleAgain2, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNGardenia_Text_AskBattleAgain2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My Grass-type Pokémon are\n"
-	.string "growing good and strong.\p"
-	.string "Come on, let's battle! A real quick one,\n"
-	.string "OK?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mis Pokémon de tipo Planta\n"
+	.string "crecen sanos y fuertes.\p"
+	.string "¡Venga, luchemos! Uno rapidito, ¿vale?$"
 
 SurvivalArea_Battleground_EventScript_SNFantina::
 	lock
@@ -388,12 +383,12 @@ SurvivalArea_Battleground_EventScript_SNFantina_Done::
 	end
 
 SurvivalArea_Battleground_EventScript_SNFantina_Text_Defeat::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You are an amazing person!\n"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eres una persona asombrosa!\n"
 	.string "Très fantastique!\p"
-	.string "I am delighted--for now I have a\n"
-	.string "purpose!\p"
-	.string "My purpose, it is to defeat you! It is a\n"
-	.string "gift from you to me!$"
+	.string "¡Estoy encantada, pues ahora tengo\n"
+	.string "un propósito!\p"
+	.string "Mi propósito es… ¡vencerte!\n"
+	.string "¡Es un regalo que tú me haces!$"
 
 SurvivalArea_Battleground_EventScript_SNFantina_Done2::
 	msgbox SurvivalArea_Battleground_EventScript_SNFantina_Text_Defeat2, MSGBOX_DEFAULT
@@ -401,29 +396,28 @@ SurvivalArea_Battleground_EventScript_SNFantina_Done2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNFantina_Text_Defeat2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I wish to battle as if I were\n"
-	.string "dancing.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Deseo luchar como si bailara.$"
 
 SurvivalArea_Battleground_EventScript_SNFantina_Lose::
-	.string "Fantina: Well done! That was a great\n"
-	.string "battle!$"
+	.string "Fantina: ¡Bien hecho!\n"
+	.string "¡Ha sido un gran combate!$"
 
 SurvivalArea_Battleground_EventScript_SNFantina_Intro2::
 	msgbox SurvivalArea_Battleground_EventScript_SNFantina_Text_Intro2, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNFantina_Text_Intro2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pokémon battles, they are\n"
-	.string "fun, always without fail.\p"
-	.string "Why, you ask? Because, in those\n"
-	.string "moments, we are at our most serious.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Los combates Pokémon son\n"
+	.string "divertidos, siempre, sin falta.\p"
+	.string "¿Por qué, preguntas? Porque es en esos\n"
+	.string "momentos cuando más en serio vamos.$"
 
 SurvivalArea_Battleground_EventScript_SNFantina_Intro1::
 	msgbox SurvivalArea_Battleground_EventScript_SNFantina_Text_Intro, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNFantina_Text_Intro::
-	.string "Ohohoho!!$"
+	.string "¡¡Jo, jo, jo!!$"
 
 SurvivalArea_Battleground_EventScript_SNFantina_No::
 	setflag FLAG_TEMP_13
@@ -433,10 +427,10 @@ SurvivalArea_Battleground_EventScript_SNFantina_No::
 	end
 
 SurvivalArea_Battleground_EventScript_SNFantina_Text_DeclinedBattle::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You… You disappoint me. It is\n"
-	.string "very sad.\p"
-	.string "But, realize, you have not beaten me if\n"
-	.string "you refuse.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tú… Tú me decepcionas.\n"
+	.string "Es muy triste.\p"
+	.string "Pero, atención, no me has vencido\n"
+	.string "si te niegas.$"
 
 SurvivalArea_Battleground_EventScript_SNFantina_No2::
 	msgbox SurvivalArea_Battleground_EventScript_SNFantina_Text_DeclinedBattle2, MSGBOX_DEFAULT
@@ -444,9 +438,8 @@ SurvivalArea_Battleground_EventScript_SNFantina_No2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNFantina_Text_DeclinedBattle2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No? Well, that is OK, also.\p"
-	.string "Just seeing your face, it has made me\n"
-	.string "happy.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿No? Bueno, también está bien.\p"
+	.string "Solo con ver tu cara ya soy feliz.$"
 
 SurvivalArea_Battleground_EventScript_SNFantina_Ask::
 	goto_if_eq VAR_TEMP_4, 1, SurvivalArea_Battleground_EventScript_SNFantina_Ask2
@@ -455,22 +448,20 @@ SurvivalArea_Battleground_EventScript_SNFantina_Ask::
 	return
 
 SurvivalArea_Battleground_EventScript_SNFantina_Text_AskBattle::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Finally, you have arrived!\p"
-	.string "So, you shall challenge me. And I shall\n"
-	.string "win.\p"
-	.string "You will be startled by how much\n"
-	.string "stronger I have become!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Por fin has llegado!\p"
+	.string "Así que tú me desafiarás. Y yo ganaré.\p"
+	.string "¡Te asombrará cuánto más fuerte\n"
+	.string "me he hecho!$"
 
 SurvivalArea_Battleground_EventScript_SNFantina_AskAgain1::
 	msgbox SurvivalArea_Battleground_EventScript_SNFantina_Text_AskBattleAgain, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNFantina_Text_AskBattleAgain::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This time, you shall challenge\n"
-	.string "me, yes?\p"
-	.string "But I shall win.\p"
-	.string "You will be startled by how much\n"
-	.string "stronger I have become!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Esta vez me desafiarás, ¿sí?\p"
+	.string "Pero ganaré yo.\p"
+	.string "¡Te asombrará cuánto más fuerte\n"
+	.string "me he hecho!$"
 
 SurvivalArea_Battleground_EventScript_SNFantina_Ask2::
 	goto_if_set FLAG_TEMP_13, SurvivalArea_Battleground_EventScript_SNFantina_AskAgain2
@@ -478,18 +469,18 @@ SurvivalArea_Battleground_EventScript_SNFantina_Ask2::
 	return
 
 SurvivalArea_Battleground_EventScript_SNFantina_Text_AskBattle2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? It is you? Are you not\n"
-	.string "taking part in contests?\p"
-	.string "Since you are involving yourself in\n"
-	.string "contests, you should challenge me.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Oh? ¿Eres tú?\n"
+	.string "¿No participas en los concursos?\p"
+	.string "Si te interesan los concursos,\n"
+	.string "deberías desafiarme.$"
 
 SurvivalArea_Battleground_EventScript_SNFantina_AskAgain2::
 	msgbox SurvivalArea_Battleground_EventScript_SNFantina_Text_AskBattleAgain2, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNFantina_Text_AskBattleAgain2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yes, what is it? I accept your\n"
-	.string "challenge if you give it!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sí, ¿qué hay?\n"
+	.string "¡Si me desafías, acepto!$"
 
 SurvivalArea_Battleground_EventScript_SNMaylene::
 	lock
@@ -513,11 +504,11 @@ SurvivalArea_Battleground_EventScript_SNMaylene_Done::
 	end
 
 SurvivalArea_Battleground_EventScript_SNMaylene_Text_Defeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I love visiting here.\p"
-	.string "Buck's grandpa cooks for us, and it's\n"
-	.string "all delicious.\p"
-	.string "That's not all! We can eat all we want.\n"
-	.string "Isn't that amazing, {PLAYER}?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brega:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me encanta venir aquí.\p"
+	.string "El abuelo de Centeno nos cocina,\n"
+	.string "y todo está delicioso.\p"
+	.string "¡Y eso no es todo! Podemos comer cuanto\n"
+	.string "queramos. ¿A que es increíble, {PLAYER}?$"
 
 SurvivalArea_Battleground_EventScript_SNMaylene_Done2::
 	msgbox SurvivalArea_Battleground_EventScript_SNMaylene_Text_Defeat2, MSGBOX_DEFAULT
@@ -525,32 +516,30 @@ SurvivalArea_Battleground_EventScript_SNMaylene_Done2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNMaylene_Text_Defeat2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello, {PLAYER}!\p"
-	.string "I've heard that it's more healthy to go\n"
-	.string "barefoot.\p"
-	.string "Come to think of it, the Pokémon are all\n"
-	.string "barefooted.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brega:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, {PLAYER}!\p"
+	.string "He oído que es más sano ir sin zapatos.\p"
+	.string "Ahora que lo pienso, todos los\n"
+	.string "Pokémon van descalzos.$"
 
 SurvivalArea_Battleground_EventScript_SNMaylene_Lose::
-	.string "Maylene: Well done! That was a great\n"
-	.string "battle!$"
+	.string "Brega: ¡Bien hecho!\n"
+	.string "¡Ha sido un gran combate!$"
 
 SurvivalArea_Battleground_EventScript_SNMaylene_Intro2::
 	msgbox SurvivalArea_Battleground_EventScript_SNMaylene_Text_Intro2, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNMaylene_Text_Intro2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} OK, here we come, {PLAYER}!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brega:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vale, allá vamos, {PLAYER}!$"
 
 SurvivalArea_Battleground_EventScript_SNMaylene_Intro1::
 	msgbox SurvivalArea_Battleground_EventScript_SNMaylene_Text_Intro, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNMaylene_Text_Intro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} OK! Rei! Oh, that's my bow\n"
-	.string "before a match.\p"
-	.string "{PLAYER}, I'm throwing everything I\n"
-	.string "have at you!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brega:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vale! ¡Rei!\n"
+	.string "Ah, es mi saludo antes de un combate.\p"
+	.string "{PLAYER}, ¡voy a darlo todo contra ti!$"
 
 SurvivalArea_Battleground_EventScript_SNMaylene_No::
 	setflag FLAG_TEMP_14
@@ -560,9 +549,9 @@ SurvivalArea_Battleground_EventScript_SNMaylene_No::
 	end
 
 SurvivalArea_Battleground_EventScript_SNMaylene_Text_DeclinedBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sigh…\p"
-	.string "I braced myself for a battle. This is a\n"
-	.string "little deflating…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brega:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ay…\p"
+	.string "Me había preparado para luchar.\n"
+	.string "Me he desinflado un poco…$"
 
 SurvivalArea_Battleground_EventScript_SNMaylene_No2::
 	msgbox SurvivalArea_Battleground_EventScript_SNMaylene_Text_DeclinedBattle2, MSGBOX_DEFAULT
@@ -570,9 +559,9 @@ SurvivalArea_Battleground_EventScript_SNMaylene_No2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNMaylene_Text_DeclinedBattle2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} OK! Got it!\p"
-	.string "We'll train much harder so we can\n"
-	.string "battle with you, {PLAYER}.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brega:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vale! ¡Entendido!\p"
+	.string "Entrenaremos mucho más para poder\n"
+	.string "luchar contigo, {PLAYER}.$"
 
 SurvivalArea_Battleground_EventScript_SNMaylene_Ask::
 	goto_if_eq VAR_TEMP_4, 1, SurvivalArea_Battleground_EventScript_SNMaylene_Ask2
@@ -581,20 +570,20 @@ SurvivalArea_Battleground_EventScript_SNMaylene_Ask::
 	return
 
 SurvivalArea_Battleground_EventScript_SNMaylene_Text_AskBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I think it's OK if I were to\n"
-	.string "keep losing to the same trainer.\p"
-	.string "Battling that person tells me how much\n"
-	.string "my Pokémon and I have changed.\p"
-	.string "That's why I would like to challenge\n"
-	.string "you for a rematch now, {PLAYER}.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brega:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Creo que no pasa nada por perder\n"
+	.string "una y otra vez contra la misma persona.\p"
+	.string "Luchar contra ella me dice cuánto hemos\n"
+	.string "cambiado mis Pokémon y yo.\p"
+	.string "Por eso ahora me gustaría pedirte\n"
+	.string "la revancha, {PLAYER}.$"
 
 SurvivalArea_Battleground_EventScript_SNMaylene_AskAgain1::
 	msgbox SurvivalArea_Battleground_EventScript_SNMaylene_Text_AskBattleAgain, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNMaylene_Text_AskBattleAgain::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yes, what is it, {PLAYER}?\n"
-	.string "Would you maybe like a battle?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brega:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sí, ¿qué pasa, {PLAYER}?\n"
+	.string "¿Quizá quieres luchar?$"
 
 SurvivalArea_Battleground_EventScript_SNMaylene_Ask2::
 	goto_if_set FLAG_TEMP_14, SurvivalArea_Battleground_EventScript_SNMaylene_AskAgain2
@@ -602,18 +591,18 @@ SurvivalArea_Battleground_EventScript_SNMaylene_Ask2::
 	return
 
 SurvivalArea_Battleground_EventScript_SNMaylene_Text_AskBattle2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Being together with Pokémon\n"
-	.string "gave me the strength to keep going.\p"
-	.string "Please, {PLAYER}, accept my challenge!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brega:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Estar con los Pokémon me dio\n"
+	.string "fuerzas para seguir adelante.\p"
+	.string "¡Por favor, {PLAYER}, acepta mi desafío!$"
 
 SurvivalArea_Battleground_EventScript_SNMaylene_AskAgain2::
 	msgbox SurvivalArea_Battleground_EventScript_SNMaylene_Text_AskBattleAgain2, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNMaylene_Text_AskBattleAgain2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! I know I'm being a\n"
-	.string "pest, but please,\p"
-	.string "accept our challenge!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brega:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}!\n"
+	.string "Sé que soy una pesada, pero, por favor,\p"
+	.string "¡acepta nuestro desafío!$"
 
 SurvivalArea_Battleground_EventScript_SNWake::
 	lock
@@ -637,14 +626,13 @@ SurvivalArea_Battleground_EventScript_SNWake_Done::
 	end
 
 SurvivalArea_Battleground_EventScript_SNWake_Text_Defeat::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Battles that end with both sides\n"
-	.string "enjoying the experience without\l"
-	.string "caring\p"
-	.string "about the winner or loser…\p"
-	.string "That's what I strive for.\p"
-	.string "One of these days, I hope to battle\n"
-	.string "everyone in the world…\p"
-	.string "Isn't that right, {PLAYER}?!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mananti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Combates que acaban con los\n"
+	.string "dos lados disfrutando, sin importar\p"
+	.string "quién gane o pierda…\p"
+	.string "Eso es lo que busco.\p"
+	.string "Algún día espero luchar contra\n"
+	.string "todo el mundo…\p"
+	.string "¿¡A que sí, {PLAYER}!?$"
 
 SurvivalArea_Battleground_EventScript_SNWake_Done2::
 	msgbox SurvivalArea_Battleground_EventScript_SNWake_Text_Defeat2, MSGBOX_DEFAULT
@@ -652,34 +640,33 @@ SurvivalArea_Battleground_EventScript_SNWake_Done2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNWake_Text_Defeat2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} For all the training I do, there\n"
-	.string "are still plenty tougher than me.\p"
-	.string "The stronger I get, the farther away\n"
-	.string "the goal seems to be.\p"
-	.string "The road is harsh and long. There's no\n"
-	.string "end to it.\p"
-	.string "But beside me always are my Pokémon.\n"
-	.string "Every inch of the way!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mananti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Por mucho que entrene,\n"
+	.string "aún hay mucha gente más fuerte que yo.\p"
+	.string "Cuanto más fuerte me hago,\n"
+	.string "más lejos parece la meta.\p"
+	.string "El camino es duro y largo. No tiene fin.\p"
+	.string "Pero a mi lado siempre están mis\n"
+	.string "Pokémon. ¡En cada paso del camino!$"
 
 SurvivalArea_Battleground_EventScript_SNWake_Lose::
-	.string "Wake: Well done! That was a great\n"
-	.string "battle!$"
+	.string "Mananti: ¡Bien hecho!\n"
+	.string "¡Ha sido un gran combate!$"
 
 SurvivalArea_Battleground_EventScript_SNWake_Intro2::
 	msgbox SurvivalArea_Battleground_EventScript_SNWake_Text_Intro2, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNWake_Text_Intro2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That's the spirit! Bring it on!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mananti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ese es el espíritu! ¡Venga!$"
 
 SurvivalArea_Battleground_EventScript_SNWake_Intro1::
 	msgbox SurvivalArea_Battleground_EventScript_SNWake_Text_Intro, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNWake_Text_Intro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My Pokémon have new Water-type\n"
-	.string "moves under their belts!\p"
-	.string "Let's see how you bear up under them!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mananti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Mis Pokémon han aprendido\n"
+	.string "nuevos movimientos de tipo Agua!\p"
+	.string "¡A ver cómo los aguantas!$"
 
 SurvivalArea_Battleground_EventScript_SNWake_No::
 	setflag FLAG_TEMP_15
@@ -689,17 +676,17 @@ SurvivalArea_Battleground_EventScript_SNWake_No::
 	end
 
 SurvivalArea_Battleground_EventScript_SNWake_Text_DeclinedBattle::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then, you get my song instead!\n"
-	.string "Er-hem!\p"
-	.string "The ring is my roiling sea. ? The\n"
-	.string "towering waves shaped me.\p"
-	.string "Crash! Crash! Crasher Wake! Crash!\n"
-	.string "Crash! Crasher Wake!\p"
-	.string "I'm the tidal wave of power to wash you\n"
-	.string "away!\p"
-	.string "Put out the fire, Crasher Wake! Run\n"
-	.string "from electricity, Crasher Wake!\p"
-	.string "Ah, ah, aaaah! The ring is my sea. ?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mananti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pues entonces escucharás\n"
+	.string "mi canción! ¡Ejem!\p"
+	.string "El ring es mi mar embravecido.\n"
+	.string "Las altas olas me han curtido.\p"
+	.string "¡Gran! ¡Gran! ¡Gran Mananti! ¡Gran!\n"
+	.string "¡Gran! ¡Gran Mananti!\p"
+	.string "¡Soy el maremoto de poder que te\n"
+	.string "va a barrer!\p"
+	.string "¡Apaga el fuego, Gran Mananti!\n"
+	.string "¡Huye de la electricidad, Gran Mananti!\p"
+	.string "¡Ah, ah, aaah! El ring es mi mar.$"
 
 SurvivalArea_Battleground_EventScript_SNWake_No2::
 	msgbox SurvivalArea_Battleground_EventScript_SNWake_Text_DeclinedBattle2, MSGBOX_DEFAULT
@@ -707,9 +694,9 @@ SurvivalArea_Battleground_EventScript_SNWake_No2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNWake_Text_DeclinedBattle2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Whoops!\p"
-	.string "You're giving me the slip? You're a\n"
-	.string "slick one, {PLAYER}!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mananti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Uy!\p"
+	.string "¿Te me escurres?\n"
+	.string "¡Eres como un pez, {PLAYER}!$"
 
 SurvivalArea_Battleground_EventScript_SNWake_Ask::
 	goto_if_eq VAR_TEMP_4, 1, SurvivalArea_Battleground_EventScript_SNWake_Ask2
@@ -718,20 +705,18 @@ SurvivalArea_Battleground_EventScript_SNWake_Ask::
 	return
 
 SurvivalArea_Battleground_EventScript_SNWake_Text_AskBattle::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What's there to do for trainers\n"
-	.string "here?\p"
-	.string "Seems to me there's nothing to do but\n"
-	.string "battle!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mananti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué podemos hacer aquí\n"
+	.string "los Entrenadores?\p"
+	.string "¡A mí me parece que solo luchar!$"
 
 SurvivalArea_Battleground_EventScript_SNWake_AskAgain1::
 	msgbox SurvivalArea_Battleground_EventScript_SNWake_Text_AskBattleAgain, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNWake_Text_AskBattleAgain::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Words aren't needed.\p"
-	.string "We understand each other through\n"
-	.string "battle!\p"
-	.string "That's what makes us trainers!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mananti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Las palabras sobran.\p"
+	.string "¡Nos entendemos luchando!\p"
+	.string "¡Eso es lo que nos hace Entrenadores!$"
 
 SurvivalArea_Battleground_EventScript_SNWake_Ask2::
 	goto_if_set FLAG_TEMP_15, SurvivalArea_Battleground_EventScript_SNWake_AskAgain2
@@ -739,21 +724,20 @@ SurvivalArea_Battleground_EventScript_SNWake_Ask2::
 	return
 
 SurvivalArea_Battleground_EventScript_SNWake_Text_AskBattle2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} All right! How's it going?\p"
-	.string "My Pokémon were toughened up by\n"
-	.string "stormy white waters!\p"
-	.string "They'll take everything you can throw\n"
-	.string "at them and then pull you under!\p"
-	.string "Victory will be ours! Come on, let's get\n"
-	.string "it done!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mananti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Muy bien! ¿Qué tal todo?\p"
+	.string "¡Mis Pokémon se curtieron en aguas\n"
+	.string "bravas y tormentosas!\p"
+	.string "¡Aguantarán todo lo que les eches\n"
+	.string "y luego te hundirán!\p"
+	.string "¡La victoria será nuestra!\n"
+	.string "¡Venga, vamos allá!$"
 
 SurvivalArea_Battleground_EventScript_SNWake_AskAgain2::
 	msgbox SurvivalArea_Battleground_EventScript_SNWake_Text_AskBattleAgain2, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNWake_Text_AskBattleAgain2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So, what's the story? Are we\n"
-	.string "gonna battle?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mananti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bueno, ¿qué? ¿Vamos a luchar?$"
 
 SurvivalArea_Battleground_EventScript_SNByron::
 	lock
@@ -777,11 +761,11 @@ SurvivalArea_Battleground_EventScript_SNByron_Done::
 	end
 
 SurvivalArea_Battleground_EventScript_SNByron_Text_DefeatRoarkPresent::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …That Roark thinks he can show\n"
-	.string "up his old man?\p"
-	.string "My act needs polishing still, I fear…\p"
-	.string "Ah, it's you! Don't mind me. Make\n"
-	.string "yourself at home.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Acerón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …¿Que Roco se cree capaz\n"
+	.string "de superar a su viejo?\p"
+	.string "Me temo que aún tengo que pulirme…\p"
+	.string "¡Ah, eres tú! No me hagas caso.\n"
+	.string "Ponte a tus anchas.$"
 
 SurvivalArea_Battleground_EventScript_SNByron_DoneNormal::
 	goto_if_eq VAR_TEMP_4, 1, SurvivalArea_Battleground_EventScript_SNByron_Done2
@@ -790,11 +774,11 @@ SurvivalArea_Battleground_EventScript_SNByron_DoneNormal::
 	end
 
 SurvivalArea_Battleground_EventScript_SNByron_Text_Defeat::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I trained by pummeling steel\n"
-	.string "continuously on Iron Island alongside\p"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Acerón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Entrené en la Isla Hierro\n"
+	.string "golpeando acero sin parar junto a mis\p"
 	.string "Pokémon…\p"
-	.string "Gwahahahaha! I could still use more\n"
-	.string "toughening up!$"
+	.string "¡Juajajajajá!\n"
+	.string "¡Aún me falta endurecerme más!$"
 
 SurvivalArea_Battleground_EventScript_SNByron_Done2::
 	msgbox SurvivalArea_Battleground_EventScript_SNByron_Text_Defeat2, MSGBOX_DEFAULT
@@ -802,33 +786,33 @@ SurvivalArea_Battleground_EventScript_SNByron_Done2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNByron_Text_Defeat2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Argh… Came up short again…\p"
-	.string "Do I talk to my son Roark to train\n"
-	.string "together…?\p"
-	.string "No, that's too embarrassing… Hmm…\n"
-	.string "This is a dilemma…$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Acerón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Agh…\n"
+	.string "Otra vez me he quedado corto…\p"
+	.string "¿Le digo a mi hijo Roco que entrenemos\n"
+	.string "juntos…?\p"
+	.string "No, qué vergüenza… Mmm… Menudo dilema…$"
 
 SurvivalArea_Battleground_EventScript_SNByron_Lose::
-	.string "Byron: Well done! That was a great\n"
-	.string "battle!$"
+	.string "Acerón: ¡Bien hecho!\n"
+	.string "¡Ha sido un gran combate!$"
 
 SurvivalArea_Battleground_EventScript_SNByron_Intro2::
 	msgbox SurvivalArea_Battleground_EventScript_SNByron_Text_Intro2, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNByron_Text_Intro2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thank you!\p"
-	.string "Like me, my Pokémon were longing for\n"
-	.string "another chance to battle with you!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Acerón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gracias!\p"
+	.string "¡Mis Pokémon ansiaban tanto como yo\n"
+	.string "volver a luchar contigo!$"
 
 SurvivalArea_Battleground_EventScript_SNByron_Intro1::
 	msgbox SurvivalArea_Battleground_EventScript_SNByron_Text_Intro, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNByron_Text_Intro::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We are tempered and honed by\n"
-	.string "battling the strong.\p"
-	.string "Here's to our showdown!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Acerón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Luchar contra los fuertes\n"
+	.string "nos templa y nos afila.\p"
+	.string "¡Por nuestro duelo!$"
 
 SurvivalArea_Battleground_EventScript_SNByron_No::
 	setflag FLAG_TEMP_16
@@ -838,8 +822,9 @@ SurvivalArea_Battleground_EventScript_SNByron_No::
 	end
 
 SurvivalArea_Battleground_EventScript_SNByron_Text_DeclinedBattle::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} When you came to the gym, you\n"
-	.string "had a glint that's dulled now.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Acerón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cuando viniste al Gimnasio\n"
+	.string "tenías un brillo que ahora se ha\l"
+	.string "apagado.$"
 
 SurvivalArea_Battleground_EventScript_SNByron_No2::
 	msgbox SurvivalArea_Battleground_EventScript_SNByron_Text_DeclinedBattle2, MSGBOX_DEFAULT
@@ -847,10 +832,10 @@ SurvivalArea_Battleground_EventScript_SNByron_No2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNByron_Text_DeclinedBattle2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gwahahaha! That's\n"
-	.string "disappointing, but all right!\p"
-	.string "There's a lot to be learned by battling\n"
-	.string "you. We had our hopes up.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Acerón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Juajajá!\n"
+	.string "¡Qué decepción, pero está bien!\p"
+	.string "Se aprende mucho luchando contigo.\n"
+	.string "Nos habíamos hecho ilusiones.$"
 
 SurvivalArea_Battleground_EventScript_SNByron_Ask::
 	goto_if_eq VAR_TEMP_4, 1, SurvivalArea_Battleground_EventScript_SNByron_Ask2
@@ -859,22 +844,22 @@ SurvivalArea_Battleground_EventScript_SNByron_Ask::
 	return
 
 SurvivalArea_Battleground_EventScript_SNByron_Text_AskBattle::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I've faced many a challenger at\n"
-	.string "my gym.\p"
-	.string "I trained on Iron Island while\n"
-	.string "contemplating my worth for days…\p"
-	.string "I have the confidence now to batter\n"
-	.string "down your defenses.\p"
-	.string "Could I ask you for a rematch?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Acerón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me han desafiado muchas\n"
+	.string "veces en mi Gimnasio.\p"
+	.string "Entrené en la Isla Hierro, meditando\n"
+	.string "días enteros sobre mi valía…\p"
+	.string "Ahora sé que puedo derribar tus\n"
+	.string "defensas.\p"
+	.string "¿Puedo pedirte la revancha?$"
 
 SurvivalArea_Battleground_EventScript_SNByron_AskAgain1::
 	msgbox SurvivalArea_Battleground_EventScript_SNByron_Text_AskBattleAgain, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNByron_Text_AskBattleAgain::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I have the confidence now to\n"
-	.string "batter down your defenses.\p"
-	.string "Could I ask you for a rematch?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Acerón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahora sé que puedo derribar\n"
+	.string "tus defensas.\p"
+	.string "¿Puedo pedirte la revancha?$"
 
 SurvivalArea_Battleground_EventScript_SNByron_Ask2::
 	goto_if_set FLAG_TEMP_16, SurvivalArea_Battleground_EventScript_SNByron_AskAgain2
@@ -882,19 +867,18 @@ SurvivalArea_Battleground_EventScript_SNByron_Ask2::
 	return
 
 SurvivalArea_Battleground_EventScript_SNByron_Text_AskBattle2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Since we last lost to you, we've\n"
-	.string "been in training.\p"
-	.string "I think we've addressed our\n"
-	.string "shortcomings.\p"
-	.string "Could I ask you for another rematch?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Acerón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Desde que perdimos contra ti,\n"
+	.string "no hemos dejado de entrenar.\p"
+	.string "Creo que hemos corregido nuestros\n"
+	.string "fallos.\p"
+	.string "¿Puedo pedirte otra revancha?$"
 
 SurvivalArea_Battleground_EventScript_SNByron_AskAgain2::
 	msgbox SurvivalArea_Battleground_EventScript_SNByron_Text_AskBattleAgain2, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNByron_Text_AskBattleAgain2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Could I ask you for another\n"
-	.string "rematch?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Acerón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Puedo pedirte otra revancha?$"
 
 SurvivalArea_Battleground_EventScript_SNCandice::
 	lock
@@ -918,9 +902,9 @@ SurvivalArea_Battleground_EventScript_SNCandice_Done::
 	end
 
 SurvivalArea_Battleground_EventScript_SNCandice_Text_Defeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candice:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, wow, your scarf is totally\n"
-	.string "in fashion.\p"
-	.string "I wish I had one like that.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Inverna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, vaya, tu bufanda está\n"
+	.string "superde moda.\p"
+	.string "Ojalá tuviera una así.$"
 
 SurvivalArea_Battleground_EventScript_SNCandice_Done2::
 	msgbox SurvivalArea_Battleground_EventScript_SNCandice_Text_Defeat2, MSGBOX_DEFAULT
@@ -928,30 +912,30 @@ SurvivalArea_Battleground_EventScript_SNCandice_Done2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNCandice_Text_Defeat2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candice:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Awww! That's it!\p"
-	.string "I'm going to train so I can throw a\n"
-	.string "Focus Punch myself!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Inverna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Jooo! ¡Se acabó!\p"
+	.string "¡Voy a entrenar para dar un Puño\n"
+	.string "Certero yo misma!$"
 
 SurvivalArea_Battleground_EventScript_SNCandice_Lose::
-	.string "Candice: Well done! That was a great\n"
-	.string "battle!$"
+	.string "Inverna: ¡Bien hecho!\n"
+	.string "¡Ha sido un gran combate!$"
 
 SurvivalArea_Battleground_EventScript_SNCandice_Intro2::
 	msgbox SurvivalArea_Battleground_EventScript_SNCandice_Text_Intro2, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNCandice_Text_Intro2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candice:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} OK! I'll show you how good\n"
-	.string "Candice…\p"
-	.string "I mean, how good my Pokémon can be!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Inverna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vale!\n"
+	.string "¡Te enseñaré lo buena que es Inverna…\p"
+	.string "digo, lo buenos que son mis Pokémon!$"
 
 SurvivalArea_Battleground_EventScript_SNCandice_Intro1::
 	msgbox SurvivalArea_Battleground_EventScript_SNCandice_Text_Intro, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNCandice_Text_Intro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candice:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This time, Candice is going to\n"
-	.string "push through on willpower!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Inverna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Esta vez Inverna ganará\n"
+	.string "a fuerza de voluntad!$"
 
 SurvivalArea_Battleground_EventScript_SNCandice_No::
 	setflag FLAG_TEMP_17
@@ -961,8 +945,8 @@ SurvivalArea_Battleground_EventScript_SNCandice_No::
 	end
 
 SurvivalArea_Battleground_EventScript_SNCandice_Text_DeclinedBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candice:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh… Did my willpower\n"
-	.string "intimidate you?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Inverna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh… ¿Te ha asustado mi\n"
+	.string "fuerza de voluntad?$"
 
 SurvivalArea_Battleground_EventScript_SNCandice_No2::
 	msgbox SurvivalArea_Battleground_EventScript_SNCandice_Text_DeclinedBattle2, MSGBOX_DEFAULT
@@ -970,7 +954,7 @@ SurvivalArea_Battleground_EventScript_SNCandice_No2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNCandice_Text_DeclinedBattle2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candice:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Awww!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Inverna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Jooo!$"
 
 SurvivalArea_Battleground_EventScript_SNCandice_Ask::
 	goto_if_eq VAR_TEMP_4, 1, SurvivalArea_Battleground_EventScript_SNCandice_Ask2
@@ -979,18 +963,19 @@ SurvivalArea_Battleground_EventScript_SNCandice_Ask::
 	return
 
 SurvivalArea_Battleground_EventScript_SNCandice_Text_AskBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candice:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hiya! What's up?\p"
-	.string "I bet you can't tell what I'm thinking!\p"
-	.string "I'll give the answer away. I want to\n"
-	.string "battle with you!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Inverna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, hola! ¿Qué tal?\p"
+	.string "¡A que no adivinas lo que estoy\n"
+	.string "pensando!\p"
+	.string "Te diré la respuesta.\n"
+	.string "¡Quiero luchar contigo!$"
 
 SurvivalArea_Battleground_EventScript_SNCandice_AskAgain1::
 	msgbox SurvivalArea_Battleground_EventScript_SNCandice_Text_AskBattleAgain, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNCandice_Text_AskBattleAgain::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candice:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Listen, listen. You'll battle\n"
-	.string "Candice, won't you?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Inverna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oye, oye. Lucharás contra\n"
+	.string "Inverna, ¿verdad?$"
 
 SurvivalArea_Battleground_EventScript_SNCandice_Ask2::
 	goto_if_set FLAG_TEMP_17, SurvivalArea_Battleground_EventScript_SNCandice_AskAgain2
@@ -998,18 +983,19 @@ SurvivalArea_Battleground_EventScript_SNCandice_Ask2::
 	return
 
 SurvivalArea_Battleground_EventScript_SNCandice_Text_AskBattle2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candice:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Candice is on fire!\p"
-	.string "I'm blazing hot!\p"
-	.string "Hot enough to melt Ice-type Pokémon!\p"
-	.string "I need a battle to cool me down!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Inverna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Inverna está que arde!\p"
+	.string "¡Estoy al rojo vivo!\p"
+	.string "¡Tanto que derretiría Pokémon\n"
+	.string "de tipo Hielo!\p"
+	.string "¡Necesito un combate para enfriarme!$"
 
 SurvivalArea_Battleground_EventScript_SNCandice_AskAgain2::
 	msgbox SurvivalArea_Battleground_EventScript_SNCandice_Text_AskBattleAgain2, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNCandice_Text_AskBattleAgain2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candice:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You really want to battle with\n"
-	.string "me, don't you?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Inverna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tienes muchas ganas de\n"
+	.string "luchar conmigo, ¿verdad?$"
 
 SurvivalArea_Battleground_EventScript_SNVolkner::
 	lock
@@ -1033,10 +1019,10 @@ SurvivalArea_Battleground_EventScript_SNVolkner_Done::
 	end
 
 SurvivalArea_Battleground_EventScript_SNVolkner_Text_Defeat::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Volkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Winning makes me happy, and\n"
-	.string "losing leaves me angry…\p"
-	.string "That's no great revelation, but it's\n"
-	.string "what makes me stronger.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lectro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ganar me alegra y perder\n"
+	.string "me enfada…\p"
+	.string "No es ninguna gran revelación,\n"
+	.string "pero es lo que me hace más fuerte.$"
 
 SurvivalArea_Battleground_EventScript_SNVolkner_Done2::
 	msgbox SurvivalArea_Battleground_EventScript_SNVolkner_Text_Defeat2, MSGBOX_DEFAULT
@@ -1044,31 +1030,31 @@ SurvivalArea_Battleground_EventScript_SNVolkner_Done2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNVolkner_Text_Defeat2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Volkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Some trainers have Pokémon\n"
-	.string "they just have to have in their party.\p"
-	.string "For me, Electivire is that Pokémon…$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lectro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hay Entrenadores con un\n"
+	.string "Pokémon que no puede faltar en\l"
+	.string "su equipo.\p"
+	.string "Para mí, ese es Electivire…$"
 
 SurvivalArea_Battleground_EventScript_SNVolkner_Lose::
-	.string "Volkner: Well done! That was a great\n"
-	.string "battle!$"
+	.string "Lectro: ¡Bien hecho!\n"
+	.string "¡Ha sido un gran combate!$"
 
 SurvivalArea_Battleground_EventScript_SNVolkner_Intro2::
 	msgbox SurvivalArea_Battleground_EventScript_SNVolkner_Text_Intro2, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNVolkner_Text_Intro2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Volkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You! And me! Let's make some\n"
-	.string "sparks fly!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lectro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Tú! ¡Y yo! ¡Que salten chispas!$"
 
 SurvivalArea_Battleground_EventScript_SNVolkner_Intro1::
 	msgbox SurvivalArea_Battleground_EventScript_SNVolkner_Text_Intro, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNVolkner_Text_Intro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Volkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yeah! It's electric, this\n"
-	.string "feeling of anticipation!\p"
-	.string "Let's do it! We're going to make some\n"
-	.string "sparks fly!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lectro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sí!\n"
+	.string "¡Qué emoción tan electrizante!\p"
+	.string "¡Vamos allá!\n"
+	.string "¡Haremos que salten chispas!$"
 
 SurvivalArea_Battleground_EventScript_SNVolkner_No::
 	setflag FLAG_TEMP_18
@@ -1078,8 +1064,8 @@ SurvivalArea_Battleground_EventScript_SNVolkner_No::
 	end
 
 SurvivalArea_Battleground_EventScript_SNVolkner_Text_DeclinedBattle::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Volkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Aww, come on now. Don't\n"
-	.string "disappoint me…$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lectro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, venga ya.\n"
+	.string "No me decepciones…$"
 
 SurvivalArea_Battleground_EventScript_SNVolkner_No2::
 	msgbox SurvivalArea_Battleground_EventScript_SNVolkner_Text_DeclinedBattle2, MSGBOX_DEFAULT
@@ -1087,8 +1073,8 @@ SurvivalArea_Battleground_EventScript_SNVolkner_No2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNVolkner_Text_DeclinedBattle2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Volkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, yeah, an Electivire is\n"
-	.string "intimidating. I hear you…$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lectro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bueno, sí, un Electivire\n"
+	.string "intimida. Te entiendo…$"
 
 SurvivalArea_Battleground_EventScript_SNVolkner_Ask::
 	goto_if_eq VAR_TEMP_4, 1, SurvivalArea_Battleground_EventScript_SNVolkner_Ask2
@@ -1097,19 +1083,18 @@ SurvivalArea_Battleground_EventScript_SNVolkner_Ask::
 	return
 
 SurvivalArea_Battleground_EventScript_SNVolkner_Text_AskBattle::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Volkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Pokémon… I can feel\n"
-	.string "their power!\p"
-	.string "Of course, you can sense the power of\n"
-	.string "my Pokémon, can't you?\p"
-	.string "Let us battle with you!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lectro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tus Pokémon… ¡Noto su poder!\p"
+	.string "Claro que tú también notas el de\n"
+	.string "los míos, ¿verdad?\p"
+	.string "¡Luchemos!$"
 
 SurvivalArea_Battleground_EventScript_SNVolkner_AskAgain1::
 	msgbox SurvivalArea_Battleground_EventScript_SNVolkner_Text_AskBattleAgain, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNVolkner_Text_AskBattleAgain::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Volkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hm? What's up? You do want to\n"
-	.string "battle?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lectro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Mmm? ¿Qué pasa?\n"
+	.string "¿Sí quieres luchar?$"
 
 SurvivalArea_Battleground_EventScript_SNVolkner_Ask2::
 	goto_if_set FLAG_TEMP_18, SurvivalArea_Battleground_EventScript_SNVolkner_AskAgain2
@@ -1117,18 +1102,19 @@ SurvivalArea_Battleground_EventScript_SNVolkner_Ask2::
 	return
 
 SurvivalArea_Battleground_EventScript_SNVolkner_Text_AskBattle2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Volkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My Electivire demands tough\n"
-	.string "opponents.\p"
-	.string "I'm willing to beg. Let's battle!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lectro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi Electivire exige rivales\n"
+	.string "duros.\p"
+	.string "Te lo suplico si hace falta. ¡Luchemos!$"
 
 SurvivalArea_Battleground_EventScript_SNVolkner_AskAgain2::
 	msgbox SurvivalArea_Battleground_EventScript_SNVolkner_Text_AskBattleAgain2, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNVolkner_Text_AskBattleAgain2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Volkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hm? What's up? You're willing\n"
-	.string "to face my Electivire?\p"
-	.string "And help toughen up my Pokémon?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lectro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Mmm? ¿Qué pasa?\n"
+	.string "¿Te atreves con mi Electivire?\p"
+	.string "¿Y a ayudarme a fortalecer a mis\n"
+	.string "Pokémon?$"
 
 SurvivalArea_Battleground_EventScript_SNBuck::
 	lock
@@ -1151,9 +1137,9 @@ SurvivalArea_Battleground_EventScript_SNBuck_Done::
 	end
 
 SurvivalArea_Battleground_EventScript_SNBuck_Text_Defeat::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Buck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fweh! Too much!\p"
-	.string "I guess I'll better my team at the\n"
-	.string "Battle Tower.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Centeno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Buf! ¡Es demasiado!\p"
+	.string "Tendré que mejorar mi equipo en\n"
+	.string "la Torre Batalla.$"
 
 SurvivalArea_Battleground_EventScript_SNBuck_Done2::
 	msgbox SurvivalArea_Battleground_EventScript_SNBuck_Text_Defeat2, MSGBOX_DEFAULT
@@ -1161,30 +1147,30 @@ SurvivalArea_Battleground_EventScript_SNBuck_Done2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNBuck_Text_Defeat2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Buck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fweh! Too much!\p"
-	.string "I guess I'll better my team on STARK\n"
-	.string "MOUNTAIN!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Centeno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Buf! ¡Es demasiado!\p"
+	.string "¡Tendré que mejorar mi equipo en\n"
+	.string "el MONTE RIGUROSO!$"
 
 SurvivalArea_Battleground_EventScript_SNBuck_Lose::
-	.string "Buck: Well done! That was a great\n"
-	.string "battle!$"
+	.string "Centeno: ¡Bien hecho!\n"
+	.string "¡Ha sido un gran combate!$"
 
 SurvivalArea_Battleground_EventScript_SNBuck_Intro2::
 	msgbox SurvivalArea_Battleground_EventScript_SNBuck_Text_Intro2, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNBuck_Text_Intro2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Buck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I can feel my Pokémon shivering\n"
-	.string "inside their Poké Balls!\p"
-	.string "It's out of anticipation, not fear!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Centeno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Noto a mis Pokémon temblar\n"
+	.string "en sus Poké Balls!\p"
+	.string "¡Es de emoción, no de miedo!$"
 
 SurvivalArea_Battleground_EventScript_SNBuck_Intro1::
 	msgbox SurvivalArea_Battleground_EventScript_SNBuck_Text_Intro, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNBuck_Text_Intro::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Buck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …I'm telling you right now. I'm\n"
-	.string "seriously tough. Act surprised!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Centeno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Te lo digo desde ya.\n"
+	.string "Soy muy fuerte. ¡Pon cara de sorpresa!$"
 
 SurvivalArea_Battleground_EventScript_SNBuck_No::
 	setflag FLAG_TEMP_19
@@ -1194,10 +1180,10 @@ SurvivalArea_Battleground_EventScript_SNBuck_No::
 	end
 
 SurvivalArea_Battleground_EventScript_SNBuck_Text_DeclinedBattle::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Buck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Huh, what? That takes the wind\n"
-	.string "out of my sails.\p"
-	.string "Well, since you're here, kick back, make\n"
-	.string "yourself at home, and all that.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Centeno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Eh, qué?\n"
+	.string "Me has quitado las ganas.\p"
+	.string "Bueno, ya que estás aquí,\n"
+	.string "ponte a tus anchas y todo eso.$"
 
 SurvivalArea_Battleground_EventScript_SNBuck_No2::
 	msgbox SurvivalArea_Battleground_EventScript_SNBuck_Text_DeclinedBattle2, MSGBOX_DEFAULT
@@ -1205,8 +1191,8 @@ SurvivalArea_Battleground_EventScript_SNBuck_No2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNBuck_Text_DeclinedBattle2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Buck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey! This place! It's named the\n"
-	.string "Battleground for a reason!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Centeno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh! ¡Este sitio se llama\n"
+	.string "Campo de Batalla por algo!$"
 
 SurvivalArea_Battleground_EventScript_SNBuck_Ask::
 	goto_if_eq VAR_TEMP_4, 1, SurvivalArea_Battleground_EventScript_SNBuck_Ask2
@@ -1215,16 +1201,16 @@ SurvivalArea_Battleground_EventScript_SNBuck_Ask::
 	return
 
 SurvivalArea_Battleground_EventScript_SNBuck_Text_AskBattle::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Buck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ehehehe! You're here at last!\n"
-	.string "Let's not waste time! Let's do this!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Centeno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Jejeje! ¡Por fin has venido!\n"
+	.string "¡No perdamos tiempo! ¡A ello!$"
 
 SurvivalArea_Battleground_EventScript_SNBuck_AskAgain1::
 	msgbox SurvivalArea_Battleground_EventScript_SNBuck_Text_AskBattleAgain, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNBuck_Text_AskBattleAgain::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Buck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What? What?! So we are going to\n"
-	.string "battle?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Centeno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué? ¿¡Qué!?\n"
+	.string "¿Entonces vamos a luchar?$"
 
 SurvivalArea_Battleground_EventScript_SNBuck_Ask2::
 	goto_if_set FLAG_TEMP_19, SurvivalArea_Battleground_EventScript_SNBuck_AskAgain2
@@ -1232,17 +1218,17 @@ SurvivalArea_Battleground_EventScript_SNBuck_Ask2::
 	return
 
 SurvivalArea_Battleground_EventScript_SNBuck_Text_AskBattle2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Buck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} One, there's no shortcuts in the\n"
-	.string "way of Pokémon!\p"
-	.string "Two… Never mind that, let's do this!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Centeno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Uno: ¡con los Pokémon no\n"
+	.string "hay atajos!\p"
+	.string "Dos… Da igual, ¡a ello!$"
 
 SurvivalArea_Battleground_EventScript_SNBuck_AskAgain2::
 	msgbox SurvivalArea_Battleground_EventScript_SNBuck_Text_AskBattleAgain2, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNBuck_Text_AskBattleAgain2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Buck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So? Do you feel like battling\n"
-	.string "now?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Centeno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué?\n"
+	.string "¿Ahora sí te apetece luchar?$"
 
 SurvivalArea_Battleground_EventScript_SNCheryl::
 	lock
@@ -1265,9 +1251,9 @@ SurvivalArea_Battleground_EventScript_SNCheryl_Done::
 	end
 
 SurvivalArea_Battleground_EventScript_SNCheryl_Text_Defeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thank you, {PLAYER}!\p"
-	.string "Thanks to you, my adorable Pokémon\n"
-	.string "became a little tougher.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Malta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gracias, {PLAYER}!\p"
+	.string "Gracias a ti, mis adorables Pokémon\n"
+	.string "son un poco más fuertes.$"
 
 SurvivalArea_Battleground_EventScript_SNCheryl_Done2::
 	msgbox SurvivalArea_Battleground_EventScript_SNCheryl_Text_Defeat2, MSGBOX_DEFAULT
@@ -1275,31 +1261,30 @@ SurvivalArea_Battleground_EventScript_SNCheryl_Done2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNCheryl_Text_Defeat2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Being a trainer isn't easy.\p"
-	.string "The more you battle, the more you\n"
-	.string "discover.\p"
-	.string "But, you know? I love Pokémon for that,\n"
-	.string "too!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Malta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ser Entrenadora no es fácil.\p"
+	.string "Cuanto más luchas, más descubres.\p"
+	.string "Pero ¿sabes? ¡También por eso me\n"
+	.string "encantan los Pokémon!$"
 
 SurvivalArea_Battleground_EventScript_SNCheryl_Lose::
-	.string "Cheryl: Well done! That was a great\n"
-	.string "battle!$"
+	.string "Malta: ¡Bien hecho!\n"
+	.string "¡Ha sido un gran combate!$"
 
 SurvivalArea_Battleground_EventScript_SNCheryl_Intro2::
 	msgbox SurvivalArea_Battleground_EventScript_SNCheryl_Text_Intro2, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNCheryl_Text_Intro2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I should warn you, my Pokémon\n"
-	.string "can be quite rambunctious.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Malta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Debo avisarte: mis Pokémon\n"
+	.string "son bastante revoltosos.$"
 
 SurvivalArea_Battleground_EventScript_SNCheryl_Intro1::
 	msgbox SurvivalArea_Battleground_EventScript_SNCheryl_Text_Intro, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNCheryl_Text_Intro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My Pokémon have been itching\n"
-	.string "for a battle.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Malta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mis Pokémon se morían de\n"
+	.string "ganas de luchar.$"
 
 SurvivalArea_Battleground_EventScript_SNCheryl_No::
 	setflag FLAG_TEMP_1A
@@ -1309,8 +1294,8 @@ SurvivalArea_Battleground_EventScript_SNCheryl_No::
 	end
 
 SurvivalArea_Battleground_EventScript_SNCheryl_Text_DeclinedBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, but my Pokémon were itching\n"
-	.string "for a battle…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Malta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, pero si mis Pokémon se\n"
+	.string "morían de ganas de luchar…$"
 
 SurvivalArea_Battleground_EventScript_SNCheryl_No2::
 	msgbox SurvivalArea_Battleground_EventScript_SNCheryl_Text_DeclinedBattle2, MSGBOX_DEFAULT
@@ -1318,9 +1303,9 @@ SurvivalArea_Battleground_EventScript_SNCheryl_No2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNCheryl_Text_DeclinedBattle2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Giggle…\p"
-	.string "Pokémon would get worn out if we\n"
-	.string "battled all the time, wouldn't they?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Malta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ji, ji…\p"
+	.string "Los Pokémon se agotarían si lucháramos\n"
+	.string "todo el rato, ¿verdad?$"
 
 SurvivalArea_Battleground_EventScript_SNCheryl_Ask::
 	goto_if_eq VAR_TEMP_4, 1, SurvivalArea_Battleground_EventScript_SNCheryl_Ask2
@@ -1329,17 +1314,17 @@ SurvivalArea_Battleground_EventScript_SNCheryl_Ask::
 	return
 
 SurvivalArea_Battleground_EventScript_SNCheryl_Text_AskBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hello. You must be the\n"
-	.string "champion everyone talks about.\p"
-	.string "Would you be my opponent of the day?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Malta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hola. Debes de ser la leyenda\n"
+	.string "de la que todos hablan.\p"
+	.string "¿Quieres ser mi rival de hoy?$"
 
 SurvivalArea_Battleground_EventScript_SNCheryl_AskAgain1::
 	msgbox SurvivalArea_Battleground_EventScript_SNCheryl_Text_AskBattleAgain, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNCheryl_Text_AskBattleAgain::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, may I ask you for a\n"
-	.string "battle?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Malta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, ¿puedo pedirte\n"
+	.string "un combate?$"
 
 SurvivalArea_Battleground_EventScript_SNCheryl_Ask2::
 	goto_if_set FLAG_TEMP_1A, SurvivalArea_Battleground_EventScript_SNCheryl_AskAgain2
@@ -1347,18 +1332,17 @@ SurvivalArea_Battleground_EventScript_SNCheryl_Ask2::
 	return
 
 SurvivalArea_Battleground_EventScript_SNCheryl_Text_AskBattle2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It's been a long time… Hasn't\n"
-	.string "it?\p"
-	.string "Would you care to have a battle with\n"
-	.string "me?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Malta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ha pasado mucho tiempo…\n"
+	.string "¿Verdad?\p"
+	.string "¿Te apetece luchar conmigo?$"
 
 SurvivalArea_Battleground_EventScript_SNCheryl_AskAgain2::
 	msgbox SurvivalArea_Battleground_EventScript_SNCheryl_Text_AskBattleAgain2, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNCheryl_Text_AskBattleAgain2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Yes? Would you like to battle\n"
-	.string "after all?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Malta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …¿Sí?\n"
+	.string "¿Al final te apetece luchar?$"
 
 SurvivalArea_Battleground_EventScript_SNRiley::
 	lock
@@ -1381,12 +1365,11 @@ SurvivalArea_Battleground_EventScript_SNRiley_Done::
 	end
 
 SurvivalArea_Battleground_EventScript_SNRiley_Text_Defeat::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Riley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Know your enemy.\p"
-	.string "If you know your opponent's Pokémon\n"
-	.string "and what moves they use…\p"
-	.string "If you have intelligence like that,\n"
-	.string "your chances of winning are much\l"
-	.string "improved.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Quinoa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Conoce a tu rival.\p"
+	.string "Si sabes qué Pokémon tiene y qué\n"
+	.string "movimientos usan…\p"
+	.string "Con información así, tus posibilidades\n"
+	.string "de ganar aumentan mucho.$"
 
 SurvivalArea_Battleground_EventScript_SNRiley_Done2::
 	msgbox SurvivalArea_Battleground_EventScript_SNRiley_Text_Defeat2, MSGBOX_DEFAULT
@@ -1394,31 +1377,32 @@ SurvivalArea_Battleground_EventScript_SNRiley_Done2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNRiley_Text_Defeat2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Riley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If I weren't on Iron Island\n"
-	.string "then…\p"
-	.string "If you hadn't arrived on Iron Island\n"
-	.string "then…\p"
-	.string "Perhaps we would have never met. Or,\n"
-	.string "would we have met elsewhere?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Quinoa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si yo no hubiera estado en\n"
+	.string "la Isla Hierro…\p"
+	.string "Si tú no hubieras llegado a la\n"
+	.string "Isla Hierro…\p"
+	.string "Quizá nunca nos habríamos conocido.\n"
+	.string "¿O habría sido en otro lugar?$"
 
 SurvivalArea_Battleground_EventScript_SNRiley_Lose::
-	.string "Riley: Well done! That was a great\n"
-	.string "battle!$"
+	.string "Quinoa: ¡Bien hecho!\n"
+	.string "¡Ha sido un gran combate!$"
 
 SurvivalArea_Battleground_EventScript_SNRiley_Intro2::
 	msgbox SurvivalArea_Battleground_EventScript_SNRiley_Text_Intro2, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNRiley_Text_Intro2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Riley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We're pulling out all the stops to\n"
-	.string "put your Pokémon down.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Quinoa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Usaremos todos los medios\n"
+	.string "para vencer a tus Pokémon.$"
 
 SurvivalArea_Battleground_EventScript_SNRiley_Intro1::
 	msgbox SurvivalArea_Battleground_EventScript_SNRiley_Text_Intro, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNRiley_Text_Intro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Riley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Battling is our way of greeting!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Quinoa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Luchar es nuestra forma\n"
+	.string "de saludar!$"
 
 SurvivalArea_Battleground_EventScript_SNRiley_No::
 	setflag FLAG_TEMP_1B
@@ -1428,8 +1412,8 @@ SurvivalArea_Battleground_EventScript_SNRiley_No::
 	end
 
 SurvivalArea_Battleground_EventScript_SNRiley_Text_DeclinedBattle::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Riley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} All right, then. So, what've you\n"
-	.string "got to tell me?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Quinoa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Muy bien.\n"
+	.string "Entonces, ¿qué me cuentas?$"
 
 SurvivalArea_Battleground_EventScript_SNRiley_No2::
 	msgbox SurvivalArea_Battleground_EventScript_SNRiley_Text_DeclinedBattle2, MSGBOX_DEFAULT
@@ -1437,8 +1421,8 @@ SurvivalArea_Battleground_EventScript_SNRiley_No2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNRiley_Text_DeclinedBattle2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Riley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, all right. Then we'll wait till\n"
-	.string "you're ready.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Quinoa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, de acuerdo.\n"
+	.string "Esperaremos a que te prepares.$"
 
 SurvivalArea_Battleground_EventScript_SNRiley_Ask::
 	goto_if_eq VAR_TEMP_4, 1, SurvivalArea_Battleground_EventScript_SNRiley_Ask2
@@ -1447,18 +1431,18 @@ SurvivalArea_Battleground_EventScript_SNRiley_Ask::
 	return
 
 SurvivalArea_Battleground_EventScript_SNRiley_Text_AskBattle::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Riley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You and I, we're both trainers.\p"
-	.string "Let's forego the small talk and\n"
-	.string "proceed right to battle.\p"
-	.string "That's my style!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Quinoa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tú y yo entrenamos Pokémon.\p"
+	.string "Dejemos la charla y pasemos\n"
+	.string "directamente al combate.\p"
+	.string "¡Ese es mi estilo!$"
 
 SurvivalArea_Battleground_EventScript_SNRiley_AskAgain1::
 	msgbox SurvivalArea_Battleground_EventScript_SNRiley_Text_AskBattleAgain, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNRiley_Text_AskBattleAgain::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Riley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} See? It just doesn't feel right\n"
-	.string "if we don't battle, does it?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Quinoa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Ves? Si no luchamos,\n"
+	.string "falta algo, ¿verdad?$"
 
 SurvivalArea_Battleground_EventScript_SNRiley_Ask2::
 	goto_if_set FLAG_TEMP_1B, SurvivalArea_Battleground_EventScript_SNRiley_AskAgain2
@@ -1466,17 +1450,17 @@ SurvivalArea_Battleground_EventScript_SNRiley_Ask2::
 	return
 
 SurvivalArea_Battleground_EventScript_SNRiley_Text_AskBattle2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Riley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi. Long time, no see.\p"
-	.string "If it's all right with you, I'd like to\n"
-	.string "challenge you to a battle right now.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Quinoa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hola. Cuánto tiempo.\p"
+	.string "Si te parece bien, me gustaría\n"
+	.string "desafiarte a un combate ahora mismo.$"
 
 SurvivalArea_Battleground_EventScript_SNRiley_AskAgain2::
 	msgbox SurvivalArea_Battleground_EventScript_SNRiley_Text_AskBattleAgain2, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNRiley_Text_AskBattleAgain2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Riley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That look you have… I take it\n"
-	.string "you're ready for our battle?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Quinoa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Esa mirada…\n"
+	.string "¿Debo entender que ya podemos luchar?$"
 
 SurvivalArea_Battleground_EventScript_SNMarley::
 	lock
@@ -1499,10 +1483,10 @@ SurvivalArea_Battleground_EventScript_SNMarley_Done::
 	end
 
 SurvivalArea_Battleground_EventScript_SNMarley_Text_Defeat::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Marley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …You're so strong. It makes me\n"
-	.string "feel happy.\p"
-	.string "…I don't know why. This is a strange\n"
-	.string "feeling…$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sémola:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Qué fuerza tienes.\n"
+	.string "Me hace feliz.\p"
+	.string "…No sé por qué.\n"
+	.string "Es una sensación extraña…$"
 
 SurvivalArea_Battleground_EventScript_SNMarley_Done2::
 	msgbox SurvivalArea_Battleground_EventScript_SNMarley_Text_Defeat2, MSGBOX_DEFAULT
@@ -1510,26 +1494,26 @@ SurvivalArea_Battleground_EventScript_SNMarley_Done2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNMarley_Text_Defeat2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Marley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …I might like battling with you.\p"
-	.string "…Just a little. Only a little tiny bit.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sémola:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Quizá me guste luchar contigo.\p"
+	.string "…Solo un poco. Un poquitín.$"
 
 SurvivalArea_Battleground_EventScript_SNMarley_Lose::
-	.string "Marley: Well done! That was a great\n"
-	.string "battle!$"
+	.string "Sémola: ¡Bien hecho!\n"
+	.string "¡Ha sido un gran combate!$"
 
 SurvivalArea_Battleground_EventScript_SNMarley_Intro2::
 	msgbox SurvivalArea_Battleground_EventScript_SNMarley_Text_Intro2, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNMarley_Text_Intro2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Marley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …OK. I…won't lose…!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sémola:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Vale. ¡No… perderé…!$"
 
 SurvivalArea_Battleground_EventScript_SNMarley_Intro1::
 	msgbox SurvivalArea_Battleground_EventScript_SNMarley_Text_Intro, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNMarley_Text_Intro::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Marley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …OK. I'll do my best.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sémola:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Vale. Haré lo que pueda.$"
 
 SurvivalArea_Battleground_EventScript_SNMarley_No::
 	setflag FLAG_TEMP_1C
@@ -1539,7 +1523,8 @@ SurvivalArea_Battleground_EventScript_SNMarley_No::
 	end
 
 SurvivalArea_Battleground_EventScript_SNMarley_Text_DeclinedBattle::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Marley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Oh? …You can be that mean?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sémola:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …¿Oh?\n"
+	.string "…¿Puedes tener tan mala idea?$"
 
 SurvivalArea_Battleground_EventScript_SNMarley_No2::
 	msgbox SurvivalArea_Battleground_EventScript_SNMarley_Text_DeclinedBattle2, MSGBOX_DEFAULT
@@ -1547,8 +1532,8 @@ SurvivalArea_Battleground_EventScript_SNMarley_No2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNMarley_Text_DeclinedBattle2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Marley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Oh, you. I'm getting to dislike\n"
-	.string "you a little.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sémola:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Oh, ya te vale.\n"
+	.string "Empiezas a caerme un poco mal.$"
 
 SurvivalArea_Battleground_EventScript_SNMarley_Ask::
 	goto_if_eq VAR_TEMP_4, 1, SurvivalArea_Battleground_EventScript_SNMarley_Ask2
@@ -1557,14 +1542,14 @@ SurvivalArea_Battleground_EventScript_SNMarley_Ask::
 	return
 
 SurvivalArea_Battleground_EventScript_SNMarley_Text_AskBattle::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Marley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I… Is it OK to battle?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sémola:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿P… Podemos luchar?$"
 
 SurvivalArea_Battleground_EventScript_SNMarley_AskAgain1::
 	msgbox SurvivalArea_Battleground_EventScript_SNMarley_Text_AskBattleAgain, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNMarley_Text_AskBattleAgain::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Marley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …So? Are we battling?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sémola:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …¿Y bien? ¿Luchamos?$"
 
 SurvivalArea_Battleground_EventScript_SNMarley_Ask2::
 	goto_if_set FLAG_TEMP_1C, SurvivalArea_Battleground_EventScript_SNMarley_AskAgain2
@@ -1572,15 +1557,14 @@ SurvivalArea_Battleground_EventScript_SNMarley_Ask2::
 	return
 
 SurvivalArea_Battleground_EventScript_SNMarley_Text_AskBattle2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Marley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Oh? A battle? With me?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sémola:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …¿Oh? ¿Un combate? ¿Conmigo?$"
 
 SurvivalArea_Battleground_EventScript_SNMarley_AskAgain2::
 	msgbox SurvivalArea_Battleground_EventScript_SNMarley_Text_AskBattleAgain2, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNMarley_Text_AskBattleAgain2::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Marley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …If you won't battle, I might\n"
-	.string "not come back…$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sémola:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Si no luchas, quizá no vuelva…$"
 
 SurvivalArea_Battleground_EventScript_SNMira::
 	lock
@@ -1603,10 +1587,10 @@ SurvivalArea_Battleground_EventScript_SNMira_Done::
 	end
 
 SurvivalArea_Battleground_EventScript_SNMira_Text_Defeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, please teach Mira about\n"
-	.string "Pokémon again!\p"
-	.string "Mira wants to get a lot, lot stronger,\n"
-	.string "like {PLAYER}!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maiza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}, por favor, enséñale a\n"
+	.string "Maiza más cosas de los Pokémon!\p"
+	.string "¡Maiza quiere hacerse muy, muy fuerte,\n"
+	.string "como {PLAYER}!$"
 
 SurvivalArea_Battleground_EventScript_SNMira_Done2::
 	msgbox SurvivalArea_Battleground_EventScript_SNMira_Text_Defeat2, MSGBOX_DEFAULT
@@ -1614,30 +1598,31 @@ SurvivalArea_Battleground_EventScript_SNMira_Done2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNMira_Text_Defeat2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, you are always with your\n"
-	.string "Pokémon.\p"
-	.string "That's how you got to be so strong.\n"
-	.string "Mira is beginning to understand!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maiza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, siempre estás con\n"
+	.string "tus Pokémon.\p"
+	.string "Por eso tienes tanta fuerza.\n"
+	.string "¡Maiza empieza a entenderlo!$"
 
 SurvivalArea_Battleground_EventScript_SNMira_Lose::
-	.string "Mira: Well done! That was a great\n"
-	.string "battle!$"
+	.string "Maiza: ¡Bien hecho!\n"
+	.string "¡Ha sido un gran combate!$"
 
 SurvivalArea_Battleground_EventScript_SNMira_Intro2::
 	msgbox SurvivalArea_Battleground_EventScript_SNMira_Text_Intro2, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNMira_Text_Intro2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER} will be shocked by Mira!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maiza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Maiza va a dejar de piedra\n"
+	.string "a {PLAYER}!$"
 
 SurvivalArea_Battleground_EventScript_SNMira_Intro1::
 	msgbox SurvivalArea_Battleground_EventScript_SNMira_Text_Intro, MSGBOX_DEFAULT
 	return
 
 SurvivalArea_Battleground_EventScript_SNMira_Text_Intro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}!\p"
-	.string "Mira will show you that Mira doesn't get\n"
-	.string "lost anymore, {PLAYER}!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maiza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}!\p"
+	.string "¡Maiza te enseñará que Maiza ya no\n"
+	.string "se pierde, {PLAYER}!$"
 
 SurvivalArea_Battleground_EventScript_SNMira_No::
 	setflag FLAG_TEMP_1D
@@ -1647,8 +1632,8 @@ SurvivalArea_Battleground_EventScript_SNMira_No::
 	end
 
 SurvivalArea_Battleground_EventScript_SNMira_Text_DeclinedBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mira is a little sad… Mira's\n"
-	.string "Pokémon are stronger now.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maiza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Maiza está un poco triste… Los\n"
+	.string "Pokémon de Maiza ya son más fuertes.$"
 
 SurvivalArea_Battleground_EventScript_SNMira_No2::
 	msgbox SurvivalArea_Battleground_EventScript_SNMira_Text_DeclinedBattle2, MSGBOX_DEFAULT
@@ -1656,8 +1641,9 @@ SurvivalArea_Battleground_EventScript_SNMira_No2::
 	end
 
 SurvivalArea_Battleground_EventScript_SNMira_Text_DeclinedBattle2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mira really did get stronger. Mira\n"
-	.string "wanted {PLAYER} to see.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maiza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Maiza se ha\n"
+	.string "hecho fuerte de verdad.\l"
+	.string "Maiza quería que {PLAYER} lo viera.$"
 
 SurvivalArea_Battleground_EventScript_SNMira_Ask::
 	goto_if_eq VAR_TEMP_4, 1, SurvivalArea_Battleground_EventScript_SNMira_Ask2
@@ -1666,17 +1652,18 @@ SurvivalArea_Battleground_EventScript_SNMira_Ask::
 	return
 
 SurvivalArea_Battleground_EventScript_SNMira_Text_AskBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're the champion! Mira heard\n"
-	.string "about you!\p"
-	.string "Please teach Mira about Pokémon!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maiza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ganaste la Liga!\n"
+	.string "¡A Maiza se lo han contado!\p"
+	.string "¡Por favor, enséñale a Maiza cosas\n"
+	.string "de los Pokémon!$"
 
 SurvivalArea_Battleground_EventScript_SNMira_AskAgain1::
 	msgbox SurvivalArea_Battleground_EventScript_SNMira_Text_AskBattleAgain, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNMira_Text_AskBattleAgain::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, please? Please teach\n"
-	.string "Mira about Pokémon!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maiza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿{PLAYER}, por favor? ¡Enséñale\n"
+	.string "a Maiza cosas de los Pokémon!$"
 
 SurvivalArea_Battleground_EventScript_SNMira_Ask2::
 	goto_if_set FLAG_TEMP_1D, SurvivalArea_Battleground_EventScript_SNMira_AskAgain2
@@ -1684,15 +1671,16 @@ SurvivalArea_Battleground_EventScript_SNMira_Ask2::
 	return
 
 SurvivalArea_Battleground_EventScript_SNMira_Text_AskBattle2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! Mira is stronger now!\p"
-	.string "Please! Battle with Mira!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maiza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}!\n"
+	.string "¡Maiza ya es más fuerte!\p"
+	.string "¡Por favor! ¡Lucha contra Maiza!$"
 
 SurvivalArea_Battleground_EventScript_SNMira_AskAgain2::
 	msgbox SurvivalArea_Battleground_EventScript_SNMira_Text_AskBattleAgain2, MSGBOX_YESNO
 	return
 
 SurvivalArea_Battleground_EventScript_SNMira_Text_AskBattleAgain2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mira:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You will battle Mira?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maiza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Lucharás contra Maiza?$"
 
 SurvivalArea_Battleground_EventScript_SNBuckIntro::
 	lock
@@ -1709,10 +1697,10 @@ SurvivalArea_Battleground_EventScript_SNBuckIntro::
 	end
 
 SurvivalArea_Battleground_Text_SNBuckIntro::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Buck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My place is open only to the\n"
-	.string "toughest trainers--I'm serious.\p"
-	.string "You're supposed to be introduced by a\n"
-	.string "gym leader, but you're special.\p"
-	.string "Well, I'm off to the Battle Frontier.\p"
-	.string "I feel like seeing how far I can go up\n"
-	.string "the Tower.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Centeno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi local solo está abierto a\n"
+	.string "los Entrenadores más duros, en serio.\p"
+	.string "Se supone que tiene que presentarte\n"
+	.string "un Líder, pero lo tuyo es especial.\p"
+	.string "Bueno, me voy al Frente Batalla.\p"
+	.string "Quiero ver hasta dónde llego en\n"
+	.string "la Torre.$"

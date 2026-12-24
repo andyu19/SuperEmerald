@@ -7,11 +7,10 @@ Route214_Access_EventScript_PtNpc1::
 	end
 
 Route214_Access_Text_PtNpc1::
-	.string "Are you going to take Route 214?\n"
-	.string "You're serious, aren't you?\p"
-	.string "It's too badly chewed up, and there's\n"
-	.string "nothing to see there.\p"
-	.string "Well, I guess there is that Ruin Maniac\n"
-	.string "guy you could check out.\p"
-	.string "That guy's been digging his way\n"
-	.string "through the bedrock all by himself.$"
+	.string "¿Vas a tomar la Ruta 214?\n"
+	.string "¿Lo dices en serio?\p"
+	.string "Está hecha un desastre y allí no\n"
+	.string "hay nada que ver.\p"
+	.string "Bueno, está ese Ruinamaníaco,\n"
+	.string "si te interesa.\p"
+	.string "Lleva tiempo excavando la roca él solo.$"

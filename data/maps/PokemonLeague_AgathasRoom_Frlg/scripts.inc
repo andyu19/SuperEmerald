@@ -89,26 +89,27 @@ PokemonLeague_AgathasRoom_EventScript_DefeatedAgatha::
 	end
 
 PokemonLeague_AgathasRoom_Text_Intro::
-	.string "I am Bruno of the Elite Four!\p"
-	.string "Through rigorous training, people\n"
-	.string "and Pokémon can become stronger.\p"
-	.string "I've weight trained with my\n"
-	.string "Pokémon for years.\p"
-	.string "Our power will crush you!\p"
-	.string "Hoo hah!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "¡Soy Bruno, del Alto Mando!\p"
+	.string "Con un entrenamiento riguroso,\n"
+	.string "personas y Pokémon se hacen más\l"
+	.string "fuertes.\p"
+	.string "Llevo años levantando pesas con\n"
+	.string "mis Pokémon.\p"
+	.string "¡Nuestra fuerza te aplastará!\p"
+	.string "¡Hu, ja!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_AgathasRoom_Text_RematchIntro::
-	.string "So you're back, {PLAYER}!\p"
-	.string "My Pokémon and I never stopped\n"
-	.string "training after our last battle.\p"
-	.string "Show me your power once more!\p"
-	.string "Hoo hah!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "¡Así que has vuelto, {PLAYER}!\p"
+	.string "Mis Pokémon y yo no hemos dejado de\n"
+	.string "entrenar desde nuestro último combate.\p"
+	.string "¡Enséñame tu fuerza otra vez!\p"
+	.string "¡Hu, ja!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_AgathasRoom_Text_Defeat::
-	.string "Why? How could we lose?$"
+	.string "¿Por qué? ¿Cómo hemos podido perder?$"
 
 PokemonLeague_AgathasRoom_Text_PostBattle::
-	.string "Having lost, I have no right to\n"
-	.string "say anything…\p"
-	.string "Go face your next challenge!$"
+	.string "He perdido, no tengo derecho a\n"
+	.string "decir nada…\p"
+	.string "¡Ve a por tu siguiente desafío!$"
 

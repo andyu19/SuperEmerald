@@ -12,9 +12,9 @@ GoldenrodUnderground_EventScript_Teacher::
 	end
 
 GoldenrodUnderground1_Text_Teacher::
-	.string "There are some shops downstairs…\n"
-	.string "But there are also trainers.\p"
-	.string "I'm scared to go down there.$"
+	.string "Abajo hay algunas tiendas…\n"
+	.string "Pero también hay Entrenadores.\p"
+	.string "Me da miedo bajar.$"
 
 GoldenrodUnderground_EventScript_SuperNerd::
 	lock
@@ -26,7 +26,5 @@ GoldenrodUnderground_EventScript_SuperNerd::
 	end
 
 GoldenrodUnderground1_Text_SuperNerd::
-	.string "I was challenged to a battle\n"
-	.string "downstairs.\p"
-	.string "It's rough down there. You'd\n"
-	.string "better be careful.$"
+	.string "Me desafiaron a un combate ahí abajo.\p"
+	.string "Es un sitio duro. Ten cuidado.$"

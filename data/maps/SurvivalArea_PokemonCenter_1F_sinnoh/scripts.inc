@@ -20,9 +20,9 @@ SurvivalArea_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 SurvivalArea_PokemonCenter_1F_Text_PtNpc1_0::
-	.string "The building next door?\p"
-	.string "I see gym leaders go in and out every\n"
-	.string "so often.$"
+	.string "¿El edificio de al lado?\p"
+	.string "De vez en cuando veo entrar y salir\n"
+	.string "a Líderes de Gimnasio.$"
 
 SurvivalArea_PokemonCenter_1F_EventScript_PtNpc1_ChallengeWithoutOwnPokemon::
 	msgbox SurvivalArea_PokemonCenter_1F_Text_PtNpc1_1, MSGBOX_DEFAULT
@@ -30,9 +30,9 @@ SurvivalArea_PokemonCenter_1F_EventScript_PtNpc1_ChallengeWithoutOwnPokemon::
 	end
 
 SurvivalArea_PokemonCenter_1F_Text_PtNpc1_1::
-	.string "The Battle Factory lets you make\n"
-	.string "challenges without your own Pokémon.\p"
-	.string "Maybe I should try…$"
+	.string "En la Fábrica Batalla puedes aceptar\n"
+	.string "desafíos sin usar tus Pokémon.\p"
+	.string "Quizá debería probar…$"
 
 SurvivalArea_PokemonCenter_1F_EventScript_PtNpc2::
 	lock
@@ -42,13 +42,13 @@ SurvivalArea_PokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 SurvivalArea_PokemonCenter_1F_Text_PtNpc2_0::
-	.string "In a Multi Battle, coordination with\n"
-	.string "your partner is vital.\p"
-	.string "By working together, one plus one\n"
-	.string "could become not just two, but even\p"
-	.string "three or four.\p"
-	.string "But one times one is always one. Do you\n"
-	.string "understand that?$"
+	.string "En un Combate Múltiple es vital\n"
+	.string "coordinarse con tu compañero.\p"
+	.string "Trabajando juntos, uno más uno puede\n"
+	.string "no ser solo dos, sino\p"
+	.string "tres o cuatro.\p"
+	.string "Pero uno por uno siempre es uno.\n"
+	.string "¿Lo entiendes?$"
 
 SurvivalArea_PokemonCenter_1F_EventScript_PtNpc3::
 	lock
@@ -58,9 +58,10 @@ SurvivalArea_PokemonCenter_1F_EventScript_PtNpc3::
 	end
 
 SurvivalArea_PokemonCenter_1F_Text_PtNpc3_0::
-	.string "Some say the universe was shaped by\n"
-	.string "something born from an egg…\p"
-	.string "A man I met long ago told me that.$"
+	.string "Dicen que el universo tomó forma\n"
+	.string "gracias a algo que nació de un huevo…\p"
+	.string "Me lo contó un hombre al que conocí\n"
+	.string "hace mucho.$"
 
 SE_SurvivalArea_PC_OnTransition::
 	setrespawn HEAL_LOCATION_SURVIVAL_AREA_SINNOH

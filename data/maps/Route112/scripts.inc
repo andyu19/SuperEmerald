@@ -107,36 +107,36 @@ Route112_EventScript_Shayla::
 	end
 
 Route112_Text_LeaderGoingToAwakenThing:
-	.string "Hey, man, is our leader really going\n"
-	.string "to awaken that thing?$"
+	.string "Oye, tío, ¿de verdad nuestro líder\n"
+	.string "va a despertar a esa cosa?$"
 
 Route112_Text_YeahWeNeedMeteorite:
-	.string "Sounds like it, yeah. But I heard\n"
-	.string "we need a METEORITE to do it.$"
+	.string "Eso parece, sí. Pero he oído que hace\n"
+	.string "falta un METEORITO para hacerlo.$"
 
 Route112_Text_OhThatsWhyCrewWentToFallarbor:
-	.string "Oh, I get it now. That's why the rest\n"
-	.string "of the crew went out to Fallarbor.$"
+	.string "Ah, ahora lo entiendo. Por eso el resto\n"
+	.string "de la banda se fue a Pardal.$"
 
 Route112_Text_CantLetAnyonePassUntilTheyreBack:
-	.string "You got it. And until they come back,\n"
-	.string "we're not to let anyone pass, right.$"
+	.string "Exacto. Y hasta que vuelvan,\n"
+	.string "no debemos dejar pasar a nadie, ¿vale?$"
 
 Route112_Text_NotEasyToGetBackToLavaridge:
-	.string "Eh, I'd like to get to Mauville, but if\n"
-	.string "I went down these ledges, it'd be no\l"
-	.string "easy matter to get back to Lavaridge.$"
+	.string "Eh, me gustaría ir a Malvalona,\n"
+	.string "pero si bajo por estos saltos,\l"
+	.string "no sería nada fácil volver a Lavacalda.$"
 
 Route112_Text_MtChimneyCableCarSign:
-	.string "Mt. Chimney CABLE CAR\n"
-	.string "“A short walk {UP_ARROW} way!”$"
+	.string "TELEFÉRICO del Monte Cenizo\n"
+	.string "“¡A un paseo {UP_ARROW}!”$"
 
 Route112_Text_MtChimneySign:
-	.string "Mt. Chimney\p"
-	.string "“For Lavaridge Town or the summit,\n"
-	.string "please take the CABLE CAR.”$"
+	.string "Monte Cenizo\p"
+	.string "“Para ir a Pueblo Lavacalda o a la cima,\n"
+	.string "tomen el TELEFÉRICO.”$"
 
 Route112_Text_RouteSignLavaridge:
-	.string "Route 112\n"
-	.string "{LEFT_ARROW} Lavaridge Town$"
+	.string "Ruta 112\n"
+	.string "{LEFT_ARROW} Pueblo Lavacalda$"
 

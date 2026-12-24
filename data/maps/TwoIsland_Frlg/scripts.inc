@@ -251,85 +251,78 @@ TwoIsland_EventScript_FastCurrentSign::
 	end
 
 TwoIsland_Text_IslandSign::
-	.string "Two Island\n"
-	.string "Boon Island for Two$"
+	.string "Isla Secunda\n"
+	.string "Isla Deleite, para dos$"
 
 TwoIsland_Text_JoyfulGameCornerSign::
-	.string "Skip & Chomp!\n"
-	.string "Joyful Game Corner$"
+	.string "¡Salta y zampa!\n"
+	.string "Sala de Juegos Alegría$"
 
 TwoIsland_Text_DangerFastCurrent::
-	.string "DANGER! FAST CURRENT!\n"
-	.string "Fishing and surfing prohibited!$"
+	.string "¡PELIGRO! ¡CORRIENTE RÁPIDA!\n"
+	.string "¡Prohibido pescar y surfear!$"
 
 TwoIsland_Text_WelcomeToShopMerchandiseLimited::
-	.string "Oh!\n"
-	.string "Hello, welcome to my shop!\p"
-	.string "We've only opened up recently.\p"
-	.string "Our merchandise is limited, but I\n"
-	.string "hope we can serve your needs.$"
+	.string "¡Oh! ¡Hola, qué bien que hayas\n"
+	.string "venido a mi tienda!\p"
+	.string "Hemos abierto hace poco.\p"
+	.string "Tenemos poca cosa, pero espero\n"
+	.string "que te sirva.$"
 
 TwoIsland_Text_AddedMerchandiseForLostelle::
-	.string "Ever since Lostelle came home safe,\n"
-	.string "the people of Three Island have\l"
-	.string "warmed up to Kanto people.\p"
-	.string "And, I'm from Kanto, you see.\p"
-	.string "The people of Three Island helped\n"
-	.string "me add to my merchandise.$"
+	.string "Desde que Lostelle volvió sana y salva,\n"
+	.string "en Isla Tera ven mejor a la gente\l"
+	.string "de Kanto.\p"
+	.string "Y yo soy de Kanto, ¿sabes?\p"
+	.string "La gente de Isla Tera me ha ayudado\n"
+	.string "a tener más género.$"
 
 TwoIsland_Text_HopeYouGiveItYourBest::
-	.string "Hi! I'm giving it my best here.\n"
-	.string "I hope you do too, {PLAYER}.$"
+	.string "¡Hola! Aquí ando, dándolo todo.\n"
+	.string "Espero que tú también, {PLAYER}.$"
 
 TwoIsland_Text_BringingItemsFromDistantLands::
-	.string "Oh, hello! Welcome!\p"
-	.string "I've started bringing in items from\n"
-	.string "distant lands.\p"
-	.string "I've got some rare items in, too.\n"
-	.string "Please have a look!$"
+	.string "¡Oh, hola! ¡Pasa, pasa!\p"
+	.string "He empezado a traer objetos de\n"
+	.string "tierras lejanas.\p"
+	.string "También tengo cosas raras.\n"
+	.string "¡Echa un vistazo!$"
 
 TwoIsland_Text_FellowMovedFromCeladonCity::
-	.string "That fellow there, he moved here\n"
-	.string "from Celadon City.\p"
-	.string "He started up a shop with his\n"
-	.string "younger brother.\p"
-	.string "You have to wonder if he knew what\n"
-	.string "he was getting into.$"
+	.string "Ese hombre de ahí se mudó desde\n"
+	.string "Ciudad Azulona.\p"
+	.string "Abrió una tienda con su hermano\n"
+	.string "pequeño.\p"
+	.string "Me pregunto si sabía dónde se metía.$"
 
 TwoIsland_Text_ShopkeepersBrotherWorksGameCorner::
-	.string "The shopkeeper's brother took\n"
-	.string "a job at the Game Corner.\p"
-	.string "He's trying to pull together money\n"
-	.string "so they can buy more merchandise.$"
+	.string "El hermano del tendero ha encontrado\n"
+	.string "trabajo en la sala de juegos.\p"
+	.string "Intenta reunir dinero para comprar\n"
+	.string "más género.$"
 
 TwoIsland_Text_BrunoCameToIslandWhileBack::
-	.string "Listen, listen.\n"
-	.string "Did you know?\p"
-	.string "A famous trainer came to the\n"
-	.string "ISLAND a little while back.\p"
-	.string "He's one of the Elite Four.\n"
-	.string "His name is Bruno.\p"
-	.string "He went away disappointed when he\n"
-	.string "found out that they were all sold\l"
-	.string "out of RAGE Candybars.$"
+	.string "Oye, oye. ¿Sabías esto?\p"
+	.string "Hace poco vino a la ISLA un\n"
+	.string "Entrenador famoso.\p"
+	.string "Es del Alto Mando. Se llama Bruno.\p"
+	.string "Se fue muy triste al saber que ya no\n"
+	.string "quedaban CARAMELOS FURIA.$"
 
 TwoIsland_Text_BuyRareItemsHere::
-	.string "The discerning trainer knows to\n"
-	.string "buy rare items here!$"
+	.string "¡Quien entiende de Pokémon compra\n"
+	.string "aquí objetos raros!$"
 
 TwoIsland_Text_OldWomanLivesOutOnCape::
-	.string "There's an old woman who lives in\n"
-	.string "a cottage out on the cape.\p"
-	.string "She gives the eye to Pokémon.\n"
-	.string "It's a bit unnerving.$"
+	.string "En una casita del cabo vive una anciana.\p"
+	.string "Mira fijamente a los Pokémon.\n"
+	.string "Es un poco inquietante.$"
 
 TwoIsland_Text_HaveYouTriedJumpingGame::
-	.string "Boing! Boing!\n"
-	.string "Have you tried the jumping game?\p"
-	.string "The Pokémon you can enter…\n"
-	.string "Boing!\p"
-	.string "Some go boing!\p"
-	.string "And some go boooooooing!\p"
-	.string "Did you know that?\n"
-	.string "Boing!$"
+	.string "¡Boing! ¡Boing!\n"
+	.string "¿Has probado el juego de saltos?\p"
+	.string "Los Pokémon que participan… ¡Boing!\p"
+	.string "¡Unos hacen boing!\p"
+	.string "¡Y otros hacen boooooooing!\p"
+	.string "¿Lo sabías? ¡Boing!$"
 

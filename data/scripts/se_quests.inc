@@ -302,245 +302,250 @@ SE_EventScript_RequestMore::
 @ Texts
 @ ---------------------------------------------------------------------------
 SE_Text_QuestBagFull:
-	.string "Oh, your Bag is full.\n"
-	.string "Make some room and come back!$"
+	.string "Oh, tienes la Mochila llena.\n"
+	.string "¡Haz sitio y vuelve!$"
 
 SE_Text_WallyJohto:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! I can't believe it!\n"
-	.string "The champion of Hoenn, here in Johto!\p"
-	.string "After you beat me at Victory Road,\n"
-	.string "I decided to see the world too.\p"
-	.string "The people of Ecruteak say legendary\n"
-	.string "Pokémon once lived in these towers…\p"
-	.string "My Gallade and I still have a lot\n"
-	.string "to learn. I'll head east to Kanto.\p"
-	.string "When we meet again, I want to show\n"
-	.string "you how much stronger we've gotten!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Blasco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}! ¡No me lo puedo creer!\n"
+	.string "¡Tú, aquí, en Johto!\p"
+	.string "Después de que me ganaras en la Calle\n"
+	.string "Victoria, decidí ver mundo yo también.\p"
+	.string "La gente de Iris dice que en estas\n"
+	.string "torres vivieron Pokémon legendarios…\p"
+	.string "A mi Gallade y a mí aún nos queda mucho\n"
+	.string "que aprender. Iré al este, a Kanto.\p"
+	.string "Cuando volvamos a vernos, ¡quiero\n"
+	.string "enseñarte cuánto hemos mejorado!$"
 
 SE_Text_WallyKanto:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! I knew you'd come\n"
-	.string "to Kanto after beating the Johto\l"
-	.string "LEAGUE. Everyone's talking about it!\p"
-	.string "I've been training on the routes\n"
-	.string "around Celadon. Will you battle me?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Blasco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}! Sabía que vendrías\n"
+	.string "a Kanto después de ganar la LIGA de\l"
+	.string "Johto. ¡Todo el mundo habla de ello!\p"
+	.string "He entrenado en las rutas que rodean\n"
+	.string "Azulona. ¿Combates conmigo?$"
 
 SE_Text_WallyKantoDefeat:
-	.string "You're still so far ahead of me…$"
+	.string "Aún me sacas muchísima ventaja…$"
 
 SE_Text_WallyKantoAfter:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Haha… I still lost, but it\n"
-	.string "was closer than last time, right?\p"
-	.string "In Ecruteak I only attacked. Here I\n"
-	.string "learned to switch out and wait for\l"
-	.string "the right moment.\p"
-	.string "Here, take these. They really helped\n"
-	.string "my team while I trained.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Blasco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jaja… He vuelto a perder,\n"
+	.string "pero ha estado más reñido que la\l"
+	.string "última vez, ¿verdad?\p"
+	.string "En Iris solo atacaba.\n"
+	.string "Aquí aprendí a cambiar de Pokémon y\l"
+	.string "esperar el momento justo.\p"
+	.string "Toma, acepta esto. A mi equipo le ayudó\n"
+	.string "mucho mientras entrenaba.$"
 
 SE_Text_WallyKantoBye:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I heard there's a region far\n"
-	.string "to the north called Sinnoh.\p"
-	.string "I'll train there next. See you in\n"
-	.string "Hearthome City, {PLAYER}!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Blasco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} He oído que muy al norte hay\n"
+	.string "una región llamada Sinnoh.\p"
+	.string "Entrenaré allí.\n"
+	.string "¡Nos vemos en Ciudad Corazón, {PLAYER}!$"
 
 SE_Text_WallySinnohWait:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! You made it to\n"
-	.string "Sinnoh too!\p"
-	.string "I want our next battle to be our\n"
-	.string "best one ever.\p"
-	.string "Come back after you've beaten the\n"
-	.string "Sinnoh LEAGUE, okay?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Blasco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}!\n"
+	.string "¡Tú también has llegado a Sinnoh!\p"
+	.string "Quiero que nuestro próximo combate\n"
+	.string "sea el mejor de todos.\p"
+	.string "Vuelve cuando hayas ganado la LIGA\n"
+	.string "de Sinnoh, ¿vale?$"
 
 SE_Text_WallySinnoh:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You won the Sinnoh LEAGUE!\n"
-	.string "Remember our first trip together?\p"
-	.string "When we first met, I couldn't even\n"
-	.string "catch a Pokémon on my own.\p"
-	.string "Now my team and I are ready.\n"
-	.string "{PLAYER}, let's battle with everything!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Blasco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ganaste la LIGA de Sinnoh!\n"
+	.string "¿Recuerdas nuestra primera salida?\p"
+	.string "Cuando nos conocimos, yo ni siquiera\n"
+	.string "sabía atrapar un Pokémon solo.\p"
+	.string "Ahora mi equipo y yo estamos listos.\n"
+	.string "{PLAYER}, ¡combatamos con todo!$"
 
 SE_Text_WallySinnohDefeat:
-	.string "This is what a true champion is like!$"
+	.string "¡Así es como se gana una Liga!$"
 
 SE_Text_WallySinnohAfter:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …I lost again. But I'm not sad.\n"
-	.string "I gave it everything I had.\p"
-	.string "I planned the whole battle around\n"
-	.string "my Gallade, like you do with your\l"
-	.string "team. It almost worked!\p"
-	.string "Please take this. It's my thanks for\n"
-	.string "everything you've shown me.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Blasco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …He vuelto a perder.\n"
+	.string "Pero no estoy triste. Lo he dado todo.\p"
+	.string "Planeé todo el combate en torno a mi\n"
+	.string "Gallade, como haces tú con tu equipo.\l"
+	.string "¡Casi funciona!\p"
+	.string "Toma esto, por favor.\n"
+	.string "Es mi agradecimiento por todo lo\l"
+	.string "que me has enseñado.$"
 
 SE_Text_WallySinnohBye:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm going home to Verdanturf.\n"
-	.string "My family must be worried by now.\p"
-	.string "{PLAYER}, thank you. For everything.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Blasco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me vuelvo a casa, a Verdegal.\n"
+	.string "Mi familia ya estará preocupada.\p"
+	.string "{PLAYER}, gracias. Por todo.$"
 
 SE_Text_WallyNotNow:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh… Okay. I'll keep training\n"
-	.string "here until you're ready!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Blasco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh… Vale. ¡Seguiré entrenando\n"
+	.string "aquí hasta que quieras!$"
 
 SE_Text_StevenJohto:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, {PLAYER}! The champion\n"
-	.string "of Hoenn, all the way out in Johto.\p"
-	.string "These RUINS are fascinating. The\n"
-	.string "Unown carvings speak of stones that\l"
-	.string "awaken hidden power in Pokémon.\p"
-	.string "I'm following those legends from\n"
-	.string "region to region. Here, take this.\l"
-	.string "I found it in the ruins.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vaya, {PLAYER}!\n"
+	.string "De Hoenn nada menos que hasta Johto.\p"
+	.string "Estas RUINAS son fascinantes.\n"
+	.string "Los grabados de Unown hablan de\l"
+	.string "piedras que despiertan el poder\l"
+	.string "oculto de los Pokémon.\p"
+	.string "Sigo esas leyendas de región en región.\n"
+	.string "Toma, acepta esto.\l"
+	.string "Lo encontré en las ruinas.$"
 
 SE_Text_StevenJohtoBye:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My research will take me to\n"
-	.string "Pewter City in Kanto next.\p"
-	.string "It has a famous MUSEUM of SCIENCE.\n"
-	.string "Come find me there!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi investigación me llevará\n"
+	.string "ahora a Ciudad Plateada, en Kanto.\p"
+	.string "Tiene un famoso MUSEO de la CIENCIA.\n"
+	.string "¡Búscame allí!$"
 
 SE_Text_StevenKanto:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, we meet again.\p"
-	.string "The fossils in the Pewter Museum\n"
-	.string "are older than any stone I've seen.\p"
-	.string "The Ruins of Alph stones and these\n"
-	.string "fossils share the same crystal veins.\p"
-	.string "That kind of rock forms under great\n"
-	.string "pressure, deep inside a mountain…\p"
-	.string "The stones of legend seem to come\n"
-	.string "from deep inside Sinnoh's mountains.\p"
-	.string "You've helped my research more than\n"
-	.string "you know. Please, take these.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, volvemos a vernos.\p"
+	.string "Los fósiles del Museo de Plateada\n"
+	.string "son más antiguos que cualquier\l"
+	.string "piedra que haya visto.\p"
+	.string "Las piedras de las Ruinas Alfa y\n"
+	.string "estos fósiles comparten las mismas\l"
+	.string "vetas de cristal.\p"
+	.string "Esa clase de roca se forma a gran\n"
+	.string "presión, en las entrañas de una\l"
+	.string "montaña…\p"
+	.string "Las piedras de la leyenda parecen\n"
+	.string "venir de las profundidades de las\l"
+	.string "montañas de Sinnoh.\p"
+	.string "Has ayudado a mi investigación más de\n"
+	.string "lo que crees. Toma, acepta esto.$"
 
 SE_Text_StevenKantoBye:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll be in Oreburgh City in\n"
-	.string "Sinnoh, near its old coal mine.\p"
-	.string "When you get there… let's have a\n"
-	.string "battle worthy of two champions.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Estaré en Ciudad Pirita,\n"
+	.string "en Sinnoh, cerca de su vieja mina\l"
+	.string "de carbón.\p"
+	.string "Cuando llegues allí… tengamos un\n"
+	.string "combate digno del Campeonato.$"
 
 SE_Text_StevenSinnohWait:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! The mine here is full\n"
-	.string "of stones I've never seen before.\p"
-	.string "Become the champion of Sinnoh first.\n"
-	.string "Then we'll battle, champion to\l"
-	.string "champion.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}! Esta mina está llena\n"
+	.string "de piedras que nunca había visto.\p"
+	.string "Gana primero la Liga de Sinnoh.\n"
+	.string "Luego combatiremos de igual a igual.$"
 
 SE_Text_StevenSinnoh:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you've won in Sinnoh!\n"
-	.string "You've come so far since Hoenn.\p"
-	.string "The coal seams run right into MT.\n"
-	.string "CORONET. That's where the veins from\l"
-	.string "Alph and Pewter were formed.\p"
-	.string "My team has trained in every region\n"
-	.string "I've visited, just like you.\p"
-	.string "Shall we see which of us is truly\n"
-	.string "the strongest?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Así que has ganado en Sinnoh!\n"
+	.string "Has llegado muy lejos desde Hoenn.\p"
+	.string "Las vetas de carbón llegan hasta el\n"
+	.string "MONTE CORONA. Allí se formaron las\l"
+	.string "vetas de Alfa y de Plateada.\p"
+	.string "Mi equipo ha entrenado en cada región\n"
+	.string "que he visitado, igual que el tuyo.\p"
+	.string "¿Vemos quién tiene de verdad\n"
+	.string "más fuerza?$"
 
 SE_Text_StevenSinnohDefeat:
-	.string "I knew it… You are the best there is.$"
+	.string "Lo sabía… No hay nadie mejor que tú.$"
 
 SE_Text_StevenSinnohAfter:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What a battle! The stones of\n"
-	.string "legend were right about you.\p"
-	.string "This is the stone that started my\n"
-	.string "journey. I want you to have it.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Qué combate! Las piedras de\n"
+	.string "la leyenda tenían razón sobre ti.\p"
+	.string "Esta es la piedra con la que empezó mi\n"
+	.string "viaje. Quiero que la tengas tú.$"
 
 SE_Text_StevenSinnohBye:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My search is over. I'll go\n"
-	.string "back to my home in Mossdeep.\p"
-	.string "Come visit whenever you're in Hoenn.\n"
-	.string "Take care, {PLAYER}.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi búsqueda ha terminado.\n"
+	.string "Volveré a mi casa de Algaria.\p"
+	.string "Ven a visitarme cuando estés en Hoenn.\n"
+	.string "Cuídate, {PLAYER}.$"
 
 SE_Text_StevenNotNow:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll be waiting here. Come\n"
-	.string "back whenever you're ready.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Te esperaré aquí.\n"
+	.string "Vuelve cuando quieras.$"
 
 SE_Text_RequestJohtoIntro:
-	.string "Oh! You came from Hoenn, didn't you?\n"
-	.string "I'm a Pokémon researcher.\p"
-	.string "I study how Pokémon from other\n"
-	.string "regions live here in Johto.\p"
-	.string "Could you show me some Pokémon from\n"
-	.string "Hoenn? I'll reward you, of course!$"
+	.string "¡Oh! Vienes de Hoenn, ¿verdad?\n"
+	.string "Investigo a los Pokémon.\p"
+	.string "Estudio cómo viven aquí, en Johto,\n"
+	.string "los Pokémon de otras regiones.\p"
+	.string "¿Podrías enseñarme algunos Pokémon\n"
+	.string "de Hoenn? ¡Te recompensaré, claro!$"
 
 SE_Text_RequestJohto0:
-	.string "First, I'd love to see a Wingull\n"
-	.string "or a Pelipper in your party.$"
+	.string "Primero, me encantaría ver un Wingull\n"
+	.string "o un Pelipper en tu equipo.$"
 
 SE_Text_RequestJohto1:
-	.string "Next, please show me a Spinda.\n"
-	.string "I want to see its spot pattern!$"
+	.string "Ahora, enséñame un Spinda.\n"
+	.string "¡Quiero ver el dibujo de sus manchas!$"
 
 SE_Text_RequestJohto2:
-	.string "Last one! The rare Absol. They say\n"
-	.string "it lives on Hoenn's Route 120.$"
+	.string "¡El último! El raro Absol.\n"
+	.string "Dicen que vive en la Ruta 120 de Hoenn.$"
 
 SE_Text_RequestJohtoDone:
-	.string "Thanks to you, my study of Hoenn\n"
-	.string "Pokémon is complete!\p"
-	.string "I hear a colleague of mine in\n"
-	.string "Celadon City studies Johto Pokémon.$"
+	.string "¡Gracias a ti, mi estudio de los Pokémon\n"
+	.string "de Hoenn está completo!\p"
+	.string "Un colega mío de Ciudad Azulona estudia\n"
+	.string "a los Pokémon de Johto.$"
 
 SE_Text_RequestKantoIntro:
-	.string "You're the trainer who beat the\n"
-	.string "Johto LEAGUE! What luck!\p"
-	.string "I'm researching Pokémon that live\n"
-	.string "in Johto but not in Kanto.\p"
-	.string "Could you show me a few? I'll give\n"
-	.string "you something nice for each one!$"
+	.string "¡Tú ganaste la LIGA de Johto!\n"
+	.string "¡Qué suerte!\p"
+	.string "Investigo a los Pokémon que viven en\n"
+	.string "Johto, pero no en Kanto.\p"
+	.string "¿Me enseñas algunos?\n"
+	.string "¡Te daré algo bonito por cada uno!$"
 
 SE_Text_RequestKanto0:
-	.string "First, a Girafarig, please. Its tail\n"
-	.string "has a brain of its own, you know!$"
+	.string "Primero, un Girafarig, por favor.\n"
+	.string "¡Su cola tiene su propio cerebro!$"
 
 SE_Text_RequestKanto1:
-	.string "Next, a Sneasel or a Weavile. They\n"
-	.string "live in Johto's Ice Path.$"
+	.string "Ahora, un Sneasel o un Weavile.\n"
+	.string "Viven en la Ruta Helada de Johto.$"
 
 SE_Text_RequestKanto2:
-	.string "Last one! A Mantine or a Mantyke.\n"
-	.string "They swim near Cianwood City.$"
+	.string "¡El último! Un Mantine o un Mantyke.\n"
+	.string "Nadan cerca de Ciudad Orquídea.$"
 
 SE_Text_RequestKantoDone:
-	.string "My notes on Johto Pokémon are\n"
-	.string "complete! Thank you so much!\p"
-	.string "A friend of mine in Hearthome City,\n"
-	.string "Sinnoh, is studying Kanto Pokémon.$"
+	.string "¡Mis notas sobre los Pokémon de Johto\n"
+	.string "están completas! ¡Muchísimas gracias!\p"
+	.string "Un amigo mío de Ciudad Corazón, en\n"
+	.string "Sinnoh, estudia a los Pokémon de Kanto.$"
 
 SE_Text_RequestSinnohIntro:
-	.string "Wow, a trainer who's been to Hoenn,\n"
-	.string "Johto and Kanto!\p"
-	.string "I'm writing a book about Pokémon\n"
-	.string "from Kanto. Could you help me?\p"
-	.string "Show me the Pokémon I ask for,\n"
-	.string "and I'll reward you well!$"
+	.string "¡Hala, has estado en Hoenn,\n"
+	.string "en Johto y en Kanto!\p"
+	.string "Escribo un libro sobre los Pokémon\n"
+	.string "de Kanto. ¿Me ayudas?\p"
+	.string "Enséñame los Pokémon que te pida,\n"
+	.string "¡y te recompensaré bien!$"
 
 SE_Text_RequestSinnoh0:
-	.string "First, a Tauros. You can find them\n"
-	.string "in Kanto's Safari Zone.$"
+	.string "Primero, un Tauros. Los encontrarás\n"
+	.string "en la Zona Safari de Kanto.$"
 
 SE_Text_RequestSinnoh1:
-	.string "Next, a Kangaskhan. I hear they live\n"
-	.string "in Rock Tunnel.$"
+	.string "Ahora, un Kangaskhan.\n"
+	.string "Dicen que viven en el Túnel Roca.$"
 
 SE_Text_RequestSinnoh2:
-	.string "Last one! A Chansey or a Blissey.\n"
-	.string "Please, I've never seen one up close!$"
+	.string "¡El último! Un Chansey o un Blissey.\n"
+	.string "Por favor, ¡nunca he visto uno de cerca!$"
 
 SE_Text_RequestSinnohDone:
-	.string "My book about Kanto Pokémon is\n"
-	.string "finished, all thanks to you!\p"
-	.string "You really are a trainer of the\n"
-	.string "whole WORLD.$"
+	.string "¡Mi libro sobre los Pokémon de Kanto\n"
+	.string "está terminado, todo gracias a ti!\p"
+	.string "En verdad entrenas por el MUNDO entero.$"
 
 SE_Text_RequestNotYet:
-	.string "Come back when you have one in\n"
-	.string "your party!$"
+	.string "¡Vuelve cuando lleves uno en tu equipo!$"
 
 SE_Text_RequestThanks:
-	.string "Oh! That's it! Thank you!\n"
-	.string "Here's your reward.$"
+	.string "¡Oh! ¡Es ese! ¡Gracias!\n"
+	.string "Aquí tienes tu recompensa.$"
 
 SE_Text_RequestThanksLast:
-	.string "Amazing! That's the last one!\n"
-	.string "Here, you've earned this.$"
+	.string "¡Increíble! ¡Ese era el último!\n"
+	.string "Toma, te lo has ganado.$"
 
 SE_Text_RequestMore:
-	.string "I have another request for you.\n"
-	.string "Talk to me again whenever you can.$"
+	.string "Tengo otra petición para ti.\n"
+	.string "Vuelve a hablar conmigo cuando puedas.$"

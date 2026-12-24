@@ -29,11 +29,11 @@ PalletTown_PlayersHouse_2F_EventScript_Sign::
 	end
 
 PalletTown_PlayersHouse_2F_Text_PlayedWithNES::
-	.string "It's an old NES.\n"
-	.string "It looks well loved.$"
+	.string "Es una vieja NES.\n"
+	.string "Se nota que le tienen cariño.$"
 
 PalletTown_PlayersHouse_2F_Text_PressLRForHelp::
-	.string "It's a posted notice…\p"
-	.string "If you're confused, ask for HELP!\n"
-	.string "Press the L or R Button!$"
+	.string "Hay un aviso…\p"
+	.string "Si tienes dudas, ¡pide AYUDA!\n"
+	.string "¡Pulsa el Botón L o R!$"
 

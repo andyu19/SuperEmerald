@@ -7,15 +7,16 @@ OreburghCity_House1_EventScript_PtNpc1::
 	end
 
 OreburghCity_House1_Text_PtNpc1::
-	.string "Roark is a user of Rock-type Pokémon.\p"
-	.string "Don't you think Rock-type Pokémon\n"
-	.string "are nice? I like how lumpy they are!$"
+	.string "Roco usa Pokémon de tipo Roca.\p"
+	.string "¿No te parecen simpáticos? ¡Me gusta\n"
+	.string "que sean tan llenos de bultos!$"
 
 OreburghCity_House1_EventScript_PtNpc2::
 	msgbox OreburghCity_House1_Text_PtNpc2, MSGBOX_NPC
 	end
 
 OreburghCity_House1_Text_PtNpc2::
-	.string "Roark is our town's gym leader.\p"
-	.string "He may be young, but he keeps the mine\n"
-	.string "running safely and efficiently.$"
+	.string "Roco es el Líder del Gimnasio de\n"
+	.string "nuestra ciudad.\p"
+	.string "Será joven, pero la mina funciona bien\n"
+	.string "y sin peligro gracias a él.$"

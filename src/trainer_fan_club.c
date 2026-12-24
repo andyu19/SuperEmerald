@@ -272,7 +272,7 @@ void Script_BufferFanClubTrainerName(void)
 #endif //FREE_LINK_BATTLE_RECORDS
 }
 
-static const u8 sText_LtSurge[] = _("Lt. Surge");
+static const u8 sText_LtSurge[] = _("Tte. Surge");
 static const u8 sText_Koga[] = _("Koga");
 
 #if FREE_LINK_BATTLE_RECORDS == FALSE

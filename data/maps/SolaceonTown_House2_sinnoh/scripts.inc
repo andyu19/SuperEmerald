@@ -7,9 +7,9 @@ SolaceonTown_House2_EventScript_PtNpc1::
 	end
 
 SolaceonTown_House2_Text_PtNpc1::
-	.string "Do you know your Pokémon's nature?\p"
-	.string "Did you know that a Pokémon's nature\n"
-	.string "determines how it will grow?$"
+	.string "¿Conoces la naturaleza de tus Pokémon?\p"
+	.string "¿Sabes que la naturaleza de un Pokémon\n"
+	.string "determina cómo crecerá?$"
 
 SolaceonTown_House2_EventScript_PtNpc2::
 	lock
@@ -19,7 +19,7 @@ SolaceonTown_House2_EventScript_PtNpc2::
 	end
 
 SolaceonTown_House2_Text_PtNpc2_0::
-	.string "This area had many Pokémon from the\n"
-	.string "olden days.\p"
-	.string "They say there were big Pokémon\n"
-	.string "ranches 'round these parts.$"
+	.string "Antiguamente había muchos Pokémon\n"
+	.string "por esta zona.\p"
+	.string "Dicen que había grandes ranchos\n"
+	.string "Pokémon por aquí.$"

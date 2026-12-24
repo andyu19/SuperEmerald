@@ -6,33 +6,34 @@ ResortArea_EventScript_PtNpc2::
 	end
 
 ResortArea_Text_PtNpc2::
-	.string "Nothing is too good for my Pokémon.\n"
-	.string "There's no mountain too high to climb.\p"
-	.string "That's how I look at it.$"
+	.string "Nada es demasiado\n"
+	.string "bueno para mis Pokémon.\l"
+	.string "No hay montaña demasiado alta.\p"
+	.string "Así lo veo yo.$"
 
 ResortArea_EventScript_PtNpc3::
 	msgbox ResortArea_Text_PtNpc3, MSGBOX_NPC
 	end
 
 ResortArea_Text_PtNpc3::
-	.string "You know how you can dig up cool stuff\n"
-	.string "in the UNDERGROUND?\p"
-	.string "People are saying they're digging up\n"
-	.string "new, different stuff.$"
+	.string "¿Sabes que en el SUBSUELO se\n"
+	.string "desentierran cosas geniales?\p"
+	.string "Dicen que ahora salen cosas nuevas\n"
+	.string "y distintas.$"
 
 ResortArea_EventScript_PtNpc4::
 	msgbox ResortArea_Text_PtNpc4, MSGBOX_NPC
 	end
 
 ResortArea_Text_PtNpc4::
-	.string "Nobody believes me, but something\n"
-	.string "lurks in the Resort Area.\p"
-	.string "It's the hidden ruler of the area! You\n"
-	.string "have to believe me!\p"
-	.string "If you believe me, whip out your Super\n"
-	.string "Rod and go fishing.\p"
-	.string "Who knows, you may just catch the\n"
-	.string "mind-blowing ruler!$"
+	.string "Nadie me cree, pero algo acecha en\n"
+	.string "el Área de Ocio.\p"
+	.string "¡Es el amo oculto de la zona!\n"
+	.string "¡Tienes que creerme!\p"
+	.string "Si me crees, saca tu Supercaña y\n"
+	.string "ponte a pescar.\p"
+	.string "¡Quién sabe, quizá pesques a ese\n"
+	.string "amo alucinante!$"
 
 ResortArea_EventScript_SNVillaOwner::
 	lockall
@@ -45,10 +46,10 @@ ResortArea_EventScript_SNVillaOwner::
 	end
 
 ResortArea_Text_SNVillaNo::
-	.string "What, I still strike you as shady? I\n"
-	.string "daresay I can't blame you, though.\p"
-	.string "An offer to get a Villa for free… That\n"
-	.string "does throw up red flags, I agree.$"
+	.string "¿Qué, todavía te parezco sospechoso?\n"
+	.string "No te culpo, la verdad.\p"
+	.string "Que te ofrezcan una Villa gratis…\n"
+	.string "Es para desconfiar, lo admito.$"
 
 ResortArea_EventScript_SNVillaOwner_Yes::
 	msgbox ResortArea_Text_SNVilla2, MSGBOX_DEFAULT
@@ -62,37 +63,37 @@ ResortArea_EventScript_SNVillaOwner_Yes::
 	end
 
 ResortArea_Text_SNVilla2::
-	.string "Whew, that's a load off my mind.\p"
-	.string "The original owner was from Hoenn, see?\p"
-	.string "The owner collected up all the rare\n"
-	.string "stones of Sinnoh and went back home.\p"
-	.string "I somehow got saddled with this place\n"
-	.string "as if it were some gift.\p"
-	.string "There's no figuring what rich folks will\n"
-	.string "think of next.\p"
-	.string "Still, I thank you for helping me out.\n"
-	.string "Come with me, will you?\p"
-	.string "None too shabby, you have to agree.\n"
-	.string "Step inside for a look-see.$"
+	.string "Uf, me quitas un peso de encima.\p"
+	.string "El dueño original era de Hoenn, ¿sabes?\p"
+	.string "Reunió todas las piedras raras de\n"
+	.string "Sinnoh y volvió a su casa.\p"
+	.string "Y a mí me endosó este sitio como\n"
+	.string "si fuera un regalo.\p"
+	.string "Nunca se sabe qué se les ocurrirá\n"
+	.string "a los ricos.\p"
+	.string "En fin, gracias por ayudarme.\n"
+	.string "Ven conmigo, ¿quieres?\p"
+	.string "No está nada mal, reconócelo.\n"
+	.string "Entra a echar un vistazo.$"
 
 ResortArea_Text_SNVilla1::
-	.string "Psst, hey, traveler! Yes, you! I want\n"
-	.string "you to have this Villa!\p"
-	.string "Oh, wait, no, no, no! It's not what\n"
-	.string "you're thinking!\p"
-	.string "This is no scam, see. In fact, you'll be\n"
-	.string "doing me a favor!\p"
-	.string "See, I was given this Villa. But, to be\n"
-	.string "honest, I don't need it, either.\p"
-	.string "So don't say a word. Just nod and this\n"
-	.string "Villa is yours!$"
+	.string "¡Chis, eh, tú, que vas de viaje!\n"
+	.string "¡Quiero que te quedes con esta Villa!\p"
+	.string "¡Oh, espera, no, no!\n"
+	.string "¡No es lo que piensas!\p"
+	.string "No es ningún timo.\n"
+	.string "¡De hecho, me harías un favor!\p"
+	.string "Verás, me dieron esta Villa.\n"
+	.string "Pero, la verdad, yo tampoco la necesito.\p"
+	.string "Así que no digas nada.\n"
+	.string "¡Asiente y es tuya!$"
 
 ResortArea_EventScript_SNPtACETRAINERF::
 	msgbox ResortArea_EventScript_SNPtACETRAINERF_Text, MSGBOX_NPC
 	end
 
 ResortArea_EventScript_SNPtACETRAINERF_Text::
-	.string "Oh, how I long to become a member of\n"
-	.string "the Ribbon Syndicate.\p"
-	.string "My dearest Pokémon will be treated to\n"
-	.string "dreamy experiences!$"
+	.string "¡Oh, cómo ansío ser socia del Club\n"
+	.string "de la Cinta!\p"
+	.string "¡Mis queridísimos Pokémon vivirán\n"
+	.string "experiencias de ensueño!$"

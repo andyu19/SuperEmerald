@@ -28,14 +28,14 @@ GoldenrodCity_UndergroundSwitches_EventScript_Duncan::
 	end
 
 GoldenrodUnderground_Text_BurglarDuncanAfter::
-    .string "Steal and sell! That's basic in\n"
-    .string "crime, kid!$"
+    .string "¡Robar y vender!\n"
+    .string "¡Eso es lo básico del oficio!$"
 
 GoldenrodUnderground_Text_BurglarDuncanBeaten::
-    .string "Mercy!$"
+    .string "¡Piedad!$"
 
 GoldenrodUnderground_Text_BurglarDuncanSeen::
-    .string "Fork over your goodies!$"
+    .string "¡Suelta todo lo que lleves!$"
 
 GoldenrodCity_UndergroundSwitches_EventScript_Eddie::
     trainerbattle_single TRAINER_EDDIE_HNS, GoldenrodUnderground_Text_BurglarEddieSeen, GoldenrodUnderground_Text_BurglarEddieBeaten
@@ -43,17 +43,17 @@ GoldenrodCity_UndergroundSwitches_EventScript_Eddie::
 	end
 
 GoldenrodUnderground_Text_BurglarEddieAfter::
-    .string "UNDERGROUND WAREHOUSE?\p"
-    .string "What do you want to go there for?\p"
-    .string "There's nothing down there.$"
+    .string "¿El ALMACÉN SUBTERRÁNEO?\p"
+    .string "¿Para qué quieres ir?\p"
+    .string "Ahí abajo no hay nada.$"
 
 GoldenrodUnderground_Text_BurglarEddieBeaten::
-    .string "Over the top!$"
+    .string "¡Qué barbaridad!$"
 
 GoldenrodUnderground_Text_BurglarEddieSeen::
-    .string "They ditched this project before they\n"
-    .string "finished.\p"
-    .string "I'm searching for leftover loot.$"
+    .string "Abandonaron esta obra antes de\n"
+    .string "acabarla.\p"
+    .string "Busco el botín que haya quedado.$"
 
 GoldenrodCity_UndergroundSwitches_EventScript_Item_Revive::
 	finditem ITEM_MAX_REVIVE
@@ -147,7 +147,7 @@ GoldenrodCity_UndergroundSwitches_EventScript_CreateWall1::
 	return
 
 GoldenrodUnderground_Text_Switch1Off::
-    .string "SWITCH 1 deactivated.$"
+    .string "INTERRUPTOR 1 desactivado.$"
 
 GoldenrodCity_UndergroundSwitches_EventScript_Panel1Activate::
 	setflag FLAG_GOLDENROD_SWITCH_1
@@ -198,7 +198,7 @@ GoldenrodCity_UndergroundSwitches_EventScript_RemoveWall1::
 	return
 
 GoldenrodUnderground_Text_Switch1::
-    .string "SWITCH 1 activated.$"
+    .string "INTERRUPTOR 1 activado.$"
 
 GoldenrodCity_UndergroundSwitches_EventScript_Panel1ActivateCorrect::
 	playse SE_CLICK
@@ -247,7 +247,7 @@ GoldenrodCity_UndergroundSwitches_EventScript_Panel2::
 	end
 
 GoldenrodUnderground_Text_Switch2Off::
-    .string "SWITCH 2 deactivated.$"
+    .string "INTERRUPTOR 2 desactivado.$"
 
 GoldenrodCity_UndergroundSwitches_EventScript_Panel2Activate::
 	setflag FLAG_GOLDENROD_SWITCH_2
@@ -268,7 +268,7 @@ GoldenrodCity_UndergroundSwitches_EventScript_Panel2Activate::
 	end
 
 GoldenrodUnderground_Text_Switch2::
-    .string "SWITCH 2 activated.$"
+    .string "INTERRUPTOR 2 activado.$"
 
 GoldenrodCity_UndergroundSwitches_EventScript_Panel2ActivateCorrect::
 	setflag FLAG_GOLDENROD_SWITCH_ORDER
@@ -324,7 +324,7 @@ GoldenrodCity_UndergroundSwitches_EventScript_Panel3::
 	end
 
 GoldenrodUnderground_Text_Switch3Off::
-    .string "SWITCH 3 deactivated.$"
+    .string "INTERRUPTOR 3 desactivado.$"
 
 GoldenrodCity_UndergroundSwitches_EventScript_Panel3Activate::
 	setflag FLAG_GOLDENROD_SWITCH_3
@@ -356,7 +356,7 @@ GoldenrodCity_UndergroundSwitches_EventScript_RemoveWall4::
 	return
 
 GoldenrodUnderground_Text_Switch3::
-    .string "SWITCH 3 activated.$"
+    .string "INTERRUPTOR 3 activado.$"
 
 GoldenrodCity_UndergroundSwitches_EventScript_AntiSoftLock::
 	lock
@@ -373,9 +373,9 @@ GoldenrodCity_UndergroundSwitches_EventScript_AntiSoftLock_TP::
 	end
 
 GoldenrodCity_UndergroundSwitches_EventScript_AntiSoftLock_Text::
-	.string "You may be stuck.\p"
-	.string "Go back to the entrance\n"
-	.string "and reset switches?$"
+	.string "Quizá no puedas salir.\p"
+	.string "¿Vuelves a la entrada y reinicias\n"
+	.string "los interruptores?$"
 
 @ 3->2->1
 

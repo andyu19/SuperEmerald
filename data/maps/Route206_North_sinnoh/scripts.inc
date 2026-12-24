@@ -62,14 +62,15 @@ Route206_North_EventScript_SNDawnFather_G_N::
 	goto Route206_North_EventScript_SNDawnFather_End
 
 Route206_North_EventScript_SNDawnFather_T3::
-	.string "You can switch the EXP. SHARE on or\n"
-	.string "off in the KEY ITEMS pocket.$"
+	.string "El REPARTIR EXP se activa y desactiva\n"
+	.string "en el bolsillo de OBJETOS CLAVE.$"
 
 Route206_North_EventScript_SNDawnFather_T2::
-	.string "Oh, my! You've met {STR_VAR_1} Pokémon!\p"
-	.string "Wonderful! Yes, bravo! Professor Rowan\n"
-	.string "should be delighted!\p"
-	.string "Here is something for you!$"
+	.string "¡Oh, vaya! ¡Has visto {STR_VAR_1}\n"
+	.string "Pokémon!\p"
+	.string "¡Maravilloso! ¡Sí, bravo!\n"
+	.string "¡El profesor Serbal estará encantado!\p"
+	.string "¡Toma, esto es para ti!$"
 
 Route206_North_EventScript_SNDawnFather_NotYet::
 	msgbox Route206_North_EventScript_SNDawnFather_NotYetT, MSGBOX_DEFAULT
@@ -77,34 +78,34 @@ Route206_North_EventScript_SNDawnFather_NotYet::
 	end
 
 Route206_North_EventScript_SNDawnFather_NotYetT::
-	.string "You've met only {STR_VAR_1} Pokémon?\p"
-	.string "Hmm… You've got to find at least 35.\p"
-	.string "If you can't, it will be tough to\n"
-	.string "complete the Sinnoh Pokédex.$"
+	.string "¿Solo has visto {STR_VAR_1} Pokémon?\p"
+	.string "Mmm… Tienes que encontrar al menos 35.\p"
+	.string "Si no, te costará completar la\n"
+	.string "Pokédex de Sinnoh.$"
 
 Route206_North_EventScript_SNDawnFather_T1::
-	.string "Hello! You must be {PLAYER}, the\n"
-	.string "trainer from Hoenn.\p"
-	.string "I'm professor Rowan's assistant and\n"
-	.string "Dawn's father.\p"
-	.string "The professor asked me to help\n"
-	.string "trainers on their adventures.\p"
-	.string "{PLAYER}, let me ask you, how many\n"
-	.string "Pokémon have you met?$"
+	.string "¡Hola! Tú debes de ser {PLAYER},\n"
+	.string "de Hoenn.\p"
+	.string "Soy el ayudante del profesor Serbal\n"
+	.string "y el padre de Maya.\p"
+	.string "El profesor me pidió que ayudara a los\n"
+	.string "Entrenadores en sus aventuras.\p"
+	.string "{PLAYER}, dime, ¿cuántos Pokémon\n"
+	.string "has visto?$"
 
 Route206_North_EventScript_SNDawnFather_G_L::
 	msgbox Route206_North_EventScript_SNDawnFather_T1L, MSGBOX_DEFAULT
 	goto Route206_North_EventScript_SNDawnFather_G_N
 
 Route206_North_EventScript_SNDawnFather_T1L::
-	.string "Hello! You must be {PLAYER}, the\n"
-	.string "trainer from Hoenn.\p"
-	.string "I'm professor Rowan's assistant and\n"
-	.string "Lucas's father.\p"
-	.string "The professor asked me to help\n"
-	.string "trainers on their adventures.\p"
-	.string "{PLAYER}, let me ask you, how many\n"
-	.string "Pokémon have you met?$"
+	.string "¡Hola! Tú debes de ser {PLAYER},\n"
+	.string "de Hoenn.\p"
+	.string "Soy el ayudante del profesor Serbal\n"
+	.string "y el padre de León.\p"
+	.string "El profesor me pidió que ayudara a los\n"
+	.string "Entrenadores en sus aventuras.\p"
+	.string "{PLAYER}, dime, ¿cuántos Pokémon\n"
+	.string "has visto?$"
 
 Route206_North_EventScript_SNDawnFather_After::
 	msgbox Route206_North_EventScript_SNDawnFather_T3, MSGBOX_DEFAULT
@@ -116,8 +117,7 @@ Route206_North_EventScript_SNGateGuard::
 	end
 
 Route206_North_Text_SNGateGuard::
-	.string "Cycling Road is one long slope.\p"
-	.string "Riding down it on your BIKE is a real\n"
-	.string "thrill, but going up takes some effort!\p"
-	.string "Hold tight to your handlebars and\n"
-	.string "enjoy the ride!$"
+	.string "El Camino Ciclista es una larga cuesta.\p"
+	.string "¡Bajarla en BICI es emocionante,\n"
+	.string "pero subirla cuesta lo suyo!\p"
+	.string "¡Agárrate bien al manillar y disfruta!$"

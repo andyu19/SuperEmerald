@@ -10,8 +10,8 @@ LostTower_1F_EventScript_PtNpc1::
 	end
 
 LostTower_1F_Text_PtNpc1_0::
-	.string "This is where spirits rest. Please be\n"
-	.string "quiet and respectful.$"
+	.string "Aquí descansan los espíritus.\n"
+	.string "Por favor, guarda silencio y respeto.$"
 
 LostTower_1F_EventScript_PtNpc2::
 	lock
@@ -21,12 +21,12 @@ LostTower_1F_EventScript_PtNpc2::
 	end
 
 LostTower_1F_Text_PtNpc2_0::
-	.string "This is the Lost Tower.\p"
-	.string "There is a persistent fog that\n"
-	.string "thickens the higher you climb.\p"
-	.string "If you can't use the hidden move DEFOG\n"
-	.string "and you have no business here, there\p"
-	.string "is no need to go up.$"
+	.string "Esta es la Torre Perdida.\p"
+	.string "Hay una niebla constante,\n"
+	.string "más espesa cuanto más subes.\p"
+	.string "Si no puedes usar el movimiento oculto\n"
+	.string "DESPEJAR ni tienes nada que hacer aquí,\p"
+	.string "no hace falta que subas.$"
 
 @ Super Emerald: these stairs are plain cave floor in the Sinnoh tileset, so their warps never
 @ fired (the upper floors could not be reached by them). A trigger on the stairs warps instead.

@@ -189,13 +189,13 @@ SE_EventScript_NavelForkDown::
 	end
 
 SE_Text_NavelForkUp:
-	.string "Deep claw marks run up the rock\n"
-	.string "toward the summit.\p"
-	.string "The stone around them is still warm,\n"
-	.string "as if the sun had touched it.$"
+	.string "Hay marcas de garras profundas que\n"
+	.string "suben por la roca hacia la cima.\p"
+	.string "La piedra de alrededor sigue tibia,\n"
+	.string "como si la hubiera tocado el sol.$"
 
 SE_Text_NavelForkDown:
-	.string "A pale, cold light drifts up from\n"
-	.string "the passage below.\p"
-	.string "For a moment, the cave looks like\n"
-	.string "a night sky.$"
+	.string "Una luz pálida y fría sube desde el\n"
+	.string "pasadizo inferior.\p"
+	.string "Por un momento, la cueva parece un\n"
+	.string "cielo nocturno.$"

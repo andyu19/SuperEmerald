@@ -3,19 +3,19 @@ GoldenrodCity_House1_hns_MapScripts::
 
 
 GoldenrodCity_NameRatersHouse_Text_PleasedToRateMonNickname::
-	.string "Hi, hi! I'm the NAME RATER!\n"
-	.string "I'm the fortune-teller of names!\p"
-	.string "I shall be pleased to rate your\n"
-	.string "Pokémon's nickname.$"
+	.string "¡Hola, hola! ¡Soy el CALIFICADOR DE\n"
+	.string "MOTES! ¡El adivino de los nombres!\p"
+	.string "Tendré el placer de calificar el\n"
+	.string "mote de tu Pokémon.$"
 
 SE_J_GoldenrodCity_House1_hns_GoldenrodCity_NameRatersHouse_EventScript_NameRater::
 	goto SlateportCity_NameRatersHouse_EventScript_NameRater
 	end
 
 GoldenrodCity_NameRatersHouse_Text_RenameRival::
-	.string "It's the news…\p"
-	.string "A TRAINER from Hoenn has been\n"
-	.string "making waves all over Johto!$"
+	.string "Son las noticias…\p"
+	.string "¡Alguien venido de Hoenn está dando\n"
+	.string "que hablar en todo Johto!$"
 
 SE_J_GoldenrodCity_House1_hns_GoldenrodCity_NameRatersHouse_EventScript_RenameRival::
 	msgbox GoldenrodCity_NameRatersHouse_Text_RenameRival, MSGBOX_SIGN

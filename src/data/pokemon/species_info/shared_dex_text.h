@@ -1,282 +1,238 @@
 // fallback
 const u8 gFallbackPokedexText[] = _(
-    "This is a newly discovered Pokémon.\n"
-    "It is currently under investigation.\n"
-    "No detailed information is available\n"
-    "at this time.");
+    "Es un Pokémon recién descubierto. Aún se\n"
+    "está investigando. De momento no hay\n"
+    "datos detallados sobre él.");
 
 // Gen 1 families
 const u8 gRaticateAlolaPokedexText[] = _(
-    "It forms a group of Rattata, which it \n"
-    "assumes command of. Each group\n"
-    "has its own territory, and disputes\n"
-    "over food happen often.");
+    "Reúne a un grupo de Rattata y lo dirige.\n"
+    "Cada grupo tiene su territorio y a menudo\n"
+    "se pelean por la comida.");
 
 const u8 gPichuPokedexText[] = _(
-    "It is still inept at retaining electricity.\n"
-    "When it is startled, it discharges power\n"
-    "accidentally. It gets better at holding\n"
-    "power as it grows older.");
+    "Aún no sabe retener bien la electricidad.\n"
+    "Si se asusta, la suelta sin querer. Mejora\n"
+    "con la edad.");
 
 const u8 gPikachuPokedexText[] = _(
-    "It stores electricity in the electric sacs\n"
-    "on its cheeks. When it releases pent-up\n"
-    "energy in a burst, the electric power is\n"
-    "equal to a lightning bolt.");
+    "Guarda electricidad en las bolsas de sus\n"
+    "mejillas. Cuando la libera de golpe, tiene la\n"
+    "fuerza de un rayo.");
 
 const u8 gMarowakAlolaPokedexText[] = _(
-    "The cursed flames that light up the bone\n"
-    "carried by this Pokémon are said\n"
-    "to cause both mental and physical\n"
-    "pain that will never fade.");
+    "Dicen que las llamas malditas del hueso que\n"
+    "lleva causan un dolor físico y mental que\n"
+    "nunca desaparece.");
 
 const u8 gEeveePokedexText[] = _(
-    "An Eevee has an unstable genetic makeup\n"
-    "that suddenly mutates due to its\n"
-    "environment. Radiation from various\n"
-    "Stones causes this Pokémon to evolve.");
+    "Sus genes son inestables y mutan según el\n"
+    "entorno. La radiación de varias Piedras lo\n"
+    "hace evolucionar.");
 
 // Gen 2 families
 const u8 gUnownPokedexText[] = _(
-    "This Pokémon is shaped like ancient text\n"
-    "characters. Although research is ongoing,\n"
-    "it is a mystery as to which came first,\n"
-    "the ancient writings or the various Unown.");
+    "Tiene la forma de letras antiguas. Aún se\n"
+    "investiga, pero es un misterio qué fue\n"
+    "primero: la escritura o los Unown.");
 
 // Gen 4 families
 const u8 gMothimPokedexText[] = _(
-    "It does not keep a nest. While it\n"
-    "loves floral honey, it won't gather\n"
-    "any itself. Instead, it plots to steal\n"
-    "honey collected by Combee.");
+    "No tiene nido. Le encanta la miel de las\n"
+    "flores, pero no la recoge: prefiere robar la\n"
+    "que juntan los Combee.");
 
 const u8 gArceusPokedexText[] = _(
-    "It is told in mythology that this Pokémon\n"
-    "emerged from an egg and shaped all there\n"
-    "is in this world, before the universe\n"
-    "even existed.");
+    "Cuenta la mitología que salió de un huevo y\n"
+    "dio forma a todo lo que existe antes\n"
+    "incluso de que hubiera universo.");
 
 // Gen 5 families
 const u8 gGenesectPokedexText[] = _(
-    "Over 300 million years ago, it was\n"
-    "feared as the strongest of hunters.\n"
-    "Team Plasma altered it and attached\n"
-    "a cannon to its back.");
+    "Hace 300 millones de años fue temido como\n"
+    "el mejor cazador. El Equipo Plasma lo\n"
+    "modificó y le puso un cañón en la espalda.");
 
 // Gen 6 families
 const u8 gGreninjaPokedexText[] = _(
-    "It appears and vanishes with a ninja's\n"
-    "grace. It toys with its enemies using\n"
-    "swift movements, while slicing them with\n"
-    "throwing stars made of compressed water.");
+    "Aparece y desaparece como un ninja. Juega\n"
+    "con sus enemigos moviéndose veloz y los\n"
+    "corta con shurikens de agua comprimida.");
 
 const u8 gScatterbugPokedexText[] = _(
-    "When under attack from bird Pokémon,\n"
-    "it spews a poisonous black powder that\n"
-    "causes paralysis on contact. Scatterbug\n"
-    "can live in any region or climate.");
+    "Cuando lo atacan Pokémon ave, lanza un\n"
+    "polvo negro que paraliza al tocarlo. Vive\n"
+    "en cualquier región y clima.");
 
 const u8 gSpewpaPokedexText[] = _(
-    "It lives hidden within thicket shadows.\n"
-    "When predators attack, it quickly bristles\n"
-    "the fur covering its body in an effort to\n"
-    "threaten them.");
+    "Vive escondido entre los matorrales. Si lo\n"
+    "atacan, eriza enseguida el pelaje de su\n"
+    "cuerpo para asustar al enemigo.");
 
 const u8 gFurfrouPokedexText[] = _(
-    "Trimming its fluffy fur not only makes\n"
-    "it more elegant but also increases the\n"
-    "swiftness of its movements. These\n"
-    "Pokémon were the guardians of kings.");
+    "Recortarle el pelo no solo lo hace más\n"
+    "elegante, también más veloz. En su día fue\n"
+    "el guardián de los reyes.");
 
 const u8 gXerneasPokedexText[] = _(
-    "Legends say that when the horns on\n"
-    "its head shine in seven colors, it is\n"
-    "sharing everlasting life. It slept for a\n"
-    "thousand years in the form of a tree");
+    "Dicen que comparte vida eterna cuando sus\n"
+    "cuernos brillan en siete colores. Durmió mil\n"
+    "años convertido en árbol.");
 
 const u8 gZygarde50PokedexText[] = _(
-    "It's said to be monitoring the ecosystem\n"
-    "from deep in the caves where it lives.\n"
-    "There are rumors that even greater power\n"
-    "lies hidden within its cells.");
+    "Dicen que vigila el ecosistema desde lo\n"
+    "hondo de su cueva. Se rumorea que sus\n"
+    "células esconden un poder aún mayor.");
 
 const u8 gZygarde10PokedexText[] = _(
-    "This is Zygarde when about 10% of\n"
-    "its pieces have been assembled. It\n"
-    "leaps at its opponent's chest and\n"
-    "sinks its sharp fangs into them.");
+    "Es Zygarde con cerca del 10 % de sus\n"
+    "piezas reunidas. Salta al pecho del rival y\n"
+    "le clava sus afilados colmillos.");
 
 // Gen 7 families
 const u8 gGumshoosPokedexText[] = _(
-    "When it finds a trace of its prey, it\n"
-    "patiently stakes out the location...\n"
-    "but as it's diurnal, it's always snoozing\n"
-    "by nightfall.");
+    "Si halla el rastro de su presa, vigila el\n"
+    "lugar con paciencia… Pero es diurno, así\n"
+    "que al caer la noche ya está dormido.");
 
 const u8 gVikavoltPokedexText[] = _(
-    "It concentrates electrical energy within\n"
-    "its large jaws and uses it to zap its foes.\n"
-    "It overwhelms bird Pokémon with shocking\n"
-    "beams of electrical energy.");
+    "Concentra electricidad en sus grandes\n"
+    "mandíbulas y la lanza. Sus rayos dominan a\n"
+    "los Pokémon ave.");
 
 const u8 gRibombeePokedexText[] = _(
-    "Ribombee rolls up pollen into puffs.\n"
-    "It makes many different varieties, some\n"
-    "used as food and others used in battle.\n"
-    "They are sometimes sold as supplements.");
+    "Hace bolas de polen de muchos tipos: unas\n"
+    "le sirven de comida y otras para combatir.\n"
+    "A veces se venden como suplementos.");
 
 const u8 gRockruffPokedexText[] = _(
-    "This Pokémon has lived with people since\n"
-    "times long ago. It can sense when its\n"
-    "Trainer is in the dumps and will stick\n"
-    "close by its Trainer's side.");
+    "Vive con las personas desde hace mucho.\n"
+    "Nota cuándo su Entrenador está triste y\n"
+    "se queda a su lado.");
 
 const u8 gAraquanidPokedexText[] = _(
-    "Despite what its appearance suggests,\n"
-    "it cares for others. If it finds vulnerable,\n"
-    "weak Pokémon, it protectively brings\n"
-    "them into its water bubble.");
+    "Pese a su aspecto, cuida de los demás. Si\n"
+    "encuentra Pokémon débiles e indefensos,\n"
+    "los protege en su burbuja de agua.");
 
 const u8 gLurantisPokedexText[] = _(
-    "It requires a lot of effort to maintain\n"
-    "Lurantis's vivid coloring, but some\n"
-    "collectors enjoy this work and treat it\n"
-    "as their hobby.");
+    "Mantener sus vivos colores da mucho\n"
+    "trabajo, pero hay coleccionistas que lo\n"
+    "disfrutan y lo tienen como afición.");
 
 const u8 gSalazzlePokedexText[] = _(
-    "For some reason, only females have\n"
-    "been found. It creates a reverse harem of\n"
-    "male Salandit to live with. Its poisonous\n"
-    "gas is filled with pheromones.");
+    "Solo se han encontrado hembras. Vive\n"
+    "rodeada de un harén de Salandit macho. Su\n"
+    "gas venenoso está lleno de feromonas.");
 
 const u8 gSilvallyNormalPokedexText[] = _(
-    "Its trust in its partner awakens it.\n"
-    "This Pokémon is capable of changing its\n"
-    "type by equipping special memories, a\n"
-    "trait that is well displayed in battle.");
+    "La confianza en su compañero lo despierta.\n"
+    "Cambia de tipo con discos especiales, algo\n"
+    "que luce bien en combate.");
 
 const u8 gSilvallyMemoryPokedexText[] = _(
-    "Upon awakening, its RKS System is\n"
-    "activated. By employing specific\n"
-    "memories, this Pokémon can adapt its\n"
-    "type to confound its enemies.");
+    "Al despertar, se activa su Sistema Alfa.\n"
+    "Con discos especiales adapta su tipo y\n"
+    "confunde a sus enemigos.");
 
 const u8 gMiniorMeteorPokedexText[] = _(
-    "Originally making its home in the ozone\n"
-    "layer, it hurtles to the ground when the\n"
-    "shell encasing its body grows too heavy.\n"
-    "It was born from mutated nanoparticles.");
+    "Vivía en la capa de ozono y cae al suelo\n"
+    "cuando su coraza pesa demasiado. Nació de\n"
+    "nanopartículas mutadas.");
 
 const u8 gMiniorCorePokedexText[] = _(
-    "If its core stays exposed, it will\n"
-    "soon die off. It's possible that it\n"
-    "may survive if it's put into a Poké Ball\n"
-    "quickly enough.");
+    "Si su núcleo queda al descubierto, pronto\n"
+    "morirá. Quizá sobreviva si se lo mete a\n"
+    "tiempo en una Poké Ball.");
 
 const u8 gTogedemaruPokedexText[] = _(
-    "The spiny fur on its back is normally\n"
-    "at rest. When this Pokémon becomes\n"
-    "agitated, its fur stands on end and stabs\n"
-    "into its attackers.");
+    "Las púas de su espalda suelen estar en\n"
+    "reposo. Si se altera, se erizan y se clavan\n"
+    "en quien lo ataca.");
 
 const u8 gMimikyuDisguisedPokedexText[] = _(
-    "A lonely Pokémon, it hides its terrifying\n"
-    "appearance beneath an old rag so it can\n"
-    "get closer to people and other Pokémon.\n"
-    "Its actual appearance is unknown.");
+    "Es solitario. Oculta su aterrador aspecto\n"
+    "bajo un trapo viejo para acercarse a\n"
+    "personas y Pokémon. Nadie sabe cómo es.");
 
 const u8 gMimikyuBustedPokedexText[] = _(
-    "After going to all the effort of\n"
-    "disguising itself, its neck was\n"
-    "broken. Whatever is inside is probably\n"
-    "unharmed, but it's still feeling sad.");
+    "Con lo que le costó disfrazarse, le han\n"
+    "roto el cuello. Lo de dentro estará ileso,\n"
+    "pero sigue triste.");
 
 const u8 gKommoOPokedexText[] = _(
-    "Its rigid scales function as offense and\n"
-    "defense. In the past, its scales were\n"
-    "processed and used to make weapons\n"
-    "and other valuable commodities.");
+    "Sus rígidas escamas sirven para atacar y\n"
+    "defender. Antiguamente se usaban para\n"
+    "hacer armas y otros objetos valiosos.");
 
 // Gen 8 families
 const u8 gAlcremieVanillaCreamPokedexText[] = _(
-    "If Alcremie is content, the secreted cream\n"
-    "from its hands becomes sweeter and richer.\n"
-    "When it trusts a Trainer, it will treat\n"
-    "them to berries it's decorated with cream.");
+    "Si está contento, la nata de sus manos es\n"
+    "más dulce y espesa. A quien le tiene\n"
+    "confianza le regala bayas con nata.");
 
 const u8 gAlcremieRubyCreamPokedexText[] = _(
-    "The moment it evolved, it took on a\n"
-    "sweet and tart flavor. This is\n"
-    "because of the way its cells\n"
-    "spontaneously shifted during evolution.");
+    "Al evolucionar adquirió un sabor agridulce.\n"
+    "Se debe a que sus células cambiaron de\n"
+    "forma espontánea.");
 
 const u8 gAlcremieMatchaCreamPokedexText[] = _(
-    "The moment it evolved, it took on\n"
-    "an aromatic flavor. This is because\n"
-    "of the way its cells spontaneously\n"
-    "shifted during evolution.");
+    "Al evolucionar adquirió un sabor aromático.\n"
+    "Se debe a que sus células cambiaron de\n"
+    "forma espontánea.");
 
 const u8 gAlcremieMintCreamPokedexText[] = _(
-    "The moment it evolved, it took on a\n"
-    "refreshing flavor. This is because\n"
-    "of the way its cells spontaneously\n"
-    "shifted during evolution.");
+    "Al evolucionar adquirió un sabor\n"
+    "refrescante. Se debe a que sus células\n"
+    "cambiaron de forma espontánea.");
 
 const u8 gAlcremieLemonCreamPokedexText[] = _(
-    "The moment it evolved, it took on a\n"
-    "sour flavor. This is because of the\n"
-    "way its cells spontaneously shifted\n"
-    "during evolution.");
+    "Al evolucionar adquirió un sabor ácido. Se\n"
+    "debe a que sus células cambiaron de forma\n"
+    "espontánea.");
 
 const u8 gAlcremieSaltedCreamPokedexText[] = _(
-    "The moment it evolved, it took on a\n"
-    "salty flavor. This is because of the\n"
-    "way its cells spontaneously shifted\n"
-    "during evolution.");
+    "Al evolucionar adquirió un sabor salado. Se\n"
+    "debe a que sus células cambiaron de forma\n"
+    "espontánea.");
 
 const u8 gAlcremieRubySwirlPokedexText[] = _(
-    "The moment it evolved, it took on a\n"
-    "mixed flavor. This is because of the\n"
-    "way its cells spontaneously shifted\n"
-    "during evolution.");
+    "Al evolucionar adquirió un sabor mezclado.\n"
+    "Se debe a que sus células cambiaron de\n"
+    "forma espontánea.");
 
 const u8 gAlcremieCaramelSwirlPokedexText[] = _(
-    "The moment it evolved, it took on a\n"
-    "bitter flavor. This is because of\n"
-    "the way its cells spontaneously\n"
-    "shifted during evolution.");
+    "Al evolucionar adquirió un sabor amargo. Se\n"
+    "debe a que sus células cambiaron de forma\n"
+    "espontánea.");
 
 const u8 gAlcremieRainbowSwirlPokedexText[] = _(
-    "The moment it evolved, it took on a\n"
-    "complex flavor. This is because of\n"
-    "the way its cells spontaneously\n"
-    "shifted during evolution.");
+    "Al evolucionar adquirió un sabor complejo.\n"
+    "Se debe a que sus células cambiaron de\n"
+    "forma espontánea.");
 
 const u8 gToxtricityGigantamaxPokedexText[] = _(
-    "Out of control after its own\n"
-    "poison penetrated its brain, it tears\n"
-    "across the land in a rampage,\n"
-    "contaminating the earth with toxic sweat.");
+    "Su propio veneno le llegó al cerebro y lo\n"
+    "descontroló. Arrasa la tierra y la\n"
+    "contamina con su sudor tóxico.");
 
 // Gen 9 families
 const u8 gOgerponTealMaskPokedexText[] = _(
-    "This Pokémon's type changes based on\n"
-    "which mask it's wearing. It confounds\n"
-    "its enemies with nimble movements\n"
-    "and kicks.");
+    "Su tipo cambia según la máscara que lleva.\n"
+    "Confunde a sus enemigos con ágiles\n"
+    "movimientos y patadas.");
 
 const u8 gOgerponWellspringMaskPokedexText[] = _(
-    "This form excels in both attack\n"
-    "and defense. It ceaselessly unleashes\n"
-    "moves like a spring gushes water.");
+    "Esta forma destaca en ataque y defensa.\n"
+    "Lanza movimientos sin parar, como brota el\n"
+    "agua de un manantial.");
 
 const u8 gOgerponHearthflameMaskPokedexText[] = _(
-    "This form is the most aggressive,\n"
-    "bombarding enemies with the intensity\n"
-    "of flames blazing within a hearth.");
+    "Esta es su forma más agresiva. Bombardea\n"
+    "al enemigo con la intensidad de las llamas\n"
+    "que arden en un hogar.");
 
 const u8 gOgerponCornerstoneMaskPokedexText[] = _(
-    "In this form, it draws on the power\n"
-    "of stone. Its body is rock-solid,\n"
-    "protecting it from all manner of\n"
-    "attacks.");
+    "En esta forma usa el poder de la piedra. Su\n"
+    "cuerpo es duro como la roca y lo protege de\n"
+    "todo tipo de ataques.");

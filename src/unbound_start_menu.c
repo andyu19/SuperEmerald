@@ -87,23 +87,23 @@ static const struct
 } sIcons[USM_ACTION_COUNT] = {
     [MENU_ACTION_POKEDEX] = {sIconPokedex, COMPOUND_STRING("Pokédex")},
     [MENU_ACTION_POKEMON] = {sIconParty, COMPOUND_STRING("Pokémon")},
-    [MENU_ACTION_BAG] = {sIconBag, COMPOUND_STRING("Bag")},
+    [MENU_ACTION_BAG] = {sIconBag, COMPOUND_STRING("Mochila")},
     [MENU_ACTION_POKENAV] = {sIconPokenav, COMPOUND_STRING("PokéNav")},
-    [MENU_ACTION_PLAYER] = {sIconTrainer, COMPOUND_STRING("Trainer")},
-    [MENU_ACTION_SAVE] = {sIconSave, COMPOUND_STRING("Save")},
-    [MENU_ACTION_OPTION] = {sIconOptions, COMPOUND_STRING("Options")},
-    [MENU_ACTION_RETIRE_SAFARI] = {sIconRetire, COMPOUND_STRING("Retire")},
-    [MENU_ACTION_PLAYER_LINK] = {sIconTrainer, COMPOUND_STRING("Trainer")},
-    [MENU_ACTION_REST_FRONTIER] = {sIconSave, COMPOUND_STRING("Rest")},
-    [MENU_ACTION_RETIRE_FRONTIER] = {sIconRetire, COMPOUND_STRING("Retire")},
-    [MENU_ACTION_PYRAMID_BAG] = {sIconBag, COMPOUND_STRING("Bag")},
+    [MENU_ACTION_PLAYER] = {sIconTrainer, COMPOUND_STRING("Ficha")},
+    [MENU_ACTION_SAVE] = {sIconSave, COMPOUND_STRING("Guardar")},
+    [MENU_ACTION_OPTION] = {sIconOptions, COMPOUND_STRING("Opciones")},
+    [MENU_ACTION_RETIRE_SAFARI] = {sIconRetire, COMPOUND_STRING("Retirarse")},
+    [MENU_ACTION_PLAYER_LINK] = {sIconTrainer, COMPOUND_STRING("Ficha")},
+    [MENU_ACTION_REST_FRONTIER] = {sIconSave, COMPOUND_STRING("Descansar")},
+    [MENU_ACTION_RETIRE_FRONTIER] = {sIconRetire, COMPOUND_STRING("Retirarse")},
+    [MENU_ACTION_PYRAMID_BAG] = {sIconBag, COMPOUND_STRING("Mochila")},
     [MENU_ACTION_DEBUG] = {sIconDebug, COMPOUND_STRING("Debug")},
     [MENU_ACTION_DEXNAV] = {sIconDexNav, COMPOUND_STRING("DexNav")},
-    [USM_QUICK_ACTION(SE_QUICK_MENU_PC)] = {sIconQuickPC, COMPOUND_STRING("PC Boxes")},
-    [USM_QUICK_ACTION(SE_QUICK_MENU_RUN)] = {sIconQuickRun, COMPOUND_STRING("Run: Off")},
-    [USM_QUICK_ACTION(SE_QUICK_MENU_REPEL)] = {sIconQuickRepel, COMPOUND_STRING("Repel: Off")},
-    [USM_QUICK_ACTION(SE_QUICK_MENU_EXIT)] = {sIconQuickExit, COMPOUND_STRING("Exit")},
-    [USM_QUICK_ACTION(SE_QUICK_MENU_FLY)] = {sIconQuickFly, COMPOUND_STRING("Fly")},
+    [USM_QUICK_ACTION(SE_QUICK_MENU_PC)] = {sIconQuickPC, COMPOUND_STRING("Cajas PC")},
+    [USM_QUICK_ACTION(SE_QUICK_MENU_RUN)] = {sIconQuickRun, COMPOUND_STRING("Correr: No")},
+    [USM_QUICK_ACTION(SE_QUICK_MENU_REPEL)] = {sIconQuickRepel, COMPOUND_STRING("Repel.: No")},
+    [USM_QUICK_ACTION(SE_QUICK_MENU_EXIT)] = {sIconQuickExit, COMPOUND_STRING("Salir")},
+    [USM_QUICK_ACTION(SE_QUICK_MENU_FLY)] = {sIconQuickFly, COMPOUND_STRING("Vuelo")},
 };
 
 #define USM_ARROW USM_ACTION_COUNT
@@ -234,10 +234,10 @@ static void DrawInfo(void)
         u8 floor = gSaveBlock2Ptr->frontier.curChallengeBattleNum + 1;
         BlitBitmapToWindow(win, sPyramidFloor, 1, 3, 8, 8);
         if (floor > FRONTIER_STAGES_PER_CHALLENGE)
-            PrintWindow(USM_INFO, COMPOUND_STRING("Peak"), 10);
+            PrintWindow(USM_INFO, COMPOUND_STRING("Cima"), 10);
         else
         {
-            u8 *end = StringCopy(gStringVar1, COMPOUND_STRING("Floor "));
+            u8 *end = StringCopy(gStringVar1, COMPOUND_STRING("Piso "));
             ConvertIntToDecimalStringN(end, floor, STR_CONV_MODE_LEFT_ALIGN, 1);
             PrintWindow(USM_INFO, gStringVar1, 10);
         }
@@ -247,10 +247,10 @@ static void DrawInfo(void)
 static void DrawClock(void)
 {
     static const u8 *const sDays[WEEKDAY_COUNT] = {
-        [WEEKDAY_SUN] = COMPOUND_STRING("Sun"), [WEEKDAY_MON] = COMPOUND_STRING("Mon"),
-        [WEEKDAY_TUE] = COMPOUND_STRING("Tue"), [WEEKDAY_WED] = COMPOUND_STRING("Wed"),
-        [WEEKDAY_THU] = COMPOUND_STRING("Thu"), [WEEKDAY_FRI] = COMPOUND_STRING("Fri"),
-        [WEEKDAY_SAT] = COMPOUND_STRING("Sat"),
+        [WEEKDAY_SUN] = COMPOUND_STRING("Dom"), [WEEKDAY_MON] = COMPOUND_STRING("Lun"),
+        [WEEKDAY_TUE] = COMPOUND_STRING("Mar"), [WEEKDAY_WED] = COMPOUND_STRING("Mié"),
+        [WEEKDAY_THU] = COMPOUND_STRING("Jue"), [WEEKDAY_FRI] = COMPOUND_STRING("Vie"),
+        [WEEKDAY_SAT] = COMPOUND_STRING("Sáb"),
     };
     u8 day;
     enum Weekday weekday;
@@ -341,9 +341,9 @@ static bool32 DrawIcons(void)
     u8 action = sMenu->actions[sMenu->selected];
     const u8 *label = sIcons[action].label;
     if (action == USM_QUICK_ACTION(SE_QUICK_MENU_RUN) && FlagGet(FLAG_SE_AUTO_RUN))
-        label = COMPOUND_STRING("Run: On");
+        label = COMPOUND_STRING("Correr: Sí");
     else if (action == USM_QUICK_ACTION(SE_QUICK_MENU_REPEL) && FlagGet(FLAG_SE_INFINITE_REPEL))
-        label = COMPOUND_STRING("Repel: On");
+        label = COMPOUND_STRING("Repel.: Sí");
     PrintWindow(USM_LABEL, label, -1);
     return TRUE;
 }
@@ -388,7 +388,7 @@ static bool32 DrawBanner(void)
         PutWindowTilemap(id);
     }
     DrawClock();
-    PrintWindow(USM_HINT, COMPOUND_STRING("{SELECT_BUTTON} Move"), -1);
+    PrintWindow(USM_HINT, COMPOUND_STRING("{SELECT_BUTTON} Mover"), -1);
     DrawInfo();
     return TRUE;
 }
@@ -549,7 +549,7 @@ static u8 HandleInput(void)
             sMenu->hand = CreateIcon(USM_HAND, sprite->x, sprite->y - 10, 0);
         sMenu->moving = !sMenu->moving;
         FillWindowPixelBuffer(sMenu->windows[USM_HINT], PIXEL_FILL(sMenu->windows[USM_INFO] == WINDOW_NONE ? 10 : 11));
-        PrintWindow(USM_HINT, sMenu->moving ? COMPOUND_STRING("{A_BUTTON} Done") : COMPOUND_STRING("{SELECT_BUTTON} Move"), -1);
+        PrintWindow(USM_HINT, sMenu->moving ? COMPOUND_STRING("{A_BUTTON} Listo") : COMPOUND_STRING("{SELECT_BUTTON} Mover"), -1);
         return MENU_ACTION_NONE;
     }
     if (!sMenu->moving && JOY_NEW(A_BUTTON))

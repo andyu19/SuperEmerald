@@ -8,16 +8,13 @@ SSAqua_RoomNNE_EventScript_Carol::
 	end
 
 SSAqua_RoomNNE_Text_CooltrainerfCarolAfterBattle::
-    .string "I'm going to beat\n"
-    .string "you someday!$"
+    .string "¡Algún día te ganaré!$"
 
 SSAqua_RoomNNE_Text_CooltrainerfCarolBeaten::
-    .string "What's so different\n"
-    .string "between us?$"
+    .string "¿En qué nos diferenciamos tanto?$"
 
 SSAqua_RoomNNE_Text_CooltrainerfCarolSeen::
-    .string "I'm training to\n"
-    .string "become the CHAMP!$"
+    .string "¡Entreno para llegar a ser CAMPEÓN!$"
 
 SSAqua_RoomNNE_EventScript_Sean::
 	trainerbattle_single TRAINER_SEAN_HNS, SSAqua_RoomNNE_Text_CooltrainermSeanSeen, SSAqua_RoomNNE_Text_CooltrainermSeanBeaten
@@ -25,13 +22,12 @@ SSAqua_RoomNNE_EventScript_Sean::
 	end
 
 SSAqua_RoomNNE_Text_CooltrainermSeanAfterBattle::
-    .string "Trainers from Johto\n"
-    .string "can battle with Kanto\l"
-    .string "Gym leaders.$"
+    .string "Los Entrenadores de Johto pueden\n"
+    .string "luchar contra los Líderes de Kanto.$"
 
 SSAqua_RoomNNE_Text_CooltrainermSeanBeaten::
-    .string "I wanted to win!$"
+    .string "¡Quería ganar!$"
 
 SSAqua_RoomNNE_Text_CooltrainermSeanSeen::
-	.string "I test my skills on both sides of\n"
-	.string "the sea. How about a battle?$"
+	.string "Pongo a prueba mi habilidad a ambos\n"
+	.string "lados del mar. ¿Un combate?$"

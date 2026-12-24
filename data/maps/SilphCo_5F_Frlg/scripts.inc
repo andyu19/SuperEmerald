@@ -38,37 +38,36 @@ SilphCo_5F_EventScript_FloorSign::
 	end
 
 SilphCo_5F_Text_RocketsInUproarAboutIntruder::
-	.string "Team Rocket is in an uproar over\n"
-	.string "some intruder.\p"
-	.string "That's you, right?$"
+	.string "El Team Rocket anda alborotado por\n"
+	.string "alguien que se ha colado.\p"
+	.string "Eres tú, ¿verdad?$"
 
 SilphCo_5F_Text_SilphSecurity::
-	.string "We tightened security after the\n"
-	.string "break-in. Staff use a CARD KEY.$"
+	.string "Reforzamos la seguridad tras el asalto.\n"
+	.string "El personal usa una LLAVE MAGNÉTICA.$"
 
 SilphCo_5F_Text_PorygonFirstVRMon::
-	.string "It's a POKéMON REPORT!\p"
-	.string "POKéMON LAB created Porygon,\n"
-	.string "the first virtual-reality POKéMON.$"
+	.string "¡Es un INFORME POKéMON!\p"
+	.string "Un LABORATORIO POKéMON creó a Porygon,\n"
+	.string "el primer POKéMON de realidad virtual.$"
 
 SilphCo_5F_Text_Over350TechniquesConfirmed::
-	.string "It's a POKéMON REPORT!\p"
-	.string "Over 350 POKéMON techniques have\n"
-	.string "been confirmed.$"
+	.string "¡Es un INFORME POKéMON!\p"
+	.string "Se han confirmado más de 350\n"
+	.string "técnicas POKéMON.$"
 
 SilphCo_5F_Text_SomeMonsEvolveWhenTraded::
-	.string "It's a POKéMON REPORT!\p"
-	.string "Some POKéMON have been confirmed\n"
-	.string "to evolve when they are traded.$"
+	.string "¡Es un INFORME POKéMON!\p"
+	.string "Se ha confirmado que algunos POKéMON\n"
+	.string "evolucionan al intercambiarlos.$"
 
 SilphCo_5F_Text_FloorSign::
-	.string "Silph Co. Head Office\n"
-	.string "5F$"
+	.string "Sede central de Silph S.A.\n"
+	.string "5P$"
 
 SilphCo_5F_Text_RocketBossLookingForStrongMons::
-	.string "Those thugs that took over our\n"
-	.string "building…\p"
-	.string "Their BOSS said he was looking for\n"
-	.string "strong Pokémon.\p"
-	.string "I'm glad our PRESIDENT came through\n"
-	.string "it all safely.$"
+	.string "Los matones que tomaron el edificio…\p"
+	.string "Su JEFE dijo que buscaba Pokémon\n"
+	.string "fuertes.\p"
+	.string "Me alegro de que nuestro PRESIDENTE\n"
+	.string "saliera sano y salvo.$"

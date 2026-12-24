@@ -8,16 +8,16 @@ Route212_South_EventScript_Juan::
 	end
 
 Route212_South_Text_JuanPost::
-	.string "Fishing and battling are delicate\n"
-	.string "things--as am I. Is that wrong?$"
+	.string "Pescar y luchar son cosas delicadas,\n"
+	.string "igual que yo. ¿Está mal?$"
 
 Route212_South_Text_JuanDefeat::
-	.string "How do you like that? Both my catch\n"
-	.string "and the win got away!$"
+	.string "¿Será posible? ¡Se me han escapado\n"
+	.string "el pez y la victoria!$"
 
 Route212_South_Text_JuanIntro::
-	.string "Can't you see I'm fishing? Don't talk!\n"
-	.string "You'll spook the fish!$"
+	.string "¿No ves que estoy pescando? ¡Calla!\n"
+	.string "¡Vas a asustar a los peces!$"
 
 Route212_South_EventScript_Josh::
 	trainerbattle_single TRAINER_DONALD_SINNOH, Route212_South_Text_JoshIntro, Route212_South_Text_JoshDefeat
@@ -25,16 +25,15 @@ Route212_South_EventScript_Josh::
 	end
 
 Route212_South_Text_JoshPost::
-	.string "If you know of any ladies that like\n"
-	.string "fishing, help me reel 'em in!$"
+	.string "Si conoces a alguna chica a la que le\n"
+	.string "guste pescar, ¡ayúdame a pescarla!$"
 
 Route212_South_Text_JoshDefeat::
-	.string "Sure, so I lost. But I'll keep on\n"
-	.string "fishing.$"
+	.string "Vale, he perdido. Pero seguiré pescando.$"
 
 Route212_South_Text_JoshIntro::
-	.string "I wish some fishing-loving lady'd come\n"
-	.string "along. But no, it's all just trainers.$"
+	.string "Ojalá viniera una chica aficionada a la\n"
+	.string "pesca. Pero no, solo hay Entrenadores.$"
 
 Route212_South_EventScript_Travis::
 	trainerbattle_single TRAINER_TAYLOR_SINNOH, Route212_South_Text_TravisIntro, Route212_South_Text_TravisDefeat
@@ -42,16 +41,15 @@ Route212_South_EventScript_Travis::
 	end
 
 Route212_South_Text_TravisPost::
-	.string "Yup, a kid like you should be running\n"
-	.string "around outside, rain or shine.$"
+	.string "Sí, a tu edad hay que correr al aire\n"
+	.string "libre, llueva o haga sol.$"
 
 Route212_South_Text_TravisDefeat::
-	.string "Oof. Just got trampled right under\n"
-	.string "your feet that time!$"
+	.string "Uf. ¡Esta vez me has pisoteado!$"
 
 Route212_South_Text_TravisIntro::
-	.string "Water Pokémon sure get happy when it\n"
-	.string "rains. So do I!$"
+	.string "Los Pokémon de agua se alegran cuando\n"
+	.string "llueve. ¡Y yo también!$"
 
 Route212_South_EventScript_Taylor::
 	trainerbattle_single TRAINER_DEREK_SINNOH, Route212_South_Text_TaylorIntro, Route212_South_Text_TaylorDefeat
@@ -61,8 +59,8 @@ Route212_South_EventScript_Taylor::
 	end
 
 Route212_South_Text_TaylorPost::
-	.string "Even if a battle gets heated, don't\n"
-	.string "break branches off trees or anything.$"
+	.string "Aunque el combate se caliente,\n"
+	.string "no rompas ramas de los árboles.$"
 
 Route212_South_EventScript_Taylor_Rematch::
 	trainerbattle_rematch TRAINER_DEREK_SINNOH, Route212_South_Text_TaylorIntro, Route212_South_Text_TaylorDefeat
@@ -70,10 +68,10 @@ Route212_South_EventScript_Taylor_Rematch::
 	end
 
 Route212_South_Text_TaylorDefeat::
-	.string "You've got energy to burn!$"
+	.string "¡Te sobra energía!$"
 
 Route212_South_Text_TaylorIntro::
-	.string "Hi, trainer! Can you keep up with me?$"
+	.string "¡Hola! ¿Puedes seguir mi ritmo?$"
 
 Route212_South_EventScript_Allison::
 	trainerbattle_single TRAINER_EDWARD_SINNOH, Route212_South_Text_AllisonIntro, Route212_South_Text_AllisonDefeat
@@ -83,8 +81,8 @@ Route212_South_EventScript_Allison::
 	end
 
 Route212_South_Text_AllisonPost::
-	.string "I love how natural it is here. I wish I\n"
-	.string "could live out here.$"
+	.string "Me encanta lo natural que es esto.\n"
+	.string "Ojalá pudiera vivir aquí.$"
 
 Route212_South_EventScript_Allison_Rematch::
 	trainerbattle_rematch TRAINER_EDWARD_SINNOH, Route212_South_Text_AllisonIntro, Route212_South_Text_AllisonDefeat
@@ -92,11 +90,11 @@ Route212_South_EventScript_Allison_Rematch::
 	end
 
 Route212_South_Text_AllisonDefeat::
-	.string "We've got to get tougher than this…$"
+	.string "Tenemos que hacernos más fuertes…$"
 
 Route212_South_Text_AllisonIntro::
-	.string "Protect the natural environment.\n"
-	.string "That's what we Rangers do!$"
+	.string "Proteger la naturaleza.\n"
+	.string "¡Eso hacemos los Guardas!$"
 
 Route212_South_EventScript_Jeffrey::
 	trainerbattle_single TRAINER_WILLIAM_SINNOH, Route212_South_Text_JeffreyIntro, Route212_South_Text_JeffreyDefeat
@@ -104,16 +102,15 @@ Route212_South_EventScript_Jeffrey::
 	end
 
 Route212_South_Text_JeffreyPost::
-	.string "Listen, people and Pokémon, we're all a\n"
-	.string "part of Mother Nature.$"
+	.string "Oye, personas y Pokémon, todos\n"
+	.string "formamos parte de la Madre Naturaleza.$"
 
 Route212_South_Text_JeffreyDefeat::
-	.string "Good. You seem to be a kindhearted\n"
-	.string "trainer.$"
+	.string "Bien. Pareces tener buen corazón.$"
 
 Route212_South_Text_JeffreyIntro::
-	.string "Heya, trainer! Are you being good to\n"
-	.string "Mother Nature?$"
+	.string "¡Eh, hola! ¿Tratas bien a la\n"
+	.string "Madre Naturaleza?$"
 
 Route212_South_EventScript_Danny::
 	trainerbattle_single TRAINER_JOSHUA_SINNOH, Route212_South_Text_DannyIntro, Route212_South_Text_DannyDefeat
@@ -123,8 +120,8 @@ Route212_South_EventScript_Danny::
 	end
 
 Route212_South_Text_DannyPost::
-	.string "I mistook your toughness as\n"
-	.string "shadiness! It's an honest mistake!$"
+	.string "¡Tomé tu fuerza por algo turbio!\n"
+	.string "¡Fue un error sin mala intención!$"
 
 Route212_South_EventScript_Danny_Rematch::
 	trainerbattle_rematch TRAINER_JOSHUA_SINNOH, Route212_South_Text_DannyIntro, Route212_South_Text_DannyDefeat
@@ -132,11 +129,11 @@ Route212_South_EventScript_Danny_Rematch::
 	end
 
 Route212_South_Text_DannyDefeat::
-	.string "Defeated by sneakiness…$"
+	.string "Me has derrotado con malas artes…$"
 
 Route212_South_Text_DannyIntro::
-	.string "Your whole atmosphere is shady.\n"
-	.string "Cooperate in this investigation!$"
+	.string "Tienes un aire sospechoso.\n"
+	.string "¡Coopera con la investigación!$"
 
 Route212_South_EventScript_Stefano::
 	trainerbattle_single TRAINER_JACLYN_SINNOH, Route212_South_Text_StefanoIntro, Route212_South_Text_StefanoDefeat
@@ -144,15 +141,15 @@ Route212_South_EventScript_Stefano::
 	end
 
 Route212_South_Text_StefanoPost::
-	.string "It feels good to mope here after a\n"
-	.string "loss… Ufufufufu…$"
+	.string "Qué bien se está aquí de bajón tras\n"
+	.string "una derrota… Ufufufufu…$"
 
 Route212_South_Text_StefanoDefeat::
-	.string "Ufufufufu… You had to beat me…$"
+	.string "Ufufufufu… Tenías que ganarme…$"
 
 Route212_South_Text_StefanoIntro::
-	.string "I find it reassuring to be on this damp\n"
-	.string "soil…$"
+	.string "Me tranquiliza estar en esta\n"
+	.string "tierra húmeda…$"
 
 Route212_South_EventScript_Dean::
 	trainerbattle_single TRAINER_KAYLA_SINNOH, Route212_South_Text_DeanIntro, Route212_South_Text_DeanDefeat
@@ -160,21 +157,21 @@ Route212_South_EventScript_Dean::
 	end
 
 Route212_South_Text_DeanPost::
-	.string "Oh, what have we here? That's a\n"
-	.string "Pokédex!\p"
-	.string "It records Pokémon data upon sight?\n"
-	.string "I've never seen one before!\p"
-	.string "I heard you can move the sun or moon\n"
-	.string "icon to check the Pokémon habitat map\l"
-	.string "by time of day!$"
+	.string "Oh, ¿qué tenemos aquí?\n"
+	.string "¡Es una Pokédex!\p"
+	.string "¿Registra los datos de los Pokémon con\n"
+	.string "solo verlos? ¡Nunca había visto una!\p"
+	.string "¡Dicen que moviendo el icono del sol\n"
+	.string "o la luna ves el mapa de hábitats\l"
+	.string "según la hora!$"
 
 Route212_South_Text_DeanDefeat::
-	.string "Youch! You sure showed me how tough\n"
-	.string "you were.$"
+	.string "¡Ay! Vaya si me has enseñado lo\n"
+	.string "fuerte que eres.$"
 
 Route212_South_Text_DeanIntro::
-	.string "I'm proud of my Pokémon! Here, I'll\n"
-	.string "show you why!$"
+	.string "¡Estoy orgulloso de mis Pokémon!\n"
+	.string "¡Verás por qué!$"
 
 Route212_South_EventScript_Shaun::
 	trainerbattle_single TRAINER_ALEXIS_SINNOH, Route212_South_Text_ShaunIntro, Route212_South_Text_ShaunDefeat
@@ -184,10 +181,10 @@ Route212_South_EventScript_Shaun::
 	end
 
 Route212_South_Text_ShaunPost::
-	.string "A huge variety of Pokémon live in the\n"
-	.string "Great Marsh.\p"
-	.string "You see, countless years ago, this\n"
-	.string "whole area was under the sea.$"
+	.string "En el Gran Pantano viven muchísimas\n"
+	.string "especies de Pokémon.\p"
+	.string "Verás, hace incontables años,\n"
+	.string "toda esta zona estaba bajo el mar.$"
 
 Route212_South_EventScript_Shaun_Rematch::
 	trainerbattle_rematch TRAINER_ALEXIS_SINNOH, Route212_South_Text_ShaunIntro, Route212_South_Text_ShaunDefeat
@@ -195,12 +192,12 @@ Route212_South_EventScript_Shaun_Rematch::
 	end
 
 Route212_South_Text_ShaunDefeat::
-	.string "Our research has arrived at this one\n"
-	.string "conclusion: You're a tough one!$"
+	.string "Nuestra investigación ha llegado a una\n"
+	.string "conclusión: ¡tienes mucha fuerza!$"
 
 Route212_South_Text_ShaunIntro::
-	.string "Oh? Here comes a nice-looking trainer.\n"
-	.string "This is worth evaluation.$"
+	.string "¿Oh? Aquí viene alguien interesante.\n"
+	.string "Merece una evaluación.$"
 
 Route212_South_EventScript_Alexa::
 	trainerbattle_single TRAINER_MICAH_SINNOH, Route212_South_Text_AlexaIntro, Route212_South_Text_AlexaDefeat
@@ -210,9 +207,9 @@ Route212_South_EventScript_Alexa::
 	end
 
 Route212_South_Text_AlexaPost::
-	.string "I want to show off my pretty parasol,\n"
-	.string "but it will get dirty in the rain.\p"
-	.string "Oh, such a big dilemma!$"
+	.string "Quiero lucir mi bonita sombrilla,\n"
+	.string "pero con la lluvia se ensuciará.\p"
+	.string "¡Oh, qué gran dilema!$"
 
 Route212_South_EventScript_Alexa_Rematch::
 	trainerbattle_rematch TRAINER_MICAH_SINNOH, Route212_South_Text_AlexaIntro, Route212_South_Text_AlexaDefeat
@@ -220,12 +217,12 @@ Route212_South_EventScript_Alexa_Rematch::
 	end
 
 Route212_South_Text_AlexaDefeat::
-	.string "Like rain, my tears flow from losing…\n"
-	.string "They call me the Rain Woman…$"
+	.string "Mis lágrimas de derrota caen como la\n"
+	.string "lluvia… Me llaman la Mujer de la Lluvia…$"
 
 Route212_South_Text_AlexaIntro::
-	.string "There are Pokémon that grow stronger\n"
-	.string "when it's raining.$"
+	.string "Hay Pokémon que se hacen más\n"
+	.string "fuertes cuando llueve.$"
 
 Route212_South_EventScript_Sabrina::
 	trainerbattle_single TRAINER_THOMAS_SINNOH, Route212_South_Text_SabrinaIntro, Route212_South_Text_SabrinaDefeat
@@ -233,73 +230,74 @@ Route212_South_EventScript_Sabrina::
 	end
 
 Route212_South_Text_SabrinaPost::
-	.string "If it rained every day, I could have my\n"
-	.string "umbrella open all the time.$"
+	.string "Si lloviera todos los días, podría llevar\n"
+	.string "siempre abierto el paraguas.$"
 
 Route212_South_Text_SabrinaDefeat::
-	.string "It's not very easy trying to battle\n"
-	.string "while holding an umbrella.$"
+	.string "No es nada fácil luchar con un\n"
+	.string "paraguas en la mano.$"
 
 Route212_South_Text_SabrinaIntro::
-	.string "When it rains, I get more tense!$"
+	.string "¡Cuando llueve me pongo más tensa!$"
 
 Route212_South_EventScript_PtNpc1::
 	msgbox Route212_South_Text_PtNpc1, MSGBOX_NPC
 	end
 
 Route212_South_Text_PtNpc1::
-	.string "You can zip across fallen logs like\n"
-	.string "bridges on your BIKE.$"
+	.string "Con la BICI puedes cruzar los troncos\n"
+	.string "caídos como si fueran puentes.$"
 
 Route212_South_EventScript_PtNpc2::
 	msgbox Route212_South_Text_PtNpc2, MSGBOX_NPC
 	end
 
 Route212_South_Text_PtNpc2::
-	.string "…Am I stuck in the bog?\p"
-	.string "Of course not. How silly! This is a\n"
-	.string "full-body mud pack.\p"
-	.string "If it weren't, I would be squirming and\n"
-	.string "struggling to get out!$"
+	.string "…¿Que si me he quedado atascada\n"
+	.string "en el lodo?\p"
+	.string "Claro que no. ¡Qué tontería!\n"
+	.string "Es un baño de barro de cuerpo entero.\p"
+	.string "¡Si no, estaría retorciéndome\n"
+	.string "para salir!$"
 
 Route212_South_EventScript_PtNpc3::
 	msgbox Route212_South_Text_PtNpc3, MSGBOX_NPC
 	end
 
 Route212_South_Text_PtNpc3::
-	.string "You've been to the Great Marsh? How\n"
-	.string "about the Pokémon Mansion?\p"
-	.string "Wherever I go, I get to meet new and\n"
-	.string "different Pokémon.\p"
-	.string "I feel so privileged and happy about\n"
-	.string "that.$"
+	.string "¿Has estado en el Gran Pantano?\n"
+	.string "¿Y en la Mansión Pokémon?\p"
+	.string "Vaya donde vaya, conozco Pokémon\n"
+	.string "nuevos y distintos.\p"
+	.string "Es un privilegio que me hace muy feliz.$"
 
 Route212_South_EventScript_PtSign1::
 	msgbox Route212_South_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route212_South_Text_PtSign1::
-	.string "Rt. 212 Pastoria City$"
+	.string "Rt. 212 Ciudad Pradera$"
 
 Route212_South_EventScript_PtSign2::
 	msgbox Route212_South_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route212_South_Text_PtSign2::
-	.string "Shards Wanted POKéMON Moves Taught$"
+	.string "Se buscan Partes Se enseñan\n"
+	.string "movimientos POKéMON$"
 
 Route212_South_EventScript_PtSign3::
 	msgbox Route212_South_Text_PtSign3, MSGBOX_SIGN
 	end
 
 Route212_South_Text_PtSign3::
-	.string "TRAINER Tips If you get stuck in the\n"
-	.string "bog, you can count on being there a\l"
-	.string "while.\p"
-	.string "There's no need to panic. Just\n"
-	.string "struggle and squirm for a bit.\p"
-	.string "Bicycles cannot be ridden on marshy\n"
-	.string "ground, incidentally.$"
+	.string "PISTAS para ENTRENADORES Si te\n"
+	.string "atascas en el lodo, estarás ahí\l"
+	.string "un buen rato.\p"
+	.string "Que no cunda el pánico.\n"
+	.string "Forcejea un poco y saldrás.\p"
+	.string "Por cierto, en terreno pantanoso no\n"
+	.string "se puede ir en Bicicleta.$"
 
 Route212_South_sinnoh_EventScript_SNHoneyTree::
 	lock

@@ -16,23 +16,24 @@ Route221_House_EventScript_BeltAfter::
 	end
 
 Route221_House_Text_BeltAfter::
-	.string "An EXPERT BELT powers up moves that\n"
-	.string "are super effective. Use it well!$"
+	.string "La CINTA EXPERTO potencia los\n"
+	.string "movimientos supereficaces.\l"
+	.string "¡Dale buen uso!$"
 
 Route221_House_Text_PtNpc1::
-	.string "Oh! What splendid Pokémon you have!\p"
-	.string "I'll thank you for that visual treat\n"
-	.string "with this item.$"
+	.string "¡Oh! ¡Qué Pokémon tan espléndidos!\p"
+	.string "Te agradezco esta delicia para la\n"
+	.string "vista con este objeto.$"
 
 Route221_House_EventScript_PtSign1::
 	msgbox Route221_House_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route221_House_Text_PtSign1::
-	.string "Win Items from Me!\p"
-	.string "Black Belt: Powers up Fighting-type\n"
-	.string "moves.\p"
-	.string "Expert Belt: Powers up moves if they\n"
-	.string "are super effective.\p"
-	.string "Focus Sash: The bearer avoids a\n"
-	.string "one-hit KO if its HP is full.$"
+	.string "¡Gana mis objetos!\p"
+	.string "Cinturón Negro: potencia los\n"
+	.string "movimientos de tipo Lucha.\p"
+	.string "Cinta Experto: potencia los movimientos\n"
+	.string "supereficaces.\p"
+	.string "Banda Aguante: evita el KO de un solo\n"
+	.string "golpe si se tienen todos los PS.$"

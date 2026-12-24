@@ -6,158 +6,153 @@ Route14_EventScript_RouteSign::
 	end
 
 Route14_Text_CarterIntro::
-	.string "You need to use TMs to teach good\n"
-	.string "moves to Pokémon.$"
+	.string "Para enseñar buenos movimientos a\n"
+	.string "los Pokémon hacen falta MT.$"
 
 Route14_Text_CarterDefeat::
-	.string "Not good enough quite yet.$"
+	.string "Todavía me falta nivel.$"
 
 Route14_Text_CarterPostBattle::
-	.string "You have some HMs, right? Pokémon\n"
-	.string "can't forget those moves easily.$"
+	.string "Tienes alguna MO, ¿no? Los Pokémon no\n"
+	.string "olvidan esos movimientos fácilmente.$"
 
 Route14_Text_MitchIntro::
-	.string "My bird Pokémon should be ready\n"
-	.string "for battle.$"
+	.string "Mis Pokémon ave ya deberían estar\n"
+	.string "listos para luchar.$"
 
 Route14_Text_MitchDefeat::
-	.string "Not ready yet!$"
+	.string "¡Todavía no!$"
 
 Route14_Text_MitchPostBattle::
-	.string "My bird Pokémon need to learn\n"
-	.string "better moves.$"
+	.string "Mis Pokémon ave tienen que aprender\n"
+	.string "mejores movimientos.$"
 
 Route14_Text_BeckIntro::
-	.string "They have TMs on sale at the\n"
-	.string "Celadon Dept. Store.\p"
-	.string "TMs aren't really rare, but not\n"
-	.string "many people have HMs.$"
+	.string "En el Centro Comercial de Azulona\n"
+	.string "venden MT.\p"
+	.string "Las MT no son tan raras,\n"
+	.string "pero poca gente tiene MO.$"
 
 Route14_Text_BeckDefeat::
-	.string "Aww, bummer!$"
+	.string "¡Jo, qué rollo!$"
 
 Route14_Text_BeckPostBattle::
-	.string "Try teaching Pokémon a move that's\n"
-	.string "the same type as it.\p"
-	.string "That apparently boosts the power\n"
-	.string "of the move.$"
+	.string "Prueba a enseñar a un Pokémon un\n"
+	.string "movimiento de su mismo tipo.\p"
+	.string "Por lo visto, así tiene más potencia.$"
 
 Route14_Text_MarlonIntro::
-	.string "Have you taught your bird Pokémon\n"
-	.string "how to FLY?\p"
-	.string "You'll be able to soar with it into\n"
-	.string "the sky!$"
+	.string "¿Le has enseñado VUELO a tu\n"
+	.string "Pokémon ave?\p"
+	.string "¡Podrás surcar el cielo con él!$"
 
 Route14_Text_MarlonDefeat::
-	.string "Shot down in flames!$"
+	.string "¡Derribado en llamas!$"
 
 Route14_Text_MarlonPostBattle::
-	.string "Bird Pokémon are my one true love.\n"
-	.string "I don't want to raise anything else.$"
+	.string "Los Pokémon ave son mi único amor.\n"
+	.string "No quiero criar otra cosa.$"
 
 Route14_Text_DonaldIntro::
-	.string "Have you heard the legend of the\n"
-	.string "winged mirages?$"
+	.string "¿Conoces la leyenda de los\n"
+	.string "espejismos alados?$"
 
 Route14_Text_DonaldDefeat::
-	.string "Why?\n"
-	.string "Why'd I lose?$"
+	.string "¿Por qué?\n"
+	.string "¿Por qué he perdido?$"
 
 Route14_Text_DonaldPostBattle::
-	.string "Well, the winged mirages are the\n"
-	.string "legendary bird Pokémon.\p"
-	.string "There are three of them: Articuno,\n"
-	.string "Zapdos, and Moltres.$"
+	.string "Verás, los espejismos alados son los\n"
+	.string "Pokémon ave legendarios.\p"
+	.string "Son tres: Articuno, Zapdos y Moltres.$"
 
 Route14_Text_BennyIntro::
-	.string "I'm not into it, but okay.\n"
-	.string "Let's go!$"
+	.string "No me apetece mucho, pero vale.\n"
+	.string "¡Vamos!$"
 
 Route14_Text_BennyDefeat::
-	.string "I knew it!$"
+	.string "¡Lo sabía!$"
 
 Route14_Text_BennyPostBattle::
-	.string "Winning, losing… It's insignificant\n"
-	.string "under this huge sky.$"
+	.string "Ganar, perder…\n"
+	.string "No es nada bajo este cielo inmenso.$"
 
 Route14_Text_LukasIntro::
-	.string "C'mon, c'mon.\n"
-	.string "Let's go, let's go, let's go!$"
+	.string "Venga, venga.\n"
+	.string "¡Vamos, vamos, vamos!$"
 
 Route14_Text_LukasDefeat::
-	.string "Arrg!\n"
-	.string "Lost! Get lost!$"
+	.string "¡Arrg!\n"
+	.string "¡He perdido! ¡Piérdete!$"
 
 Route14_Text_LukasPostBattle::
-	.string "What, what, what?\n"
-	.string "What do you want still?$"
+	.string "¿Qué, qué, qué?\n"
+	.string "¿Qué quieres ahora?$"
 
 Route14_Text_IsaacIntro::
-	.string "I need to burn some time.\n"
-	.string "Shut up and battle.$"
+	.string "Tengo que matar el rato.\n"
+	.string "Calla y lucha.$"
 
 Route14_Text_IsaacDefeat::
-	.string "What?\n"
-	.string "You!?$"
+	.string "¿Qué?\n"
+	.string "¿¡Tú!?$"
 
 Route14_Text_IsaacPostBattle::
-	.string "Raising Pokémon is a drag, man.$"
+	.string "Criar Pokémon es un muermo, tío.$"
 
 Route14_Text_GeraldIntro::
-	.string "We ride out here because of the\n"
-	.string "wide-open spaces.$"
+	.string "Venimos en moto hasta aquí por los\n"
+	.string "espacios abiertos.$"
 
 Route14_Text_GeraldDefeat::
-	.string "Wipeout!$"
+	.string "¡Batacazo!$"
 
 Route14_Text_GeraldPostBattle::
-	.string "It's cool you made your Pokémon so\n"
-	.string "strong.\p"
-	.string "Might is right!\n"
-	.string "And you know it!$"
+	.string "Mola que tus Pokémon sean tan fuertes.\p"
+	.string "¡La fuerza lo es todo! ¡Y tú lo sabes!$"
 
 Route14_Text_MalikIntro::
-	.string "Pokémon battle?\n"
-	.string "Cool! Rumble!$"
+	.string "¿Combate Pokémon?\n"
+	.string "¡Guay! ¡Bronca!$"
 
 Route14_Text_MalikDefeat::
-	.string "Blown away!$"
+	.string "¡Me has barrido!$"
 
 Route14_Text_MalikPostBattle::
-	.string "You know who'd win, you and me\n"
-	.string "one-on-one!$"
+	.string "¡En un cara a cara ya sabes quién\n"
+	.string "ganaría!$"
 
 Route14_Text_RouteSign::
-	.string "Route 14\n"
-	.string "West to Fuchsia City$"
+	.string "Ruta 14\n"
+	.string "Al oeste, Ciudad Fucsia$"
 
 Route14_Text_KiriIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jan, let's try really,\n"
-	.string "really hard together.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jan, vamos a esforzarnos\n"
+	.string "muchísimo juntas.$"
 
 Route14_Text_KiriDefeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Whimper…\n"
-	.string "We lost, didn't we?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Snif…\n"
+	.string "Hemos perdido, ¿verdad?$"
 
 Route14_Text_KiriPostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Did we lose because of me?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Hemos perdido por mi culpa?$"
 
 Route14_Text_KiriNotEnoughMons::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We can battle if you have\n"
-	.string "two Pokémon.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiri:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si tienes dos Pokémon,\n"
+	.string "podemos luchar.$"
 
 Route14_Text_JanIntro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kiri, here we go!\n"
-	.string "We have to try hard!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Kiri, allá vamos!\n"
+	.string "¡Hay que esforzarse!$"
 
 Route14_Text_JanDefeat::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Eeeeh!\n"
-	.string "No fair!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Iiiih!\n"
+	.string "¡No es justo!$"
 
 Route14_Text_JanPostBattle::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kiri, don't cry!\n"
-	.string "We'll just try harder next time.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Kiri, no llores!\n"
+	.string "La próxima vez nos esforzaremos más.$"
 
 Route14_Text_JanNotEnoughMons::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You want to battle?\n"
-	.string "You don't have enough Pokémon.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Quieres luchar?\n"
+	.string "No tienes bastantes Pokémon.$"

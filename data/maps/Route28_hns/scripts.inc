@@ -10,4 +10,4 @@ Route28_EventScript_Sign::
 	end
 
 Route28_Text_Sign::
-	.string "Route 28$"
+	.string "Ruta 28$"

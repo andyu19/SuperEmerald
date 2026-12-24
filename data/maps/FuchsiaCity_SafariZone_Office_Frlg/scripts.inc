@@ -18,27 +18,25 @@ FuchsiaCity_SafariZone_Office_EventScript_Worker4::
 	end
 
 FuchsiaCity_SafariZone_Office_Text_NicknamedWardenSlowpoke::
-	.string "We nicknamed the WARDEN\n"
-	.string "“Slowpoke.”\p"
-	.string "You know, he has that vacant look\n"
-	.string "like a Slowpoke.$"
+	.string "Al GUARDA lo llamamos “Slowpoke”.\p"
+	.string "Es que tiene la misma mirada perdida.$"
 
 FuchsiaCity_SafariZone_Office_Text_WardenIsVeryKnowledgeable::
-	.string "WARDEN Slowpoke is very\n"
-	.string "knowledgeable about Pokémon.\p"
-	.string "He even has some fossils of rare,\n"
-	.string "extinct Pokémon.$"
+	.string "El GUARDA Slowpoke sabe mucho\n"
+	.string "de Pokémon.\p"
+	.string "Hasta tiene fósiles de Pokémon\n"
+	.string "raros y extintos.$"
 
 FuchsiaCity_SafariZone_Office_Text_CouldntUnderstandWarden::
-	.string "WARDEN Slowpoke came in, but\n"
-	.string "I couldn't understand him.\p"
-	.string "I think he's got a speech problem!$"
+	.string "Ha venido el GUARDA Slowpoke,\n"
+	.string "pero no lo entendí.\p"
+	.string "¡Creo que tiene un problema al hablar!$"
 
 FuchsiaCity_SafariZone_Office_Text_PrizeInSafariZone::
-	.string "WARDEN Slowpoke is running a\n"
-	.string "promotion campaign right now.\p"
-	.string "Try to get to the farthest corner\n"
-	.string "of the Safari Zone.\p"
-	.string "If you can make it, you'll win a\n"
-	.string "very convenient prize.$"
+	.string "El GUARDA Slowpoke tiene en marcha\n"
+	.string "una promoción.\p"
+	.string "Intenta llegar al rincón más lejano\n"
+	.string "de la Zona Safari.\p"
+	.string "Si lo logras, ganarás un premio\n"
+	.string "muy práctico.$"
 

@@ -22,18 +22,18 @@ ResortArea_RibbonSyndicate_F2_EventScript_SNSpa::
 	end
 
 ResortArea_RibbonSyndicate_F2_Text_SNSpa2::
-	.string "There. All done.\p"
-	.string "Our treatment has made your pampered\n"
-	.string "baby much more friendly to you.$"
+	.string "Ya está. Listo.\p"
+	.string "Con nuestro tratamiento, tu tesoro\n"
+	.string "mimado es mucho más amistoso contigo.$"
 
 ResortArea_RibbonSyndicate_F2_Text_SNSpa1::
-	.string "Ah, yes. Right this way, please…\p"
-	.string "We're ready to begin. Please, relax all\n"
-	.string "your muscles.\p"
-	.string "This oil contains dissolved diamonds\n"
-	.string "for enhanced effectiveness.\p"
-	.string "This foam contains an extract taken\n"
-	.string "from pearls.$"
+	.string "Ah, sí. Por aquí, por favor…\p"
+	.string "Ya podemos empezar.\n"
+	.string "Relaja todos los músculos, por favor.\p"
+	.string "Este aceite contiene diamantes\n"
+	.string "disueltos para mayor eficacia.\p"
+	.string "Esta espuma contiene extracto\n"
+	.string "de perlas.$"
 
 ResortArea_RibbonSyndicate_F2_EventScript_SNSpa_No::
 	msgbox ResortArea_RibbonSyndicate_F2_Text_SNSpaNo, MSGBOX_DEFAULT
@@ -41,15 +41,14 @@ ResortArea_RibbonSyndicate_F2_EventScript_SNSpa_No::
 	end
 
 ResortArea_RibbonSyndicate_F2_Text_SNSpaNo::
-	.string "We hope to see you again.$"
+	.string "Esperamos volver a verte.$"
 
 ResortArea_RibbonSyndicate_F2_Text_SNSpaAsk::
-	.string "How may we serve you today? Perhaps a\n"
-	.string "spa treatment?\p"
-	.string "Our spa treatment will make your\n"
-	.string "{STR_VAR_1} grow more friendly.\p"
-	.string "Would you care to have a spa\n"
-	.string "treatment, {PLAYER}?$"
+	.string "¿En qué podemos servirte hoy?\n"
+	.string "¿Quizá un tratamiento de spa?\p"
+	.string "Nuestro tratamiento hará que\n"
+	.string "{STR_VAR_1} sea más amistoso.\p"
+	.string "¿Deseas una sesión de spa, {PLAYER}?$"
 
 ResortArea_RibbonSyndicate_F2_EventScript_SNSpa_Done::
 	msgbox ResortArea_RibbonSyndicate_F2_Text_SNSpaDone, MSGBOX_DEFAULT
@@ -57,9 +56,9 @@ ResortArea_RibbonSyndicate_F2_EventScript_SNSpa_Done::
 	end
 
 ResortArea_RibbonSyndicate_F2_Text_SNSpaDone::
-	.string "Oh, I do apologize.\p"
-	.string "We can only provide one spa session a\n"
-	.string "day to our members.$"
+	.string "Oh, lo siento mucho.\p"
+	.string "Solo podemos ofrecer una sesión de\n"
+	.string "spa al día a cada socio.$"
 
 ResortArea_RibbonSyndicate_F2_EventScript_PtNpc2::
 	lock
@@ -69,17 +68,17 @@ ResortArea_RibbonSyndicate_F2_EventScript_PtNpc2::
 	end
 
 ResortArea_RibbonSyndicate_F2_Text_PtNpc2_0::
-	.string "Our service is very exclusive. We only\n"
-	.string "accept five members a day.$"
+	.string "Nuestro servicio es muy exclusivo.\n"
+	.string "Solo atendemos a cinco socios al día.$"
 
 ResortArea_RibbonSyndicate_F2_EventScript_PtNpc3::
 	msgbox ResortArea_RibbonSyndicate_F2_Text_PtNpc3, MSGBOX_NPC
 	end
 
 ResortArea_RibbonSyndicate_F2_Text_PtNpc3::
-	.string "Oh, I do apologize.\p"
-	.string "We can only provide one spa session a\n"
-	.string "day to our members.$"
+	.string "Oh, lo siento mucho.\p"
+	.string "Solo podemos ofrecer una sesión de\n"
+	.string "spa al día a cada socio.$"
 
 ResortArea_RibbonSyndicate_F2_EventScript_PtNpc4::
 	lock
@@ -89,6 +88,6 @@ ResortArea_RibbonSyndicate_F2_EventScript_PtNpc4::
 	end
 
 ResortArea_RibbonSyndicate_F2_Text_PtNpc4_0::
-	.string "We've developed a reputation for\n"
-	.string "bringing our members closer to\p"
-	.string "their Pokémon.$"
+	.string "Tenemos fama de acercar a nuestros\n"
+	.string "socios a\p"
+	.string "sus Pokémon.$"

@@ -441,134 +441,128 @@ BattleFrontier_BattlePalaceBattleRoom_Movement_SpenserEnter:
 	step_end
 
 BattleFrontier_BattlePalaceBattleRoom_Text_LetMeRestoreYourMons:
-	.string "Excellent…\n"
-	.string "Let me restore your Pokémon.$"
+	.string "Excelente… Permíteme restaurar\n"
+	.string "tus Pokémon.$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor2ndOpponent:
-	.string "The 2nd opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "Ahora viene el 2.º rival.\n"
+	.string "¿Todo preparado?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor3rdOpponent:
-	.string "The 3rd opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "Ahora viene el 3.er rival.\n"
+	.string "¿Todo preparado?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor4thOpponent:
-	.string "The 4th opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "Ahora viene el 4.º rival. ¿Todo a punto?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor5thOpponent:
-	.string "The 5th opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "Ahora viene el 5.º rival. ¿Todo a punto?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor6thOpponent:
-	.string "The 6th opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "Ahora viene el 6.º rival. ¿Todo a punto?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor7thOpponent:
-	.string "The 7th opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "Ahora viene el 7.º rival. ¿Todo a punto?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SaveAndQuitGame:
-	.string "Would you like to save and quit\n"
-	.string "the game?$"
+	.string "¿Quieres guardar y salir del juego?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_WishToQuitChallenge:
-	.string "Do you wish to quit your challenge?$"
+	.string "¿Deseas abandonar el desafío?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SavingData:
-	.string "Saving the data.\n"
-	.string "Have patience…$"
+	.string "Guardando los datos. Ten paciencia…$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_RecordLastMatch:
-	.string "Do you wish to record your latest\n"
-	.string "match on your FRONTIER PASS?$"
+	.string "¿Quieres registrar tu último\n"
+	.string "enfrentamiento en tu PASE FRENTE?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ChallengingPalaceMaven:
-	.string "And now…\p"
-	.string "By winning consistently, you have\n"
-	.string "earned the privilege of challenging\l"
-	.string "our master, the PALACE MAVEN…$"
+	.string "Y ahora…\p"
+	.string "Al ganar sin parar, te has ganado\n"
+	.string "el privilegio de desafiar a nuestro\l"
+	.string "maestro, el GURÚ DEL PALACIO…$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ReadyForPalaceMaven:
-	.string "I shall send for the PALACE MAVEN.\n"
-	.string "Are you ready?$"
+	.string "Mandaré llamar al GURÚ DEL PALACIO.\n"
+	.string "¿Todo listo?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_AnnounceArrivalOfSpenser:
-	.string "Let great fanfare announce the arrival\n"
-	.string "of the PALACE MAVEN, Spenser!$"
+	.string "¡Que una gran fanfarria anuncie la\n"
+	.string "llegada del GURÚ DEL PALACIO, Spenser!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserFirstIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spenser:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My physical being is with\n"
-	.string "Pokémon always!\p"
-	.string "My heart beats as one with\n"
-	.string "Pokémon always!\p"
-	.string "Young one of a trainer!\n"
-	.string "Do you believe in your Pokémon?\p"
-	.string "Can you believe them through\n"
-	.string "and through?\p"
-	.string "If your bonds of trust are frail,\n"
-	.string "you will never beat my brethren!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spenser:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Mi ser físico está siempre\n"
+	.string "con los Pokémon!\p"
+	.string "¡Mi corazón late siempre al unísono\n"
+	.string "con los Pokémon!\p"
+	.string "¡Joven que entrenas!\n"
+	.string "¿Crees en tus Pokémon?\p"
+	.string "¿Puedes creer en ellos de principio\n"
+	.string "a fin?\p"
+	.string "¡Si tus lazos de confianza son frágiles,\n"
+	.string "nunca vencerás a mis hermanos!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ProveYourBondWithMons:
-	.string "The bond you share with your Pokémon!\n"
-	.string "Prove it to me here!$"
+	.string "¡El vínculo que compartes con tus\n"
+	.string "Pokémon! ¡Demuéstramelo aquí!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserPostSilverBattle:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spenser:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gwahahah!\p"
-	.string "Hah, you never fell for my bluster!\n"
-	.string "Sorry for trying that stunt!\p"
-	.string "Here!\n"
-	.string "Bring me the thing!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spenser:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Juajajaja!\p"
+	.string "¡Ja, no te dejaste engañar\n"
+	.string "por mis fanfarronadas!\l"
+	.string "¡Perdona por intentar ese truco!\p"
+	.string "¡Venga! ¡Tráeme eso!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_LetsSeeFrontierPass:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spenser:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My, my, if only you could maintain that\n"
-	.string "facade of distinguished authority…\p"
-	.string "Here!\n"
-	.string "Let's see your FRONTIER PASS!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spenser:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vaya, vaya, si al menos\n"
+	.string "pudiera mantener esa fachada de\l"
+	.string "autoridad distinguida…\p"
+	.string "¡Venga! ¡A ver tu PASE FRENTE!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ReceivedSpiritsSymbol:
-	.string "The Spirits Symbol was embossed on\n"
-	.string "the FRONTIER PASS!$"
+	.string "¡El Símbolo Espíritu ha quedado\n"
+	.string "grabado en el PASE FRENTE!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserAwaitNextTime:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spenser:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Pokémon's eyes are \n"
-	.string "truly clear and unclouded.\p"
-	.string "I will eagerly await the next\n"
-	.string "opportunity to see you.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spenser:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Los ojos de tus Pokémon son\n"
+	.string "realmente claros y limpios.\p"
+	.string "Esperaré con ansia la próxima\n"
+	.string "ocasión de verte.$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserThisTimeWontHoldBack:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spenser:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gwahahah!\n"
-	.string "You've battled your way up again?\p"
-	.string "You must have developed a truly\n"
-	.string "formidable bond with your Pokémon.\p"
-	.string "So be it!\p"
-	.string "This time, I won't bluster or hold back.\n"
-	.string "This time, there's no fooling around.\p"
-	.string "Ready now?\n"
-	.string "Prepare to lose!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spenser:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Juajajaja!\n"
+	.string "¿Has vuelto a abrirte paso hasta aquí?\p"
+	.string "Debes de haber forjado un vínculo\n"
+	.string "realmente formidable con tus Pokémon.\p"
+	.string "¡Que así sea!\p"
+	.string "Esta vez no habrá\n"
+	.string "fanfarronadas ni me contendré.\l"
+	.string "Esta vez no hay bromas que valgan.\p"
+	.string "¿Todo listo? ¡Prepárate para perder!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_Kaaah:
-	.string "… … …Kaaah!$"
+	.string "… … …¡Kaaah!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserYourTeamIsAdmirable:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spenser:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, that was some display!\n"
-	.string "Even fully unleashed, my brethren\l"
-	.string "could not overpower you.\p"
-	.string "Your team spirit is truly admirable!\p"
-	.string "Here!\n"
-	.string "Bring me that thing, will you?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spenser:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vaya demostración!\n"
+	.string "Ni con todo su poder desatado pudieron\l"
+	.string "mis hermanos contigo.\p"
+	.string "¡El espíritu de tu equipo es\n"
+	.string "realmente admirable!\p"
+	.string "¡Venga! Tráeme eso, ¿quieres?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_HurryWithFrontierPass:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spenser:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My, my, if only you could maintain\n"
-	.string "a certain level of decorum…\p"
-	.string "Gaaah, here!\n"
-	.string "Hurry with that FRONTIER PASS, you!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spenser:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vaya, vaya, si al menos pudiera\n"
+	.string "mantener cierto decoro…\p"
+	.string "¡Aaah, venga!\n"
+	.string "¡Date prisa con ese PASE FRENTE!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpiritsSymbolTookGoldenShine:
-	.string "The Spirits Symbol took on\n"
-	.string "a golden shine!$"
+	.string "¡El Símbolo Espíritu ha adquirido\n"
+	.string "un brillo dorado!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserComeSeeMeAgain:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spenser:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gwahahah!\p"
-	.string "Come see me time and again!\n"
-	.string "My brethren and I will be waiting!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spenser:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Juajajaja!\p"
+	.string "¡Ven a verme una y otra vez! ¡Mis\n"
+	.string "hermanos y yo te estaremos esperando!$"

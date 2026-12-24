@@ -22,9 +22,8 @@ Route228_House2_EventScript_PtNpc1_GentlemanEnd::
 	end
 
 Route228_House2_Text_PtNpc1_2::
-	.string "Ah… Pay me no heed, then.\p"
-	.string "I only hoped to unburden myself of\n"
-	.string "some guilt…$"
+	.string "Ah… Entonces no me hagas caso.\p"
+	.string "Solo esperaba aliviar un poco mi culpa…$"
 
 Route228_House2_EventScript_PtNpc1_ShouldntBurdenYou::
 	msgbox Route228_House2_Text_PtNpc1_1, MSGBOX_DEFAULT
@@ -33,64 +32,62 @@ Route228_House2_EventScript_PtNpc1_ShouldntBurdenYou::
 	end
 
 Route228_House2_Text_PtNpc1_1::
-	.string "No… I shouldn't burden you with this.\p"
-	.string "My grandson grew up in that city by the\n"
-	.string "sea.\p"
-	.string "Worn down by trying to live up to his\n"
-	.string "parents' expectations, he found\l"
-	.string "refuge\p"
-	.string "in tinkering with machines.\p"
-	.string "I wonder even now if I should have\n"
-	.string "taken him in and raised him myself.\p"
-	.string "Though I'm not certain if that would\n"
-	.string "have been a good choice or not…\p"
-	.string "I don't think anyone could say.\p"
-	.string "I'm sorry, I shouldn't have said any of\n"
-	.string "this to you…$"
+	.string "No… No debería cargarte con esto.\p"
+	.string "Mi nieto creció en esa ciudad\n"
+	.string "junto al mar.\p"
+	.string "Agotado de intentar cumplir las\n"
+	.string "expectativas de sus padres, se refugió\p"
+	.string "en las máquinas.\p"
+	.string "Aún hoy me pregunto si tendría que\n"
+	.string "haberlo criado yo.\p"
+	.string "Aunque no sé si habría sido una\n"
+	.string "buena decisión…\p"
+	.string "Creo que nadie podría decirlo.\p"
+	.string "Perdona, no tendría que haberte\n"
+	.string "contado nada de esto…$"
 
 Route228_House2_Text_PtNpc1_0::
-	.string "You're a trainer who travels all over…\n"
-	.string "Have you been to Sunyshore, the port\l"
-	.string "town?\p"
-	.string "Would… Would you lend an ear to this\n"
-	.string "old man's tale?$"
+	.string "Viajas por todas partes… ¿Has estado\n"
+	.string "en Ciudad Marina, la del puerto?\p"
+	.string "¿Querrías… querrías escuchar la\n"
+	.string "historia de este viejo?$"
 
 Route228_House2_EventScript_PtSign1::
 	msgbox Route228_House2_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route228_House2_Text_PtSign1::
-	.string "There are many old and\n"
-	.string "difficult-looking books here.\p"
-	.string "“Mind and Matter” “The Presence of\n"
-	.string "Spirit”…$"
+	.string "Hay muchos libros antiguos de\n"
+	.string "aspecto difícil.\p"
+	.string "“Mente y materia” “La presencia\n"
+	.string "del espíritu”…$"
 
 Route228_House2_EventScript_PtSign2::
 	msgbox Route228_House2_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route228_House2_Text_PtSign2::
-	.string "There are many old and\n"
-	.string "difficult-looking books here.\p"
-	.string "“Machines and Their Construction”\n"
-	.string "“The Mechanism of Perfection”…$"
+	.string "Hay muchos libros antiguos de\n"
+	.string "aspecto difícil.\p"
+	.string "“Las máquinas y su construcción” “El\n"
+	.string "mecanismo de la perfección”…$"
 
 Route228_House2_EventScript_PtSign3::
 	msgbox Route228_House2_Text_PtSign3, MSGBOX_SIGN
 	end
 
 Route228_House2_Text_PtSign3::
-	.string "There are many old and\n"
-	.string "difficult-looking books here.\p"
-	.string "“Beyond Time and Space” “What Is the\n"
-	.string "Space-Time Continuum?”…$"
+	.string "Hay muchos libros antiguos de\n"
+	.string "aspecto difícil.\p"
+	.string "“Más allá del tiempo y el espacio” “¿Qué\n"
+	.string "es el continuo espacio-tiempo?”…$"
 
 Route228_House2_EventScript_PtSign4::
 	msgbox Route228_House2_Text_PtSign4, MSGBOX_SIGN
 	end
 
 Route228_House2_Text_PtSign4::
-	.string "There are many old and\n"
-	.string "difficult-looking books here.\p"
-	.string "“Space and the Galaxies” “The\n"
-	.string "Beginning of Space”…$"
+	.string "Hay muchos libros antiguos de\n"
+	.string "aspecto difícil.\p"
+	.string "“El espacio y las galaxias” “El\n"
+	.string "origen del espacio”…$"

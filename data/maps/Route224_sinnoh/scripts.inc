@@ -7,17 +7,16 @@ Route224_EventScript_Ruben::
 	end
 
 Route224_Text_RubenPost::
-	.string "You've won countless times… That has\n"
-	.string "made you very powerful.$"
+	.string "Has ganado incontables veces…\n"
+	.string "Eso te ha dado un gran poder.$"
 
 Route224_Text_RubenDefeat::
-	.string "You're at a different level of\n"
-	.string "expertise for sure!$"
+	.string "¡Sin duda estás a otro nivel!$"
 
 Route224_Text_RubenIntro::
-	.string "There's something about you… You're\n"
-	.string "not just anybody.\p"
-	.string "I challenge you!$"
+	.string "Tienes algo…\n"
+	.string "No eres una persona cualquiera.\p"
+	.string "¡Te desafío!$"
 
 Route224_EventScript_Maxwell::
 	trainerbattle_single TRAINER_KAYLEY_SINNOH, Route224_Text_MaxwellIntro, Route224_Text_MaxwellDefeat
@@ -27,8 +26,8 @@ Route224_EventScript_Maxwell::
 	end
 
 Route224_Text_MaxwellPost::
-	.string "I feel… I feel some sort of a mystic\n"
-	.string "presence emanating from here…$"
+	.string "Siento… Siento que de aquí emana\n"
+	.string "una presencia mística…$"
 
 Route224_EventScript_Maxwell_Rematch::
 	trainerbattle_rematch TRAINER_KAYLEY_SINNOH, Route224_Text_MaxwellIntro, Route224_Text_MaxwellDefeat
@@ -36,13 +35,13 @@ Route224_EventScript_Maxwell_Rematch::
 	end
 
 Route224_Text_MaxwellDefeat::
-	.string "I see…\p"
-	.string "So that's what it means…$"
+	.string "Ya veo…\p"
+	.string "Así que eso es lo que significa…$"
 
 Route224_Text_MaxwellIntro::
-	.string "For some reason I was drawn here, and\n"
-	.string "it is here that I met you…\p"
-	.string "I want to know what all this means!$"
+	.string "Por alguna razón me sentí atraído\n"
+	.string "hasta aquí, y aquí te he conocido…\p"
+	.string "¡Quiero saber qué significa todo esto!$"
 
 Route224_EventScript_Carl::
 	trainerbattle_single TRAINER_AURON_SINNOH, Route224_Text_CarlIntro, Route224_Text_CarlDefeat
@@ -50,16 +49,17 @@ Route224_EventScript_Carl::
 	end
 
 Route224_Text_CarlPost::
-	.string "Hmm…\p"
-	.string "Gazing out over the sea doesn't do a\n"
-	.string "thing for toughening up my Pokémon!$"
+	.string "Mmm…\p"
+	.string "¡Contemplar el mar no sirve para\n"
+	.string "fortalecer a mis Pokémon!$"
 
 Route224_Text_CarlDefeat::
-	.string "The squad failed to hit its stride…$"
+	.string "El escuadrón no ha encontrado\n"
+	.string "su ritmo…$"
 
 Route224_Text_CarlIntro::
-	.string "All right, my Pokémon squad! Get out\n"
-	.string "there and kick up a storm!$"
+	.string "¡Muy bien, escuadrón Pokémon!\n"
+	.string "¡Salgan y desaten una tormenta!$"
 
 Route224_EventScript_Armando::
 	trainerbattle_single TRAINER_KELVIN_SINNOH, Route224_Text_ArmandoIntro, Route224_Text_ArmandoDefeat
@@ -69,10 +69,10 @@ Route224_EventScript_Armando::
 	end
 
 Route224_Text_ArmandoPost::
-	.string "I've seen countless trainers and even\n"
-	.string "more Pokémon.\p"
-	.string "You're a strong trainer. Moreover,\n"
-	.string "your heart is strong.$"
+	.string "He visto incontables Entrenadores\n"
+	.string "y aún más Pokémon.\p"
+	.string "Tienes mucha fuerza.\n"
+	.string "Y tu corazón también es fuerte.$"
 
 Route224_EventScript_Armando_Rematch::
 	trainerbattle_rematch TRAINER_KELVIN_SINNOH, Route224_Text_ArmandoIntro, Route224_Text_ArmandoDefeat
@@ -80,12 +80,12 @@ Route224_EventScript_Armando_Rematch::
 	end
 
 Route224_Text_ArmandoDefeat::
-	.string "I see… Simply outstanding.$"
+	.string "Ya veo… Sencillamente excepcional.$"
 
 Route224_Text_ArmandoIntro::
-	.string "I've seen countless trainers and even\n"
-	.string "more Pokémon!\p"
-	.string "So, what kind of a trainer are you?$"
+	.string "¡He visto incontables Entrenadores\n"
+	.string "y aún más Pokémon!\p"
+	.string "Dime, ¿cómo entrenas tú?$"
 
 Route224_EventScript_Brittney::
 	trainerbattle_single TRAINER_MARLEY_SINNOH, Route224_Text_BrittneyIntro, Route224_Text_BrittneyDefeat
@@ -95,9 +95,9 @@ Route224_EventScript_Brittney::
 	end
 
 Route224_Text_BrittneyPost::
-	.string "A place where nothing else exists…\p"
-	.string "A place such as that is better suited\n"
-	.string "to awaken the power within.$"
+	.string "Un lugar donde no existe nada más…\p"
+	.string "Un lugar así es el mejor para despertar\n"
+	.string "el poder interior.$"
 
 Route224_EventScript_Brittney_Rematch::
 	trainerbattle_rematch TRAINER_MARLEY_SINNOH, Route224_Text_BrittneyIntro, Route224_Text_BrittneyDefeat
@@ -105,13 +105,13 @@ Route224_EventScript_Brittney_Rematch::
 	end
 
 Route224_Text_BrittneyDefeat::
-	.string "The power that slumbers within you…\n"
-	.string "It is rather marvelous indeed…$"
+	.string "El poder que duerme en ti…\n"
+	.string "Es realmente maravilloso…$"
 
 Route224_Text_BrittneyIntro::
-	.string "There is nothing here… And yet there\n"
-	.string "is a power lurking…\p"
-	.string "Were you drawn by it, as well?$"
+	.string "Aquí no hay nada…\n"
+	.string "Y, sin embargo, acecha un poder…\p"
+	.string "¿También te ha atraído a ti?$"
 
 Route224_EventScript_Jamie::
 	trainerbattle_single TRAINER_REYNA_SINNOH, Route224_Text_JamieIntro, Route224_Text_JamieDefeat
@@ -119,20 +119,20 @@ Route224_EventScript_Jamie::
 	end
 
 Route224_Text_JamiePost::
-	.string "I had a lot of fun battling with you,\n"
-	.string "though.\p"
-	.string "I wonder if I can analyze the battle\n"
-	.string "data properly?\p"
-	.string "I could use a rematch to get some\n"
-	.string "additional data.$"
+	.string "Pero me he divertido mucho luchando\n"
+	.string "contigo.\p"
+	.string "¿Podré analizar bien los datos\n"
+	.string "del combate?\p"
+	.string "Me vendría bien una revancha para\n"
+	.string "tener más datos.$"
 
 Route224_Text_JamieDefeat::
-	.string "…Things don't always work out\n"
-	.string "according to my calculations…$"
+	.string "…Las cosas no siempre salen según\n"
+	.string "mis cálculos…$"
 
 Route224_Text_JamieIntro::
-	.string "I constantly analyze Pokémon and\n"
-	.string "various battles on my laptop.$"
+	.string "Analizo sin parar Pokémon y combates\n"
+	.string "en mi portátil.$"
 
 Route224_EventScript_Larry::
 	trainerbattle_single TRAINER_HUDSON_SINNOH, Route224_Text_LarryIntro, Route224_Text_LarryDefeat
@@ -140,15 +140,16 @@ Route224_EventScript_Larry::
 	end
 
 Route224_Text_LarryPost::
-	.string "I heard there's an intriguing stone\n"
-	.string "monument around, so I came running.$"
+	.string "Me dijeron que por aquí hay un\n"
+	.string "monumento de piedra fascinante\l"
+	.string "y vine corriendo.$"
 
 Route224_Text_LarryDefeat::
-	.string "My Pokémon! My treasures!$"
+	.string "¡Mis Pokémon! ¡Mis tesoros!$"
 
 Route224_Text_LarryIntro::
-	.string "I don't care who you are--no one\n"
-	.string "interferes with my treasure hunting!$"
+	.string "Me da igual quién seas: ¡nadie se\n"
+	.string "entromete en mi búsqueda de tesoros!$"
 
 Route224_EventScript_Hayden::
 	trainerbattle_single TRAINER_CONOR_SINNOH, Route224_Text_HaydenIntro, Route224_Text_HaydenDefeat
@@ -158,10 +159,10 @@ Route224_EventScript_Hayden::
 	end
 
 Route224_Text_HaydenPost::
-	.string "It's been several years since I left\n"
-	.string "the Dragon's Den.\p"
-	.string "I've got to say, your Pokémon are in\n"
-	.string "the top class for toughness.$"
+	.string "Hace varios años que dejé la\n"
+	.string "Guarida Dragón.\p"
+	.string "Te diré que tus Pokémon son de\n"
+	.string "los más duros.$"
 
 Route224_EventScript_Hayden_Rematch::
 	trainerbattle_rematch TRAINER_CONOR_SINNOH, Route224_Text_HaydenIntro, Route224_Text_HaydenDefeat
@@ -169,11 +170,11 @@ Route224_EventScript_Hayden_Rematch::
 	end
 
 Route224_Text_HaydenDefeat::
-	.string "Your battle style… So savage…$"
+	.string "Tu forma de luchar… Qué salvaje…$"
 
 Route224_Text_HaydenIntro::
-	.string "My dragon Pokémon chose to become\n"
-	.string "powerful here. They sure like it!$"
+	.string "Mis Pokémon dragón eligieron este sitio\n"
+	.string "para hacerse fuertes. ¡Les encanta!$"
 
 Route224_EventScript_SNShaymin::
 	lock

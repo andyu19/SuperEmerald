@@ -14,17 +14,17 @@ Route30_House_EventScript_BaldMan::
 	goto Route30_House_EventScript_BaldMan2
 
 Route30_BerryHouse_Text_MonEatBerries::
-	.string "When you follow that path up north,\n"
-	.string "you will see Mr. Pokémon's house.\p"
-	.string "But before you go, allow me to\n"
-	.string "tell you about berries!\p"
-	.string "Pokémon get healthier by eating\n"
-	.string "berries.\p"
-	.string "They can even eat berries\n"
-	.string "they're holding in battle.\p"
-	.string "Berries can also be turned into\n"
-	.string "BALLS by Kurt in Azalea Town.\p"
-	.string "Here. I'll share one with you!$"
+	.string "Si sigues ese camino hacia el norte,\n"
+	.string "verás la casa del Sr. Pokémon.\p"
+	.string "Pero antes de irte, ¡deja que te\n"
+	.string "hable de las bayas!\p"
+	.string "Los Pokémon se ponen más sanos\n"
+	.string "al comer bayas.\p"
+	.string "Hasta pueden comerse en combate\n"
+	.string "la que lleven.\p"
+	.string "César, de Pueblo Azalea, también puede\n"
+	.string "convertirlas en BALLS.\p"
+	.string "Toma. ¡Te doy una de las mías!$"
 
 Route30_House_EventScript_BaldMan2::
 	msgbox Route30_BerryHouse_Text_CheckTrees, MSGBOX_DEFAULT
@@ -33,5 +33,5 @@ Route30_House_EventScript_BaldMan2::
 	end
 
 Route30_BerryHouse_Text_CheckTrees::
-	.string "Check trees for berries.\n"
-	.string "They grow back after a few hours.$"
+	.string "Busca bayas en los árboles.\n"
+	.string "Vuelven a crecer en unas horas.$"

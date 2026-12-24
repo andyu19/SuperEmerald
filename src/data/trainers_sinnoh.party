@@ -1,5 +1,5 @@
 === TRAINER_ELLIOT_1_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -16,7 +16,7 @@ Level: 72
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_LAWRENCE_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -33,7 +33,7 @@ Level: 54
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_WYATT_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -4187,7 +4187,7 @@ SPECIES_LUDICOLO
 Level: 87
 
 === TRAINER_ROBERT_2_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -4200,7 +4200,7 @@ Level: 72
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ANGELINA_SINNOH ===
-Name: Flint
+Name: Fausto
 Class: TRAINER_CLASS_ELITE_FOUR
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_FLINT
 Gender: Male
@@ -4234,7 +4234,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_HYPER_BEAM
 
 === TRAINER_KAI_SINNOH ===
-Name: Volkner
+Name: Lectro
 Class: TRAINER_CLASS_LEADER
 Pic: TRAINER_PIC_SINNOH_LEADER_VOLKNER
 Gender: Male
@@ -4442,7 +4442,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_LEECH_SEED
 
 === TRAINER_BENJAMIN_4_SINNOH ===
-Name: Mars
+Name: Venus
 Class: TRAINER_CLASS_GALACTIC_COMMANDER
 Pic: TRAINER_PIC_SINNOH_COMMANDER_MARS
 Gender: Female
@@ -4475,7 +4475,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_FAKE_OUT
 
 === TRAINER_BENJAMIN_5_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -4488,7 +4488,7 @@ Level: 57
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ABIGAIL_1_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_F
 Gender: Female
@@ -4520,7 +4520,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - MOVE_WING_ATTACK
 
 === TRAINER_ABIGAIL_2_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -4537,7 +4537,7 @@ Level: 56
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ABIGAIL_3_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_F
 Gender: Female
@@ -4554,7 +4554,7 @@ Level: 57
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_CHARLIE_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: Sinnoh Galactic Grunt M
 Gender: Male
@@ -4707,7 +4707,7 @@ Level: 68
 - Scratch
 
 === TRAINER_RANDALL_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: Sinnoh Galactic Grunt M
 Gender: Male
@@ -4719,7 +4719,7 @@ SPECIES_SKUNTANK
 Level: 50
 
 === TRAINER_PARKER_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: Sinnoh Galactic Grunt M
 Gender: Male
@@ -5020,7 +5020,7 @@ Level: 72
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_ELLIOT_3_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -5041,7 +5041,7 @@ Level: 56
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ELLIOT_4_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -5229,7 +5229,7 @@ SPECIES_STEELIX
 Level: 70
 
 === TRAINER_BROOKE_3_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -5250,7 +5250,7 @@ Level: 74
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_BROOKE_4_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -5263,7 +5263,7 @@ Level: 75
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_BROOKE_5_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_F
 Gender: Female
@@ -5284,7 +5284,7 @@ Level: 73
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_VALERIE_1_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_F
 Gender: Female
@@ -5297,7 +5297,7 @@ Level: 59
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_VALERIE_2_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -5310,7 +5310,7 @@ Level: 59
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_VALERIE_3_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -5327,7 +5327,7 @@ Level: 58
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_VALERIE_4_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -5348,7 +5348,7 @@ Level: 58
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_VALERIE_5_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_F
 Gender: Female
@@ -5365,7 +5365,7 @@ Level: 58
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_CINDY_1_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -5382,7 +5382,7 @@ Level: 58
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_2_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_F
 Gender: Female
@@ -5403,7 +5403,7 @@ Level: 74
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_DYLAN_1_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -5420,7 +5420,7 @@ Level: 59
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_DYLAN_2_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_F
 Gender: Female
@@ -5437,7 +5437,7 @@ Level: 58
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_DYLAN_3_SINNOH ===
-Name: Mars
+Name: Venus
 Class: TRAINER_CLASS_GALACTIC_COMMANDER
 Pic: TRAINER_PIC_SINNOH_COMMANDER_MARS
 Gender: Female
@@ -5470,7 +5470,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_HYPNOSIS
 
 === TRAINER_DYLAN_4_SINNOH ===
-Name: Jupiter
+Name: Ceres
 Class: TRAINER_CLASS_GALACTIC_COMMANDER
 Pic: TRAINER_PIC_SINNOH_COMMANDER_JUPITER
 Gender: Female
@@ -5503,7 +5503,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_SMOKESCREEN
 
 === TRAINER_DYLAN_5_SINNOH ===
-Name: Cyrus
+Name: Helio
 Class: TRAINER_CLASS_BOSS_FRLG
 Pic: TRAINER_PIC_SINNOH_GALACTIC_BOSS_CYRUS
 Gender: Male
@@ -5553,7 +5553,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_X_SCISSOR
 
 === TRAINER_BENJAMIN_3_SINNOH ===
-Name: Saturn
+Name: Saturno
 Class: TRAINER_CLASS_GALACTIC_COMMANDER
 Pic: TRAINER_PIC_SINNOH_COMMANDER_SATURN
 Gender: Male
@@ -6351,7 +6351,7 @@ SPECIES_RAPIDASH
 Level: 70
 
 === TRAINER_SOPHIE_SINNOH ===
-Name: Mars
+Name: Venus
 Class: TRAINER_CLASS_GALACTIC_COMMANDER
 Pic: TRAINER_PIC_SINNOH_COMMANDER_MARS
 Gender: Female
@@ -6384,7 +6384,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_HYPNOSIS
 
 === TRAINER_COBY_SINNOH ===
-Name: Jupiter
+Name: Ceres
 Class: TRAINER_CLASS_GALACTIC_COMMANDER
 Pic: TRAINER_PIC_SINNOH_COMMANDER_JUPITER
 Gender: Female
@@ -6920,7 +6920,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - MOVE_WITHDRAW
 
 === TRAINER_BRAXTON_SINNOH ===
-Name: Mars
+Name: Venus
 Class: TRAINER_CLASS_GALACTIC_COMMANDER
 Pic: Sinnoh Commander Mars
 Gender: Female
@@ -6935,7 +6935,7 @@ SPECIES_PURUGLY
 Level: 51
 
 === TRAINER_GEORGE_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: Sinnoh Galactic Grunt M
 Gender: Male
@@ -6947,7 +6947,7 @@ SPECIES_CROBAT
 Level: 50
 
 === TRAINER_BERKE_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: Sinnoh Galactic Grunt M
 Gender: Male
@@ -7610,7 +7610,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_HYPER_BEAM
 
 === TRAINER_CLARENCE_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -7625,7 +7625,7 @@ SPECIES_SKUNTANK
 Level: 51
 
 === TRAINER_TERRY_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_F
 Gender: Female
@@ -7640,7 +7640,7 @@ SPECIES_PURUGLY
 Level: 52
 
 === TRAINER_GRUNT_SPACE_CENTER_6_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -7652,7 +7652,7 @@ SPECIES_TOXICROAK
 Level: 52
 
 === TRAINER_GRUNT_SPACE_CENTER_7_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_F
 Gender: Female
@@ -7664,7 +7664,7 @@ SPECIES_PURUGLY
 Level: 52
 
 === TRAINER_BRENDAN_RUSTBORO_TREECKO_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_F
 Gender: Female
@@ -7695,7 +7695,7 @@ Level: 52
 - MOVE_CONFUSION
 
 === TRAINER_PAXTON_SINNOH ===
-Name: Jupiter
+Name: Ceres
 Class: TRAINER_CLASS_GALACTIC_COMMANDER
 Pic: TRAINER_PIC_SINNOH_COMMANDER_JUPITER
 Gender: Female
@@ -7959,7 +7959,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - MOVE_FORESIGHT
 
 === TRAINER_CAMERON_5_SINNOH ===
-Name: Maylene
+Name: Brega
 Class: TRAINER_CLASS_LEADER
 Pic: TRAINER_PIC_SINNOH_LEADER_MAYLENE
 Gender: Female
@@ -8083,7 +8083,7 @@ Level: 68
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_KATELYN_2_SINNOH ===
-Name: Maylene
+Name: Brega
 Class: TRAINER_CLASS_LEADER
 Pic: TRAINER_PIC_SINNOH_LEADER_MAYLENE
 Gender: Female
@@ -8132,7 +8132,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_BONE_RUSH
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_3_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_F
 Gender: Female
@@ -8169,7 +8169,7 @@ Level: 58
 - MOVE_RECOVER
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_4_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -8190,7 +8190,7 @@ Level: 57
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_GRUNT_WEATHER_INST_2_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -8207,7 +8207,7 @@ Level: 57
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_GRUNT_WEATHER_INST_3_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_F
 Gender: Female
@@ -8241,7 +8241,7 @@ Level: 58
 - MOVE_TRI_ATTACK
 
 === TRAINER_GRUNT_MT_PYRE_2_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -8258,7 +8258,7 @@ Level: 57
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_GRUNT_MT_PYRE_3_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -8275,7 +8275,7 @@ Level: 58
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_GRUNT_WEATHER_INST_4_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_F
 Gender: Female
@@ -8296,7 +8296,7 @@ Level: 57
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_5_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -8309,7 +8309,7 @@ Level: 58
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ABIGAIL_5_SINNOH ===
-Name: Cyrus
+Name: Helio
 Class: TRAINER_CLASS_BOSS_FRLG
 Pic: TRAINER_PIC_SINNOH_GALACTIC_BOSS_CYRUS
 Gender: Male
@@ -8343,7 +8343,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_FEINT_ATTACK
 
 === TRAINER_ROSE_1_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -8356,7 +8356,7 @@ Level: 58
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ROSE_2_SINNOH ===
-Name: Grunt
+Name: Soldado
 Class: TRAINER_CLASS_TEAM_GALACTIC
 Pic: TRAINER_PIC_SINNOH_GALACTIC_GRUNT_M
 Gender: Male
@@ -8373,7 +8373,7 @@ Level: 58
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ABIGAIL_4_SINNOH ===
-Name: Saturn
+Name: Saturno
 Class: TRAINER_CLASS_GALACTIC_COMMANDER
 Pic: TRAINER_PIC_SINNOH_COMMANDER_SATURN
 Gender: Male
@@ -8554,7 +8554,7 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 - MOVE_MAGNITUDE
 
 === TRAINER_JACKI_5_SINNOH ===
-Name: Wake
+Name: Mananti
 Class: TRAINER_CLASS_LEADER
 Pic: TRAINER_PIC_SINNOH_LEADER_WAKE
 Gender: Male
@@ -8588,7 +8588,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - MOVE_AQUA_JET
 
 === TRAINER_KATELYN_3_SINNOH ===
-Name: Wake
+Name: Mananti
 Class: TRAINER_CLASS_LEADER
 Pic: TRAINER_PIC_SINNOH_LEADER_WAKE
 Gender: Male
@@ -8642,7 +8642,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_FOCUS_BLAST
 
 === TRAINER_ELLIOT_2_SINNOH ===
-Name: Cyrus
+Name: Helio
 Class: TRAINER_CLASS_BOSS_FRLG
 Pic: TRAINER_PIC_SINNOH_GALACTIC_BOSS_CYRUS
 Gender: Male
@@ -8841,7 +8841,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 - MOVE_CONFUSE_RAY
 
 === TRAINER_JERRY_2_SINNOH ===
-Name: Byron
+Name: Acerón
 Class: TRAINER_CLASS_LEADER
 Pic: TRAINER_PIC_SINNOH_LEADER_BYRON
 Gender: Male
@@ -8875,7 +8875,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_TAUNT
 
 === TRAINER_KATELYN_4_SINNOH ===
-Name: Byron
+Name: Acerón
 Class: TRAINER_CLASS_LEADER
 Pic: TRAINER_PIC_SINNOH_LEADER_BYRON
 Gender: Male
@@ -8929,7 +8929,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AVALANCHE
 
 === TRAINER_KAREN_5_SINNOH ===
-Name: Candice
+Name: Inverna
 Class: TRAINER_CLASS_LEADER
 Pic: TRAINER_PIC_SINNOH_LEADER_CANDICE
 Gender: Female
@@ -9118,7 +9118,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 - MOVE_QUICK_ATTACK
 
 === TRAINER_KATELYN_5_SINNOH ===
-Name: Candice
+Name: Inverna
 Class: TRAINER_CLASS_LEADER
 Pic: TRAINER_PIC_SINNOH_LEADER_CANDICE
 Gender: Female
@@ -9336,7 +9336,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 - MOVE_MIRROR_SHOT
 
 === TRAINER_MIGUEL_2_SINNOH ===
-Name: Volkner
+Name: Lectro
 Class: TRAINER_CLASS_LEADER
 Pic: TRAINER_PIC_SINNOH_LEADER_VOLKNER
 Gender: Male
@@ -9378,7 +9378,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_GIGA_IMPACT
 
 === TRAINER_NICOLAS_1_SINNOH ===
-Name: Volkner
+Name: Lectro
 Class: TRAINER_CLASS_LEADER
 Pic: TRAINER_PIC_SINNOH_LEADER_VOLKNER
 Gender: Male
@@ -9428,7 +9428,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_GIGA_IMPACT
 
 === TRAINER_SIDNEY_SINNOH ===
-Name: Aaron
+Name: Alecrán
 Class: TRAINER_CLASS_ELITE_FOUR
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_AARON
 Gender: Male
@@ -9478,7 +9478,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_AERIAL_ACE
 
 === TRAINER_NICOLAS_2_SINNOH ===
-Name: Aaron
+Name: Alecrán
 Class: TRAINER_CLASS_ELITE_FOUR
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_AARON
 Gender: Male
@@ -9524,7 +9524,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_AERIAL_ACE
 
 === TRAINER_PHOEBE_SINNOH ===
-Name: Bertha
+Name: Gaia
 Class: TRAINER_CLASS_ELITE_FOUR
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_BERTHA
 Gender: Female
@@ -9574,7 +9574,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_AVALANCHE
 
 === TRAINER_NICOLAS_3_SINNOH ===
-Name: Bertha
+Name: Gaia
 Class: TRAINER_CLASS_ELITE_FOUR
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_BERTHA
 Gender: Female
@@ -9620,7 +9620,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_AVALANCHE
 
 === TRAINER_GLACIA_SINNOH ===
-Name: Flint
+Name: Fausto
 Class: TRAINER_CLASS_ELITE_FOUR
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_FLINT
 Gender: Male
@@ -9670,7 +9670,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_HYPER_BEAM
 
 === TRAINER_NICOLAS_4_SINNOH ===
-Name: Flint
+Name: Fausto
 Class: TRAINER_CLASS_ELITE_FOUR
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_FLINT
 Gender: Male
@@ -9708,7 +9708,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_HYPER_BEAM
 
 === TRAINER_DRAKE_SINNOH ===
-Name: Lucian
+Name: Delos
 Class: TRAINER_CLASS_ELITE_FOUR
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_LUCIAN
 Gender: Male
@@ -9758,7 +9758,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_STONE_EDGE
 
 === TRAINER_NICOLAS_5_SINNOH ===
-Name: Lucian
+Name: Delos
 Class: TRAINER_CLASS_ELITE_FOUR
 Pic: TRAINER_PIC_SINNOH_ELITE_FOUR_LUCIAN
 Gender: Male
@@ -10129,7 +10129,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_THUNDER
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_2_SINNOH ===
-Name: Maylene
+Name: Brega
 Class: TRAINER_CLASS_LEADER
 Pic: TRAINER_PIC_SINNOH_LEADER_MAYLENE
 Gender: Female
@@ -10178,7 +10178,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - MOVE_BONE_RUSH
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_3_SINNOH ===
-Name: Wake
+Name: Mananti
 Class: TRAINER_CLASS_LEADER
 Pic: TRAINER_PIC_SINNOH_LEADER_WAKE
 Gender: Male
@@ -10228,7 +10228,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_FOCUS_BLAST
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_4_SINNOH ===
-Name: Byron
+Name: Acerón
 Class: TRAINER_CLASS_LEADER
 Pic: TRAINER_PIC_SINNOH_LEADER_BYRON
 Gender: Male
@@ -10278,7 +10278,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_AVALANCHE
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_5_SINNOH ===
-Name: Candice
+Name: Inverna
 Class: TRAINER_CLASS_LEADER
 Pic: TRAINER_PIC_SINNOH_LEADER_CANDICE
 Gender: Female
@@ -10328,7 +10328,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - MOVE_WATER_PULSE
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_6_SINNOH ===
-Name: Volkner
+Name: Lectro
 Class: TRAINER_CLASS_LEADER
 Pic: TRAINER_PIC_SINNOH_LEADER_VOLKNER
 Gender: Male

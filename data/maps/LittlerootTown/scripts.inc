@@ -905,112 +905,113 @@ LittlerootTown_EventScript_GiveRunningShoes::
 	return
 
 LittlerootTown_Text_OurNewHomeLetsGoInside:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, we're here, honey!\p"
-	.string "It must be tiring riding with our things\n"
-	.string "in the moving truck.\p"
-	.string "Well, this is Littleroot Town.\p"
-	.string "How do you like it?\n"
-	.string "This is our new home!\p"
-	.string "It has a quaint feel, but it seems to be\n"
-	.string "an easy place to live, don't you think?\p"
-	.string "And, you get your own room, {PLAYER}!\n"
-	.string "Let's go inside.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}, ya hemos llegado, cielo!\p"
+	.string "Debe de haber sido agotador viajar\n"
+	.string "en el camión de la mudanza.\p"
+	.string "Bueno, esto es Villa Raíz.\p"
+	.string "¿Qué te parece?\n"
+	.string "¡Es nuestro nuevo hogar!\p"
+	.string "Tiene un aire pintoresco, pero\n"
+	.string "parece un sitio tranquilo para vivir,\l"
+	.string "¿no crees?\p"
+	.string "¡Y además tendrás tu propia habitación,\n"
+	.string "{PLAYER}! Vamos dentro.$"
 
 LittlerootTown_Text_WaitPlayer:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wait, {PLAYER}!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Espera, {PLAYER}!$"
 
 LittlerootTown_Text_WearTheseRunningShoes:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! {PLAYER}! Did you\n"
-	.string "introduce yourself to Prof. Birch?\p"
-	.string "Oh! What an adorable Pokémon!\n"
-	.string "You got it from Prof. Birch. How nice!\p"
-	.string "You're your father's child, all right.\n"
-	.string "You look good together with Pokémon!\p"
-	.string "Here, honey! If you're going out on an\n"
-	.string "adventure, wear these RUNNING SHOES.\p"
-	.string "They'll put a zip in your step!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}! ¡{PLAYER}!\n"
+	.string "¿Ya te has presentado al Prof. Abedul?\p"
+	.string "¡Oh! ¡Qué Pokémon tan adorable!\n"
+	.string "Te lo ha dado el Prof. Abedul, ¿verdad?\l"
+	.string "¡Qué bien!\p"
+	.string "¡Desde luego,\n"
+	.string "se nota de quién has salido!\l"
+	.string "¡Tu Pokémon y tú hacen muy buen equipo!\p"
+	.string "¡Toma, cielo! Si vas a salir de aventura,\n"
+	.string "ponte estas DEPORTIVAS.\p"
+	.string "¡Con ellas irás volando!$"
 
 LittlerootTown_Text_SwitchShoesWithRunningShoes:
-	.string "{PLAYER} switched shoes with the\n"
-	.string "RUNNING SHOES.$"
+	.string "{PLAYER} se puso las DEPORTIVAS.$"
 
 LittlerootTown_Text_ExplainRunningShoes:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, those shoes came with\n"
-	.string "instructions.\p"
-	.string "“Press the B Button while wearing these\n"
-	.string "RUNNING SHOES to run extra-fast!\p"
-	.string "“Slip on these RUNNING SHOES and race\n"
-	.string "in the great outdoors!”$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, esas zapatillas venían\n"
+	.string "con instrucciones.\p"
+	.string "“¡Pulsa el Botón B con las DEPORTIVAS\n"
+	.string "puestas para correr a toda velocidad!\p"
+	.string "“¡Ponte estas DEPORTIVAS y recorre\n"
+	.string "el mundo a la carrera!”$"
 
 LittlerootTown_Text_ComeHomeIfAnythingHappens:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} … … … … … … … …\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} … … … … … … … …\n"
 	.string "… … … … … … … …\p"
-	.string "To think that you have your very own\n"
-	.string "Pokémon now…\l"
-	.string "Your father will be overjoyed.\p"
-	.string "…But please be careful.\n"
-	.string "If anything happens, you can come home.\p"
-	.string "Go on, go get them, honey!$"
+	.string "¡Pensar que ya tienes\n"
+	.string "tu propio Pokémon…!\l"
+	.string "Tu padre se va a poner contentísimo.\p"
+	.string "…Pero ten mucho cuidado.\n"
+	.string "Si pasa cualquier cosa, vuelve a casa.\p"
+	.string "¡Vamos, a por todas, cielo!$"
 
 LittlerootTown_Text_CanUsePCToStoreItems:
-	.string "If you use a PC, you can store items\n"
-	.string "and Pokémon.\p"
-	.string "The power of science is staggering!$"
+	.string "Con un PC puedes guardar objetos\n"
+	.string "y Pokémon.\p"
+	.string "¡El poder de la ciencia es asombroso!$"
 
 LittlerootTown_Text_BirchSpendsDaysInLab:
-	.string "Prof. Birch spends days in his LAB\n"
-	.string "studying, then he'll suddenly go out in\l"
-	.string "the wild to do more research…\p"
-	.string "When does Prof. Birch spend time\n"
-	.string "at home?$"
+	.string "El Prof. Abedul se pasa días enteros\n"
+	.string "estudiando en su laboratorio,\l"
+	.string "y de repente se va a la naturaleza\l"
+	.string "a investigar más…\p"
+	.string "¿Cuándo pasará tiempo en casa el Prof.\n"
+	.string "Abedul?$"
 
 LittlerootTown_Text_IfYouGoInGrassPokemonWillJumpOut:
-	.string "Um, um, um!\p"
-	.string "If you go outside and go in the grass,\n"
-	.string "wild Pokémon will jump out!$"
+	.string "¡Eh, eh, eh!\p"
+	.string "¡Si sales y te metes en la hierba alta,\n"
+	.string "te saltarán Pokémon salvajes!$"
 
 LittlerootTown_Text_DangerousIfYouDontHavePokemon:
-	.string "It's dangerous if you don't have\n"
-	.string "your own Pokémon.$"
+	.string "Es peligroso si no tienes un\n"
+	.string "Pokémon propio.$"
 
 LittlerootTown_Text_CanYouGoSeeWhatsHappening:
-	.string "Um, hi!\p"
-	.string "There are scary Pokémon outside!\n"
-	.string "I can hear their cries!\p"
-	.string "I want to go see what's going on,\n"
-	.string "but I don't have any Pokémon…\p"
-	.string "Can you go see what's happening\n"
-	.string "for me?$"
+	.string "¡Ah, hola!\p"
+	.string "¡Ahí fuera hay Pokémon que dan miedo!\n"
+	.string "¡Se oyen sus gritos!\p"
+	.string "Quiero ir a ver qué pasa, pero no\n"
+	.string "tengo ningún Pokémon…\p"
+	.string "¿Puedes ir a ver qué ocurre por mí?$"
 
 LittlerootTown_Text_YouSavedBirch:
-	.string "You saved Prof. Birch!\n"
-	.string "I'm so glad!$"
+	.string "¡Salvaste al Prof. Abedul!\n"
+	.string "¡Qué alegría!$"
 
 LittlerootTown_Text_GoodLuckCatchingPokemon:
-	.string "Are you going to catch Pokémon?\n"
-	.string "Good luck!$"
+	.string "¿Vas a atrapar Pokémon?\n"
+	.string "¡Mucha suerte!$"
 
 LittlerootTown_Text_TownSign:
-	.string "Littleroot Town\n"
-	.string "“A town that can't be shaded any hue.”$"
+	.string "Villa Raíz\n"
+	.string "“Un pueblo que aún no tiene color.”$"
 
 LittlerootTown_Text_ProfBirchsLab:
-	.string "Prof. Birch's POKéMON LAB$"
+	.string "LABORATORIO POKéMON del Prof. Abedul$"
 
 LittlerootTown_Text_PlayersHouse:
-	.string "{PLAYER}'s HOUSE$"
+	.string "CASA de {PLAYER}$"
 
 LittlerootTown_Text_ProfBirchsHouse:
-	.string "Prof. Birch's HOUSE$"
+	.string "CASA del Prof. Abedul$"
 
 LittlerootTown_Text_BirchSomethingToShowYouAtLab:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Birch:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, well, {PLAYER}{KUN}!\n"
-	.string "That was good work out there!\p"
-	.string "I knew there was something special\n"
-	.string "about you when I first saw you,\l"
-	.string "but I never expected this.\p"
-	.string "Oh, yes. Do you still have the Pokédex\n"
-	.string "I gave you?\p"
-	.string "I have something to show you.\n"
-	.string "Let's go to my LAB.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Abedul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vaya, vaya, {PLAYER}{KUN}!\n"
+	.string "¡Buen trabajo ahí fuera!\p"
+	.string "Desde que te vi supe que tenías algo\n"
+	.string "especial, pero no me esperaba esto.\p"
+	.string "Ah, sí. ¿Aún tienes la Pokédex\n"
+	.string "que te di?\p"
+	.string "Tengo algo que enseñarte.\n"
+	.string "Vamos a mi laboratorio.$"
 

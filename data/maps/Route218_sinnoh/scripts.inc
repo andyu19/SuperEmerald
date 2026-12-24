@@ -10,8 +10,8 @@ Route218_EventScript_Tony::
 	end
 
 Route218_Text_TonyPost::
-	.string "I'm too torn up to sing anymore… I am\n"
-	.string "so cool that way…$"
+	.string "Estoy demasiado hecho polvo para\n"
+	.string "cantar… Así molo aún más…$"
 
 Route218_EventScript_Tony_Rematch::
 	trainerbattle_rematch TRAINER_LUNG_SINNOH, Route218_Text_TonyIntro, Route218_Text_TonyDefeat
@@ -19,11 +19,10 @@ Route218_EventScript_Tony_Rematch::
 	end
 
 Route218_Text_TonyDefeat::
-	.string "Can you hear it? That's my guitar\n"
-	.string "weeping…$"
+	.string "¿Lo oyes? Es mi guitarra, que llora…$"
 
 Route218_Text_TonyIntro::
-	.string "Let it rock! It's the rhythm of battle!$"
+	.string "¡A rockear! ¡Es el ritmo del combate!$"
 
 Route218_EventScript_Skyler::
 	trainerbattle_single TRAINER_CORA_SINNOH, Route218_Text_SkylerIntro, Route218_Text_SkylerDefeat
@@ -31,15 +30,15 @@ Route218_EventScript_Skyler::
 	end
 
 Route218_Text_SkylerPost::
-	.string "You've got what it takes to be a\n"
-	.string "trainer among trainers!$"
+	.string "¡Tienes madera para estar entre los\n"
+	.string "mejores Entrenadores!$"
 
 Route218_Text_SkylerDefeat::
-	.string "Anchors away!$"
+	.string "¡Leven anclas!$"
 
 Route218_Text_SkylerIntro::
-	.string "A man of the sea is also a man of\n"
-	.string "Pokémon!$"
+	.string "¡Un hombre de mar es también un\n"
+	.string "hombre de Pokémon!$"
 
 Route218_EventScript_Miguel::
 	trainerbattle_single TRAINER_PAULA_SINNOH, Route218_Text_MiguelIntro, Route218_Text_MiguelDefeat
@@ -49,8 +48,8 @@ Route218_EventScript_Miguel::
 	end
 
 Route218_Text_MiguelPost::
-	.string "Oh, right… My shouting is scaring away\n"
-	.string "the Pokémon.$"
+	.string "Ah, claro… Mis gritos están espantando\n"
+	.string "a los Pokémon.$"
 
 Route218_EventScript_Miguel_Rematch::
 	trainerbattle_rematch TRAINER_PAULA_SINNOH, Route218_Text_MiguelIntro, Route218_Text_MiguelDefeat
@@ -58,12 +57,12 @@ Route218_EventScript_Miguel_Rematch::
 	end
 
 Route218_Text_MiguelDefeat::
-	.string "Gwaaah! This is hurting!$"
+	.string "¡Guaaah! ¡Cómo duele esto!$"
 
 Route218_Text_MiguelIntro::
-	.string "Outdoor fishing for the win!\p"
-	.string "Shouting doesn't help my fishing any,\n"
-	.string "but shout I must!$"
+	.string "¡Viva la pesca al aire libre!\p"
+	.string "¡Gritar no me ayuda a pescar,\n"
+	.string "pero tengo que gritar!$"
 
 Route218_EventScript_Luc::
 	trainerbattle_single TRAINER_CLARISSA_SINNOH, Route218_Text_LucIntro, Route218_Text_LucDefeat
@@ -71,17 +70,16 @@ Route218_EventScript_Luc::
 	end
 
 Route218_Text_LucPost::
-	.string "I was counting on strength in\n"
-	.string "numbers, but…\p"
-	.string "Packing it in and going home sounds\n"
-	.string "good at a time like this…$"
+	.string "Contaba con la ventaja de ser más,\n"
+	.string "pero…\p"
+	.string "En momentos así, recoger e irse a\n"
+	.string "casa suena bien…$"
 
 Route218_Text_LucDefeat::
-	.string "Can't catch a fish! Can't catch a\n"
-	.string "break!$"
+	.string "¡No pesco nada! ¡Y encima sin suerte!$"
 
 Route218_Text_LucIntro::
-	.string "Yeah, yeah… Nothing's biting!$"
+	.string "Ya, ya… ¡No pica nada!$"
 
 Route218_sinnoh_EventScript_SNHoneyTree::
 	lock

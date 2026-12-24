@@ -140,37 +140,37 @@ CinnabarIsland_PokemonCenter_1F_Movement_PlayerExitWest::
 	step_end
 
 CinnabarIsland_PokemonCenter_1F_Text_CinnabarGymLocked::
-	.string "I came to challenge the Cinnabar Gym.\n"
-	.string "Blaine quizzes you before you can\l"
-	.string "reach him!\p"
-	.string "They say his old friend used to live\n"
-	.string "in the mansion that's a hotel now.$"
+	.string "He venido a desafiar al Gimnasio de\n"
+	.string "Canela. ¡Blaine te hace preguntas\l"
+	.string "antes de llegar hasta él!\p"
+	.string "Dicen que un viejo amigo suyo vivía en\n"
+	.string "la mansión que ahora es un hotel.$"
 
 CinnabarIsland_PokemonCenter_1F_Text_VisitUnionRoom::
-	.string "Do you have lots of friends?\p"
-	.string "Linking up with the usual friends\n"
-	.string "is fun, of course.\p"
-	.string "But how about visiting the\n"
-	.string "Union Room every so often?\p"
-	.string "Who knows, you may end up making\n"
-	.string "new friends.\p"
-	.string "I think it would be worth your time\n"
-	.string "to check the Union Room.$"
+	.string "¿Tienes muchos amigos?\p"
+	.string "Conectarse con los de siempre es\n"
+	.string "divertido, claro.\p"
+	.string "¿Pero por qué no te pasas de vez en\n"
+	.string "cuando por la Sala Unión?\p"
+	.string "Igual haces nuevos amigos.\p"
+	.string "Creo que vale la pena echarle un\n"
+	.string "vistazo.$"
 
 CinnabarIsland_PokemonCenter_1F_Text_EvolutionCanWaitForNewMoves::
-	.string "Pokémon can still learn techniques\n"
-	.string "after canceling evolution.\p"
-	.string "Evolution can wait until new moves\n"
-	.string "have been learned.$"
+	.string "Un Pokémon puede seguir aprendiendo\n"
+	.string "movimientos aunque canceles su\l"
+	.string "evolución.\p"
+	.string "La evolución puede esperar a que\n"
+	.string "los aprenda.$"
 
 CinnabarIsland_PokemonCenter_1F_Text_ReadyToSailToOneIsland::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, you kept me waiting!\n"
-	.string "Ready to set sail to One Island?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh, me has hecho esperar!\n"
+	.string "¿Zarpamos hacia Isla Prima?$"
 
 CinnabarIsland_PokemonCenter_1F_Text_OhNotDoneYet::
-	.string "Oh, you're still not done yet?$"
+	.string "Oh, ¿aún no has terminado?$"
 
 CinnabarIsland_PokemonCenter_1F_Text_LetsGo::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, that's it.\n"
-	.string "Let's go!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bueno, pues ya está.\n"
+	.string "¡Vámonos!$"
 

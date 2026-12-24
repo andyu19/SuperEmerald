@@ -81,69 +81,71 @@ LavenderTown_VolunteerPokemonHouse_EventScript_Bookshelf::
 	end
 
 LavenderTown_PokemonCenter_1F_Text_HearMrFujiNotFromAroundHere::
-	.string "I recently moved to this town.\p"
-	.string "I hear that Mr. Fuji's not from\n"
-	.string "these parts originally, either.$"
+	.string "Me mudé hace poco a este pueblo.\p"
+	.string "Dicen que el Sr.\n"
+	.string "Fuji tampoco es de por aquí.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_WhereDidMrFujiGo::
-	.string "That's odd, Mr. Fuji isn't here.\n"
-	.string "Where'd he go?$"
+	.string "Qué raro, el Sr. Fuji no está.\n"
+	.string "¿Adónde habrá ido?$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MrFujiWasPrayingForCubonesMother::
-	.string "Mr. Fuji had been praying alone\n"
-	.string "for Cubone's mother.$"
+	.string "El Sr. Fuji rezaba en soledad por\n"
+	.string "la madre de Cubone.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MrFujiLooksAfterOrphanedMons::
-	.string "This is really Mr. Fuji's house.\p"
-	.string "He's really kind.\p"
-	.string "He looks after abandoned and\n"
-	.string "orphaned Pokémon.$"
+	.string "En realidad, esta es la casa del Sr. Fuji.\p"
+	.string "Es muy bueno.\p"
+	.string "Cuida de los Pokémon huérfanos y\n"
+	.string "abandonados.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MonsNiceToHug::
-	.string "It's so warm!\n"
-	.string "Pokémon are so nice to hug.$"
+	.string "¡Qué calentito!\n"
+	.string "Es un gusto abrazar a los Pokémon.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_Nidorino::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Nidorino:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gaoo!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Nidorino:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gaoo!$"
 
 LavenderTown_VolunteerPokemonHouse_Text_Psyduck::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gwappa!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gwappa!$"
 
 LavenderTown_VolunteerPokemonHouse_Text_IdLikeYouToHaveThis::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Mr. Fuji:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}…\p"
-	.string "Your Pokédex quest is one that\n"
-	.string "requires strong dedication.\p"
-	.string "Without deep love for Pokémon,\n"
-	.string "your quest may fail.\p"
-	.string "I'm not sure if this will help you,\n"
-	.string "but I'd like you to have it.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sr. Fuji:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}…\p"
+	.string "Completar la Pokédex exige mucha\n"
+	.string "dedicación.\p"
+	.string "Sin un profundo amor por los Pokémon,\n"
+	.string "podrías fracasar.\p"
+	.string "No sé si te servirá, pero quiero\n"
+	.string "que tengas esto.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_ReceivedPokeFluteFromMrFuji::
-	.string "{PLAYER} received a POKé FLUTE\n"
-	.string "from Mr. Fuji.$"
+	.string "¡{PLAYER} recibió una POKé FLAUTA\n"
+	.string "del Sr. Fuji!$"
 
 LavenderTown_VolunteerPokemonHouse_Text_ExplainPokeFlute::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Mr. Fuji:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Upon hearing the POKé FLUTE,\n"
-	.string "sleeping Pokémon will spring awake.\p"
-	.string "Try using it on Pokémon that are\n"
-	.string "sleeping obstacles.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sr. Fuji:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Al oír la POKé FLAUTA,\n"
+	.string "los Pokémon dormidos se despiertan\l"
+	.string "de golpe.\p"
+	.string "Pruébala con los que te cierren el\n"
+	.string "paso durmiendo.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MustMakeRoomForThis::
-	.string "You must make room for this!$"
+	.string "¡Tienes que hacer sitio para esto!$"
 
 LavenderTown_VolunteerPokemonHouse_Text_HasPokeFluteHelpedYou::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Mr. Fuji:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Has my POKé FLUTE\n"
-	.string "helped you?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sr. Fuji:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Te ha servido\n"
+	.string "mi POKé FLAUTA?$"
 
 LavenderTown_VolunteerPokemonHouse_Text_GrandPrizeDrawingClipped::
-	.string "Pokémon FAN MAGAZINE\n"
-	.string "Monthly Grand Prize Drawing!\p"
-	.string "The application form is…\p"
-	.string "Gone! It's been clipped out.\n"
-	.string "Someone must have applied already.$"
+	.string "¡Gran sorteo mensual de la REVISTA\n"
+	.string "POKéFAN!\p"
+	.string "El formulario…\p"
+	.string "¡No está! Lo han recortado.\n"
+	.string "Alguien se habrá apuntado ya.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_PokemonMagazinesLineShelf::
-	.string "POKéMON magazines line the shelf.\p"
-	.string "POKéMON INSIDER…\p"
-	.string "POKéMON FAN…$"
+	.string "Los estantes están llenos de\n"
+	.string "revistas POKéMON.\p"
+	.string "POKéMON AL DÍA…\p"
+	.string "POKéFAN…$"
 

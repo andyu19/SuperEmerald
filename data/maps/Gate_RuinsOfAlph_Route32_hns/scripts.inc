@@ -11,7 +11,5 @@ Gate_RuinsOfAlph_Route32_EventScript_Youngster::
 	end
 
 Gate_RuinsOfAlph_Route32_Text_Youngster::
-	.string "There are drawings on stone\n"
-	.string "panels.\p"
-	.string "I tried moving them.\n"
-	.string "I wonder what they are.$"
+	.string "Hay dibujos en unos paneles de piedra.\p"
+	.string "He intentado moverlos. ¿Qué serán?$"

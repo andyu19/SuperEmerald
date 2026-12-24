@@ -3,17 +3,16 @@ Route31_hns_MapScripts::
 
 
 Route31_Text_BugCatcherWade1_Seen::
-	.string "I caught a bunch of Pokémon.\n"
-	.string "Let me battle with you!$"
+	.string "He atrapado un montón de Pokémon.\n"
+	.string "¡Luchemos!$"
 
 Route31_Text_BugCatcherWade1_Beaten::
-	.string "Awwwww…$"
+	.string "Jooooo…$"
 
 Route31_Text_BugCatcherWade1_After::
-	.string "You can catch Pokémon even if\n"
-	.string "you have six with you.\p"
-	.string "If you catch one, it'll go to\n"
-	.string "your BOX automatically.$"
+	.string "Puedes atrapar Pokémon aunque\n"
+	.string "lleves seis.\p"
+	.string "Si atrapas otro, irá directo a tu CAJA.$"
 
 SE_J_Route31_hns_Route31_EventScript_Bugcatcher_Wade::
 	trainerbattle_single TRAINER_WADE_HNS, Route31_Text_BugCatcherWade1_Seen, Route31_Text_BugCatcherWade1_Beaten
@@ -29,17 +28,17 @@ Route31_EventScript_Youngster::
 	end
 
 Route31_Text_CooltrainerM::
-	.string "Dark Cave…\p"
-	.string "If Pokémon could light it up,\n"
-	.string "I'd explore it.$"
+	.string "Cueva Oscura…\p"
+	.string "Si un Pokémon la iluminara,\n"
+	.string "la exploraría.$"
 
 Route31_Text_SleepyMan::
-	.string "… Hnuurg… Huh?\p"
-	.string "I walked too far today looking\n"
-	.string "for Pokémon.\p"
-	.string "My feet hurt and I'm sleepy…\p"
-	.string "If I were a wild Pokémon, I'd\n"
-	.string "be easy to catch…\p"
+	.string "… Ñeurg… ¿Eh?\p"
+	.string "Hoy he andado demasiado buscando\n"
+	.string "Pokémon.\p"
+	.string "Me duelen los pies y tengo sueño…\p"
+	.string "Si fuera un Pokémon salvaje,\n"
+	.string "sería fácil atraparme…\p"
 	.string "…Zzzz…$"
 
 SE_J_Route31_hns_Route31_EventScript_SleepyMan::
@@ -55,12 +54,12 @@ Route31_EventScript_Boy::
 	end
 
 Route31_Text_Youngster::
-	.string "I found a good Pokémon in DARK\n"
-	.string "CAVE.\p"
-	.string "I'm going to raise it to take\n"
-	.string "on Falkner.\p"
-	.string "He's the leader of Violet\n"
-	.string "CITY's gym.$"
+	.string "He encontrado un buen Pokémon en\n"
+	.string "la CUEVA OSCURA.\p"
+	.string "Voy a criarlo para enfrentarme\n"
+	.string "a Pegaso.\p"
+	.string "Es el Líder del Gimnasio de CIUDAD\n"
+	.string "Malva.$"
 
 Route31_EventScript_ItemPokeBall::
 	finditem ITEM_POKE_BALL
@@ -78,8 +77,8 @@ Route31_EventScript_Sign::
 	end
 
 Route31_Text_Sign::
-	.string "Route 31\p"
-	.string "Violet City - Cherrygrove City$"
+	.string "Ruta 31\p"
+	.string "Ciudad Malva - Ciudad Cerezo$"
 
 Route31_EventScript_DarkCaveSign::
 	lock
@@ -89,4 +88,4 @@ Route31_EventScript_DarkCaveSign::
 	end
 
 Route31_Text_DarkCaveSign::
-	.string "Dark Cave$"
+	.string "Cueva Oscura$"

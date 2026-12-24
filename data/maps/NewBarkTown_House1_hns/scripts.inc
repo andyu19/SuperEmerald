@@ -10,11 +10,10 @@ NewBarkTown_House1_EventScript_Daughter::
 	end
 
 NewBarkTown_House1_Text_NeighborsDaughter::
-	.string "Pikachu is an evolved Pokémon.\p"
-	.string "I was amazed by Prof. Elm's\n"
-	.string "findings.\p"
-	.string "He's so famous for his research\n"
-	.string "on Pokémon evolution.\p"
-	.string "…sigh…\p"
-	.string "I wish I could be a researcher\n"
-	.string "like him…$"
+	.string "Pikachu es un Pokémon evolucionado.\p"
+	.string "Me asombraron los descubrimientos\n"
+	.string "del Prof. Elm.\p"
+	.string "Es muy famoso por sus estudios sobre\n"
+	.string "la evolución Pokémon.\p"
+	.string "…ay…\p"
+	.string "Ojalá pudiera investigar como él…$"

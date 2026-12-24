@@ -12,7 +12,8 @@ GoldenrodDeptStore1_EventScript_PokefanF::
 	end
 
 GoldenrodDeptStore1_Text_PokefanF::
-    .string "I'm raring to shop again today!$"
+    .string "¡Qué ganas tengo de volver a\n"
+    .string "comprar hoy!$"
 
 GoldenrodDeptStore1_EventScript_BugCatcher::
 	lock
@@ -23,9 +24,8 @@ GoldenrodDeptStore1_EventScript_BugCatcher::
 	end
 
 GoldenrodDeptStore1_Text_BugCatcher::
-    .string "Mom's good at bargain hunting.\p"
-    .string "She always buys stuff at lower\n"
-    .string "prices.$"
+    .string "A mamá se le dan bien las gangas.\p"
+    .string "Siempre compra las cosas más baratas.$"
 
 GoldenrodDeptStore1_EventScript_Gentleman::
 	lock
@@ -36,10 +36,9 @@ GoldenrodDeptStore1_EventScript_Gentleman::
 	end
 
 GoldenrodDeptStore1_Text_Gentleman::
-    .string "The DEPT.STORE has a decent\n"
-    .string "selection.\p"
-    .string "But some items are only available\n"
-    .string "as Game Corner prizes.$"
+    .string "El CENTRO COMERCIAL está bien surtido.\p"
+    .string "Pero algunos objetos solo se consiguen\n"
+    .string "como premios del Casino.$"
 
 GoldenrodDeptStore1_EventScript_Receptionist::
 	lock
@@ -50,7 +49,8 @@ GoldenrodDeptStore1_EventScript_Receptionist::
 	end
 
 GoldenrodDeptStor1_Text_Receptionist::
-    .string "Welcome to Goldenrod DEPT.STORE.$"
+    .string "Te damos la bienvenida al CENTRO\n"
+    .string "COMERCIAL de Trigal.$"
 
 GoldenrodDeptStore1_EventScript_Directory::
 	lock
@@ -60,11 +60,10 @@ GoldenrodDeptStore1_EventScript_Directory::
 	end
 
 GoldenrodDeptStore1_Text_Directory::
-    .string "1F SERVICE COUNTER\n"
-	.string "YOU ARE HERE.\p"
-    .string "2F TRAINER'S MARKET\p"
-    .string "3F BATTLE COLLECTION\p"
-    .string "4F MEDICINE BOX\p"
-    .string "5F TM CORNER\p"
-    .string "6F TRANQUIL SQUARE\p"
-    .string "ROOFTOP LOOKOUT$"
+    .string "1P ATENCIÓN AL CLIENTE (ESTÁ AQUÍ)\p"
+    .string "2P MERCADO DEL ENTRENADOR\p"
+    .string "3P COLECCIÓN DE COMBATE\p"
+    .string "4P BOTIQUÍN\p"
+    .string "5P RINCÓN DE LAS MT\p"
+    .string "6P PLAZA TRANQUILIDAD\p"
+    .string "AZOTEA: MIRADOR$"

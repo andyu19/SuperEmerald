@@ -41,8 +41,8 @@ Route119_WeatherInstitute_1F_EventScript_CheckFly::
 	end
 
 Route119_WeatherInstitute_1F_Text_KeptFly:
-	.string "Your rival wanted you to have Fly.\n"
-	.string "I kept it here for you.$"
+	.string "Tu rival quería que tuvieras Vuelo.\n"
+	.string "Te lo he guardado aquí.$"
 
 Route119_WeatherInstitute_1F_EventScript_InstituteWorker1Talk::
 	goto_if_unset FLAG_SYS_GAME_CLEAR, Route119_WeatherInstitute_1F_EventScript_StudyingRain
@@ -86,65 +86,59 @@ Route119_WeatherInstitute_1F_EventScript_Grunt4::
 	end
 
 Route119_WeatherInstitute_1F_Text_Grunt1Intro:
-	.string "The BOSS got interested in\n"
-	.string "the research they have going here,\l"
-	.string "so he sent us out.\p"
-	.string "You quit meddling!$"
+	.string "Al JEFE le interesó la investigación\n"
+	.string "que hacen aquí, así que nos mandó.\p"
+	.string "¡Deja de entrometerte!$"
 
 Route119_WeatherInstitute_1F_Text_Grunt1Defeat:
-	.string "Blast it…\n"
-	.string "Blasted by a kid…$"
+	.string "Maldita sea…\n"
+	.string "Derrotado por una criatura…$"
 
 Route119_WeatherInstitute_1F_Text_Grunt1PostBattle:
-	.string "Our BOSS knows everything.\p"
-	.string "But I'm just a GRUNT. What would I know\n"
-	.string "about what he's thinking?$"
+	.string "Nuestro JEFE lo sabe todo.\p"
+	.string "Pero yo solo soy un SOLDADO.\n"
+	.string "¿Qué voy a saber yo de lo que piensa?$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4Intro:
-	.string "Huh?\n"
-	.string "What's a kid doing here?$"
+	.string "¿Eh? ¿Qué hace una criatura aquí?$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4Defeat:
-	.string "Huh?\n"
-	.string "I lost?!$"
+	.string "¿Eh? ¡¿He perdido?!$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4PostBattle:
-	.string "Oh, no…\n"
-	.string "I'll catch an earful for losing to a kid…\p"
-	.string "I should just take a nap in the bed…$"
+	.string "Oh, no… Me van a echar la bronca por\n"
+	.string "perder contra una criatura…\p"
+	.string "Mejor me echo una siesta en la cama…$"
 
 Route119_WeatherInstitute_1F_Text_EveryoneWentUpstairs:
-	.string "While I was sleeping, everyone went\n"
-	.string "upstairs!$"
+	.string "¡Mientras dormía, todos se fueron\n"
+	.string "arriba!$"
 
 Route119_WeatherInstitute_1F_Text_WowYoureStrong:
-	.string "Wow, you're really strong!\p"
-	.string "I wish I could be a Pokémon trainer\n"
-	.string "like you!$"
+	.string "¡Vaya, qué fuerte eres!\p"
+	.string "¡Ojalá pudiera entrenar Pokémon\n"
+	.string "como tú!$"
 
 Route119_WeatherInstitute_1F_Text_ProfStudyingRain:
-	.string "The professor loves rain.\n"
-	.string "That's a fact.\p"
-	.string "But if it keeps raining, people will be in\n"
-	.string "trouble. That's another fact.\p"
-	.string "And thus, the professor is studying\n"
-	.string "if the rain can be put to good use.$"
+	.string "Al profesor le encanta la lluvia.\n"
+	.string "Eso es un hecho.\p"
+	.string "Pero si no para de llover, la gente\n"
+	.string "tendrá problemas. Eso es otro hecho.\p"
+	.string "Por eso el profesor estudia si la lluvia\n"
+	.string "se puede aprovechar para algo bueno.$"
 
 Route119_WeatherInstitute_1F_Text_NoticingAbnormalWeather:
-	.string "On the 2nd floor of the INSTITUTE,\n"
-	.string "we study the weather patterns over\l"
-	.string "the Hoenn region.\p"
-	.string "We've been noticing temporary and\n"
-	.string "isolated cases of droughts and\l"
-	.string "heavy rain lately…$"
+	.string "En el 2.º piso del INSTITUTO estudiamos\n"
+	.string "el clima de la región de Hoenn.\p"
+	.string "Últimamente hemos detectado casos\n"
+	.string "temporales y aislados de sequías y\l"
+	.string "lluvias torrenciales…$"
 
 Route119_WeatherInstitute_1F_Text_WhatWereAquasUpTo:
-	.string "Hello!\n"
-	.string "We've been saved by your actions!\p"
-	.string "What I don't understand is what on\n"
-	.string "earth the AQUAS were up to.$"
+	.string "¡Hola! ¡Nos has salvado!\p"
+	.string "Lo que no entiendo es qué demonios\n"
+	.string "tramaban los del AQUA.$"
 
 Route119_WeatherInstitute_1F_Text_TakeRestInBed:
-	.string "There's a bed…\n"
-	.string "Let's take a rest.$"
+	.string "Hay una cama… Vamos a descansar.$"
 

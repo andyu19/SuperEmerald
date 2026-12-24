@@ -7,8 +7,8 @@ SnowpointCity_House2_EventScript_PtNpc1::
 	end
 
 SnowpointCity_House2_Text_PtNpc1::
-	.string "I hope you'll use trendy sayings in a\n"
-	.string "trendy way.$"
+	.string "Espero que uses las frases de\n"
+	.string "moda con estilo.$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_Bye::
 	msgbox SnowpointCity_House2_EventScript_SNShardTutor_ByeT, MSGBOX_DEFAULT
@@ -49,14 +49,13 @@ SnowpointCity_House2_EventScript_SNShardTutor::
 	goto SnowpointCity_House2_EventScript_SNShardTutor_Menu
 
 SnowpointCity_House2_EventScript_SNShardTutor_ByeT::
-	.string "Come back whenever you have Shards to\n"
-	.string "share!$"
+	.string "¡Vuelve cuando tengas Partes\n"
+	.string "que darme!$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_Hello::
-	.string "If you'd share your colored Shards\n"
-	.string "with me, I can teach your Pokémon some\l"
-	.string "moves. Would you like me to teach a\l"
-	.string "move?$"
+	.string "Si me das tus Partes de colores, puedo\n"
+	.string "enseñar algunos movimientos a tus\l"
+	.string "Pokémon. ¿Quieres que enseñe alguno?$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_M7::
 	msgbox SnowpointCity_House2_EventScript_SNShardTutor_C7, MSGBOX_YESNO
@@ -76,23 +75,23 @@ SnowpointCity_House2_EventScript_SNShardTutor_M7::
 	end
 
 SnowpointCity_House2_EventScript_SNShardTutor_Done::
-	.string "There! Your Pokémon learned the move.\n"
-	.string "Thank you for the Shards!$"
+	.string "¡Ya está! Tu Pokémon ha aprendido\n"
+	.string "el movimiento. ¡Gracias por las Partes!$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_WhichMon::
-	.string "Which Pokémon should learn it?$"
+	.string "¿Qué Pokémon lo aprenderá?$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_Poor::
 	msgbox SnowpointCity_House2_EventScript_SNShardTutor_PoorT, MSGBOX_DEFAULT
 	goto SnowpointCity_House2_EventScript_SNShardTutor_Menu
 
 SnowpointCity_House2_EventScript_SNShardTutor_PoorT::
-	.string "You don't have enough Shards for that\n"
-	.string "move.$"
+	.string "No tienes Partes suficientes para\n"
+	.string "ese movimiento.$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_C7::
-	.string "UPROAR costs 6 Yellow, 2 Green Shards.\n"
-	.string "Is that all right?$"
+	.string "ALBOROTO cuesta 6 Partes Amarillas y\n"
+	.string "2 Verdes. ¿Te parece bien?$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_M6::
 	msgbox SnowpointCity_House2_EventScript_SNShardTutor_C6, MSGBOX_YESNO
@@ -115,8 +114,8 @@ SnowpointCity_House2_EventScript_SNShardTutor_M6::
 	end
 
 SnowpointCity_House2_EventScript_SNShardTutor_C6::
-	.string "SWIFT costs 2 Blue, 2 Yellow, 4 Green\n"
-	.string "Shards. Is that all right?$"
+	.string "METEOROS cuesta 2 Partes Azules, 2\n"
+	.string "Amarillas y 4 Verdes. ¿Te parece bien?$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_M5::
 	msgbox SnowpointCity_House2_EventScript_SNShardTutor_C5, MSGBOX_YESNO
@@ -133,8 +132,8 @@ SnowpointCity_House2_EventScript_SNShardTutor_M5::
 	end
 
 SnowpointCity_House2_EventScript_SNShardTutor_C5::
-	.string "LAST RESORT costs 8 Green Shards. Is\n"
-	.string "that all right?$"
+	.string "ÚLTIMA BAZA cuesta 8 Partes Verdes.\n"
+	.string "¿Te parece bien?$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_M4::
 	msgbox SnowpointCity_House2_EventScript_SNShardTutor_C4, MSGBOX_YESNO
@@ -157,8 +156,8 @@ SnowpointCity_House2_EventScript_SNShardTutor_M4::
 	end
 
 SnowpointCity_House2_EventScript_SNShardTutor_C4::
-	.string "MAGNET RISE costs 2 Blue, 4 Yellow, 2\n"
-	.string "Green Shards. Is that all right?$"
+	.string "LEVITÓN cuesta 2 Partes Azules,\n"
+	.string "4 Amarillas y 2 Verdes. ¿Te parece bien?$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_M3::
 	msgbox SnowpointCity_House2_EventScript_SNShardTutor_C3, MSGBOX_YESNO
@@ -178,8 +177,8 @@ SnowpointCity_House2_EventScript_SNShardTutor_M3::
 	end
 
 SnowpointCity_House2_EventScript_SNShardTutor_C3::
-	.string "SYNTHESIS costs 2 Yellow, 6 Green\n"
-	.string "Shards. Is that all right?$"
+	.string "FOTOSÍNTESIS cuesta 2 Partes Amarillas\n"
+	.string "y 6 Verdes. ¿Te parece bien?$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_M2::
 	msgbox SnowpointCity_House2_EventScript_SNShardTutor_C2, MSGBOX_YESNO
@@ -202,8 +201,8 @@ SnowpointCity_House2_EventScript_SNShardTutor_M2::
 	end
 
 SnowpointCity_House2_EventScript_SNShardTutor_C2::
-	.string "HELPING HAND costs 2 Red, 4 Yellow, 2\n"
-	.string "Green Shards. Is that all right?$"
+	.string "REFUERZO cuesta 2 Partes Rojas,\n"
+	.string "4 Amarillas y 2 Verdes. ¿Te parece bien?$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_M1::
 	msgbox SnowpointCity_House2_EventScript_SNShardTutor_C1, MSGBOX_YESNO
@@ -220,8 +219,8 @@ SnowpointCity_House2_EventScript_SNShardTutor_M1::
 	end
 
 SnowpointCity_House2_EventScript_SNShardTutor_C1::
-	.string "SPITE costs 8 Yellow Shards. Is that\n"
-	.string "all right?$"
+	.string "RENCOR cuesta 8 Partes Amarillas.\n"
+	.string "¿Te parece bien?$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_M0::
 	msgbox SnowpointCity_House2_EventScript_SNShardTutor_C0, MSGBOX_YESNO
@@ -244,35 +243,35 @@ SnowpointCity_House2_EventScript_SNShardTutor_M0::
 	end
 
 SnowpointCity_House2_EventScript_SNShardTutor_C0::
-	.string "SNORE costs 2 Red, 4 Yellow, 2 Green\n"
-	.string "Shards. Is that all right?$"
+	.string "RONQUIDO cuesta 2 Partes Rojas, 4\n"
+	.string "Amarillas y 2 Verdes. ¿Te parece bien?$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_Cancel::
-	.string "CANCEL$"
+	.string "SALIR$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_N7::
-	.string "UPROAR$"
+	.string "ALBOROTO$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_N6::
-	.string "SWIFT$"
+	.string "METEOROS$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_N5::
-	.string "LAST RESORT$"
+	.string "ÚLTIMA BAZA$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_N4::
-	.string "MAGNET RISE$"
+	.string "LEVITÓN$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_N3::
-	.string "SYNTHESIS$"
+	.string "FOTOSÍNTESIS$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_N2::
-	.string "HELPING HAND$"
+	.string "REFUERZO$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_N1::
-	.string "SPITE$"
+	.string "RENCOR$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_N0::
-	.string "SNORE$"
+	.string "RONQUIDO$"
 
 SnowpointCity_House2_EventScript_SNShardTutor_Which::
-	.string "Which move should I teach?$"
+	.string "¿Qué movimiento le enseño?$"

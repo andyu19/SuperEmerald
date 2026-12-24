@@ -39,13 +39,13 @@ Route228_House1_EventScript_SNUltimate_M2::
 	end
 
 Route228_House1_EventScript_SNUltimate_Done::
-	.string "Splendid! Use that move well.$"
+	.string "¡Espléndido! Usa bien ese movimiento.$"
 
 Route228_House1_EventScript_SNUltimate_ByeT::
-	.string "Come back anytime.$"
+	.string "Vuelve cuando quieras.$"
 
 Route228_House1_EventScript_SNUltimate_WhichMon::
-	.string "Which Pokémon should learn it?$"
+	.string "¿Qué Pokémon lo aprenderá?$"
 
 Route228_House1_EventScript_SNUltimate_M1::
 	msgbox Route228_House1_EventScript_SNUltimate_WhichMon, MSGBOX_DEFAULT
@@ -66,19 +66,19 @@ Route228_House1_EventScript_SNUltimate_M0::
 	end
 
 Route228_House1_EventScript_SNUltimate_Cancel::
-	.string "CANCEL$"
+	.string "SALIR$"
 
 Route228_House1_EventScript_SNUltimate_N2::
-	.string "HYDRO CANNON$"
+	.string "HIDROCAÑÓN$"
 
 Route228_House1_EventScript_SNUltimate_N1::
-	.string "BLAST BURN$"
+	.string "ANILLO ÍGNEO$"
 
 Route228_House1_EventScript_SNUltimate_N0::
-	.string "FRENZY PLANT$"
+	.string "PLANTA FEROZ$"
 
 Route228_House1_EventScript_SNUltimate_Which::
-	.string "Which move shall I teach?$"
+	.string "¿Qué movimiento enseño?$"
 
 Route228_House1_EventScript_SNUltimate_NotFriendly::
 	msgbox Route228_House1_EventScript_SNUltimate_Friend, MSGBOX_DEFAULT
@@ -86,30 +86,31 @@ Route228_House1_EventScript_SNUltimate_NotFriendly::
 	end
 
 Route228_House1_EventScript_SNUltimate_Friend::
-	.string "Hmm… The Pokémon at the head of your\n"
-	.string "party doesn't trust you completely\l"
-	.string "yet. Come back when your bond is\l"
-	.string "perfect.$"
+	.string "Mmm… El primer Pokémon de tu equipo\n"
+	.string "aún no confía del todo en ti.\l"
+	.string "Vuelve cuando el vínculo sea perfecto.$"
 
 Route228_House1_EventScript_SNUltimate_Hello::
-	.string "The ultimate moves! Shall I teach them\n"
-	.string "to your Pokémon? Only a fully evolved\l"
-	.string "starter Pokémon that trusts you\l"
-	.string "completely can learn them.$"
+	.string "¡Los movimientos supremos! ¿Quieres\n"
+	.string "que se los enseñe a tus Pokémon?\l"
+	.string "Solo puede aprenderlos un Pokémon\l"
+	.string "inicial en su última evolución que\l"
+	.string "confíe del todo en ti.$"
 
 Route228_House1_EventScript_PtSign1::
 	msgbox Route228_House1_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route228_House1_Text_PtSign1::
-	.string "To the POKéMON listed here, the\n"
-	.string "ultimate moves may be taught!\p"
-	.string "The blazing fire POKéMON Charizard\n"
-	.string "Typhlosion\p"
+	.string "¡A los POKéMON de esta lista se les\n"
+	.string "pueden enseñar los movimientos\l"
+	.string "supremos!\p"
+	.string "POKéMON del fuego abrasador:\n"
+	.string "Charizard Typhlosion\p"
 	.string "Blaziken Infernape\p"
-	.string "The restless water POKéMON Blastoise\n"
-	.string "Feraligatr\p"
+	.string "POKéMON del agua agitada:\n"
+	.string "Blastoise Feraligatr\p"
 	.string "Swampert Empoleon\p"
-	.string "The quiet grass POKéMON Venusaur\n"
-	.string "Meganium\p"
+	.string "POKéMON de la planta serena:\n"
+	.string "Venusaur Meganium\p"
 	.string "Sceptile Torterra$"

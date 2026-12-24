@@ -10,9 +10,9 @@ Route225_EventScript_Rodolfo::
 	end
 
 Route225_Text_RodolfoPost::
-	.string "Battling you was an eye-opener.\p"
-	.string "I learned something very important in\n"
-	.string "that short time.$"
+	.string "Luchar contigo me ha abierto los ojos.\p"
+	.string "En ese poco tiempo he aprendido\n"
+	.string "algo muy importante.$"
 
 Route225_EventScript_Rodolfo_Rematch::
 	trainerbattle_rematch TRAINER_HECTOR_SINNOH, Route225_Text_RodolfoIntro, Route225_Text_RodolfoDefeat
@@ -20,12 +20,11 @@ Route225_EventScript_Rodolfo_Rematch::
 	end
 
 Route225_Text_RodolfoDefeat::
-	.string "I see it now… I know what I lack.$"
+	.string "Ahora lo veo… Sé lo que me falta.$"
 
 Route225_Text_RodolfoIntro::
-	.string "There is something missing in the way\n"
-	.string "I battle…\p"
-	.string "I've come here to find it.$"
+	.string "A mi forma de luchar le falta algo…\p"
+	.string "He venido aquí a encontrarlo.$"
 
 Route225_EventScript_Ashlee::
 	trainerbattle_single TRAINER_TABITHA_MOSSDEEP_SINNOH, Route225_Text_AshleeIntro, Route225_Text_AshleeDefeat
@@ -35,9 +34,9 @@ Route225_EventScript_Ashlee::
 	end
 
 Route225_Text_AshleePost::
-	.string "It doesn't matter where they grow.\p"
-	.string "Pokémon can be made tougher anywhere\n"
-	.string "if you set your mind to it.$"
+	.string "No importa dónde crezcan.\p"
+	.string "Los Pokémon pueden hacerse fuertes en\n"
+	.string "cualquier parte si te lo propones.$"
 
 Route225_EventScript_Ashlee_Rematch::
 	trainerbattle_rematch TRAINER_TABITHA_MOSSDEEP_SINNOH, Route225_Text_AshleeIntro, Route225_Text_AshleeDefeat
@@ -45,12 +44,12 @@ Route225_EventScript_Ashlee_Rematch::
 	end
 
 Route225_Text_AshleeDefeat::
-	.string "Your Pokémon are so muscular. It\n"
-	.string "makes me sigh seeing them…$"
+	.string "Tus Pokémon son tan musculosos…\n"
+	.string "Suspiro solo de verlos…$"
 
 Route225_Text_AshleeIntro::
-	.string "In the embrace of Mother Nature,\n"
-	.string "people and Pokémon grow strong!$"
+	.string "¡Al abrigo de la Madre Naturaleza,\n"
+	.string "personas y Pokémon se hacen fuertes!$"
 
 Route225_EventScript_Audrey::
 	trainerbattle_single TRAINER_WALLY_VR_1_SINNOH, Route225_Text_AudreyIntro, Route225_Text_AudreyDefeat
@@ -60,8 +59,8 @@ Route225_EventScript_Audrey::
 	end
 
 Route225_Text_AudreyPost::
-	.string "I was born in the Hoenn region. I've\n"
-	.string "only just recently flown here.$"
+	.string "Nací en la región de Hoenn.\n"
+	.string "Hace muy poco que volé hasta aquí.$"
 
 Route225_EventScript_Audrey_Rematch::
 	trainerbattle_rematch TRAINER_WALLY_VR_1_SINNOH, Route225_Text_AudreyIntro, Route225_Text_AudreyDefeat
@@ -69,12 +68,12 @@ Route225_EventScript_Audrey_Rematch::
 	end
 
 Route225_Text_AudreyDefeat::
-	.string "Sheesh… I arrive in a new place, and it\n"
-	.string "turns out to be the Battle Zone…$"
+	.string "Vaya… Llego a un sitio nuevo y resulta\n"
+	.string "que es la Zona de Combate…$"
 
 Route225_Text_AudreyIntro::
-	.string "I let my bird Pokémon carry me to\n"
-	.string "wherever. And so, here I am!$"
+	.string "Dejo que mis Pokémon ave me lleven\n"
+	.string "adonde sea. ¡Y aquí estoy!$"
 
 Route225_EventScript_Daisy::
 	trainerbattle_single TRAINER_TIANA_SINNOH, Route225_Text_DaisyIntro, Route225_Text_DaisyDefeat
@@ -84,9 +83,9 @@ Route225_EventScript_Daisy::
 	end
 
 Route225_Text_DaisyPost::
-	.string "What will you do after this?\p"
-	.string "Why don't you decide for yourself? It\n"
-	.string "would be much more fun that way!$"
+	.string "¿Qué harás después de esto?\p"
+	.string "¿Por qué no lo decides tú?\n"
+	.string "¡Sería mucho más divertido!$"
 
 Route225_EventScript_Daisy_Rematch::
 	trainerbattle_rematch TRAINER_TIANA_SINNOH, Route225_Text_DaisyIntro, Route225_Text_DaisyDefeat
@@ -94,12 +93,12 @@ Route225_EventScript_Daisy_Rematch::
 	end
 
 Route225_Text_DaisyDefeat::
-	.string "After this, I will reluctantly hand\n"
-	.string "over the prize money to you…$"
+	.string "Después de esto, te entregaré a\n"
+	.string "regañadientes el dinero del premio…$"
 
 Route225_Text_DaisyIntro::
-	.string "Right after this, you will send out\n"
-	.string "your Pokémon to do battle!$"
+	.string "¡Ahora mismo vas a sacar a tus\n"
+	.string "Pokémon para luchar!$"
 
 Route225_EventScript_Geoffrey::
 	trainerbattle_single TRAINER_JANICE_SINNOH, Route225_Text_GeoffreyIntro, Route225_Text_GeoffreyDefeat
@@ -109,9 +108,9 @@ Route225_EventScript_Geoffrey::
 	end
 
 Route225_Text_GeoffreyPost::
-	.string "A Dragon Tamer champion…\p"
-	.string "I'll need to train so much more to even\n"
-	.string "come close to coming close…$"
+	.string "Un campeón Domadragón…\p"
+	.string "Tendré que entrenar muchísimo más\n"
+	.string "para acercarme siquiera…$"
 
 Route225_EventScript_Geoffrey_Rematch::
 	trainerbattle_rematch TRAINER_JANICE_SINNOH, Route225_Text_GeoffreyIntro, Route225_Text_GeoffreyDefeat
@@ -119,11 +118,13 @@ Route225_EventScript_Geoffrey_Rematch::
 	end
 
 Route225_Text_GeoffreyDefeat::
-	.string "Potential doesn't mean I can win…$"
+	.string "Tener potencial no significa que\n"
+	.string "pueda ganar…$"
 
 Route225_Text_GeoffreyIntro::
-	.string "See the potential of dragon Pokémon!\n"
-	.string "The Championship is within my sights!$"
+	.string "¡Mira el potencial de\n"
+	.string "los Pokémon dragón!\l"
+	.string "¡Tengo el Campeonato a la vista!$"
 
 Route225_EventScript_Deanna::
 	trainerbattle_single TRAINER_BRENDAN_ROUTE_119_MUDKIP_SINNOH, Route225_Text_DeannaIntro, Route225_Text_DeannaDefeat
@@ -133,9 +134,9 @@ Route225_EventScript_Deanna::
 	end
 
 Route225_Text_DeannaPost::
-	.string "How much you believe in your Pokémon…\p"
-	.string "That's a critical factor in how a\n"
-	.string "battle will turn out.$"
+	.string "Cuánto crees en tus Pokémon…\p"
+	.string "Eso es decisivo en el resultado\n"
+	.string "de un combate.$"
 
 Route225_EventScript_Deanna_Rematch::
 	trainerbattle_rematch TRAINER_BRENDAN_ROUTE_119_MUDKIP_SINNOH, Route225_Text_DeannaIntro, Route225_Text_DeannaDefeat
@@ -143,12 +144,12 @@ Route225_EventScript_Deanna_Rematch::
 	end
 
 Route225_Text_DeannaDefeat::
-	.string "I've certainly found a tough\n"
-	.string "adversary in you…$"
+	.string "Desde luego, he encontrado un\n"
+	.string "rival duro en ti…$"
 
 Route225_Text_DeannaIntro::
-	.string "Worthy opponents… The search for\n"
-	.string "them drives me to travel far.$"
+	.string "Rivales dignos…\n"
+	.string "Buscarlos me lleva a viajar muy lejos.$"
 
 Route225_EventScript_Dwayne::
 	trainerbattle_single TRAINER_VIVI_SINNOH, Route225_Text_DwayneIntro, Route225_Text_DwayneDefeat
@@ -156,19 +157,18 @@ Route225_EventScript_Dwayne::
 	end
 
 Route225_Text_DwaynePost::
-	.string "Using the Pokémon ability Pickup for\n"
-	.string "gathering dropped items is a good\l"
-	.string "thing.\p"
-	.string "I think it's ecological, even. I am\n"
-	.string "cleaning up the environment!$"
+	.string "Usar la habilidad Recogida para recoger\n"
+	.string "objetos tirados es algo bueno.\p"
+	.string "Creo que hasta es ecológico.\n"
+	.string "¡Estoy limpiando el medioambiente!$"
 
 Route225_Text_DwayneDefeat::
-	.string "Thanks much!$"
+	.string "¡Muchas gracias!$"
 
 Route225_Text_DwayneIntro::
-	.string "We go on patrol to make sure there's\n"
-	.string "nothing strange going on.\p"
-	.string "And occasionally, we battle!$"
+	.string "Patrullamos para asegurarnos de\n"
+	.string "que no pasa nada raro.\p"
+	.string "¡Y, de vez en cuando, luchamos!$"
 
 Route225_EventScript_Quinn::
 	trainerbattle_single TRAINER_SALLY_SINNOH, Route225_Text_QuinnIntro, Route225_Text_QuinnDefeat
@@ -176,27 +176,29 @@ Route225_EventScript_Quinn::
 	end
 
 Route225_Text_QuinnPost::
-	.string "I fed my gang PROTEIN, CARBOS… You\n"
-	.string "name it, I pumped 'em full of it.$"
+	.string "Le di a mi pandilla PROTEÍNA,\n"
+	.string "CARBURANTE…\l"
+	.string "Los atiborré de todo lo que hay.$"
 
 Route225_Text_QuinnDefeat::
-	.string "My bunch got schooled, and how!$"
+	.string "¡Menuda lección le has dado a mi\n"
+	.string "pandilla!$"
 
 Route225_Text_QuinnIntro::
-	.string "I've pumped up my gang till they can't\n"
-	.string "get pumped no more.\p"
-	.string "They're going to school your Pokémon!$"
+	.string "He fortalecido a mi pandilla hasta\n"
+	.string "que no se puede más.\p"
+	.string "¡Van a darles una lección a tus Pokémon!$"
 
 Route225_EventScript_PtSign1::
 	msgbox Route225_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route225_Text_PtSign1::
-	.string "Rt. 225 Fight Area$"
+	.string "Rt. 225 Área de Lucha$"
 
 Route225_EventScript_PtSign2::
 	msgbox Route225_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route225_Text_PtSign2::
-	.string "Rt. 225 Survival Area$"
+	.string "Rt. 225 Área Supervivencia$"

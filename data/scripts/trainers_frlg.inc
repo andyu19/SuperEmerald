@@ -2810,5 +2810,5 @@ SevenIsland_TanobyRuins_EventScript_CliffordRematch::
 @ spots stand as one object; with a single usable Pokemon they used to ignore the player when
 @ seen and start a 2-on-1 battle when spoken to.
 SE_Text_DoubleTrainerNeedTwo::
-	.string "We battle as a pair!\n"
-	.string "Come back with two Pokémon.$"
+	.string "¡Luchamos en pareja!\n"
+	.string "Vuelve con dos Pokémon.$"

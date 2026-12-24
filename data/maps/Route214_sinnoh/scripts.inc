@@ -10,8 +10,8 @@ Route214_EventScript_Carlos::
 	end
 
 Route214_Text_CarlosPost::
-	.string "I flipped a coin when I was ten. I\n"
-	.string "decided to live in Sinnoh then.$"
+	.string "A los diez años lancé una moneda y\n"
+	.string "decidí vivir en Sinnoh.$"
 
 Route214_EventScript_Carlos_Rematch::
 	trainerbattle_rematch TRAINER_KATELYNN_SINNOH, Route214_Text_CarlosIntro, Route214_Text_CarlosDefeat
@@ -19,14 +19,14 @@ Route214_EventScript_Carlos_Rematch::
 	end
 
 Route214_Text_CarlosDefeat::
-	.string "The coin came up tails, and like it, my\n"
-	.string "Pokémon is facedown…$"
+	.string "Ha salido cruz y, como la moneda, mi\n"
+	.string "Pokémon está boca abajo…$"
 
 Route214_Text_CarlosIntro::
-	.string "When I toss this coin, you call it.\n"
-	.string "Heads, we battle.\p"
-	.string "Tails, we battle!\p"
-	.string "Now, how will this play out, my friend?$"
+	.string "Cuando lance esta moneda, elige.\n"
+	.string "Cara, luchamos.\p"
+	.string "¡Cruz, luchamos!\p"
+	.string "A ver, ¿cómo acabará esto?$"
 
 Route214_EventScript_Douglas::
 	trainerbattle_single TRAINER_ANDREW_SINNOH, Route214_Text_DouglasIntro, Route214_Text_DouglasDefeat
@@ -34,21 +34,19 @@ Route214_EventScript_Douglas::
 	end
 
 Route214_Text_DouglasPost::
-	.string "I take pride in having Pokémon that\n"
-	.string "others don't.\p"
-	.string "Oh, I'm also proud about winning\n"
-	.string "second prize in one of Jubilife TV's\l"
-	.string "drawings.$"
+	.string "Me enorgullece tener Pokémon que\n"
+	.string "otros no tienen.\p"
+	.string "Oh, y también haber ganado el segundo\n"
+	.string "premio en un sorteo de Jubileo TV.$"
 
 Route214_Text_DouglasDefeat::
-	.string "That attack right then was\n"
-	.string "remarkable! You ought to be proud of\l"
-	.string "it!$"
+	.string "¡Ese ataque ha sido extraordinario!\n"
+	.string "¡Puedes sentir orgullo!$"
 
 Route214_Text_DouglasIntro::
-	.string "For the sake of my collection, I take\n"
-	.string "on people I know I can't beat.\p"
-	.string "That's what a Collector does.$"
+	.string "Por mi colección, me enfrento a gente\n"
+	.string "a la que sé que no puedo ganar.\p"
+	.string "Eso hace un Coleccionista.$"
 
 Route214_EventScript_Brady::
 	trainerbattle_single TRAINER_IVAN_SINNOH, Route214_Text_BradyIntro, Route214_Text_BradyDefeat
@@ -56,19 +54,19 @@ Route214_EventScript_Brady::
 	end
 
 Route214_Text_BradyPost::
-	.string "There's all kinds of trainers with all\n"
-	.string "sorts of Pokémon with them.\p"
-	.string "The more you battle, the more your\n"
-	.string "Pokédex is filled!$"
+	.string "Hay toda clase de Entrenadores con\n"
+	.string "toda clase de Pokémon.\p"
+	.string "¡Cuanto más luches, más completa\n"
+	.string "estará tu Pokédex!$"
 
 Route214_Text_BradyDefeat::
-	.string "Your Pokédex fills me with such envy,\n"
-	.string "envy, envy…$"
+	.string "Tu Pokédex me da tanta envidia,\n"
+	.string "envidia, envidia…$"
 
 Route214_Text_BradyIntro::
-	.string "What's that?!\p"
-	.string "You say you have a Pokédex? An\n"
-	.string "authentic one!$"
+	.string "¿¡Cómo!?\p"
+	.string "¿Dices que tienes una Pokédex?\n"
+	.string "¡Una auténtica!$"
 
 Route214_EventScript_Bryan::
 	trainerbattle_single TRAINER_CLAUDE_SINNOH, Route214_Text_BryanIntro, Route214_Text_BryanDefeat
@@ -76,17 +74,17 @@ Route214_EventScript_Bryan::
 	end
 
 Route214_Text_BryanPost::
-	.string "Discovery is the treasure I seek.\n"
-	.string "Collecting a lot is my life!$"
+	.string "El tesoro que busco es descubrir.\n"
+	.string "¡Coleccionar mucho es mi vida!$"
 
 Route214_Text_BryanDefeat::
-	.string "It's a challenge trying to win with\n"
-	.string "Pokémon one isn't familiar with…$"
+	.string "Es difícil ganar con Pokémon que uno no\n"
+	.string "conoce bien…$"
 
 Route214_Text_BryanIntro::
-	.string "Ah-ha! I found me a trainer!\p"
-	.string "I challenge you to battle with the\n"
-	.string "Pokémon I've found!$"
+	.string "¡Ajá! ¡He encontrado rival!\p"
+	.string "¡Te desafío a luchar contra los\n"
+	.string "Pokémon que he encontrado!$"
 
 Route214_EventScript_Ronald::
 	trainerbattle_single TRAINER_NED_SINNOH, Route214_Text_RonaldIntro, Route214_Text_RonaldDefeat
@@ -94,18 +92,18 @@ Route214_EventScript_Ronald::
 	end
 
 Route214_Text_RonaldPost::
-	.string "There are mysteries waiting for me to\n"
-	.string "investigate around the world.\p"
-	.string "This is no time to be feeling sorry for\n"
-	.string "myself.$"
+	.string "En todo el mundo hay misterios que\n"
+	.string "esperan que los investigue.\p"
+	.string "No es momento de compadecerme\n"
+	.string "de mí mismo.$"
 
 Route214_Text_RonaldDefeat::
-	.string "Gasp… One more… Gasp… It's like I\n"
-	.string "went on a diet…$"
+	.string "Uf… Uno más… Uf… Es como si\n"
+	.string "estuviera a dieta…$"
 
 Route214_Text_RonaldIntro::
-	.string "I travel all over the world in search\n"
-	.string "of mysteries.$"
+	.string "Viajo por todo el mundo en busca\n"
+	.string "de misterios.$"
 
 Route214_EventScript_Jamal::
 	trainerbattle_single TRAINER_DALE_SINNOH, Route214_Text_JamalIntro, Route214_Text_JamalDefeat
@@ -113,17 +111,17 @@ Route214_EventScript_Jamal::
 	end
 
 Route214_Text_JamalPost::
-	.string "If you're trying to find the Pokémon\n"
-	.string "you want, you need to go everywhere!\p"
-	.string "Not just east and west, either. South\n"
-	.string "and north are important, too!$"
+	.string "Para encontrar el Pokémon que quieres,\n"
+	.string "¡tienes que ir a todas partes!\p"
+	.string "Y no solo al este y al oeste.\n"
+	.string "¡El norte y el sur también importan!$"
 
 Route214_Text_JamalDefeat::
-	.string "But they're rare Pokémon!$"
+	.string "¡Pero si son Pokémon raros!$"
 
 Route214_Text_JamalIntro::
-	.string "To find my favorite Pokémon, I'll go\n"
-	.string "east, west, or any which way!$"
+	.string "¡Para encontrar mi Pokémon favorito\n"
+	.string "iré al este, al oeste o adonde sea!$"
 
 Route214_EventScript_Devon::
 	trainerbattle_single TRAINER_NOLAN_SINNOH, Route214_Text_DevonIntro, Route214_Text_DevonDefeat
@@ -131,15 +129,15 @@ Route214_EventScript_Devon::
 	end
 
 Route214_Text_DevonPost::
-	.string "There are so many kinds of Pokémon. I\n"
-	.string "can't decide which one to pamper.$"
+	.string "Hay tantas especies de Pokémon…\n"
+	.string "No sé a cuál mimar.$"
 
 Route214_Text_DevonDefeat::
-	.string "Wow, is that right?$"
+	.string "Vaya, ¿es verdad eso?$"
 
 Route214_Text_DevonIntro::
-	.string "Oh? A little kid like you is going to\n"
-	.string "teach me about Pokémon?$"
+	.string "¿Oh? ¿Con lo joven que eres me vas a\n"
+	.string "enseñar tú sobre Pokémon?$"
 
 Route214_EventScript_Mitchell::
 	trainerbattle_single TRAINER_BARNY_SINNOH, Route214_Text_MitchellIntro, Route214_Text_MitchellDefeat
@@ -149,8 +147,8 @@ Route214_EventScript_Mitchell::
 	end
 
 Route214_Text_MitchellPost::
-	.string "Is it possible to become more powerful\n"
-	.string "by understanding Pokémon?$"
+	.string "¿Es posible tener más poder si se\n"
+	.string "comprende a los Pokémon?$"
 
 Route214_EventScript_Mitchell_Rematch::
 	trainerbattle_rematch TRAINER_BARNY_SINNOH, Route214_Text_MitchellIntro, Route214_Text_MitchellDefeat
@@ -158,11 +156,11 @@ Route214_EventScript_Mitchell_Rematch::
 	end
 
 Route214_Text_MitchellDefeat::
-	.string "Defeating you will be no easy matter.$"
+	.string "Vencerte no será tarea fácil.$"
 
 Route214_Text_MitchellIntro::
-	.string "I'd sensed the presence of a trainer\n"
-	.string "for a while. It was you!$"
+	.string "Hacía rato que notaba la presencia\n"
+	.string "de alguien. ¡Eras tú!$"
 
 Route214_EventScript_Abigail::
 	trainerbattle_single TRAINER_WADE_SINNOH, Route214_Text_AbigailIntro, Route214_Text_AbigailDefeat
@@ -172,8 +170,8 @@ Route214_EventScript_Abigail::
 	end
 
 Route214_Text_AbigailPost::
-	.string "You might be tough, but let down your\n"
-	.string "guard at your own risk!$"
+	.string "Quizá tengas fuerza, ¡pero no\n"
+	.string "bajes la guardia!$"
 
 Route214_EventScript_Abigail_Rematch::
 	trainerbattle_rematch TRAINER_WADE_SINNOH, Route214_Text_AbigailIntro, Route214_Text_AbigailDefeat
@@ -181,11 +179,11 @@ Route214_EventScript_Abigail_Rematch::
 	end
 
 Route214_Text_AbigailDefeat::
-	.string "My plan to spook you didn't go over\n"
-	.string "well at all.$"
+	.string "Mi plan para asustarte no ha salido\n"
+	.string "nada bien.$"
 
 Route214_Text_AbigailIntro::
-	.string "There! Behind you!$"
+	.string "¡Ahí! ¡Detrás de ti!$"
 
 Route214_EventScript_SNHoneyTree::
 	lock
@@ -229,11 +227,11 @@ Route214_EventScript_PtSign1::
 	end
 
 Route214_Text_PtSign1::
-	.string "Rt. 214 Veilstone City$"
+	.string "Rt. 214 Ciudad Rocavelo$"
 
 Route214_EventScript_PtSign2::
 	msgbox Route214_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route214_Text_PtSign2::
-	.string "Rt. 214 Lake Valor$"
+	.string "Rt. 214 Lago Valor$"

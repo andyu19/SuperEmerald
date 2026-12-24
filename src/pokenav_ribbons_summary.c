@@ -40,7 +40,7 @@ enum
 #define MON_SPRITE_X_OFF -32
 #define MON_SPRITE_Y     104
 
-static const u8 gText_RibbonsF700[] = _("RIBBONS {DYNAMIC 0}");
+static const u8 gText_RibbonsF700[] = _("CINTAS {DYNAMIC 0}");
 
 struct Pokenav_RibbonsSummaryList
 {
@@ -148,9 +148,9 @@ struct
 
 static const u8 *const sSELeagueRibbonNames[][2] =
 {
-    {COMPOUND_STRING("JOHTO LEAGUE"),  COMPOUND_STRING("CHAMPION RIBBON")},
-    {COMPOUND_STRING("KANTO LEAGUE"),  COMPOUND_STRING("CHAMPION RIBBON")},
-    {COMPOUND_STRING("SINNOH LEAGUE"), COMPOUND_STRING("CHAMPION RIBBON")},
+    {COMPOUND_STRING("LIGA DE JOHTO"),  COMPOUND_STRING("CINTA CAMPEÓN")},
+    {COMPOUND_STRING("LIGA DE KANTO"),  COMPOUND_STRING("CINTA CAMPEÓN")},
+    {COMPOUND_STRING("LIGA DE SINNOH"), COMPOUND_STRING("CINTA CAMPEÓN")},
 };
 
 static const u16 sRibbonIcons1_Pal[] = INCGFX_U16("graphics/pokenav/ribbons/icons1.pal", ".gbapal");

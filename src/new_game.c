@@ -216,7 +216,7 @@ void NewGameInitData(void)
     // copied the rival name into a local buffer first; on a new save that name is not terminated
     // and overflowed the stack, resetting the game after Birch's intro.)
     {
-        static const u8 sText_Blue[] = _("BLUE");
+        static const u8 sText_Blue[] = _("AZUL");
         StringCopy(gSaveBlock1Ptr->rivalName, sText_Blue);
     }
     ResetMiniGamesRecords();

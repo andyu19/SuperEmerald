@@ -791,89 +791,89 @@ static const u8 *GetWorldHint(u32 region)
     {
     case WORLD_HOENN:
         if (!FlagGet(FLAG_SYS_GAME_CLEAR))
-            return COMPOUND_STRING("Earn Hoenn's eight Gym Badges.\nThen challenge the Pokémon League.");
+            return COMPOUND_STRING("Consigue las ocho Medallas de Hoenn.\nLuego, desafía a la Liga Pokémon.");
         if (!FlagGet(FLAG_SE_HEARD_NORMAN_EPILOGUE)
          && FlagGet(FLAG_SE_KANTO_CHAMPION)
          && VarGet(VAR_SE_ROCKET_QUEST) >= 7
          && VarGet(VAR_SE_GALACTIC_QUEST) >= 9
          && HasTrainerBeenFought(TRAINER_SE_RED))
-            return COMPOUND_STRING("Visit Norman in Petalburg. He wants\nto hear about your journey.");
+            return COMPOUND_STRING("Visita a Norman en Petalia. Quiere\nque le cuentes tu viaje.");
         if (!SeIsShipRouteOpen(SE_PORT_SLATEPORT, SE_PORT_OLIVINE))
-            return COMPOUND_STRING("Ask Norman at Petalburg Gym\nfor a ticket to Olivine.");
+            return COMPOUND_STRING("Pide a Norman, en su Gimnasio,\nun ticket a Olivo.");
         if (FlagGet(FLAG_SE_JOHTO_LEAGUE_CLEARED))
-            return COMPOUND_STRING("Visit the Battle Frontier, or sail\nfrom Slateport to another region.");
-        return COMPOUND_STRING("Sail from Slateport Harbor to Johto.\nAsk the sailor for Olivine.");
+            return COMPOUND_STRING("Ve al Frente Batalla o zarpa\nde Portual a otra región.");
+        return COMPOUND_STRING("Zarpa del puerto de Portual a Johto.\nPregunta al marinero por Olivo.");
     case WORLD_JOHTO:
         if (!SeIsShipRouteOpen(SE_PORT_SLATEPORT, SE_PORT_OLIVINE))
-            return COMPOUND_STRING("After the Hoenn League, visit Norman\nat Petalburg Gym for the Johto Ticket.");
+            return COMPOUND_STRING("Tras la Liga de Hoenn, pide a Norman\nen su Gimnasio el Ticket Johto.");
         if (!FlagGet(FLAG_SE_JOHTO_LEAGUE_CLEARED))
-            return COMPOUND_STRING("Earn Johto's eight Gym Badges.\nThen challenge the Indigo League.");
+            return COMPOUND_STRING("Consigue las ocho Medallas de Johto.\nLuego, desafía a la Liga Añil.");
         switch (VarGet(VAR_SE_ROCKET_QUEST))
         {
-        case 0: return COMPOUND_STRING("Kanto is open from Olivine Port.\nCheck Slowpoke Well for Team Rocket.");
-        case 1: return COMPOUND_STRING("Find Petrel at the Lake of Rage.");
-        case 2: return COMPOUND_STRING("Find Ariana in Goldenrod Underground.");
-        case 3: return COMPOUND_STRING("Find Archer at Goldenrod Radio Tower.");
-        case 4: return COMPOUND_STRING("Enter the Rocket hideout under\nMahogany Town's souvenir shop.");
+        case 0: return COMPOUND_STRING("Ve a Kanto desde el puerto de Olivo.\nBusca Rockets en el Pozo Slowpoke.");
+        case 1: return COMPOUND_STRING("Busca a Petrel en el Lago de la Furia.");
+        case 2: return COMPOUND_STRING("Busca a Atenea en el Subterráneo\nde Trigal.");
+        case 3: return COMPOUND_STRING("Busca a Atlas en la Torre Radio\nde Trigal.");
+        case 4: return COMPOUND_STRING("Entra en la guarida Rocket, bajo la\ntienda de recuerdos de Caoba.");
         case 5:
             if (!SeIsShipRouteOpen(SE_PORT_VERMILION, SE_PORT_SEVII))
-                return COMPOUND_STRING("Ask Bill at Cerulean Cape for a pass\nto reach Team Rocket on Five Island.");
-            return COMPOUND_STRING("Follow Team Rocket to the warehouse\non Five Island in the Sevii Islands.");
-        case 6: return COMPOUND_STRING("Find Giovanni below the Game Corner\nin Celadon City.");
+                return COMPOUND_STRING("Pide a Bill, en Cabo Celeste, un pase\npara llegar a Isla Quinta.");
+            return COMPOUND_STRING("Sigue al Team Rocket al almacén de\nIsla Quinta, en las Islas Sete.");
+        case 6: return COMPOUND_STRING("Busca a Giovanni bajo el Casino\nde Ciudad Azulona.");
         default:
             if (!FlagGet(FLAG_SE_SILPH_GIFT) || FlagGet(FLAG_SE_GIOVANNI_REWARD_PENDING))
-                return COMPOUND_STRING("The Rocket case is closed. Visit the\nSilph Co. president in Saffron City.");
-            return COMPOUND_STRING("Team Rocket is gone for good. Sail\nto Kanto or Sinnoh to explore more.");
+                return COMPOUND_STRING("Caso Rocket cerrado. Visita al\npresidente de Silph en Azafrán.");
+            return COMPOUND_STRING("Adiós al Team Rocket. Zarpa a Kanto\no a Sinnoh para explorar más.");
         }
     case WORLD_KANTO:
         if (!SeIsShipRouteOpen(SE_PORT_OLIVINE, SE_PORT_VERMILION))
-            return COMPOUND_STRING("Win the Johto League first. Then sail\nfrom Olivine to Vermilion.");
+            return COMPOUND_STRING("Gana primero la Liga de Johto.\nLuego, zarpa de Olivo a Carmín.");
         if (VarGet(VAR_SE_KANTO_ARRIVAL) != 2)
-            return COMPOUND_STRING("Meet Prof. Oak at Vermilion Harbor.");
+            return COMPOUND_STRING("Ve a ver al Prof. Oak al puerto\nde Carmín.");
         if (!FlagGet(FLAG_SE_KANTO_COMPLETE))
-            return COMPOUND_STRING("Earn Kanto's eight Gym Badges\nto unlock the Indigo League rematch.");
+            return COMPOUND_STRING("Consigue las ocho Medallas de Kanto\npara la revancha de la Liga Añil.");
         if (!FlagGet(FLAG_SE_KANTO_CHAMPION))
-            return COMPOUND_STRING("Return to Indigo Plateau for the\nKanto League rematch.");
+            return COMPOUND_STRING("Vuelve a la Meseta Añil para la\nrevancha de la Liga de Kanto.");
         if (!HasTrainerBeenFought(TRAINER_SE_RED))
-            return COMPOUND_STRING("Visit Prof. Oak in Pallet Town, or\nlook for Red at the top of Mt. Silver.");
+            return COMPOUND_STRING("Ve a ver al Prof. Oak a Paleta o busca\na Rojo en el Monte Plateado.");
         if (!FlagGet(FLAG_SFR_RECEIVED_SINNOH_STARTER) || !FlagGet(FLAG_SFR_RECEIVED_SHINY_CHARM))
-            return COMPOUND_STRING("Visit Prof. Oak in Pallet Town\nfor his Kanto champion rewards.");
-        return COMPOUND_STRING("You've beaten Red at Mt. Silver.\nExplore Cerulean Cave next.");
+            return COMPOUND_STRING("Ve a ver al Prof. Oak a Pueblo Paleta\npor tus premios de Kanto.");
+        return COMPOUND_STRING("Venciste a Rojo en Monte Plateado.\nAhora, explora la Cueva Celeste.");
     case WORLD_SINNOH:
         if (!FlagGet(FLAG_SE_JOHTO_LEAGUE_CLEARED) && !SeIsShipRouteOpen(SE_PORT_OLIVINE, SE_PORT_CANALAVE))
-            return COMPOUND_STRING("Win the Johto League to unlock\nProf. Birch's invitation to Sinnoh.");
+            return COMPOUND_STRING("Gana la Liga de Johto y el Prof.\nAbedul te invitará a Sinnoh.");
         if (!SeIsShipRouteOpen(SE_PORT_OLIVINE, SE_PORT_CANALAVE))
-            return COMPOUND_STRING("Ask Prof. Birch at his Littleroot lab\nfor the Canalave Ticket.");
+            return COMPOUND_STRING("Pide al Prof. Abedul, en Villa Raíz,\nel Ticket Canal.");
         if (!FlagGet(FLAG_SE_RECEIVED_SINNOH_STARTER))
-            return COMPOUND_STRING("Sail to Canalave, then visit Prof.\nRowan in Sandgem Town.");
+            return COMPOUND_STRING("Zarpa a Canal y visita al Prof.\nSerbal en Pueblo Arena.");
         if (!FlagGet(FLAG_SE_SINNOH_LEAGUE_CLEARED))
-            return COMPOUND_STRING("Earn Sinnoh's eight Gym Badges.\nThen challenge the Pokémon League.");
+            return COMPOUND_STRING("Consigue las ocho Medallas de Sinnoh.\nLuego, desafía a la Liga Pokémon.");
         switch (VarGet(VAR_SE_GALACTIC_QUEST))
         {
-        case 0: return COMPOUND_STRING("Meet Looker in Veilstone City.");
-        case 1: return COMPOUND_STRING("Find Mars at Lake Verity.");
-        case 2: return COMPOUND_STRING("Find Jupiter at Lake Acuity.");
-        case 3: return COMPOUND_STRING("Find Saturn at Lake Valor.");
-        case 4: return COMPOUND_STRING("Find Charon in Veilstone's\nGalactic Warehouse.");
-        case 5: return COMPOUND_STRING("Report back to Looker in Veilstone.");
-        case 6: return COMPOUND_STRING("Visit the old Galactic Building\nin Eterna City.");
-        case 7: return COMPOUND_STRING("Find Cyrus at Galactic HQ\nin Veilstone City.");
-        case 8: return COMPOUND_STRING("Tell Looker in Veilstone that\nCyrus has given up.");
+        case 0: return COMPOUND_STRING("Reúnete con Handsome en Rocavelo.");
+        case 1: return COMPOUND_STRING("Busca a Venus en el Lago Veraz.");
+        case 2: return COMPOUND_STRING("Busca a Ceres en el Lago Agudeza.");
+        case 3: return COMPOUND_STRING("Busca a Saturno en el Lago Valor.");
+        case 4: return COMPOUND_STRING("Busca a Plutón en el almacén\nGalaxia de Rocavelo.");
+        case 5: return COMPOUND_STRING("Informa a Handsome en Rocavelo.");
+        case 6: return COMPOUND_STRING("Visita el antiguo Edificio Galaxia\nde Ciudad Vetusta.");
+        case 7: return COMPOUND_STRING("Busca a Helio en la sede Galaxia\nde Ciudad Rocavelo.");
+        case 8: return COMPOUND_STRING("Dile a Handsome, en Rocavelo, que\nHelio se ha rendido.");
         default:
             if (FlagGet(FLAG_SE_CYRUS_REWARD_PENDING))
-                return COMPOUND_STRING("Looker has your reward.\nFind him in Veilstone City.");
-            return COMPOUND_STRING("The Galactic case is closed.\nVisit the Battle Zone or Pal Park.");
+                return COMPOUND_STRING("Handsome tiene tu recompensa.\nBúscalo en Ciudad Rocavelo.");
+            return COMPOUND_STRING("Caso Galaxia cerrado. Visita la Zona\nCombate o el Parque Compi.");
         }
     default:
         if (!SeIsShipRouteOpen(SE_PORT_OLIVINE, SE_PORT_VERMILION))
-            return COMPOUND_STRING("Reach Kanto after the Johto League\nto unlock the ferry to the islands.");
+            return COMPOUND_STRING("Llega a Kanto tras la Liga de Johto\npara usar el ferri a las islas.");
         if (!SeIsShipRouteOpen(SE_PORT_VERMILION, SE_PORT_SEVII))
-            return COMPOUND_STRING("Ask Bill for a Rainbow Pass at\nCerulean Cape, north of Cerulean.");
+            return COMPOUND_STRING("Pide a Bill el Iris-Ticket en Cabo\nCeleste, al norte de Celeste.");
         if (VarGet(VAR_SE_ROCKET_QUEST) == 5)
-            return COMPOUND_STRING("Look for Proton in the old\nRocket Warehouse on Five Island.");
+            return COMPOUND_STRING("Busca a Protón en el viejo\nAlmacén Rocket de Isla Quinta.");
         if (VarGet(VAR_SE_ROCKET_QUEST) == 6)
-            return COMPOUND_STRING("Take the ferry back to Vermilion.\nGiovanni is hiding in Celadon.");
-        return COMPOUND_STRING("The Seagallop leaves from Vermilion.\nChoose an island at the harbor.");
+            return COMPOUND_STRING("Vuelve a Carmín en el ferri.\nGiovanni se esconde en Azulona.");
+        return COMPOUND_STRING("El Surcamar sale de Carmín.\nElige una isla en el puerto.");
     }
 }
 
@@ -934,10 +934,10 @@ static u32 LoopedTask_ToggleWorldHint(s32 taskState)
     DrawTextBorderOuter(id, 1, 4);
     FillWindowPixelBuffer(id, PIXEL_FILL(1));
     PutWindowTilemap(id);
-    AddTextPrinterParameterized(id, FONT_NARROW, COMPOUND_STRING("Next step"), 5, 1, TEXT_SKIP_DRAW, NULL);
+    AddTextPrinterParameterized(id, FONT_NARROW, COMPOUND_STRING("Próximo paso"), 5, 1, TEXT_SKIP_DRAW, NULL);
     AddTextPrinterParameterized(id, FONT_NORMAL, GetWorldHint(menu->worldSel), 5, 15, TEXT_SKIP_DRAW, NULL);
     CopyWindowToVram(id, COPYWIN_FULL);
-    PrintHelpBarString(COMPOUND_STRING("{SELECT_BUTTON}CLOSE HINT"));
+    PrintHelpBarString(COMPOUND_STRING("{SELECT_BUTTON}CERRAR PISTA"));
     return LT_INC_AND_PAUSE;
 }
 
@@ -1390,10 +1390,10 @@ static void PrintRegionMapHelpBar(u32 textId)
     if (textId == HELPBAR_MAP_ZOOMED_OUT || textId == HELPBAR_MAP_ZOOMED_OUT_CANFLY)
         StringAppend(str, COMPOUND_STRING("{A_BUTTON}ZOOM "));
     else if (textId == HELPBAR_MAP_ZOOMED_IN || textId == HELPBAR_MAP_ZOOMED_IN_CANFLY)
-        StringAppend(str, COMPOUND_STRING("{A_BUTTON}FULL "));
-    StringAppend(str, card == SE_CARD_SHIPS ? COMPOUND_STRING("{SELECT_BUTTON}SHIPS") : COMPOUND_STRING("{SELECT_BUTTON}REMATCH"));
+        StringAppend(str, COMPOUND_STRING("{A_BUTTON}TODO "));
+    StringAppend(str, card == SE_CARD_SHIPS ? COMPOUND_STRING("{SELECT_BUTTON}FERRI") : COMPOUND_STRING("{SELECT_BUTTON}REVANCHA"));
     if (textId == HELPBAR_MAP_ZOOMED_OUT_CANFLY || textId == HELPBAR_MAP_ZOOMED_IN_CANFLY || textId == HELPBAR_MAP_NO_ZOOM_CANFLY)
-        StringAppend(str, COMPOUND_STRING(" {R_BUTTON}FLY"));
+        StringAppend(str, COMPOUND_STRING(" {R_BUTTON}VUELO"));
     PrintHelpBarString(str);
 }
 
@@ -1404,9 +1404,9 @@ void UpdateRegionMapHelpBarText(void)
     if (sSeCardShown)
     {
         if (SeGetPokenavCardType(regionMap->mapSecId) == SE_CARD_SHIPS)
-            PrintHelpBarString(COMPOUND_STRING("SHIPS {SELECT_BUTTON}CLOSE"));
+            PrintHelpBarString(COMPOUND_STRING("FERRI {SELECT_BUTTON}CERRAR"));
         else
-            PrintHelpBarString(COMPOUND_STRING("TODAY {SELECT_BUTTON}CLOSE"));
+            PrintHelpBarString(COMPOUND_STRING("HOY {SELECT_BUTTON}CERRAR"));
         return;
     }
 

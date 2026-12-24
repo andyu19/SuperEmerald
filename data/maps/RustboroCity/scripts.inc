@@ -1015,278 +1015,276 @@ RustboroCity_EventScript_Boy1::
 	end
 
 RustboroCity_Text_WeShortenItToDevon:
-	.string "The Devon Corporation…\n"
-	.string "We all just shorten it to Devon.\p"
-	.string "That company makes all sorts of\n"
-	.string "convenient products.$"
+	.string "Devon Sociedad Anónima…\n"
+	.string "Todos la llamamos Devon a secas.\p"
+	.string "Esa empresa fabrica todo tipo de\n"
+	.string "productos útiles.$"
 
 RustboroCity_Text_SneakyLookingManWentAroundCorner:
-	.string "Hm? A sneaky-looking man?\p"
-	.string "Come to think of it, yes, a shady-\n"
-	.string "looking guy went around the corner.$"
+	.string "¿Hum? ¿Un hombre con pinta\n"
+	.string "sospechosa?\p"
+	.string "Ahora que lo dices, sí, un tipo con mala\n"
+	.string "pinta se fue por esa esquina.$"
 
 RustboroCity_Text_HaveYouChallengedGym:
-	.string "Have you taken the Pokémon gym\n"
-	.string "challenge?\p"
-	.string "When you get that shiny gym badge\n"
-	.string "in hand, I guess trainers begin to\l"
-	.string "realize what is required of them.$"
+	.string "¿Has aceptado el reto del Gimnasio\n"
+	.string "Pokémon?\p"
+	.string "Creo que cuando tienes en la mano esa\n"
+	.string "reluciente medalla, empiezas a entender\l"
+	.string "lo que se espera de un Entrenador.$"
 
 RustboroCity_Text_HeyThatsRustborosGymBadge:
-	.string "Hey, that's Rustboro's gym badge!\p"
-	.string "Out of all the Pokémon gym badges,\n"
-	.string "Rustboro's is the coolest, I'd say.$"
+	.string "¡Eh, esa es la medalla del Gimnasio\n"
+	.string "de Férrica!\p"
+	.string "De todas las medallas de Gimnasio,\n"
+	.string "diría que la de Férrica es la más chula.$"
 
 RustboroCity_Text_YoureNewAroundHere:
-	.string "Oh? Who might you be?\n"
-	.string "You're a new face around these parts.\p"
-	.string "Have you just transferred into the\n"
-	.string "Pokémon trainer's SCHOOL?$"
+	.string "¿Oh? ¿Y tú quién eres?\n"
+	.string "No te había visto por aquí.\p"
+	.string "¿Acabas de entrar en la ESCUELA de\n"
+	.string "Entrenadores Pokémon?$"
 
 RustboroCity_Text_GymLeaderIsntEasyWithFire:
-	.string "I challenged the gym leader, but…\p"
-	.string "It's not going to be easy winning with\n"
-	.string "my FIRE-type Pokémon…\p"
-	.string "FIRE-type Pokémon don't match up\n"
-	.string "well against ROCK-type Pokémon…$"
+	.string "Desafié a la Líder del Gimnasio, pero…\p"
+	.string "No va a ser fácil ganar con mis\n"
+	.string "Pokémon de tipo FUEGO…\p"
+	.string "Los Pokémon de tipo FUEGO no se llevan\n"
+	.string "bien con los de tipo ROCA…$"
 
 RustboroCity_Text_MrBrineyWalksInTheTunnel:
-	.string "The old sailor Mr. Briney lives in\n"
-	.string "a cottage by the sea.\p"
-	.string "He goes for walks in the tunnel every\n"
-	.string "so often.$"
+	.string "El viejo marinero Sr.\n"
+	.string "Arenque vive en una casita junto al mar.\p"
+	.string "De vez en cuando sale a pasear\n"
+	.string "por el túnel.$"
 
 RustboroCity_Text_MrBrineyLovesPeeko:
-	.string "The old sailor Mr. Briney lives in\n"
-	.string "a cottage by the sea.\p"
-	.string "He said he was going shopping in\n"
-	.string "Slateport for his pet, Peeko.\p"
-	.string "That old sea dog, he must really love\n"
-	.string "that Peeko.$"
+	.string "El viejo marinero Sr.\n"
+	.string "Arenque vive en una casita junto al mar.\p"
+	.string "Dijo que iba a ir de compras a Portual\n"
+	.string "para su mascota, Peeko.\p"
+	.string "Ese viejo lobo de mar debe de querer\n"
+	.string "muchísimo a Peeko.$"
 
 RustboroCity_Text_WowYouHavePokemon:
-	.string "Wow, you have Pokémon with you, too.\p"
-	.string "When I get bigger, I'm going to go\n"
-	.string "places with Pokémon, too.$"
+	.string "Vaya, tú también llevas Pokémon.\p"
+	.string "Cuando sea mayor, yo también viajaré\n"
+	.string "con Pokémon.$"
 
 RustboroCity_Text_CatchRarePokemonIfIGoToSchool:
-	.string "POKéMON TRAINER'S SCHOOL!\p"
-	.string "If I go to this school, will I be able\n"
-	.string "to catch rare POKéMON easily?$"
+	.string "¡ESCUELA DE ENTRENADORES POKéMON!\p"
+	.string "Si voy a esta escuela, ¿podré atrapar\n"
+	.string "Pokémon raros fácilmente?$"
 
 RustboroCity_Text_PokemonCanChangeLookFromExp:
-	.string "If a Pokémon gains experience in\n"
-	.string "battles, it can sometimes change in\l"
-	.string "the way it looks.$"
+	.string "Si un Pokémon gana experiencia\n"
+	.string "en los combates, a veces puede\l"
+	.string "cambiar de aspecto.$"
 
 RustboroCity_Text_PokemonChangeShape:
-	.string "A Pokémon changes shape?\n"
-	.string "If one did that, I would be shocked!$"
+	.string "¿Que un Pokémon cambia de forma? ¡Si lo\n"
+	.string "viera, me llevaría un susto tremendo!$"
 
 RustboroCity_Text_TradePokemonGrowFast:
-	.string "A Pokémon you get in a trade from\n"
-	.string "someone grows fast.\p"
-	.string "But if you don't have certain gym\n"
-	.string "badges, it may not obey you…$"
+	.string "Un Pokémon que consigues por\n"
+	.string "intercambio crece rápido.\p"
+	.string "Pero si no tienes ciertas medallas de\n"
+	.string "Gimnasio, puede que no te obedezca…$"
 
 RustboroCity_Text_OutOfTheWay:
-	.string "Get out!\n"
-	.string "Out of the way!$"
+	.string "¡Fuera! ¡Quita de en medio!$"
 
 RustboroCity_Text_WaitDontTakeMyGoods:
-	.string "Wait! Pleeeaaase!\p"
-	.string "Don't take my GOODS!$"
+	.string "¡Espera! ¡Por favooor!\p"
+	.string "¡No te lleves mis PIEZAS!$"
 
 RustboroCity_Text_HelpMeIWasRobbed:
-	.string "Oh, it's you!\p"
-	.string "You're that fantastic trainer who\n"
-	.string "helped me in Petalburg Woods!\p"
-	.string "Help me! I was robbed by Team Aqua!\n"
-	.string "I have to get the DEVON GOODS back!\p"
-	.string "If I don't…\n"
-	.string "I'm going to be in serious trouble.$"
+	.string "¡Oh, eres tú!\p"
+	.string "¡La persona fantástica que me ayudó\n"
+	.string "en el Bosque Petalia!\p"
+	.string "¡Ayúdame! ¡El Equipo Aqua me ha robado!\n"
+	.string "¡Tengo que recuperar las PIEZAS DEVON!\p"
+	.string "Si no… me voy a meter en un buen lío.$"
 
 RustboroCity_Text_ShadyCharacterTookOffTowardsTunnel:
-	.string "That shady character, I think he took\n"
-	.string "off towards the tunnel over there.$"
+	.string "Ese tipo sospechoso…\n"
+	.string "Creo que se fue hacia el túnel de allí.$"
 
 RustboroCity_Text_YouGotItThankYou:
-	.string "Oh! How did it go?\n"
-	.string "The DEVON GOODS?\p"
-	.string "You did!\n"
-	.string "You got them back!\p"
-	.string "You really are a great trainer!\p"
-	.string "I know! As my thanks, I'll give you\n"
-	.string "another Great Ball!$"
+	.string "¡Oh! ¿Cómo ha ido? ¿Y las PIEZAS DEVON?\p"
+	.string "¡Lo has conseguido!\n"
+	.string "¡Las has recuperado!\p"
+	.string "¡Entrenas Pokémon de maravilla!\p"
+	.string "¡Ya sé! ¡Como agradecimiento,\n"
+	.string "te daré otra Super Ball!$"
 
 RustboroCity_Text_YoureLoadedWithItems:
-	.string "You're loaded with items.\n"
-	.string "I can't give you this Great Ball.$"
+	.string "Llevas demasiados objetos.\n"
+	.string "No puedo darte esta Super Ball.$"
 
 RustboroCity_Text_PleaseComeWithMe:
-	.string "Excuse me, please!\n"
-	.string "Please come with me!$"
+	.string "¡Disculpa, por favor! ¡Ven conmigo!$"
 
 RustboroCity_Text_MayHiLetsRegister:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hi, {PLAYER}{KUN}!\p"
-	.string "You had a MATCH CALL feature put\n"
-	.string "on your PokéNav!\p"
-	.string "Let's register each other so we can\n"
-	.string "contact one another anytime!\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh, hola, {PLAYER}{KUN}!\p"
+	.string "¡Te han puesto la función AGENDA\n"
+	.string "en el PokéNav!\p"
+	.string "¡Registrémonos para poder contactar\n"
+	.string "cuando queramos!\p"
 	.string "… … … … … …$"
 
 RustboroCity_Text_RegisteredMay:
-	.string "Registered May\n"
-	.string "in the PokéNav.$"
+	.string "Has registrado a Aura en el PokéNav.$"
 
 RustboroCity_Text_MayPassedBrineyWantToBattle:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, by the way, I passed\n"
-	.string "Mr. Briney in Petalburg Woods.\p"
-	.string "I guess he's on his way home to his\n"
-	.string "cottage by the sea.\p"
-	.string "How's your Pokédex coming along,\n"
-	.string "{PLAYER}{KUN}? Mine's looking pretty decent!\p"
-	.string "So…\n"
-	.string "How about a little battle?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, por cierto, me he cruzado con\n"
+	.string "el Sr. Arenque en el Bosque Petalia.\p"
+	.string "Supongo que volvía a su casita\n"
+	.string "junto al mar.\p"
+	.string "¿Cómo va tu Pokédex, {PLAYER}{KUN}?\n"
+	.string "¡La mía va bastante bien!\p"
+	.string "Así que… ¿Qué tal un combatito?$"
 
 RustboroCity_Text_MayOhHaventRaisedPokemonEnough:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, what's the matter?\p"
-	.string "Haven't you caught or raised your\n"
-	.string "Pokémon very much?\p"
-	.string "That's not very good for a trainer!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, ¿qué pasa?\p"
+	.string "¿No has atrapado ni entrenado\n"
+	.string "mucho a tus Pokémon?\p"
+	.string "¡Eso no está nada bien para un\n"
+	.string "Entrenador!$"
 
 RustboroCity_Text_MayWantToBattle:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So, what do you think?\n"
-	.string "How about a little battle here?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bueno, ¿qué te parece?\n"
+	.string "¿Un combatito aquí mismo?$"
 
 RustboroCity_Text_MayImNotGoingToLose:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You just became a trainer,\n"
-	.string "{PLAYER}{KUN}. I'm not going to lose!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Acabas de empezar como\n"
+	.string "Entrenador, {PLAYER}{KUN}. ¡No pienso perder!$"
 
 RustboroCity_Text_MayDefeat:
-	.string "Yikes!\n"
-	.string "You're better than I expected!$"
+	.string "¡Ay! ¡Eres mejor de lo que esperaba!$"
 
 RustboroCity_Text_MayMrBrineyHint:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, by the way, Mr. Briney, who\n"
-	.string "I just passed…\p"
-	.string "{PLAYER}{KUN}, you just moved here so you\n"
-	.string "might not know this, but Mr. Briney\l"
-	.string "was once a revered seafarer.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, por cierto, el Sr.\n"
+	.string "Arenque, con quien me acabo de cruzar…\p"
+	.string "{PLAYER}{KUN}, como acabas de mudarte\n"
+	.string "quizá no lo sepas, pero el Sr.\l"
+	.string "Arenque fue un marinero muy respetado.$"
 
 RustboroCity_Text_BrendanHiLetsRegister:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hey, {PLAYER}!\p"
-	.string "You had a MATCH CALL feature put\n"
-	.string "on your PokéNav! Cool!\p"
-	.string "Let's register each other so we can\n"
-	.string "get in touch anytime!\p"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh, eh, {PLAYER}!\p"
+	.string "¡Te han puesto la función AGENDA\n"
+	.string "en el PokéNav! ¡Genial!\p"
+	.string "¡Registrémonos para poder hablar\n"
+	.string "cuando queramos!\p"
 	.string "… … … … … …$"
 
 RustboroCity_Text_RegisteredBrendan:
-	.string "Registered Brendan\n"
-	.string "in the PokéNav.$"
+	.string "Has registrado a Bruno en el PokéNav.$"
 
 RustboroCity_Text_BrendanPassedBrineyWantToBattle:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} By the way, {PLAYER}, I walked\n"
-	.string "by Mr. Briney in Petalburg Woods.\p"
-	.string "I bet he was on his way home to his\n"
-	.string "cottage by the sea.\p"
-	.string "{PLAYER}, how's your Pokédex?\n"
-	.string "Have you filled in any pages yet?\p"
-	.string "Mine rules.\p"
-	.string "Want to have a battle to test how\n"
-	.string "far you've progressed?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Por cierto, {PLAYER},\n"
+	.string "me he cruzado con el Sr.\l"
+	.string "Arenque en el Bosque Petalia.\p"
+	.string "Seguro que volvía a su casita\n"
+	.string "junto al mar.\p"
+	.string "{PLAYER}, ¿cómo va tu Pokédex?\n"
+	.string "¿Has rellenado ya alguna página?\p"
+	.string "La mía va genial.\p"
+	.string "¿Quieres un combate para ver cuánto\n"
+	.string "has avanzado?$"
 
 RustboroCity_Text_BrendanNoConfidenceInPokemon:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What's the matter? Don't have\n"
-	.string "any confidence in your Pokémon?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué pasa?\n"
+	.string "¿No confías en tus Pokémon?$"
 
 RustboroCity_Text_BrendanWantToBattle:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What's up?\n"
-	.string "Want to have a battle with me?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué tal?\n"
+	.string "¿Quieres combatir conmigo?$"
 
 RustboroCity_Text_BrendanIWontGoEasy:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I know you just became\n"
-	.string "a trainer, but I won't go easy!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ya sé que acabas de\n"
+	.string "empezar como Entrenadora,\l"
+	.string "¡pero no te lo pondré fácil!$"
 
 RustboroCity_Text_BrendanDefeat:
-	.string "Hmm…\n"
-	.string "You're pretty good.$"
+	.string "Hum… Eres bastante buena.$"
 
 RustboroCity_Text_BrendanMrBrineyHint:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} By the way, you know\n"
-	.string "Mr. Briney? The guy I just passed?\p"
-	.string "I bet you didn't know this, since you\n"
-	.string "just moved here, {PLAYER}, but\l"
-	.string "Mr. Briney was once a great sailor.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Por cierto, ¿conoces al Sr.\n"
+	.string "Arenque? ¿El hombre con el que me\l"
+	.string "acabo de cruzar?\p"
+	.string "Seguro que no lo sabías, porque\n"
+	.string "acabas de mudarte, {PLAYER}, pero el Sr.\l"
+	.string "Arenque fue un gran marinero.$"
 
 RustboroCity_Text_TunnelNearingCompletion:
-	.string "“Timesaving tunnel nearing\n"
-	.string "completion!”\p"
-	.string "…Is what it says on the sign, but\n"
-	.string "there's also a big “X” splashed\l"
-	.string "across it in red paint…$"
+	.string "“¡El túnel que te ahorrará tiempo,\n"
+	.string "casi terminado!”\p"
+	.string "… Eso dice el cartel, pero también tiene\n"
+	.string "una gran “X” pintada encima en rojo…$"
 
 RustboroCity_Text_DevonCorpSign:
-	.string "Devon Corporation\p"
-	.string "“For all your living needs, we make\n"
-	.string "it all.”$"
+	.string "Devon S.A.\p"
+	.string "“Para todo lo que necesites,\n"
+	.string "lo fabricamos todo.”$"
 
 RustboroCity_Text_GymSign:
-	.string "Rustboro City POKéMON GYM\n"
-	.string "Leader: Roxanne\p"
-	.string "“The ROCK-loving honors student!”$"
+	.string "GIMNASIO POKéMON de Ciudad Férrica\n"
+	.string "Líder: Petra\p"
+	.string "“¡La alumna ejemplar amante de\n"
+	.string "las ROCAS!”$"
 
 RustboroCity_Text_DevonCorpBranchOfficeSign:
-	.string "Devon Corp. BRANCH OFFICE\p"
-	.string "“Access limited to Devon employees\n"
-	.string "and authorized personnel.”$"
+	.string "OFICINA DE Devon S.A.\p"
+	.string "“Acceso solo para empleados de Devon\n"
+	.string "y personal autorizado.”$"
 
 RustboroCity_Text_CitySign:
-	.string "Rustboro City\p"
-	.string "“The city probing the integration of\n"
-	.string "nature and science.”$"
+	.string "Ciudad Férrica\p"
+	.string "“La ciudad que explora la unión de\n"
+	.string "naturaleza y ciencia.”$"
 
 RustboroCity_Text_TrainersSchoolSign:
-	.string "POKéMON TRAINER'S SCHOOL\p"
-	.string "“We'll teach you anything about\n"
-	.string "POKéMON!”$"
+	.string "ESCUELA DE ENTRENADORES POKéMON\p"
+	.string "“¡Te enseñamos todo sobre los\n"
+	.string "Pokémon!”$"
 
 RustboroCity_Text_CuttersHouse:
-	.string "CUTTER'S HOUSE$"
+	.string "CASA DEL CORTADOR$"
 
 RustboroCity_Text_DevelopedNewPokenavFeature:
-	.string "I've been developing an added feature\n"
-	.string "for the PokéNav…\p"
-	.string "And it turned out great!\p"
-	.string "{PLAYER}, may I see that PokéNav?\n"
-	.string "The one our PRESIDENT gave you?$"
+	.string "He estado desarrollando una función\n"
+	.string "nueva para el PokéNav…\p"
+	.string "¡Y ha quedado genial!\p"
+	.string "{PLAYER}, ¿me dejas ver ese PokéNav?\n"
+	.string "¿El que te dio nuestro PRESIDENTE?$"
 
 RustboroCity_Text_AddedMatchCallPleaseCallMrStone:
-	.string "There you go, {PLAYER}!\p"
-	.string "I added a new feature named\n"
-	.string "MATCH CALL to your PokéNav.\p"
-	.string "Using the MATCH CALL feature,\n"
-	.string "you can chat with people who have\l"
-	.string "been registered in your PokéNav.\p"
-	.string "{PLAYER}, our PRESIDENT STONE should\n"
-	.string "be registered in your PokéNav.\p"
-	.string "Test it out.\n"
-	.string "Please give our PRESIDENT a call.$"
+	.string "¡Listo, {PLAYER}!\p"
+	.string "He añadido a tu PokéNav una función\n"
+	.string "nueva llamada AGENDA.\p"
+	.string "Con la AGENDA puedes charlar con las\n"
+	.string "personas que tengas registradas\l"
+	.string "en tu PokéNav.\p"
+	.string "{PLAYER}, nuestro PRESIDENTE\n"
+	.string "PEÑAS debería estar registrado\l"
+	.string "en tu PokéNav.\p"
+	.string "Pruébala. Llama a nuestro PRESIDENTE,\n"
+	.string "por favor.$"
 
 RustboroCity_Text_PleaseSelectPokenav:
-	.string "Please select the PokéNav.$"
+	.string "Selecciona el PokéNav, por favor.$"
 
 RustboroCity_Text_IdBetterGetBackToWork:
-	.string "Okay, I'd better get back to work.\n"
-	.string "Please take care, {PLAYER}!$"
+	.string "Bueno, será mejor que vuelva al trabajo.\n"
+	.string "¡Cuídate, {PLAYER}!$"
 
 RustboroCity_Text_YouCanHave2On2Battle:
-	.string "Did you know this?\p"
-	.string "You can have a 2-on-2 battle even\n"
-	.string "if you're not with another trainer.\p"
-	.string "If you catch the eyes of two trainers\n"
-	.string "when you have two or more Pokémon,\l"
-	.string "they'll both challenge you.\p"
-	.string "Don't you think it'd be cool if you\n"
-	.string "could beat two trainers by yourself?$"
+	.string "¿Sabías esto?\p"
+	.string "Puedes tener un combate de 2 contra 2\n"
+	.string "aunque no vayas con otro Entrenador.\p"
+	.string "Si cruzas la mirada con dos\n"
+	.string "Entrenadores cuando llevas dos\l"
+	.string "Pokémon o más, te desafiarán a la vez.\p"
+	.string "¿No sería genial ganar a dos\n"
+	.string "Entrenadores sin ayuda?$"

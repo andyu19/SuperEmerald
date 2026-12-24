@@ -31,39 +31,38 @@ PacifidlogTown_House3_EventScript_Girl::
 	end
 
 PacifidlogTown_House3_Text_WillingToTradeIt:
-	.string "Check out this {STR_VAR_2}!\p"
-	.string "It's the {STR_VAR_2} that I caught\n"
-	.string "yesterday to celebrate my birthday!\p"
-	.string "Oh, I can see that you want it!\n"
-	.string "After all, it's priceless!\p"
-	.string "I'll tell you what. I might be willing\n"
-	.string "to trade it for a {STR_VAR_1}.$"
+	.string "¡Mira este {STR_VAR_2}!\p"
+	.string "¡Es el {STR_VAR_2} que capturé ayer\n"
+	.string "para celebrar mi cumpleaños!\p"
+	.string "¡Oh, ya veo que lo quieres!\n"
+	.string "¡Es que no tiene precio!\p"
+	.string "Te diré qué. Quizá te lo cambie por\n"
+	.string "un {STR_VAR_1}.$"
 
 PacifidlogTown_House3_Text_ItsSubtlyDifferentThankYou:
-	.string "Oh, so this is a {STR_VAR_1}?\p"
-	.string "It's sort of like a {STR_VAR_2},\n"
-	.string "and yet it's subtly different.\p"
-	.string "Thank you!$"
+	.string "Oh, ¿así que esto es un {STR_VAR_1}?\p"
+	.string "Se parece un poco a un {STR_VAR_2},\n"
+	.string "pero es sutilmente distinto.\p"
+	.string "¡Gracias!$"
 
 PacifidlogTown_House3_Text_WontAcceptAnyLessThanRealMon:
-	.string "No, no, no! I won't accept any\n"
-	.string "less than a real {STR_VAR_1}!$"
+	.string "¡No, no, no! ¡No aceptaré nada que no\n"
+	.string "sea un {STR_VAR_1} de verdad!$"
 
 PacifidlogTown_House3_Text_NotDesperateOrAnything:
-	.string "Oh, so you're not going to go through\n"
-	.string "with this?\p"
-	.string "That's cool. I'm not desperate to make\n"
-	.string "a trade or anything.$"
+	.string "Oh, ¿al final no quieres hacerlo?\p"
+	.string "No pasa nada. No estoy desesperado\n"
+	.string "por hacer un intercambio ni nada.$"
 
 PacifidlogTown_House3_Text_ReallyWantedToGetBagon:
-	.string "I know I could go looking for one\n"
-	.string "on my own, but…\p"
-	.string "But I really wanted to get a Bagon\n"
-	.string "that another trainer caught…$"
+	.string "Sé que podría ir a buscar uno por\n"
+	.string "mi cuenta, pero…\p"
+	.string "De verdad quería un Bagon capturado\n"
+	.string "por otra persona…$"
 
 PacifidlogTown_House3_Text_IsThatAPokedex:
-	.string "Is that a Pokédex?\p"
-	.string "Did you get to meet a lot of different\n"
-	.string "Pokémon?\p"
-	.string "I wish I was like you.$"
+	.string "¿Eso es una Pokédex?\p"
+	.string "¿Has conocido a muchos Pokémon\n"
+	.string "distintos?\p"
+	.string "Ojalá fuera como tú.$"
 

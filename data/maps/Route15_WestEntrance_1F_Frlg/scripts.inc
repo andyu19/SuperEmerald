@@ -6,7 +6,8 @@ Route15_WestEntrance_1F_EventScript_Guard::
 	end
 
 Route15_WestEntrance_1F_Text_OaksAideCameByHere::
-	.string "Are you the kid who's working on\n"
-	.string "a Pokédex?\p"
-	.string "Prof. Oak's AIDE came by here.$"
+	.string "¿Eres quien está completando la\n"
+	.string "Pokédex?\p"
+	.string "Ha pasado por aquí el AYUDANTE\n"
+	.string "del Prof. Oak.$"
 

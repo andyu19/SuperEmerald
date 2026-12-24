@@ -8,16 +8,16 @@ LostTower_3F_EventScript_Leonard::
 	end
 
 LostTower_3F_Text_LeonardPost::
-	.string "The desire to do battle lingers on…\p"
-	.string "Do such spirits of Pokémon still roam\n"
-	.string "within these walls?$"
+	.string "El deseo de luchar persiste…\p"
+	.string "¿Aún vagan entre estos muros los\n"
+	.string "espíritus de esos Pokémon?$"
 
 LostTower_3F_Text_LeonardDefeat::
-	.string "Hunh?! What was I just doing?!$"
+	.string "¿¡Eh!? ¿¡Qué estaba haciendo!?$"
 
 LostTower_3F_Text_LeonardIntro::
-	.string "I can't explain it… Being here compels\n"
-	.string "me to battle!$"
+	.string "No sé explicarlo…\n"
+	.string "¡Este sitio me empuja a luchar!$"
 
 LostTower_3F_EventScript_Kirby::
 	trainerbattle_single TRAINER_TIMOTHY_3_SINNOH, LostTower_3F_Text_KirbyIntro, LostTower_3F_Text_KirbyDefeat
@@ -25,19 +25,19 @@ LostTower_3F_EventScript_Kirby::
 	end
 
 LostTower_3F_Text_KirbyPost::
-	.string "I'm not doing my Pokémon any favors by\n"
-	.string "ruining its memory like this…\p"
-	.string "I can't be wallowing around forever. I\n"
-	.string "gotta move on and turn the page.$"
+	.string "No le hago ningún favor a mi Pokémon\n"
+	.string "empañando así su recuerdo…\p"
+	.string "No puedo hundirme para siempre.\n"
+	.string "Tengo que pasar página.$"
 
 LostTower_3F_Text_KirbyDefeat::
-	.string "Gwaaaaaah!$"
+	.string "¡Buaaaaaah!$"
 
 LostTower_3F_Text_KirbyIntro::
-	.string "My Pokémon were taken from me… Team\n"
-	.string "Galactic did it…\p"
-	.string "Ever since, I've never forgiven their\n"
-	.string "faces…$"
+	.string "Se llevaron a mis Pokémon…\n"
+	.string "Fue el Equipo Galaxia…\p"
+	.string "Desde entonces no he perdonado\n"
+	.string "a esa gente…$"
 
 @ Super Emerald: these stairs are plain cave floor in the Sinnoh tileset, so their warps never
 @ fired (the upper floors could not be reached by them). A trigger on the stairs warps instead.

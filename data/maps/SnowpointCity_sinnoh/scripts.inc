@@ -15,7 +15,7 @@ SnowpointCity_EventScript_FerrySailor::
 	end
 
 SnowpointCity_Text_LetsSetSail::
-	.string "Aye, aye, then! Let's set sail!$"
+	.string "¡A la orden! ¡Zarpemos!$"
 
 SnowpointCity_EventScript_FerryNo::
 	msgbox SnowpointCity_Text_PtNpc1, MSGBOX_DEFAULT
@@ -23,14 +23,14 @@ SnowpointCity_EventScript_FerryNo::
 	end
 
 SnowpointCity_Text_PtNpc1::
-	.string "There is nothing exceptional here.\n"
-	.string "That makes Snowpoint unique.\p"
-	.string "There's nothing exceptional about me.\n"
-	.string "That's what makes me stand out!$"
+	.string "Aquí no hay nada excepcional.\n"
+	.string "Eso hace única a Puntaneva.\p"
+	.string "Yo no tengo nada excepcional.\n"
+	.string "¡Eso es lo que me hace destacar!$"
 
 SnowpointCity_Text_SailToBattleZone::
-	.string "What is it? Do you want to sail to the\n"
-	.string "Fight Area?$"
+	.string "¿Qué hay? ¿Quieres zarpar hacia el\n"
+	.string "Área de Lucha?$"
 
 SnowpointCity_EventScript_FerryNotYet::
 	msgbox SnowpointCity_Text_GreatTrainer, MSGBOX_DEFAULT
@@ -38,10 +38,9 @@ SnowpointCity_EventScript_FerryNotYet::
 	end
 
 SnowpointCity_Text_GreatTrainer::
-	.string "A great trainer recognized by the\n"
-	.string "Pokémon League…\p"
-	.string "I look forward to carrying someone like\n"
-	.string "that on this ship!$"
+	.string "Alguien reconocido por la Liga Pokémon…\p"
+	.string "¡Ojalá pueda llevar a una persona\n"
+	.string "así en este barco!$"
 
 SnowpointCity_EventScript_PtNpc2::
 	lock
@@ -51,11 +50,11 @@ SnowpointCity_EventScript_PtNpc2::
 	end
 
 SnowpointCity_Text_PtNpc2_0::
-	.string "Brrr… This snowbound town is always\n"
-	.string "freezing cold.\p"
-	.string "But the spirits of the trainers and\n"
-	.string "their Pokémon burn hot and bright.\p"
-	.string "Especially the gym leader.$"
+	.string "Brrr… En esta ciudad nevada siempre\n"
+	.string "hace un frío que pela.\p"
+	.string "Pero el espíritu de los Entrenadores\n"
+	.string "y sus Pokémon arde con fuerza.\p"
+	.string "Sobre todo el de la Líder del Gimnasio.$"
 
 SnowpointCity_EventScript_PtNpc3::
 	lock
@@ -65,8 +64,8 @@ SnowpointCity_EventScript_PtNpc3::
 	end
 
 SnowpointCity_Text_PtNpc3_0::
-	.string "Your scarf looks nice and warm. I wish I\n"
-	.string "had one like it.$"
+	.string "Tu bufanda parece muy calentita.\n"
+	.string "Ojalá yo tuviera una igual.$"
 
 @ Super Emerald: she stands in front of the right half of the temple door. After letting the
 @ player pass she steps aside (once per visit), so the door is clear on both tiles.
@@ -102,10 +101,10 @@ SnowpointCity_Movement_PtNpc4StepLeft:
 	step_end
 
 SnowpointCity_Text_PtNpc4::
-	.string "Only the chosen may enter the\n"
-	.string "Snowpoint Temple.\p"
-	.string "…You're the champion from Hoenn?\n"
-	.string "Then you may pass. Take care inside.$"
+	.string "Solo quienes han sido elegidos pueden\n"
+	.string "entrar en el Templo Puntaneva.\p"
+	.string "…¿Ganaste la Liga de Hoenn? Entonces\n"
+	.string "puedes pasar. Ten cuidado ahí dentro.$"
 
 SnowpointCity_EventScript_PtNpc5::
 	lock
@@ -115,35 +114,36 @@ SnowpointCity_EventScript_PtNpc5::
 	end
 
 SnowpointCity_Text_PtNpc5_0::
-	.string "Candice is teaching me about Pokémon.\p"
-	.string "She says I have to start by making\n"
-	.string "friends with Pokémon.$"
+	.string "Inverna me está enseñando cosas\n"
+	.string "de los Pokémon.\p"
+	.string "Dice que hay que empezar por hacerse\n"
+	.string "amigo de ellos.$"
 
 SnowpointCity_EventScript_SNPtSNOWPOINTNPCM::
 	msgbox SnowpointCity_EventScript_SNPtSNOWPOINTNPCM_Text, MSGBOX_NPC
 	end
 
 SnowpointCity_EventScript_SNPtSNOWPOINTNPCM_Text::
-	.string "Pokémon are said to have dragged\n"
-	.string "Snowpoint City here.\p"
-	.string "The Snowpoint Temple is their resting\n"
-	.string "place, they say.\p"
-	.string "I want to take a look around in the\n"
-	.string "Snowpoint Temple.\p"
-	.string "But only really tough trainers are\n"
-	.string "allowed inside.$"
+	.string "Dicen que unos Pokémon arrastraron\n"
+	.string "Ciudad Puntaneva hasta aquí.\p"
+	.string "Y que descansan en el Templo\n"
+	.string "Puntaneva.\p"
+	.string "Me gustaría echar un vistazo al templo.\p"
+	.string "Pero solo dejan entrar a Entrenadores\n"
+	.string "muy fuertes.$"
 
 SnowpointCity_EventScript_PtSign1::
 	msgbox SnowpointCity_Text_PtSign1, MSGBOX_SIGN
 	end
 
 SnowpointCity_Text_PtSign1::
-	.string "Snowpoint City City of Snow$"
+	.string "Ciudad Puntaneva La ciudad de la nieve$"
 
 SnowpointCity_EventScript_PtSign2::
 	msgbox SnowpointCity_Text_PtSign2, MSGBOX_SIGN
 	end
 
 SnowpointCity_Text_PtSign2::
-	.string "Snowpoint City POKéMON GYM LEADER:\n"
-	.string "Candice The Diamond Dust Girl!$"
+	.string "GIMNASIO POKéMON de Ciudad Puntaneva\n"
+	.string "LÍDER: Inverna ¡La chica del polvo\l"
+	.string "de diamante!$"

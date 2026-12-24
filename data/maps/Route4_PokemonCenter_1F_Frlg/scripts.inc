@@ -147,56 +147,55 @@ Route4_PokemonCenter_1F_EventScript_Newspaper::
 	end
 
 Route4_PokemonCenter_1F_Text_CanHaveSixMonsWithYou::
-	.string "Okay, set six Poké Balls in my\n"
-	.string "belt…\p"
-	.string "Yeah, that'll do it. At most, you\n"
-	.string "can have six Pokémon with you.$"
+	.string "Vale, seis Poké Balls en el cinturón…\p"
+	.string "Sí, con eso basta.\n"
+	.string "Como mucho puedes llevar seis Pokémon.$"
 
 Route4_PokemonCenter_1F_Text_TeamRocketAttacksCerulean::
-	.string "Team Rocket used to attack Cerulean\n"
-	.string "citizens all the time…\p"
-	.string "Thankfully, those days are over.\n"
-	.string "They're hardly in the news anymore.$"
+	.string "El Team Rocket antes atacaba a la\n"
+	.string "gente de Celeste cada dos por tres…\p"
+	.string "Por suerte, eso se acabó.\n"
+	.string "Ya casi no salen en las noticias.$"
 
 Route4_PokemonCenter_1F_Text_LaddieBuyMagikarpForJust500::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Man:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello there, laddie!\n"
-	.string "Have I got a deal just for you!\p"
-	.string "I'll let you have a secret Pokémon\n"
-	.string "- a Magikarp - for just ¥500!\p"
-	.string "So, you'll buy it, am I right?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hombre:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola!\n"
+	.string "¡Tengo una oferta para ti!\p"
+	.string "¡Te vendo un Pokémon secreto,\n"
+	.string "un Magikarp, por solo 500 ¥!\p"
+	.string "¿A que lo compras?$"
 
 Route4_PokemonCenter_1F_Text_SweetieBuyMagikarpForJust500::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Man:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello there, sweetie pie!\n"
-	.string "Have I got a deal just for you!\p"
-	.string "I'll let you have a secret Pokémon\n"
-	.string "- a Magikarp - for just ¥500!\p"
-	.string "So, you'll buy it, am I right?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hombre:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, bonita!\n"
+	.string "¡Tengo una oferta para ti!\p"
+	.string "¡Te vendo un Pokémon secreto,\n"
+	.string "un Magikarp, por solo 500 ¥!\p"
+	.string "¿A que lo compras?$"
 
 Route4_PokemonCenter_1F_Text_PaidOutrageouslyForMagikarp::
-	.string "{PLAYER} paid an outrageous ¥500\n"
-	.string "and bought the Magikarp…$"
+	.string "{PLAYER} pagó la barbaridad de 500 ¥\n"
+	.string "y compró el Magikarp…$"
 
 Route4_PokemonCenter_1F_Text_OnlyDoingThisAsFavorToYou::
-	.string "No? You say no? I'm only doing this\n"
-	.string "as a favor to you!$"
+	.string "¿No? ¿Dices que no?\n"
+	.string "¡Si te estoy haciendo un favor!$"
 
 Route4_PokemonCenter_1F_Text_NoRoomForMorePokemon::
-	.string "There's no more room for any more\n"
-	.string "Pokémon, it looks like.$"
+	.string "Parece que ya no te caben más\n"
+	.string "Pokémon.$"
 
 Route4_PokemonCenter_1F_Text_YoullNeedMoreMoney::
-	.string "You'll need more money than that!$"
+	.string "¡Necesitas más dinero!$"
 
 Route4_PokemonCenter_1F_Text_IDontGiveRefunds::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Man:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, I don't give refunds.\n"
-	.string "You knew what you were getting!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hombre:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No devuelvo el dinero.\n"
+	.string "¡Ya sabías lo que comprabas!$"
 
 Route4_PokemonCenter_1F_Text_ShouldStoreMonsUsingPC::
-	.string "Sometimes, you'll have too many\n"
-	.string "Pokémon with you to add any more.\p"
-	.string "In that case, you should just\n"
-	.string "store some using any PC.$"
+	.string "A veces llevarás demasiados Pokémon\n"
+	.string "y no cabrán más.\p"
+	.string "En ese caso, guarda algunos en\n"
+	.string "cualquier PC.$"
 
 Route4_PokemonCenter_1F_Text_ItsANewspaper::
-	.string "It's a newspaper.$"
+	.string "Es un periódico.$"
 

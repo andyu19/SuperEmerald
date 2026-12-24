@@ -34,24 +34,25 @@ MauvilleCity_PokemonCenter_1F_EventScript_Youngster::
 	end
 
 MauvilleCity_PokemonCenter_1F_Text_ManOverThereSaysWeirdThings:
-	.string "That man over there, he says weird\n"
-	.string "things!\p"
-	.string "He's funny in a weird way.\n"
-	.string "I doubt I'll forget about him!$"
+	.string "¡Ese hombre de ahí dice cosas\n"
+	.string "muy raras!\p"
+	.string "Es gracioso de una forma rara.\n"
+	.string "¡Dudo que me olvide de él!$"
 
 MauvilleCity_PokemonCenter_1F_Text_MyDataUpdatedFromRecordCorner:
-	.string "Prof. Birch got a letter from a\n"
-	.string "professor in Sinnoh, far to the north.\p"
-	.string "Prof. Rowan, I think. He studies\n"
-	.string "how Pokémon evolve.\p"
-	.string "Sinnoh is so far away… I wonder\n"
-	.string "what Pokémon live there.$"
+	.string "El Prof. Abedul recibió una carta de un\n"
+	.string "profesor de Sinnoh, muy al norte.\p"
+	.string "El Prof. Serbal, creo.\n"
+	.string "Estudia cómo evolucionan los Pokémon.\p"
+	.string "Sinnoh está tan lejos…\n"
+	.string "Me pregunto qué Pokémon vivirán allí.$"
 
 MauvilleCity_PokemonCenter_1F_Text_RecordCornerSoundsFun:
-	.string "I came to Hoenn on business from\n"
-	.string "Goldenrod City, in Johto.\p"
-	.string "No ships sail there from Hoenn yet,\n"
-	.string "so I had to take the long way.\p"
-	.string "I hear Slateport's new ferry might\n"
-	.string "sail to Olivine City someday.$"
+	.string "Vine a Hoenn por negocios desde\n"
+	.string "Ciudad Trigal, en Johto.\p"
+	.string "Todavía no hay barcos de Hoenn\n"
+	.string "hasta allí, así que tuve que dar\l"
+	.string "un buen rodeo.\p"
+	.string "He oído que el nuevo ferry de Portual\n"
+	.string "quizá viaje algún día a Ciudad Olivo.$"
 

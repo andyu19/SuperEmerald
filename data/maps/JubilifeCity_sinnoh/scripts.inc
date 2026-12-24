@@ -6,36 +6,36 @@ JubilifeCity_EventScript_PtNpc1::
 	end
 
 JubilifeCity_Text_PtNpc1::
-	.string "When you walk with your Pokémon, they\n"
-	.string "gradually grow friendlier.$"
+	.string "Al caminar con tus Pokémon,\n"
+	.string "se vuelven cada vez más amistosos.$"
 
 JubilifeCity_EventScript_PtNpc2::
 	msgbox JubilifeCity_Text_PtNpc2, MSGBOX_NPC
 	end
 
 JubilifeCity_Text_PtNpc2::
-	.string "Hiya, where'd you come from?\p"
+	.string "Hola, ¿de dónde vienes?\p"
 	.string "…\p"
-	.string "Hoenn, huh… That's really far away!\n"
-	.string "You came by ship?\p"
-	.string "Jubilife City is a big place, so it\n"
-	.string "might be a bit of a shock to you.$"
+	.string "Hoenn, ¿eh…? ¡Eso está lejísimos!\n"
+	.string "¿Has venido en barco?\p"
+	.string "Ciudad Jubileo es muy grande,\n"
+	.string "así que quizá te impresione un poco.$"
 
 JubilifeCity_EventScript_PtNpc3::
 	msgbox JubilifeCity_Text_PtNpc3, MSGBOX_NPC
 	end
 
 JubilifeCity_Text_PtNpc3::
-	.string "The trainers' SCHOOL is where I\n"
-	.string "learned everything I know!$"
+	.string "¡Todo lo que sé lo aprendí en la\n"
+	.string "ESCUELA de Entrenadores!$"
 
 JubilifeCity_EventScript_PtNpc4::
 	msgbox JubilifeCity_Text_PtNpc4, MSGBOX_NPC
 	end
 
 JubilifeCity_Text_PtNpc4::
-	.string "Did you see me on TV? I was in an\n"
-	.string "interview!$"
+	.string "¿Me has visto en la tele?\n"
+	.string "¡Me hicieron una entrevista!$"
 
 JubilifeCity_EventScript_PtNpc5::
 	lock
@@ -47,11 +47,11 @@ JubilifeCity_EventScript_PtNpc5::
 	end
 
 JubilifeCity_Text_PtNpc5_Yes::
-	.string "Ah, I see! You are knowledgeable!\p"
-	.string "I imagine you wouldn't see the need to\n"
-	.string "visit the trainers' School, then.\p"
-	.string "But do visit if you have the time. You\n"
-	.string "may discover something new!$"
+	.string "¡Ah, ya veo! ¡Sabes mucho!\p"
+	.string "Supongo que entonces no necesitas\n"
+	.string "visitar la Escuela de Entrenadores.\p"
+	.string "Pero pásate si tienes tiempo.\n"
+	.string "¡Quizá descubras algo nuevo!$"
 
 JubilifeCity_EventScript_PtNpc5_No::
 	msgbox JubilifeCity_Text_PtNpc5_No, MSGBOX_DEFAULT
@@ -59,14 +59,14 @@ JubilifeCity_EventScript_PtNpc5_No::
 	end
 
 JubilifeCity_Text_PtNpc5_No::
-	.string "Oh, you're not knowledgeable… But not\n"
-	.string "to worry!\p"
-	.string "There's the trainers' School.\p"
-	.string "The school will teach you the basics\n"
-	.string "of Pokémon.$"
+	.string "Oh, no sabes mucho… ¡Pero tranquilidad!\p"
+	.string "Para eso está la Escuela de\n"
+	.string "Entrenadores.\p"
+	.string "Allí te enseñarán lo básico sobre\n"
+	.string "los Pokémon.$"
 
 JubilifeCity_Text_PtNpc5::
-	.string "Hello, trainer! Do you know much about\n"
+	.string "¡Muy buenas! ¿Sabes mucho de\n"
 	.string "Pokémon?$"
 
 JubilifeCity_EventScript_PtNpc6::
@@ -74,9 +74,9 @@ JubilifeCity_EventScript_PtNpc6::
 	end
 
 JubilifeCity_Text_PtNpc6::
-	.string "OK, set six Poké Balls in my belt…\p"
-	.string "Yeah, that'll do it. At most, you can\n"
-	.string "have six Pokémon with you.$"
+	.string "Bien, seis Poké Balls en el cinturón…\p"
+	.string "Sí, así está bien.\n"
+	.string "Como mucho puedes llevar seis Pokémon.$"
 
 JubilifeCity_EventScript_PtNpc7::
 	lock
@@ -88,11 +88,10 @@ JubilifeCity_EventScript_PtNpc7::
 	end
 
 JubilifeCity_Text_PtNpc7::
-	.string "Jubilife City's built on land they\n"
-	.string "carved out of a mountain.\p"
-	.string "The people and Pokémon of Oreburgh\n"
-	.string "CITY helped out with that\l"
-	.string "undertaking.$"
+	.string "Ciudad Jubileo se construyó en un\n"
+	.string "terreno excavado en la montaña.\p"
+	.string "La gente y los Pokémon de CIUDAD\n"
+	.string "Pirita ayudaron en la obra.$"
 
 JubilifeCity_EventScript_PtNpc7_SNVar0::
 	msgbox JubilifeCity_Text_PtNpc7_SNVar0, MSGBOX_DEFAULT
@@ -100,48 +99,48 @@ JubilifeCity_EventScript_PtNpc7_SNVar0::
 	end
 
 JubilifeCity_Text_PtNpc7_SNVar0::
-	.string "Hello! Let me ask you, have you paid a\n"
-	.string "visit to the TV station?\p"
-	.string "If you've never been, you owe it to\n"
-	.string "yourself to make the trip.\p"
-	.string "And, if you've been there before, it\n"
-	.string "never hurts to visit again.\p"
-	.string "After all, you can be a star! Or at\n"
-	.string "least dream of being one!$"
+	.string "¡Hola! Oye, ¿has visitado ya la\n"
+	.string "cadena de televisión?\p"
+	.string "Si nunca has ido, no puedes perdértela.\p"
+	.string "Y, si ya has estado, volver nunca\n"
+	.string "viene mal.\p"
+	.string "¡Al fin y al cabo, puedes ser una\n"
+	.string "estrella! ¡O al menos soñar con ello!$"
 
 JubilifeCity_EventScript_PtNpc8::
 	msgbox JubilifeCity_Text_PtNpc8, MSGBOX_NPC
 	end
 
 JubilifeCity_Text_PtNpc8::
-	.string "Want to battle? Just kidding! I'm\n"
-	.string "waiting for a friend.$"
+	.string "¿Quieres luchar? ¡Es broma!\n"
+	.string "Estoy esperando a un amigo.$"
 
 JubilifeCity_EventScript_PtNpc9::
 	msgbox JubilifeCity_Text_PtNpc9, MSGBOX_NPC
 	end
 
 JubilifeCity_Text_PtNpc9::
-	.string "Trading Pokémon means connecting\n"
-	.string "with friends, both old and new.\p"
-	.string "That's awesome!$"
+	.string "Intercambiar Pokémon es conectar con\n"
+	.string "tus amigos, viejos y nuevos.\p"
+	.string "¡Es genial!$"
 
 JubilifeCity_EventScript_PtNpc10::
 	msgbox JubilifeCity_Text_PtNpc10, MSGBOX_NPC
 	end
 
 JubilifeCity_Text_PtNpc10::
-	.string "I'm trading Pokémon with my buddy!$"
+	.string "¡Estoy intercambiando Pokémon\n"
+	.string "con mi colega!$"
 
 JubilifeCity_EventScript_PtNpc11::
 	msgbox JubilifeCity_Text_PtNpc11, MSGBOX_NPC
 	end
 
 JubilifeCity_Text_PtNpc11::
-	.string "I made my Pokémon hold an item before\n"
-	.string "trading it.\p"
-	.string "That will make the other trainer\n"
-	.string "double happy!$"
+	.string "Le he dado un objeto a mi Pokémon\n"
+	.string "antes de intercambiarlo.\p"
+	.string "¡Así la otra persona se alegrará\n"
+	.string "el doble!$"
 
 JubilifeCity_EventScript_Clown1::
 	lock
@@ -162,12 +161,12 @@ JubilifeCity_EventScript_ClownRight::
 	end
 
 JubilifeCity_Text_ClownRight2::
-	.string "Collect all three COUPONS and\n"
-	.string "bring them to the president of the\l"
-	.string "PokéNav COMPANY's Sinnoh branch!$"
+	.string "¡Reúne los tres CUPONES y llévaselos\n"
+	.string "al presidente de la sucursal de la\l"
+	.string "COMPAÑÍA PokéNav en Sinnoh!$"
 
 JubilifeCity_Text_ClownRight::
-	.string "Correct! Here's your COUPON!$"
+	.string "¡Correcto! ¡Aquí tienes tu CUPÓN!$"
 
 JubilifeCity_EventScript_ClownWrong::
 	msgbox JubilifeCity_Text_ClownWrong, MSGBOX_DEFAULT
@@ -175,14 +174,14 @@ JubilifeCity_EventScript_ClownWrong::
 	end
 
 JubilifeCity_Text_ClownWrong::
-	.string "Ooh, so close! Think it over and\n"
-	.string "try again!$"
+	.string "¡Uy, casi! ¡Piénsalo bien y vuelve\n"
+	.string "a intentarlo!$"
 
 JubilifeCity_Text_ClownQuiz1::
-	.string "PokéNav campaign quiz! Answer\n"
-	.string "correctly to win a COUPON!\p"
-	.string "Does a Pokémon grow by defeating\n"
-	.string "others and gaining EXP. Points?$"
+	.string "¡Concurso de la campaña PokéNav!\n"
+	.string "¡Acierta y gana un CUPÓN!\p"
+	.string "¿Un Pokémon crece al vencer a otros\n"
+	.string "y ganar Puntos de EXP.?$"
 
 JubilifeCity_EventScript_ClownDone::
 	msgbox JubilifeCity_Text_ClownDone, MSGBOX_DEFAULT
@@ -190,8 +189,8 @@ JubilifeCity_EventScript_ClownDone::
 	end
 
 JubilifeCity_Text_ClownDone::
-	.string "You already have my COUPON! Go\n"
-	.string "find the others!$"
+	.string "¡Ya tienes mi CUPÓN!\n"
+	.string "¡Ve a buscar los demás!$"
 
 JubilifeCity_EventScript_Clown2::
 	lock
@@ -207,9 +206,10 @@ JubilifeCity_EventScript_Clown2::
 	goto JubilifeCity_EventScript_ClownRight
 
 JubilifeCity_Text_ClownQuiz2::
-	.string "PokéNav campaign quiz time!\p"
-	.string "Just like Pokémon have types, do\n"
-	.string "moves have types too?$"
+	.string "¡Es la hora del concurso de la\n"
+	.string "campaña PokéNav!\p"
+	.string "Igual que los Pokémon tienen tipos,\n"
+	.string "¿los movimientos también?$"
 
 JubilifeCity_EventScript_Clown3::
 	lock
@@ -225,8 +225,9 @@ JubilifeCity_EventScript_Clown3::
 	goto JubilifeCity_EventScript_ClownRight
 
 JubilifeCity_Text_ClownQuiz3::
-	.string "Last PokéNav campaign quiz! Ready?\p"
-	.string "Can a Pokémon hold an item?$"
+	.string "¡La última pregunta de la campaña\n"
+	.string "PokéNav! ¿Vamos?\p"
+	.string "¿Un Pokémon puede llevar un objeto?$"
 
 JubilifeCity_EventScript_CampaignComplete::
 	msgbox JubilifeCity_Text_CampaignComplete, MSGBOX_DEFAULT
@@ -234,8 +235,8 @@ JubilifeCity_EventScript_CampaignComplete::
 	end
 
 JubilifeCity_Text_CampaignComplete::
-	.string "There's our quiz winner!\n"
-	.string "How's that CATCHING CHARM working?$"
+	.string "¡Quien ganó nuestro concurso!\n"
+	.string "¿Qué tal el AMULETO CAPTURA?$"
 
 JubilifeCity_EventScript_President::
 	lock
@@ -260,21 +261,21 @@ JubilifeCity_EventScript_President::
 	end
 
 JubilifeCity_Text_PresidentPokenav::
-	.string "That's a CATCHING CHARM, made by our\n"
-	.string "Sinnoh branch.\p"
-	.string "Keep it in your Bag and you'll get\n"
-	.string "more critical captures. Perfect for\l"
-	.string "filling up your Pokédex!$"
+	.string "Es un AMULETO CAPTURA, hecho por\n"
+	.string "nuestra sucursal de Sinnoh.\p"
+	.string "Llévalo en la Mochila y tendrás\n"
+	.string "más capturas críticas.\l"
+	.string "¡Perfecto para completar la Pokédex!$"
 
 JubilifeCity_EventScript_SetStory16::
 	setvar VAR_SN_SINNOH_STORY, 16
 	return
 
 JubilifeCity_Text_PresidentCoupons::
-	.string "Wonderful! You found all three\n"
-	.string "COUPONS!\p"
-	.string "Oh, you already carry a PokéNav from\n"
-	.string "Hoenn? Then this prize is for you!$"
+	.string "¡Maravilloso!\n"
+	.string "¡Has encontrado los tres CUPONES!\p"
+	.string "¿Oh, ya llevas un PokéNav de Hoenn?\n"
+	.string "¡Entonces este premio es para ti!$"
 
 JubilifeCity_EventScript_PresidentNoCoupons::
 	msgbox JubilifeCity_Text_PresidentNoCoupons, MSGBOX_DEFAULT
@@ -282,9 +283,9 @@ JubilifeCity_EventScript_PresidentNoCoupons::
 	end
 
 JubilifeCity_Text_PresidentNoCoupons::
-	.string "Find all three clowns and bring me\n"
-	.string "their COUPONS. They're somewhere\l"
-	.string "in Jubilife!$"
+	.string "Encuentra a los tres payasos\n"
+	.string "y tráeme sus CUPONES.\l"
+	.string "¡Están en algún lugar de Jubileo!$"
 
 JubilifeCity_EventScript_PresidentAfter::
 	msgbox JubilifeCity_Text_PresidentAfter, MSGBOX_DEFAULT
@@ -292,86 +293,87 @@ JubilifeCity_EventScript_PresidentAfter::
 	end
 
 JubilifeCity_Text_PresidentAfter::
-	.string "How do you like the CATCHING CHARM?\n"
-	.string "Our Sinnoh branch is very proud of it!$"
+	.string "¿Te gusta el AMULETO CAPTURA?\n"
+	.string "¡Nuestra sucursal de Sinnoh está\l"
+	.string "muy orgullosa de él!$"
 
 JubilifeCity_EventScript_Sign10::
 	msgbox JubilifeCity_Text_Sign10, MSGBOX_SIGN
 	end
 
 JubilifeCity_Text_Sign10::
-	.string "Jubilife City\p"
-	.string "The most modern city in Sinnoh.$"
+	.string "Ciudad Jubileo\p"
+	.string "La ciudad más moderna de Sinnoh.$"
 
 JubilifeCity_EventScript_Sign8::
 	msgbox JubilifeCity_Text_Sign8, MSGBOX_SIGN
 	end
 
 JubilifeCity_Text_Sign8::
-	.string "TRAINERS' SCHOOL\p"
-	.string "Learn the basics of POKéMON\n"
-	.string "battling!$"
+	.string "ESCUELA DE ENTRENADORES\p"
+	.string "¡Aprende lo básico de los\n"
+	.string "combates POKéMON!$"
 
 JubilifeCity_EventScript_Sign2::
 	msgbox JubilifeCity_Text_Sign2, MSGBOX_SIGN
 	end
 
 JubilifeCity_Text_Sign2::
-	.string "POKéNAV COMPANY\p"
-	.string "Making life easier for TRAINERS\n"
-	.string "everywhere.$"
+	.string "COMPAÑÍA POKéNAV\p"
+	.string "Facilitamos la vida a los\n"
+	.string "ENTRENADORES de todo el mundo.$"
 
 JubilifeCity_EventScript_Sign3::
 	msgbox JubilifeCity_Text_Sign3, MSGBOX_SIGN
 	end
 
 JubilifeCity_Text_Sign3::
-	.string "Jubilife TV\p"
-	.string "Broadcasting across all of Sinnoh.$"
+	.string "Jubileo TV\p"
+	.string "Emitimos para todo Sinnoh.$"
 
 JubilifeCity_EventScript_Sign1::
 	msgbox JubilifeCity_Text_Sign1, MSGBOX_SIGN
 	end
 
 JubilifeCity_Text_Sign1::
-	.string "Jubilife City\p"
-	.string "The most modern city in Sinnoh.$"
+	.string "Ciudad Jubileo\p"
+	.string "La ciudad más moderna de Sinnoh.$"
 
 JubilifeCity_EventScript_Sign5::
 	msgbox JubilifeCity_Text_Sign5, MSGBOX_SIGN
 	end
 
 JubilifeCity_Text_Sign5::
-	.string "Jubilife City\p"
-	.string "The most modern city in Sinnoh.$"
+	.string "Ciudad Jubileo\p"
+	.string "La ciudad más moderna de Sinnoh.$"
 
 JubilifeCity_EventScript_Sign6::
 	msgbox JubilifeCity_Text_Sign6, MSGBOX_SIGN
 	end
 
 JubilifeCity_Text_Sign6::
-	.string "Jubilife City\p"
-	.string "The most modern city in Sinnoh.$"
+	.string "Ciudad Jubileo\p"
+	.string "La ciudad más moderna de Sinnoh.$"
 
 JubilifeCity_EventScript_Sign7::
 	msgbox JubilifeCity_Text_Sign7, MSGBOX_SIGN
 	end
 
 JubilifeCity_Text_Sign7::
-	.string "Jubilife City\p"
-	.string "The most modern city in Sinnoh.$"
+	.string "Ciudad Jubileo\p"
+	.string "La ciudad más moderna de Sinnoh.$"
 
 JubilifeCity_EventScript_Sign4::
 	msgbox JubilifeCity_Text_Sign4, MSGBOX_SIGN
 	end
 
 JubilifeCity_Text_Sign4::
-	.string "CONDOMINIUMS$"
+	.string "APARTAMENTOS$"
 
 JubilifeCity_EventScript_Sign9::
 	msgbox JubilifeCity_Text_Sign9, MSGBOX_SIGN
 	end
 
 JubilifeCity_Text_Sign9::
-	.string "Jubilife City\p"
-	.string "The most modern city in Sinnoh.$"
+	.string "Ciudad Jubileo\p"
+	.string "La ciudad más moderna de Sinnoh.$"

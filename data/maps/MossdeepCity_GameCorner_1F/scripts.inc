@@ -39,49 +39,49 @@ RS_MysteryEventsHouse_EventScript_Door::
 	end
 
 RS_MysteryEventsHouse_Text_OldManGreeting:
-	.string "When I was young, I traveled the world\n"
-	.string "as a Pokémon trainer.\p"
-	.string "Now that I've become an old buzzard,\n"
-	.string "my only amusement is watching young\l"
-	.string "trainers battle.$"
+	.string "De joven recorrí el mundo entrenando\n"
+	.string "Pokémon.\p"
+	.string "Ahora que soy un vejestorio, mi única\n"
+	.string "diversión es ver combatir a los jóvenes.$"
 
 RS_MysteryEventsHouse_Text_DoorIsLocked:
-	.string "The door appears to be locked.$"
+	.string "Parece que la puerta está cerrada\n"
+	.string "con llave.$"
 
 RS_MysteryEventsHouse_Text_ChallengeVisitingTrainer:
-	.string "A trainer named {STR_VAR_1} is\n"
-	.string "visiting my home.\p"
-	.string "Would you like to challenge\n"
+	.string "Alguien llamado\n"
+	.string "{STR_VAR_1} está de visita en mi casa.\p"
+	.string "¿Quieres desafiar a\n"
 	.string "{STR_VAR_1}?$"
 
 RS_MysteryEventsHouse_Text_YouWontBattle:
-	.string "You won't battle? I'm disappointed\n"
-	.string "that I can't see you battle…$"
+	.string "¿No vas a combatir?\n"
+	.string "Qué pena no poder verte combatir…$"
 
 RS_MysteryEventsHouse_Text_KeepItToA3On3:
-	.string "Oh, good, good!\p"
-	.string "But my house isn't all that sturdy.\p"
-	.string "Could I ask you to keep it down to\n"
-	.string "a 3-on-3 match?$"
+	.string "¡Oh, bien, bien!\p"
+	.string "Pero mi casa no es muy resistente.\p"
+	.string "¿Podrías limitarte a un combate\n"
+	.string "de 3 contra 3?$"
 
 RS_MysteryEventsHouse_Text_SaveYourProgress:
-	.string "Before you two battle, you should\n"
-	.string "save your progress.$"
+	.string "Antes de combatir, deberías guardar\n"
+	.string "tu progreso.$"
 
 RS_MysteryEventsHouse_Text_HopeToSeeAGoodMatch:
-	.string "I hope to see a good match!$"
+	.string "¡Espero ver un buen combate!$"
 
 RS_MysteryEventsHouse_Text_BattleTie:
-	.string "So, it became a standoff.\p"
-	.string "It was a brilliant match in which\n"
-	.string "neither side conceded a step!$"
+	.string "Así que ha sido un empate.\p"
+	.string "¡Ha sido un combate brillante en el que\n"
+	.string "nadie ha cedido ni un paso!$"
 
 RS_MysteryEventsHouse_Text_BattleWon:
-	.string "That was superlative!\p"
-	.string "Why, it was like seeing myself in\n"
-	.string "my youth again!$"
+	.string "¡Ha sido magnífico!\p"
+	.string "¡Vaya, ha sido como volver a verme\n"
+	.string "de joven!$"
 
 RS_MysteryEventsHouse_Text_BattleLost:
-	.string "Ah, too bad for you!\p"
-	.string "But it was a good match.\n"
-	.string "I hope you can win next time.$"
+	.string "¡Ah, qué pena!\p"
+	.string "Pero ha sido un buen combate.\n"
+	.string "Espero que ganes la próxima vez.$"

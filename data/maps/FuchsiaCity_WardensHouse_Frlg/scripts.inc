@@ -64,61 +64,58 @@ FuchsiaCity_WardensHouse_EventScript_DisplaySign2::
 	end
 
 FuchsiaCity_WardensHouse_Text_HifFuffHefifoo::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Warden:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hif fuff hefifoo!\p"
-	.string "Ha lof ha feef ee hafahi ho.\n"
-	.string "Heff hee fwee!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Guarda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hif fuff hefifoo!\p"
+	.string "¡Ha lof ha feef ee hafahi ho!\n"
+	.string "¡Heff hee fwee!$"
 
 FuchsiaCity_WardensHouse_Text_AhHowheeHoHoo::
-	.string "Ah howhee ho hoo!\n"
-	.string "Eef ee hafahi ho!$"
+	.string "¡Ah howhee ho hoo!\n"
+	.string "¡Eef ee hafahi ho!$"
 
 FuchsiaCity_WardensHouse_Text_HeOhayHeHaHoo::
-	.string "Ha?\n"
-	.string "He ohay heh ha hoo ee haheh!$"
+	.string "¿Ha?\n"
+	.string "¡He ohay heh ha hoo ee haheh!$"
 
 FuchsiaCity_WardensHouse_Text_GaveGoldTeethToWarden::
-	.string "{PLAYER} gave the GOLD TEETH\n"
-	.string "to the WARDEN.$"
+	.string "¡{PLAYER} dio la DENTADURA DE ORO\n"
+	.string "al GUARDA!$"
 
 FuchsiaCity_WardensHouse_Text_WardenPoppedInHisTeeth::
-	.string "The WARDEN popped in his teeth!$"
+	.string "¡El GUARDA se ha puesto los dientes!$"
 
 FuchsiaCity_WardensHouse_Text_ThanksSonGiveYouSomething::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Warden:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thanks, son!\n"
-	.string "You're a real lifesaver!\p"
-	.string "No one could understand a word\n"
-	.string "that I said, not a one!\p"
-	.string "I was too ashamed to show my face\n"
-	.string "around the OFFICE, even.\p"
-	.string "Let me give you something for your\n"
-	.string "trouble.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Guarda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Muchas gracias!\n"
+	.string "¡Me has salvado la vida!\p"
+	.string "¡Nadie entendía ni una palabra de\n"
+	.string "lo que decía!\p"
+	.string "Me daba tanta vergüenza que ni\n"
+	.string "iba a la OFICINA.\p"
+	.string "Deja que te dé algo por las molestias.$"
 
 FuchsiaCity_WardensHouse_Text_ThanksLassieGiveYouSomething::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Warden:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thank you, lassie!\n"
-	.string "You're a real lifesaver!\p"
-	.string "No one could understand a word\n"
-	.string "that I said, not a one!\p"
-	.string "I was too ashamed to show my face\n"
-	.string "around the OFFICE, even.\p"
-	.string "Let me give you something for your\n"
-	.string "trouble.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Guarda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gracias, hija!\n"
+	.string "¡Me has salvado la vida!\p"
+	.string "¡Nadie entendía ni una palabra de\n"
+	.string "lo que decía!\p"
+	.string "Me daba tanta vergüenza que ni\n"
+	.string "iba a la OFICINA.\p"
+	.string "Deja que te dé algo por las molestias.$"
 
 FuchsiaCity_WardensHouse_Text_ExplainStrength::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Warden:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thanks again for\n"
-	.string "finding my teeth!\p"
-	.string "Oh yes, did you find the SECRET\n"
-	.string "HOUSE in the Safari Zone?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Guarda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gracias otra vez por\n"
+	.string "encontrar mis dientes!\p"
+	.string "Ah, ¿encontraste la CASA SECRETA\n"
+	.string "de la Zona Safari?$"
 
 @ Unused
 FuchsiaCity_WardensHouse_Text_YouHaveTooMuchStuff::
-	.string "なんや　にもつ\n"
-	.string "いっぱいやんけ！$"
+	.string "¡Vaya, si vas hasta arriba de cosas!$"
 
 FuchsiaCity_WardensHouse_Text_MonPhotosFossilsOnDisplay::
-	.string "POKéMON photos and fossils are on\n"
-	.string "display.$"
+	.string "Hay expuestas fotos y fósiles\n"
+	.string "de POKéMON.$"
 
 FuchsiaCity_WardensHouse_Text_OldMonMerchandiseOnDisplay::
-	.string "Old POKéMON merchandise is on\n"
-	.string "display.$"
+	.string "Hay expuestos viejos artículos\n"
+	.string "POKéMON.$"
 

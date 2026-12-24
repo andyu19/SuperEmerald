@@ -50,64 +50,68 @@ PokemonMansion_2F_EventScript_Maid2::
 
 @ Used by data/scripts/pokemon_mansion.inc (the old secret switch, no longer placed on any map).
 PokemonMansion_Text_PressSecretSwitch::
-	.string "A secret switch!\p"
-	.string "Press it?$"
+	.string "¡Un interruptor secreto!\p"
+	.string "¿Lo pulsas?$"
 
 PokemonMansion_Text_WhoWouldnt::
-	.string "Who wouldn't?$"
+	.string "¿Y quién no?$"
 
 PokemonMansion_Text_NotQuiteYet::
-	.string "Not quite yet!$"
+	.string "¡Todavía no!$"
 
 PokemonMansion_2F_Text_Vase::
-	.string "A vase of fresh flowers from the\n"
-	.string "island's gardens.$"
+	.string "Un jarrón con flores frescas de los\n"
+	.string "jardines de la isla.$"
 
 PokemonMansion_2F_Text_GuestBook::
-	.string "It's the guest book.\p"
-	.string "“Wonderful stay! The ghosts were\n"
-	.string "very polite.” - A guest from Johto$"
+	.string "Es el libro de visitas.\p"
+	.string "“¡Una estancia maravillosa!\n"
+	.string "Los fantasmas fueron muy educados.”\l"
+	.string "Un huésped de Johto$"
 
 PokemonMansion_2F_Text_Postcard::
-	.string "A postcard on the desk.\p"
-	.string "“Dear Mom, the volcano is asleep\n"
-	.string "and so am I. Love, Jun.”$"
+	.string "Hay una postal en el escritorio.\p"
+	.string "“Querida mamá: el volcán duerme y yo\n"
+	.string "también. Besos, Jun.”$"
 
 PokemonMansion_2F_Text_GuestBoy::
-	.string "My room has a bed AND a desk!\n"
-	.string "This is the best trip ever!$"
+	.string "¡Mi habitación tiene cama Y escritorio!\n"
+	.string "¡Es el mejor viaje del mundo!$"
 
 PokemonMansion_2F_Text_GuestGrandma::
-	.string "I stayed here when it was still a\n"
-	.string "mansion, sixty years ago.\p"
-	.string "The rooms are even nicer now.$"
+	.string "Me alojé aquí cuando era una mansión,\n"
+	.string "hace sesenta años.\p"
+	.string "Las habitaciones son aún mejores\n"
+	.string "ahora.$"
 
 PokemonMansion_2F_Text_GuestPhotographer::
-	.string "From this window I can photograph\n"
-	.string "the volcano at sunset.$"
+	.string "Desde esta ventana puedo fotografiar\n"
+	.string "el volcán al atardecer.$"
 
 PokemonMansion_2F_Text_GuestTrainer::
-	.string "I'm resting before the Cinnabar\n"
-	.string "Gym. Blaine's quizzes are tough!$"
+	.string "Descanso antes del Gimnasio de Canela.\n"
+	.string "¡Las preguntas de Blaine son difíciles!$"
 
 PokemonMansion_2F_Text_GuestScientist::
-	.string "I used to work in a lab on this\n"
-	.string "island, before the eruption.\p"
-	.string "I'm glad the place has a happier\n"
-	.string "story now.$"
+	.string "Trabajaba en un laboratorio de esta\n"
+	.string "isla, antes de la erupción.\p"
+	.string "Me alegro de que ahora el lugar tenga\n"
+	.string "una historia más feliz.$"
 
 PokemonMansion_2F_Text_GuestHoneymoon::
-	.string "We're on our honeymoon!\p"
-	.string "The terraces are so romantic…\n"
-	.string "until someone challenges you.$"
+	.string "¡Estamos de luna de miel!\p"
+	.string "Las terrazas son tan románticas…\n"
+	.string "hasta que alguien te desafía.$"
 
 PokemonMansion_2F_Text_Maid::
-	.string "Room service! Oh, sorry, you're not\n"
-	.string "a guest. Enjoy your visit!$"
+	.string "¡Servicio de habitaciones!\n"
+	.string "Oh, perdón, no te alojas aquí.\l"
+	.string "¡Disfruta de la visita!$"
 
 PokemonMansion_2F_Text_Maid2::
-	.string "The terraces are for guests who\n"
-	.string "love battling. Watch your step!$"
+	.string "Las terrazas son para\n"
+	.string "huéspedes amantes del combate.\l"
+	.string "¡Mira por dónde pisas!$"
 
 @ Terrace guests: five of the 24 hotel guests each day (src/se_hotel.c), once a day each.
 PokemonMansion_2F_OnLoad::
@@ -186,8 +190,8 @@ PokemonMansion_2F_EventScript_GuestCheckout::
 	end
 
 PokemonMansion_2F_Text_GuestCheckout::
-	.string "I'm checking out. Come back to\n"
-	.string "this floor to meet today's guests.$"
+	.string "Me marcho ya. Vuelve a esta planta para\n"
+	.string "conocer a los huéspedes de hoy.$"
 
 PokemonMansion_2F_EventScript_Guest_CHANNELER_SAKURA::
 	goto_if_eq VAR_RESULT, TRUE, PokemonMansion_2F_EventScript_GuestPost_CHANNELER_SAKURA
@@ -478,266 +482,272 @@ PokemonMansion_2F_EventScript_GuestPost_SCIENTIST_JACQ::
 	end
 
 PokemonMansion_2F_Text_Intro_CHANNELER_SAKURA::
-	.string "I'm from Ecruteak, the city of\n"
-	.string "dancers and old towers.$"
+	.string "Soy de Iris, la ciudad de las danzas\n"
+	.string "y las torres antiguas.$"
 
 PokemonMansion_2F_Text_Defeat_CHANNELER_SAKURA::
-	.string "So graceful… Like a dance!$"
+	.string "Qué elegancia… ¡Como un baile!$"
 
 PokemonMansion_2F_Text_Post_CHANNELER_SAKURA::
-	.string "Johto's old traditions and this old\n"
-	.string "mansion have a lot in common.$"
+	.string "Las viejas tradiciones de Johto y esta\n"
+	.string "vieja mansión tienen mucho en común.$"
 
 PokemonMansion_2F_Text_Intro_BLACK_BELT_KENJI::
-	.string "I train under the waterfall at\n"
-	.string "Cianwood. Hyaah!$"
+	.string "Entreno bajo la cascada de Orquídea.\n"
+	.string "¡Hiaaa!$"
 
 PokemonMansion_2F_Text_Defeat_BLACK_BELT_KENJI::
-	.string "Ugh! My training continues!$"
+	.string "¡Uf! ¡Mi entrenamiento continúa!$"
 
 PokemonMansion_2F_Text_Post_BLACK_BELT_KENJI::
-	.string "Even on holiday, a Black Belt\n"
-	.string "does a thousand push-ups a day.$"
+	.string "Hasta de vacaciones, un karateka\n"
+	.string "hace mil flexiones al día.$"
 
 PokemonMansion_2F_Text_Intro_COOLTRAINER_CLARA::
-	.string "I beat Johto's League twice!\n"
-	.string "Let's see how you do.$"
+	.string "¡He ganado dos veces la Liga de Johto!\n"
+	.string "A ver qué tal tú.$"
 
 PokemonMansion_2F_Text_Defeat_COOLTRAINER_CLARA::
-	.string "You've got real talent!$"
+	.string "¡Tienes auténtico talento!$"
 
 PokemonMansion_2F_Text_Post_COOLTRAINER_CLARA::
-	.string "My Kingdra loves the sea air\n"
-	.string "around Cinnabar.$"
+	.string "A mi Kingdra le encanta el aire de\n"
+	.string "mar de Canela.$"
 
 PokemonMansion_2F_Text_Intro_PICNICKER_HANA::
-	.string "I came from Hoenn by ferry!\n"
-	.string "Let's battle under the sun!$"
+	.string "¡Vine de Hoenn en ferry!\n"
+	.string "¡Luchemos bajo el sol!$"
 
 PokemonMansion_2F_Text_Defeat_PICNICKER_HANA::
-	.string "Oh no, you're so strong!$"
+	.string "¡Ay, no, qué fuerza!$"
 
 PokemonMansion_2F_Text_Post_PICNICKER_HANA::
-	.string "Cinnabar's volcano is like the\n"
-	.string "one in Lavaridge. I feel at home.$"
+	.string "El volcán de Canela es como el de\n"
+	.string "Lavacalda. Me siento como en casa.$"
 
 PokemonMansion_2F_Text_Intro_HIKER_GUNNAR::
-	.string "I've climbed Mt. Chimney a hundred\n"
-	.string "times. This terrace is nothing!$"
+	.string "He subido al Monte Cenizo cien veces.\n"
+	.string "¡Esta terraza no es nada!$"
 
 PokemonMansion_2F_Text_Defeat_HIKER_GUNNAR::
-	.string "Whoa! Rock-solid battling!$"
+	.string "¡Vaya! ¡Un combate sólido como la roca!$"
 
 PokemonMansion_2F_Text_Post_HIKER_GUNNAR::
-	.string "Tomorrow I'll climb the Cinnabar\n"
-	.string "volcano. Carefully, of course.$"
+	.string "Mañana subiré al volcán de Canela.\n"
+	.string "Con cuidado, claro.$"
 
 PokemonMansion_2F_Text_Intro_SWIMMER_MARINA::
-	.string "I swam the routes of Hoenn, and\n"
-	.string "now the seas of Kanto!$"
+	.string "¡He nadado por las rutas de Hoenn y\n"
+	.string "ahora por los mares de Kanto!$"
 
 PokemonMansion_2F_Text_Defeat_SWIMMER_MARINA::
-	.string "Glub… You sank me!$"
+	.string "Glub… ¡Me has hundido!$"
 
 PokemonMansion_2F_Text_Post_SWIMMER_MARINA::
-	.string "The hotel pool? No, I swim in\n"
-	.string "the sea. It's the only way.$"
+	.string "¿La piscina del hotel?\n"
+	.string "No, yo nado en el mar. Como debe ser.$"
 
 PokemonMansion_2F_Text_Intro_AROMA_LADY_IVY::
-	.string "My flowers come from Hisui, an old\n"
-	.string "name for Sinnoh. Smell this!$"
+	.string "Mis flores son de Hisui, el antiguo\n"
+	.string "nombre de Sinnoh. ¡Huele esto!$"
 
 PokemonMansion_2F_Text_Defeat_AROMA_LADY_IVY::
-	.string "Your battling is in full bloom!$"
+	.string "¡Tu forma de luchar está en plena flor!$"
 
 PokemonMansion_2F_Text_Post_AROMA_LADY_IVY::
-	.string "I brought seeds for the hotel's\n"
-	.string "garden. Agatha was delighted.$"
+	.string "Traje semillas para el jardín del hotel.\n"
+	.string "A Agatha le encantó.$"
 
 PokemonMansion_2F_Text_Intro_PSYCHIC_SELENE::
-	.string "I foresaw this battle in Sinnoh,\n"
-	.string "at the Lake of Truth.$"
+	.string "Preví este combate en Sinnoh,\n"
+	.string "en el Lago Veraz.$"
 
 PokemonMansion_2F_Text_Defeat_PSYCHIC_SELENE::
-	.string "I didn't foresee that ending!$"
+	.string "¡Ese final no lo preví!$"
 
 PokemonMansion_2F_Text_Post_PSYCHIC_SELENE::
-	.string "The ghosts in this hotel are calm.\n"
-	.string "They seem happy here.$"
+	.string "Los fantasmas de este hotel están\n"
+	.string "tranquilos. Parecen felices aquí.$"
 
 PokemonMansion_2F_Text_Intro_RUIN_MANIAC_HECTOR::
-	.string "I dug through every ruin in\n"
-	.string "Sinnoh. Now I dig through battles!$"
+	.string "He excavado todas las ruinas de Sinnoh.\n"
+	.string "¡Ahora excavo combates!$"
 
 PokemonMansion_2F_Text_Defeat_RUIN_MANIAC_HECTOR::
-	.string "Buried! Completely buried!$"
+	.string "¡Sepultado! ¡Completamente sepultado!$"
 
 PokemonMansion_2F_Text_Post_RUIN_MANIAC_HECTOR::
-	.string "This mansion has old stones under\n"
-	.string "the new ones. Fascinating!$"
+	.string "Bajo las piedras nuevas de esta mansión\n"
+	.string "hay otras antiguas. ¡Fascinante!$"
 
 PokemonMansion_2F_Text_Intro_PAINTER_CARMEN::
-	.string "I paint in Castelia City. Let me\n"
-	.string "paint you a battle!$"
+	.string "Pinto en Ciudad Porcelana.\n"
+	.string "¡Deja que te pinte un combate!$"
 
 PokemonMansion_2F_Text_Defeat_PAINTER_CARMEN::
-	.string "What a masterpiece of a loss!$"
+	.string "¡Qué obra maestra de derrota!$"
 
 PokemonMansion_2F_Text_Post_PAINTER_CARMEN::
-	.string "I'm painting the hotel at sunset.\n"
-	.string "Agatha wants it for the lobby.$"
+	.string "Pinto el hotel al atardecer. Agatha\n"
+	.string "quiere el cuadro para el vestíbulo.$"
 
 PokemonMansion_2F_Text_Intro_ENGINEER_GUS::
-	.string "I built bridges in Unova. Let's see\n"
-	.string "if your team holds up!$"
+	.string "Construía puentes en Teselia.\n"
+	.string "¡A ver si tu equipo aguanta!$"
 
 PokemonMansion_2F_Text_Defeat_ENGINEER_GUS::
-	.string "Structural failure! You win!$"
+	.string "¡Fallo estructural! ¡Tú ganas!$"
 
 PokemonMansion_2F_Text_Post_ENGINEER_GUS::
-	.string "I helped plan the hotel's new\n"
-	.string "beams. Solid work, if I say so.$"
+	.string "Ayudé a diseñar las\n"
+	.string "nuevas vigas del hotel.\l"
+	.string "Un trabajo sólido, modestia aparte.$"
 
 PokemonMansion_2F_Text_Intro_RANGER_AVA::
-	.string "I protect the forests of Unova.\n"
-	.string "Today I'm on holiday. Battle me!$"
+	.string "Protejo los bosques de Teselia.\n"
+	.string "Hoy estoy de vacaciones. ¡Luchemos!$"
 
 PokemonMansion_2F_Text_Defeat_RANGER_AVA::
-	.string "Nice! You're a natural!$"
+	.string "¡Muy bien! ¡Tienes un don!$"
 
 PokemonMansion_2F_Text_Post_RANGER_AVA::
-	.string "Volcarona loves the warm rocks of\n"
-	.string "Cinnabar. It won't stop sunbathing.$"
+	.string "A Volcarona le encantan las\n"
+	.string "rocas cálidas de Canela.\l"
+	.string "No para de tomar el sol.$"
 
 PokemonMansion_2F_Text_Intro_LADY_CAMILLE::
-	.string "This terrace has the best view in\n"
-	.string "Kanto. Let's battle in style!$"
+	.string "Esta terraza tiene las mejores vistas\n"
+	.string "de Kanto. ¡Luchemos con estilo!$"
 
 PokemonMansion_2F_Text_Defeat_LADY_CAMILLE::
-	.string "Oh là là… How elegant!$"
+	.string "¡Oh, là là! ¡Qué elegancia!$"
 
 PokemonMansion_2F_Text_Post_LADY_CAMILLE::
-	.string "In Kalos we say a good battle is\n"
-	.string "like good perfume. It stays.$"
+	.string "En Kalos decimos que un buen combate\n"
+	.string "es como un buen perfume: perdura.$"
 
 PokemonMansion_2F_Text_Intro_COOLTRAINER_AURELIEN::
-	.string "Bonjour! I'm from Lumiose City.\n"
-	.string "Shall we battle?$"
+	.string "¡Bonjour! Soy de Ciudad Luminalia.\n"
+	.string "¿Combatimos?$"
 
 PokemonMansion_2F_Text_Defeat_COOLTRAINER_AURELIEN::
-	.string "Formidable! Truly!$"
+	.string "¡Formidable! ¡De verdad!$"
 
 PokemonMansion_2F_Text_Post_COOLTRAINER_AURELIEN::
-	.string "The croissants here are good, but\n"
-	.string "not as good as in Lumiose.$"
+	.string "Los cruasanes de aquí son buenos,\n"
+	.string "pero no tanto como los de Luminalia.$"
 
 PokemonMansion_2F_Text_Intro_BEAUTY_SYLVIE::
-	.string "A beautiful hotel deserves a\n"
-	.string "beautiful battle, non?$"
+	.string "Un hotel tan bonito merece un combate\n"
+	.string "igual de bonito, ¿no?$"
 
 PokemonMansion_2F_Text_Defeat_BEAUTY_SYLVIE::
-	.string "Even losing, I look fabulous.$"
+	.string "Hasta perdiendo estoy fabulosa.$"
 
 PokemonMansion_2F_Text_Post_BEAUTY_SYLVIE::
-	.string "Sylveon wants to stay here forever.\n"
-	.string "I can't blame her.$"
+	.string "Sylveon quiere quedarse aquí para\n"
+	.string "siempre. No se lo reprocho.$"
 
 PokemonMansion_2F_Text_Intro_BEAUTY_MALIA::
-	.string "Alola! The sea breeze here makes\n"
-	.string "me want to battle!$"
+	.string "¡Alola! ¡Esta brisa me da ganas\n"
+	.string "de combatir!$"
 
 PokemonMansion_2F_Text_Defeat_BEAUTY_MALIA::
-	.string "Wow, you're strong! Mahalo!$"
+	.string "¡Vaya, qué fuerza! ¡Mahalo!$"
 
 PokemonMansion_2F_Text_Post_BEAUTY_MALIA::
-	.string "The Sevii Islands are full of\n"
-	.string "Alolan Pokémon now. I feel at home.$"
+	.string "Las Islas Sete están llenas de Pokémon\n"
+	.string "de Alola. Me siento como en casa.$"
 
 PokemonMansion_2F_Text_Intro_SWIMMER_KAI::
-	.string "I surfed from Alola on a Mantine.\n"
-	.string "Just kidding! Let's battle!$"
+	.string "He venido surfeando desde Alola en un\n"
+	.string "Mantine. ¡Es broma! ¡Luchemos!$"
 
 PokemonMansion_2F_Text_Defeat_SWIMMER_KAI::
-	.string "Wipeout! Nice one!$"
+	.string "¡Al agua! ¡Muy buena!$"
 
 PokemonMansion_2F_Text_Post_SWIMMER_KAI::
-	.string "The waves here aren't like Alola's,\n"
-	.string "but the people are just as kind.$"
+	.string "Las olas no son como las de Alola,\n"
+	.string "pero la gente es igual de amable.$"
 
 PokemonMansion_2F_Text_Intro_CAMPER_KEONI::
-	.string "I did the island challenge in\n"
-	.string "Alola. Bring it on!$"
+	.string "Hice el Recorrido Insular en Alola.\n"
+	.string "¡Adelante!$"
 
 PokemonMansion_2F_Text_Defeat_CAMPER_KEONI::
-	.string "Aww, no Z-Move could save me!$"
+	.string "¡Jo, ni un movimiento Z me habría\n"
+	.string "salvado!$"
 
 PokemonMansion_2F_Text_Post_CAMPER_KEONI::
-	.string "Next year I want to do the Sevii\n"
-	.string "Islands by boat. Every island!$"
+	.string "El año que viene quiero recorrer las\n"
+	.string "Islas Sete en barco. ¡Todas!$"
 
 PokemonMansion_2F_Text_Intro_GENTLEMAN_ALISTAIR::
-	.string "Ah, a young Trainer! In Galar we\n"
-	.string "battle before tea. Shall we?$"
+	.string "¡Ah, sangre joven! En Galar combatimos\n"
+	.string "antes del té. ¿Vamos?$"
 
 PokemonMansion_2F_Text_Defeat_GENTLEMAN_ALISTAIR::
-	.string "Splendid! Simply splendid!$"
+	.string "¡Espléndido! ¡Sencillamente espléndido!$"
 
 PokemonMansion_2F_Text_Post_GENTLEMAN_ALISTAIR::
-	.string "A battle on a terrace above the\n"
-	.string "sea. What a lovely holiday.$"
+	.string "Un combate en una terraza sobre el mar.\n"
+	.string "Qué vacaciones tan encantadoras.$"
 
 PokemonMansion_2F_Text_Intro_PSYCHIC_OLIVER::
-	.string "I'm from Ballonlea, in Galar's\n"
-	.string "glowing forest. Ready?$"
+	.string "Soy de Pueblo Plié, en el bosque\n"
+	.string "luminoso de Galar. ¿Empezamos?$"
 
 PokemonMansion_2F_Text_Defeat_PSYCHIC_OLIVER::
-	.string "Brilliant! Just brilliant!$"
+	.string "¡Brillante! ¡Sencillamente brillante!$"
 
 PokemonMansion_2F_Text_Post_PSYCHIC_OLIVER::
-	.string "Galar has Dynamax. Cinnabar has a\n"
-	.string "volcano. Both are a bit much.$"
+	.string "Galar tiene Dinamax.\n"
+	.string "Canela tiene un volcán.\l"
+	.string "Las dos cosas son un poco exageradas.$"
 
 PokemonMansion_2F_Text_Intro_SAILOR_NIGEL::
-	.string "Ahoy! I sailed from Hulbury\n"
-	.string "Harbor. Let's battle, mate!$"
+	.string "¡Ah del barco! Zarpé del puerto de\n"
+	.string "Amura. ¡Luchemos, grumete!$"
 
 PokemonMansion_2F_Text_Defeat_SAILOR_NIGEL::
-	.string "Blimey! You sank my ship!$"
+	.string "¡Rayos! ¡Has hundido mi barco!$"
 
 PokemonMansion_2F_Text_Post_SAILOR_NIGEL::
-	.string "I'll tell the lads in Galar about\n"
-	.string "this hotel. They'll love it.$"
+	.string "Les hablaré de este hotel a los de\n"
+	.string "Galar. Les va a encantar.$"
 
 PokemonMansion_2F_Text_Intro_COOLTRAINER_REN::
-	.string "I came from Paldea to find strong\n"
-	.string "Trainers. Are you one of them?$"
+	.string "He venido de Paldea a buscar\n"
+	.string "Entrenadores fuertes.\l"
+	.string "¿Estás entre ellos?$"
 
 PokemonMansion_2F_Text_Defeat_COOLTRAINER_REN::
-	.string "Yeah, you're the real deal!$"
+	.string "¡Sí, tú vas en serio!$"
 
 PokemonMansion_2F_Text_Post_COOLTRAINER_REN::
-	.string "If you want a real challenge, ask\n"
-	.string "the manager upstairs.$"
+	.string "Si quieres un reto de verdad,\n"
+	.string "pregunta a la directora, ahí arriba.$"
 
 PokemonMansion_2F_Text_Intro_LASS_NEMI::
-	.string "I'm on a school treasure hunt from\n"
-	.string "Paldea! Battling counts, right?$"
+	.string "¡Hago la Búsqueda del Tesoro\n"
+	.string "de mi escuela de Paldea!\l"
+	.string "Combatir cuenta, ¿no?$"
 
 PokemonMansion_2F_Text_Defeat_LASS_NEMI::
-	.string "Wow! That's going in my notes!$"
+	.string "¡Vaya! ¡Esto va a mis apuntes!$"
 
 PokemonMansion_2F_Text_Post_LASS_NEMI::
-	.string "My teacher said to write about\n"
-	.string "Kanto. I'll write about you!$"
+	.string "El profe nos mandó escribir sobre\n"
+	.string "Kanto. ¡Escribiré sobre ti!$"
 
 PokemonMansion_2F_Text_Intro_SCIENTIST_JACQ::
-	.string "I teach biology in Mesagoza.\n"
-	.string "Field research time!$"
+	.string "Enseño biología en Mesagoza.\n"
+	.string "¡Hora del trabajo de campo!$"
 
 PokemonMansion_2F_Text_Defeat_SCIENTIST_JACQ::
-	.string "Fascinating data! I lost!$"
+	.string "¡Fascinantes datos! ¡He perdido!$"
 
 PokemonMansion_2F_Text_Post_SCIENTIST_JACQ::
-	.string "Cinnabar once had a famous lab.\n"
-	.string "I'm glad it's a hotel now.$"
+	.string "Canela tuvo un laboratorio famoso.\n"
+	.string "Me alegro de que esto sea un hotel.$"
 

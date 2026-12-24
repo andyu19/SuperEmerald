@@ -10,9 +10,9 @@ Route230_EventScript_Glenn::
 	end
 
 Route230_Text_GlennPost::
-	.string "You ride atop the waves while riding\n"
-	.string "on a Pokémon!\p"
-	.string "And you rode right over me!$"
+	.string "¡Cabalgas las olas a lomos de un\n"
+	.string "Pokémon!\p"
+	.string "¡Y a mí me has pasado por encima!$"
 
 Route230_EventScript_Glenn_Rematch::
 	trainerbattle_rematch TRAINER_JULIO_SINNOH, Route230_Text_GlennIntro, Route230_Text_GlennDefeat
@@ -20,11 +20,11 @@ Route230_EventScript_Glenn_Rematch::
 	end
 
 Route230_Text_GlennDefeat::
-	.string "Awesome! You're a real wild child!$"
+	.string "¡Genial! ¡Eres pura naturaleza salvaje!$"
 
 Route230_Text_GlennIntro::
-	.string "A trainer riding a Pokémon! I like\n"
-	.string "that! Let's battle it out!$"
+	.string "¡Alguien a lomos de un Pokémon!\n"
+	.string "¡Me gusta! ¡Luchemos!$"
 
 Route230_EventScript_Joanna::
 	trainerbattle_single TRAINER_GRUNT_UNUSED_SINNOH, Route230_Text_JoannaIntro, Route230_Text_JoannaDefeat
@@ -34,10 +34,10 @@ Route230_EventScript_Joanna::
 	end
 
 Route230_Text_JoannaPost::
-	.string "I wanted to be alone, but swatting\n"
-	.string "away immature boys on the prowl…\p"
-	.string "Well, my Pokémon grew tough without me\n"
-	.string "really even trying.$"
+	.string "Quería estar sola, pero, de tanto\n"
+	.string "espantar a chicos inmaduros…\p"
+	.string "En fin, mis Pokémon se hicieron\n"
+	.string "fuertes casi sin querer.$"
 
 Route230_EventScript_Joanna_Rematch::
 	trainerbattle_rematch TRAINER_GRUNT_UNUSED_SINNOH, Route230_Text_JoannaIntro, Route230_Text_JoannaDefeat
@@ -45,11 +45,11 @@ Route230_EventScript_Joanna_Rematch::
 	end
 
 Route230_Text_JoannaDefeat::
-	.string "OK, we lost.$"
+	.string "Vale, hemos perdido.$"
 
 Route230_Text_JoannaIntro::
-	.string "People keep coming to us for battles.\n"
-	.string "I really don't know why! Teehee!$"
+	.string "La gente no para de venir a luchar con\n"
+	.string "nosotros. ¡No sé por qué! ¡Ji, ji!$"
 
 Route230_EventScript_Kurt::
 	trainerbattle_single TRAINER_GRUNT_JAGGED_PASS_SINNOH, Route230_Text_KurtIntro, Route230_Text_KurtDefeat
@@ -57,18 +57,17 @@ Route230_EventScript_Kurt::
 	end
 
 Route230_Text_KurtPost::
-	.string "Seeing a Pokémon use SURF to carry\n"
-	.string "you out on the sea…\p"
-	.string "It strikes an emotional chord with me\n"
-	.string "somewhere deep down.$"
+	.string "Ver a un Pokémon usar SURF para\n"
+	.string "llevarte mar adentro…\p"
+	.string "Me toca una fibra muy honda.$"
 
 Route230_Text_KurtDefeat::
-	.string "I've got a muscular physique, but\n"
-	.string "there's no strength behind it…$"
+	.string "Tengo un físico musculoso,\n"
+	.string "pero sin fuerza detrás…$"
 
 Route230_Text_KurtIntro::
-	.string "Check out my physique! The rough seas\n"
-	.string "sculpted this awesome body!$"
+	.string "¡Mira qué físico!\n"
+	.string "¡El mar bravo esculpió este cuerpazo!$"
 
 Route230_EventScript_Sophia::
 	trainerbattle_single TRAINER_LEONARDO_SINNOH, Route230_Text_SophiaIntro, Route230_Text_SophiaDefeat
@@ -76,14 +75,14 @@ Route230_EventScript_Sophia::
 	end
 
 Route230_Text_SophiaPost::
-	.string "I've grown with my Pokémon, too. My\n"
-	.string "swimsuit's getting a little tight…$"
+	.string "Yo también he crecido con mis Pokémon.\n"
+	.string "El bañador me queda ya algo pequeño…$"
 
 Route230_Text_SophiaDefeat::
-	.string "Maybe too grown up!$"
+	.string "¡Quizá han crecido demasiado!$"
 
 Route230_Text_SophiaIntro::
-	.string "Are your Pokémon growing properly?$"
+	.string "¿Tus Pokémon crecen como es debido?$"
 
 Route230_EventScript_Sam::
 	trainerbattle_single TRAINER_ATHENA_SINNOH, Route230_Text_SamIntro, Route230_Text_SamDefeat
@@ -91,15 +90,15 @@ Route230_EventScript_Sam::
 	end
 
 Route230_Text_SamPost::
-	.string "Being a good swimmer doesn't make me\n"
-	.string "any better as a trainer…$"
+	.string "Nadar bien no me hace mejor\n"
+	.string "Entrenador…$"
 
 Route230_Text_SamDefeat::
-	.string "Oh. That's how it is.$"
+	.string "Ah. Así son las cosas.$"
 
 Route230_Text_SamIntro::
-	.string "Check out my dynamic form! Victory is\n"
-	.string "assured!$"
+	.string "¡Mira qué estilo tan dinámico!\n"
+	.string "¡La victoria está asegurada!$"
 
 Route230_EventScript_Mallory::
 	trainerbattle_single TRAINER_HARRISON_SINNOH, Route230_Text_MalloryIntro, Route230_Text_MalloryDefeat
@@ -107,20 +106,22 @@ Route230_EventScript_Mallory::
 	end
 
 Route230_Text_MalloryPost::
-	.string "A mermaid's tears are so salty…$"
+	.string "Las lágrimas de una sirena son\n"
+	.string "tan saladas…$"
 
 Route230_Text_MalloryDefeat::
-	.string "Losing… Makes my tears well up.$"
+	.string "Perder… hace que se me salten\n"
+	.string "las lágrimas.$"
 
 Route230_Text_MalloryIntro::
-	.string "I'm a mermaid drifting among the\n"
-	.string "waves…\p"
-	.string "And a high-spirited gal who battles\n"
-	.string "with Pokémon!$"
+	.string "Soy una sirena a la deriva entre\n"
+	.string "las olas…\p"
+	.string "¡Y una chica con garra que lucha\n"
+	.string "con Pokémon!$"
 
 Route230_EventScript_PtSign1::
 	msgbox Route230_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route230_Text_PtSign1::
-	.string "Rt. 230 Fight Area$"
+	.string "Rt. 230 Área de Lucha$"

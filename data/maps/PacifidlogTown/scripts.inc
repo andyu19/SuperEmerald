@@ -28,27 +28,27 @@ PacifidlogTown_EventScript_TownSign::
 	end
 
 PacifidlogTown_Text_FastRunningCurrent:
-	.string "The sea between Pacifidlog and\n"
-	.string "Slateport has a fast-running tide.\p"
-	.string "If you decide to SURF, you could end\n"
-	.string "up swept away somewhere else.$"
+	.string "El mar entre Pacífico y Portual tiene\n"
+	.string "una corriente muy rápida.\p"
+	.string "Si decides hacer SURF, la corriente\n"
+	.string "podría arrastrarte a otro sitio.$"
 
 PacifidlogTown_Text_NeatHousesOnWater:
-	.string "See, isn't it neat?\n"
-	.string "These houses are on water!\p"
-	.string "I was born here!$"
+	.string "Mira, ¿a que mola?\n"
+	.string "¡Estas casas están sobre el agua!\p"
+	.string "¡Yo nací aquí!$"
 
 PacifidlogTown_Text_SkyPillarTooScary:
-	.string "The Sky Pillar?\p"
-	.string "…Oh, you must mean that tall, tall\n"
-	.string "tower a little further out.\p"
-	.string "If you asked me, I wouldn't climb it.\n"
-	.string "It's too scary to get up that high.\p"
-	.string "Life at sea level in Pacifidlog,\n"
-	.string "that suits me fine.$"
+	.string "¿El Pilar Celeste?\p"
+	.string "…Ah, te refieres a esa torre tan alta\n"
+	.string "que hay un poco más lejos.\p"
+	.string "Si me lo preguntas, yo no subiría.\n"
+	.string "Da demasiado miedo subir tan alto.\p"
+	.string "La vida a nivel del mar en Pacífico\n"
+	.string "es lo mío.$"
 
 PacifidlogTown_Text_TownSign:
-	.string "Pacifidlog Town\p"
-	.string "“Where the morning sun smiles upon\n"
-	.string "the waters.”$"
+	.string "Pueblo Pacífico\p"
+	.string "“Donde el sol de la mañana sonríe\n"
+	.string "sobre las aguas.”$"
 

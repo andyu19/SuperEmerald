@@ -130,27 +130,27 @@ VeilstoneCity_Gym_EventScript_PanelEnd::
 	end
 
 VeilstoneCity_Gym_Text_PushPanel::
-	.string "It's a sliding screen on a floor rail.\n"
-	.string "Give it a push?$"
+	.string "Es una mampara corredera sobre un raíl.\n"
+	.string "¿Le das un empujón?$"
 
 VeilstoneCity_Gym_Text_PushPanelBack::
-	.string "The screen can slide back along its\n"
-	.string "rail. Push it back?$"
+	.string "La mampara puede volver por su raíl.\n"
+	.string "¿La empujas hacia atrás?$"
 
 VeilstoneCity_Gym_Text_PanelSlidBack::
-	.string "The screen slid back to its stop!$"
+	.string "¡La mampara ha vuelto hasta su tope!$"
 
 VeilstoneCity_Gym_Text_PanelSlid::
-	.string "The screen slid along its rail!$"
+	.string "¡La mampara se ha deslizado por el raíl!$"
 
 VeilstoneCity_Gym_Text_PanelWontBudge::
-	.string "The screen won't budge from this side.\p"
-	.string "There's a stop at this end of its\n"
-	.string "rail. Push it from the other side!$"
+	.string "La mampara no se mueve desde este lado.\p"
+	.string "Hay un tope en este extremo del raíl.\n"
+	.string "¡Empújala desde el otro lado!$"
 
 VeilstoneCity_Gym_Text_PanelNoFurther::
-	.string "The screen is at the end of its rail.\n"
-	.string "It won't move any further.$"
+	.string "La mampara está al final del raíl.\n"
+	.string "No se moverá más.$"
 
 
 VeilstoneCity_Gym_EventScript_Colby::
@@ -159,9 +159,9 @@ VeilstoneCity_Gym_EventScript_Colby::
 	end
 
 VeilstoneCity_Gym_Text_ColbyPost::
-	.string "Your Pokémon sure are tough!\p"
-	.string "But our gym leader Maylene will break\n"
-	.string "you like a stack of bricks!$"
+	.string "¡Tus Pokémon son muy fuertes!\p"
+	.string "¡Pero nuestra Líder, Brega,\n"
+	.string "te partirá como una pila de ladrillos!$"
 
 VeilstoneCity_Gym_EventScript_StopCountingTrainers::
 	return
@@ -192,12 +192,12 @@ VeilstoneCity_Gym_EventScript_CheckJocelyn::
 	goto VeilstoneCity_Gym_EventScript_CheckLaura
 
 VeilstoneCity_Gym_Text_ColbyDefeat::
-	.string "Argh! Crunched!$"
+	.string "¡Agh! ¡Machacado!$"
 
 VeilstoneCity_Gym_Text_ColbyIntro::
-	.string "We're the Karate Quads!\p"
-	.string "I will strike a blow for love with my\n"
-	.string "fist! Hiyah, looooooooove!$"
+	.string "¡Somos el Cuarteto Karateka!\p"
+	.string "¡Mi puño dará un golpe por el amor!\n"
+	.string "¡Hiyah, amoooooooor!$"
 
 VeilstoneCity_Gym_EventScript_Darren::
 	trainerbattle_single TRAINER_JACKI_2_SINNOH, VeilstoneCity_Gym_Text_DarrenIntro, VeilstoneCity_Gym_Text_DarrenDefeat
@@ -205,18 +205,18 @@ VeilstoneCity_Gym_EventScript_Darren::
 	end
 
 VeilstoneCity_Gym_Text_DarrenPost::
-	.string "To overwhelm by force… That is my\n"
-	.string "ideal beat-down style.\p"
-	.string "It doesn't seem to work that way with\n"
-	.string "Pokémon, however.$"
+	.string "Arrollar por la fuerza…\n"
+	.string "Ese es mi estilo ideal.\p"
+	.string "Sin embargo, parece que con los\n"
+	.string "Pokémon no funciona así.$"
 
 VeilstoneCity_Gym_Text_DarrenDefeat::
-	.string "I couldn't force my way to victory…$"
+	.string "No he podido ganar por la fuerza…$"
 
 VeilstoneCity_Gym_Text_DarrenIntro::
-	.string "We're the Karate Quads!\p"
-	.string "I will strike a blow for courage with my\n"
-	.string "fist! Hiyah, couraaaaaaaaaaage!$"
+	.string "¡Somos el Cuarteto Karateka!\p"
+	.string "¡Mi puño dará un golpe por el valor!\n"
+	.string "¡Hiyah, valooooooooor!$"
 
 VeilstoneCity_Gym_EventScript_Jeffery::
 	trainerbattle_single TRAINER_JACKI_3_SINNOH, VeilstoneCity_Gym_Text_JefferyIntro, VeilstoneCity_Gym_Text_JefferyDefeat
@@ -224,19 +224,18 @@ VeilstoneCity_Gym_EventScript_Jeffery::
 	end
 
 VeilstoneCity_Gym_Text_JefferyPost::
-	.string "I lost because I didn't eat enough\n"
-	.string "pizza.\p"
-	.string "…No. Anything I say will sound like I'm\n"
-	.string "making excuses.$"
+	.string "He perdido porque no he comido\n"
+	.string "bastante pizza.\p"
+	.string "…No. Diga lo que diga, sonará a excusa.$"
 
 VeilstoneCity_Gym_Text_JefferyDefeat::
-	.string "I'm so hungry, kid… I don't have any\n"
-	.string "strength left…$"
+	.string "Tengo tanta hambre…\n"
+	.string "No me quedan fuerzas…$"
 
 VeilstoneCity_Gym_Text_JefferyIntro::
-	.string "We're the Karate Quads!\p"
-	.string "I will strike a blow for tears with my\n"
-	.string "fist! Hiyah, teeeeeeaaaaaaaaars!$"
+	.string "¡Somos el Cuarteto Karateka!\p"
+	.string "¡Mi puño dará un golpe por las lágrimas!\n"
+	.string "¡Hiyah, láaaaaaaagrimas!$"
 
 VeilstoneCity_Gym_EventScript_Rafael::
 	trainerbattle_single TRAINER_JACKI_4_SINNOH, VeilstoneCity_Gym_Text_RafaelIntro, VeilstoneCity_Gym_Text_RafaelDefeat
@@ -244,16 +243,16 @@ VeilstoneCity_Gym_EventScript_Rafael::
 	end
 
 VeilstoneCity_Gym_Text_RafaelPost::
-	.string "I'll have to redo my training, though.\n"
-	.string "Maylene's gonna trample me again…$"
+	.string "Tendré que volver a entrenar.\n"
+	.string "Brega me va a machacar otra vez…$"
 
 VeilstoneCity_Gym_Text_RafaelDefeat::
-	.string "We came up short, but not by much.$"
+	.string "Nos ha faltado algo, pero no mucho.$"
 
 VeilstoneCity_Gym_Text_RafaelIntro::
-	.string "We're the Karate Quads!\p"
-	.string "I will strike a blow for hope with my\n"
-	.string "fist! Hiyah, hoooooooooooooope!$"
+	.string "¡Somos el Cuarteto Karateka!\p"
+	.string "¡Mi puño dará un golpe por la esperanza!\n"
+	.string "¡Hiyah, esperaaaaaaaanza!$"
 
 VeilstoneCity_Gym_EventScript_Leader::
 	goto_if_set FLAG_SYS_GAME_CLEAR, VeilstoneCity_Gym_EventScript_SNRematch
@@ -264,15 +263,15 @@ VeilstoneCity_Gym_EventScript_Leader::
 	end
 
 VeilstoneCity_Gym_Text_LeaderPostBattle::
-	.string "Gee, I'm hungry…\p"
-	.string "Oh, sorry, it's nothing. I didn't say\n"
-	.string "anything.\p"
-	.string "{PLAYER}, I can't explain what it means\n"
-	.string "to be strong.\p"
-	.string "I don't know how much effort goes into\n"
-	.string "being strong…\p"
-	.string "But being with Pokémon lets us keep\n"
-	.string "making the effort, doesn't it?$"
+	.string "Uf, qué hambre…\p"
+	.string "Oh, perdona, no es nada.\n"
+	.string "No he dicho nada.\p"
+	.string "{PLAYER}, no sé explicar qué significa\n"
+	.string "ser fuerte.\p"
+	.string "No sé cuánto esfuerzo hace falta\n"
+	.string "para serlo…\p"
+	.string "Pero estar con los Pokémon nos ayuda\n"
+	.string "a seguir esforzándonos, ¿verdad?$"
 
 VeilstoneCity_Gym_EventScript_GiveTM::
 	giveitem ITEM_TM60
@@ -283,10 +282,10 @@ VeilstoneCity_Gym_EventScript_GiveTM::
 	end
 
 VeilstoneCity_Gym_Text_ExplainTM::
-	.string "That TM60 contains the move DRAIN\n"
-	.string "PUNCH.\p"
-	.string "Um… That move inflicts damage, and it\n"
-	.string "robs the target's HP.$"
+	.string "Esa MT60 contiene el movimiento\n"
+	.string "PUÑO DRENAJE.\p"
+	.string "Esto… Ese movimiento hace daño y\n"
+	.string "le roba PS al objetivo.$"
 
 VeilstoneCity_Gym_EventScript_LeaderDefeated::
 	setflag FLAG_SN_DEFEATED_DEWFORD_GYM
@@ -302,32 +301,32 @@ VeilstoneCity_Gym_EventScript_LeaderDefeated::
 	goto VeilstoneCity_Gym_EventScript_GiveTM
 
 VeilstoneCity_Gym_Text_ExplainBadge::
-	.string "Um… I should explain about that\n"
-	.string "official Pokémon League gym badge.\p"
-	.string "With it, you can use the hidden move\n"
-	.string "Fly outside of battle.\p"
-	.string "Oh, and please take this as well.$"
+	.string "Esto… Debería explicarte lo de esa\n"
+	.string "Medalla oficial de la Liga Pokémon.\p"
+	.string "Con ella puedes usar el movimiento\n"
+	.string "oculto Vuelo fuera de combate.\p"
+	.string "Ah, y llévate también esto, por favor.$"
 
 VeilstoneCity_Gym_Text_ReceivedBadge::
-	.string "{PLAYER} received the Cobble badge\n"
-	.string "from Maylene.$"
+	.string "¡{PLAYER} recibió la Medalla Adoquín\n"
+	.string "de Brega!$"
 
 VeilstoneCity_Gym_Text_LeaderDefeat::
-	.string "…OK. You win.\p"
-	.string "That was a tough loss. I learned a lot\n"
-	.string "from it.\p"
-	.string "Please, accept this gym badge.$"
+	.string "…Vale. Has ganado.\p"
+	.string "Ha sido una derrota dura.\n"
+	.string "He aprendido mucho de ella.\p"
+	.string "Por favor, acepta esta Medalla.$"
 
 VeilstoneCity_Gym_Text_LeaderIntro::
-	.string "Hello. I'm pleased to meet you.\p"
-	.string "I'm Maylene, and I'm the gym leader.\p"
-	.string "I don't really know what it means to be\n"
-	.string "strong, or how I got to be the\p"
-	.string "gym leader.\p"
-	.string "But I will do the best I can as the gym\n"
-	.string "leader.\p"
-	.string "I take battling very seriously.\n"
-	.string "Whenever you're ready!$"
+	.string "Hola. Encantada de conocerte.\p"
+	.string "Soy Brega, la Líder del Gimnasio.\p"
+	.string "La verdad es que no sé qué significa\n"
+	.string "ser fuerte ni cómo llegué a ser\p"
+	.string "Líder.\p"
+	.string "Pero como Líder lo haré lo mejor\n"
+	.string "que pueda.\p"
+	.string "Me tomo muy en serio los combates.\n"
+	.string "¡Cuando quieras!$"
 
 VeilstoneCity_Gym_EventScript_SNRematch::
 	lock
@@ -342,14 +341,15 @@ VeilstoneCity_Gym_EventScript_SNRematch::
 	end
 
 VeilstoneCity_Gym_EventScript_SNRematch_After::
-	.string "That was a great battle! Come back\n"
-	.string "anytime for another match!$"
+	.string "¡Ha sido un gran combate!\n"
+	.string "¡Vuelve cuando quieras la revancha!$"
 
 VeilstoneCity_Gym_EventScript_SNRematch_Defeat::
-	.string "Amazing… You really are the CHAMPION!$"
+	.string "Increíble… ¡De verdad ganaste la LIGA!$"
 
 VeilstoneCity_Gym_EventScript_SNRematch_Go::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then I won't hold back this time!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brega:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Entonces esta vez no me\n"
+	.string "contendré!$"
 
 VeilstoneCity_Gym_EventScript_SNRematch_No::
 	msgbox VeilstoneCity_Gym_EventScript_SNRematch_NoT, MSGBOX_DEFAULT
@@ -357,14 +357,14 @@ VeilstoneCity_Gym_EventScript_SNRematch_No::
 	end
 
 VeilstoneCity_Gym_EventScript_SNRematch_NoT::
-	.string "Come back whenever you're ready!$"
+	.string "¡Vuelve cuando quieras!$"
 
 VeilstoneCity_Gym_EventScript_SNRematch_Ask::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You became the champion!\n"
-	.string "Welcome back!\p"
-	.string "I've been training even harder since\n"
-	.string "our last battle.\p"
-	.string "Will you battle me again?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brega:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Has ganado la Liga!\n"
+	.string "¡Qué bien que hayas vuelto!\p"
+	.string "Desde nuestro último combate he\n"
+	.string "entrenado aún más duro.\p"
+	.string "¿Lucharás otra vez conmigo?$"
 
 VeilstoneCity_Gym_EventScript_PtGymGuide::
 	lock
@@ -376,34 +376,36 @@ VeilstoneCity_Gym_EventScript_PtGymGuide::
 	end
 
 VeilstoneCity_Gym_Text_SNGuideInfo::
-	.string "Let me tell you about this gym!\p"
-	.string "The gym leader is Maylene, a young\n"
-	.string "genius of Fighting-type battles who\l"
-	.string "trains barefoot.\p"
-	.string "She uses Pokémon like Meditite,\n"
-	.string "Machoke and her partner Lucario.\p"
-	.string "Fighting types are weak to Flying,\n"
-	.string "Psychic and Fairy moves!\p"
-	.string "This gym is a training hall. Sliding\n"
-	.string "screens on floor rails close the way.\p"
-	.string "Push the sliding screens along\n"
-	.string "their rails.\p"
-	.string "Each screen runs toward the red\n"
-	.string "arrows on its rail, so push it\l"
-	.string "from the other side!\p"
-	.string "The last one stands in front of\n"
-	.string "Maylene's corridor. It only slides\l"
-	.string "one way, so think about which side\l"
-	.string "to push it from!\p"
-	.string "If you get it wrong, just walk\n"
-	.string "around and try the other side.\l"
-	.string "The screens reset when you leave.$"
+	.string "¡Deja que te hable de este Gimnasio!\p"
+	.string "La Líder es Brega, una joven genio\n"
+	.string "de los combates de tipo Lucha que\l"
+	.string "entrena descalza.\p"
+	.string "Usa Pokémon como Meditite,\n"
+	.string "Machoke y su compañero Lucario.\p"
+	.string "¡El tipo Lucha es débil contra\n"
+	.string "los movimientos Voladores,\l"
+	.string "Psíquicos y de Hada!\p"
+	.string "Este Gimnasio es una\n"
+	.string "sala de entrenamiento.\l"
+	.string "Unas mamparas correderas sobre\l"
+	.string "raíles cierran el paso.\p"
+	.string "Empuja las mamparas por sus raíles.\p"
+	.string "Cada mampara corre hacia las flechas\n"
+	.string "rojas de su raíl, ¡así que empújala\l"
+	.string "desde el otro lado!\p"
+	.string "La última está delante\n"
+	.string "del pasillo de Brega.\l"
+	.string "Solo se desliza en un sentido, ¡así que\l"
+	.string "piensa desde qué lado empujarla!\p"
+	.string "Si te equivocas, da la vuelta y prueba\n"
+	.string "por el otro lado. Las mamparas vuelven\l"
+	.string "a su sitio cuando sales.$"
 
 VeilstoneCity_Gym_Text_PtGymGuide::
-	.string "Hey, there! How's it going,\n"
-	.string "champion?\p"
-	.string "I'm the gym guide! I help out trainers\n"
-	.string "who come to challenge the gym leader.$"
+	.string "¡Eh, hola! ¿Cómo va todo,\n"
+	.string "leyenda de la Liga?\p"
+	.string "¡Soy el guía del Gimnasio! Ayudo a\n"
+	.string "quienes vienen a desafiar al Líder.$"
 
 VeilstoneCity_Gym_EventScript_PtGymGuideAfter::
 	msgbox VeilstoneCity_Gym_Text_PtGymGuideAfter, MSGBOX_DEFAULT
@@ -411,9 +413,9 @@ VeilstoneCity_Gym_EventScript_PtGymGuideAfter::
 	end
 
 VeilstoneCity_Gym_Text_PtGymGuideAfter::
-	.string "Oh! {PLAYER}! You've beaten the gym\n"
-	.string "leader!\p"
-	.string "Of course, I thought you'd win.$"
+	.string "¡Oh! ¡{PLAYER}!\n"
+	.string "¡Has vencido a la Líder del Gimnasio!\p"
+	.string "Yo ya sabía que ganarías, claro.$"
 
 VeilstoneCity_Gym_EventScript_PtGymStatue::
 	lockall
@@ -423,10 +425,10 @@ VeilstoneCity_Gym_EventScript_PtGymStatue::
 	end
 
 VeilstoneCity_Gym_Text_PtGymStatue::
-	.string "Veilstone City POKéMON GYM\n"
-	.string "Leader: Maylene\p"
-	.string "Certified TRAINERS:\n"
-	.string "Barry, Lucas$"
+	.string "GIMNASIO POKéMON de Ciudad Rocavelo\n"
+	.string "Líder: Brega\p"
+	.string "ENTRENADORES certificados:\n"
+	.string "Israel, León$"
 
 VeilstoneCity_Gym_EventScript_PtGymStatueWon::
 	msgbox VeilstoneCity_Gym_Text_PtGymStatueWon, MSGBOX_DEFAULT
@@ -434,7 +436,7 @@ VeilstoneCity_Gym_EventScript_PtGymStatueWon::
 	end
 
 VeilstoneCity_Gym_Text_PtGymStatueWon::
-	.string "Veilstone City POKéMON GYM\n"
-	.string "Leader: Maylene\p"
-	.string "Certified TRAINERS:\n"
-	.string "Barry, Lucas, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Ciudad Rocavelo\n"
+	.string "Líder: Brega\p"
+	.string "ENTRENADORES certificados: Israel,\n"
+	.string "León, {PLAYER}$"

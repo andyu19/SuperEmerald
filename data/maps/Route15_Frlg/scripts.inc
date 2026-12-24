@@ -6,156 +6,155 @@ Route15_EventScript_RouteSign::
 	end
 
 Route15_Text_KindraIntro::
-	.string "I just got some Pokémon in trades.\n"
-	.string "Can I try them out on you?$"
+	.string "Acabo de recibir Pokémon\n"
+	.string "en intercambios.\l"
+	.string "¿Puedo probarlos contigo?$"
 
 Route15_Text_KindraDefeat::
-	.string "Not good enough!$"
+	.string "¡No ha sido suficiente!$"
 
 Route15_Text_KindraPostBattle::
-	.string "You can't change the nickname of\n"
-	.string "any Pokémon you get in a trade.\p"
-	.string "Only the Original trainer can get\n"
-	.string "the nickname changed.$"
+	.string "A los Pokémon recibidos en intercambios\n"
+	.string "no se les puede cambiar el mote.\p"
+	.string "Solo puede hacerlo su Entrenador\n"
+	.string "Original.$"
 
 Route15_Text_BeckyIntro::
-	.string "You look gentle, so I think I can\n"
-	.string "beat you.\p"
-	.string "I'll give it a go!$"
+	.string "Pareces de buen corazón, así que\n"
+	.string "creo que podré ganarte.\p"
+	.string "¡Voy a intentarlo!$"
 
 Route15_Text_BeckyDefeat::
-	.string "No, wrong!$"
+	.string "¡No, me equivoqué!$"
 
 Route15_Text_BeckyPostBattle::
-	.string "I'm afraid of BIKERS. They look so\n"
-	.string "ugly and mean!$"
+	.string "Los MOTORISTAS me dan miedo.\n"
+	.string "¡Son feos y malos!$"
 
 Route15_Text_EdwinIntro::
-	.string "When I whistle, I can summon bird\n"
-	.string "Pokémon.$"
+	.string "Cuando silbo acuden Pokémon ave.$"
 
 Route15_Text_EdwinDefeat::
-	.string "Ow!\n"
-	.string "That's tragic!$"
+	.string "¡Ay!\n"
+	.string "¡Qué tragedia!$"
 
 Route15_Text_EdwinPostBattle::
-	.string "Maybe I'm not cut out for battles.\n"
-	.string "I'm not the right type, I guess.$"
+	.string "Igual no valgo para luchar.\n"
+	.string "No es lo mío, supongo.$"
 
 Route15_Text_ChesterIntro::
-	.string "Hmm? My birds are shivering!\n"
-	.string "You're good, aren't you?$"
+	.string "¿Mmm? ¡Mis aves tiemblan!\n"
+	.string "Eres fuerte, ¿verdad?$"
 
 Route15_Text_ChesterDefeat::
-	.string "Just as I thought!$"
+	.string "¡Justo lo que pensaba!$"
 
 Route15_Text_ChesterPostBattle::
-	.string "This is so obvious, you should know\n"
-	.string "this, but…\p"
-	.string "Moves like EARTHQUAKE and FISSURE\n"
-	.string "have no effect on bird Pokémon.$"
+	.string "Es tan obvio que ya lo sabrás, pero…\p"
+	.string "Movimientos como TERREMOTO y FISURA\n"
+	.string "no afectan a los Pokémon ave.$"
 
 Route15_Text_GraceIntro::
-	.string "Oh, you're a little cutie!\n"
-	.string "So like a darling Pokémon!$"
+	.string "¡Oh, qué ricura!\n"
+	.string "¡Pareces un Pokémon adorable!$"
 
 Route15_Text_GraceDefeat::
-	.string "You looked so cute, too!$"
+	.string "¡Con la ricura que parecías!$"
 
 Route15_Text_GracePostBattle::
-	.string "I forgive you.\n"
-	.string "I can take it.\l"
-	.string "I'm a big girl now.$"
+	.string "Te perdono.\n"
+	.string "Puedo soportarlo.\l"
+	.string "Ya soy mayor.$"
 
 Route15_Text_OliviaIntro::
-	.string "I raise Pokémon for protection\n"
-	.string "because I live alone.$"
+	.string "Crío Pokémon para que me protejan,\n"
+	.string "porque vivo sola.$"
 
 Route15_Text_OliviaDefeat::
-	.string "Pokémon isn't about winning or\n"
-	.string "losing for me.$"
+	.string "Para mí, los Pokémon no son ganar\n"
+	.string "o perder.$"
 
 Route15_Text_OliviaPostBattle::
-	.string "I love having my Pokémon greet me\n"
-	.string "when I get home.\p"
-	.string "It's so reassuring.$"
+	.string "Me encanta que mis Pokémon me\n"
+	.string "reciban al llegar a casa.\p"
+	.string "Me tranquiliza mucho.$"
 
 Route15_Text_ErnestIntro::
-	.string "Hey, kid! C'mon!\n"
-	.string "I just got these off some loser!$"
+	.string "¡Eh! ¡Ven aquí!\n"
+	.string "¡Le acabo de quitar esto a un pringado!$"
 
 Route15_Text_ErnestDefeat::
-	.string "Why not?$"
+	.string "¿Por qué no?$"
 
 Route15_Text_ErnestPostBattle::
-	.string "Life's too short.\n"
-	.string "It's cool to live as an outlaw.\l"
-	.string "Team Rocket RULES!$"
+	.string "La vida es muy corta.\n"
+	.string "Mola vivir fuera de la ley.\l"
+	.string "¡El Team Rocket MANDA!$"
 
 Route15_Text_AlexIntro::
-	.string "Fork over all your cash when you\n"
-	.string "lose to me, kid!$"
+	.string "¡Suelta toda la pasta cuando\n"
+	.string "pierdas contra mí!$"
 
 Route15_Text_AlexDefeat::
-	.string "That can't be true!$"
+	.string "¡No puede ser verdad!$"
 
 Route15_Text_AlexPostBattle::
-	.string "I was just joking about the money.\n"
-	.string "Don't take me all serious.$"
+	.string "Lo del dinero era broma.\n"
+	.string "No te lo tomes en serio.$"
 
 Route15_Text_CeliaIntro::
-	.string "What's cool and happening?\n"
-	.string "Trading Pokémon!$"
+	.string "¿Sabes qué está de moda?\n"
+	.string "¡Intercambiar Pokémon!$"
 
 Route15_Text_CeliaDefeat::
-	.string "I said trade!$"
+	.string "¡He dicho intercambiar!$"
 
 Route15_Text_CeliaPostBattle::
-	.string "I trade Pokémon with my friends\n"
-	.string "all the time.$"
+	.string "Intercambio Pokémon con mis amigas\n"
+	.string "todo el rato.$"
 
 Route15_Text_YazminIntro::
-	.string "Want to play with my Pokémon?$"
+	.string "¿Quieres jugar con mis Pokémon?$"
 
 Route15_Text_YazminDefeat::
-	.string "I was too impatient!$"
+	.string "¡Me ha podido la impaciencia!$"
 
 Route15_Text_YazminPostBattle::
-	.string "I'll go train with weaker people.$"
+	.string "Iré a entrenar con gente más floja.$"
 
 Route15_Text_RouteSign::
-	.string "Route 15\n"
-	.string "West to Fuchsia City$"
+	.string "Ruta 15\n"
+	.string "Al oeste, Ciudad Fucsia$"
 
 Route15_Text_MyaIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're perfect.\n"
-	.string "Help me train my little brother?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Eres ideal.\n"
+	.string "¿Me ayudas a entrenar a mi hermanito?$"
 
 Route15_Text_MyaDefeat::
-	.string "Mya: Ron, you have to focus!\n"
-	.string "Concentrate on what you're doing!$"
+	.string "Mya: ¡Ron, concéntrate!\n"
+	.string "¡Piensa en lo que haces!$"
 
 Route15_Text_MyaPostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Okay, we'll turn it up.\n"
-	.string "I'll add to our training menu!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vale, subiremos el nivel.\n"
+	.string "¡Añadiré más ejercicios!$"
 
 Route15_Text_MyaNotEnoughMons::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Do you want to challenge us?\n"
-	.string "You'll need two Pokémon, though.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Quieres desafiarnos?\n"
+	.string "Pero necesitarás dos Pokémon.$"
 
 Route15_Text_RonIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My sister gets scary when we\n"
-	.string "lose.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi hermana da miedo cuando\n"
+	.string "perdemos.$"
 
 Route15_Text_RonDefeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, no, no…\n"
-	.string "Sis, I'm sorry!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ay, no, no…\n"
+	.string "¡Perdona, hermanita!$"
 
 Route15_Text_RonPostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, bleah…\n"
-	.string "I wish I had a nice sister…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jo…\n"
+	.string "Ojalá tuviera una hermana buena…$"
 
 Route15_Text_RonNotEnoughMons::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Did you want to battle with\n"
-	.string "my sister and me?\p"
-	.string "You need two Pokémon, then.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Quieres luchar contra mi\n"
+	.string "hermana y yo?\p"
+	.string "Entonces necesitas dos Pokémon.$"

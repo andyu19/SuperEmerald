@@ -14,16 +14,15 @@ SE_EventScript_StevenStarterStoneFound::
 	return
 
 SE_Text_StevenStarterStoneHint::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} About those MEGA STONES…\p"
-	.string "I found a {STR_VAR_1}.\n"
-	.string "It works with {STR_VAR_2}.\p"
-	.string "It's on Route 114, just west of\n"
-	.string "Lanette's house near Fallarbor.\p"
-	.string "Pick it up before you head\n"
-	.string "to the Pokémon League.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sobre las MEGAPIEDRAS…\p"
+	.string "Encontré una {STR_VAR_1}.\n"
+	.string "Funciona con {STR_VAR_2}.\p"
+	.string "Está en la Ruta 114, al oeste de la casa\n"
+	.string "de Aredia, cerca de Pardal.\p"
+	.string "Recógela antes de ir a la Liga Pokémon.$"
 
 SE_Text_StevenStarterStoneFound::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} And you already found the\n"
-	.string "{STR_VAR_1}, I see.\p"
-	.string "I'd love to see your {STR_VAR_2}\n"
-	.string "MEGA EVOLVE someday.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Y veo que ya has encontrado\n"
+	.string "la {STR_VAR_1}.\p"
+	.string "Me encantaría ver MEGAEVOLUCIONAR\n"
+	.string "a tu {STR_VAR_2} algún día.$"

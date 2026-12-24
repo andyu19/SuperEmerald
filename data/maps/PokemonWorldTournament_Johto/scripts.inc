@@ -7,5 +7,6 @@ PokemonWorldTournament_Johto_EventScript_Sign::
 	end
 
 PokemonWorldTournament_Johto_Text_Sign:
-	.string "Pokémon World Tournament\n"
-	.string "The stars of every region gather here!$"
+	.string "Torneo Mundial Pokémon\n"
+	.string "¡Las estrellas de cada región\l"
+	.string "se reúnen aquí!$"

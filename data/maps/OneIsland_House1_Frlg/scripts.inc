@@ -10,14 +10,14 @@ OneIsland_House1_EventScript_OldWoman::
 	end
 
 OneIsland_House1_Text_GazeUponVolcanoOnSunnyDays::
-	.string "On sunny days, I step out and gaze\n"
-	.string "upon the volcano.\p"
-	.string "That's my daily routine.\p"
-	.string "Lately there have been flashes at\n"
-	.string "the summit, bang, pop, like\l"
-	.string "fireworks. Did the volcano wake up?$"
+	.string "Los días de sol salgo a contemplar\n"
+	.string "el volcán.\p"
+	.string "Es mi rutina diaria.\p"
+	.string "Últimamente hay destellos en la cima,\n"
+	.string "pim, pam, como fuegos artificiales.\l"
+	.string "¿Se habrá despertado el volcán?$"
 
 OneIsland_House1_Text_LastTimeMtEmberErupted::
-	.string "Let me think… When was the last\n"
-	.string "time Mt. Ember erupted?$"
+	.string "A ver que piense… ¿Cuándo fue la última\n"
+	.string "erupción del Monte Ascuas?$"
 

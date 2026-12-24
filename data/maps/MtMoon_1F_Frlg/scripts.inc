@@ -46,94 +46,92 @@ MtMoon_1F_EventScript_Robby::
 	end
 
 MtMoon_1F_Text_MarcosIntro::
-	.string "WHOA!\n"
-	.string "You shocked me!\l"
-	.string "…Oh, you're just a kid!$"
+	.string "¡AAAH!\n"
+	.string "¡Me has asustado!\l"
+	.string "…¡Oh, si solo eres una criatura!$"
 
 MtMoon_1F_Text_MarcosDefeat::
-	.string "Wow!\n"
-	.string "Shocked again!$"
+	.string "¡Vaya!\n"
+	.string "¡Otro susto!$"
 
 MtMoon_1F_Text_MarcosPostBattle::
-	.string "Kids like you shouldn't be\n"
-	.string "wandering around here in the dark.$"
+	.string "A tu edad no se debería andar por\n"
+	.string "aquí a oscuras.$"
 
 MtMoon_1F_Text_JoshIntro::
-	.string "Did you come to explore the cave,\n"
-	.string "too?$"
+	.string "¿Tú también has venido a explorar\n"
+	.string "la cueva?$"
 
 MtMoon_1F_Text_JoshDefeat::
-	.string "Losing stinks!\n"
-	.string "It's so uncool.$"
+	.string "¡Perder es un rollo!\n"
+	.string "No mola nada.$"
 
 MtMoon_1F_Text_JoshPostBattle::
-	.string "I came all the way down here to\n"
-	.string "show off to girls.$"
+	.string "He bajado hasta aquí para presumir\n"
+	.string "delante de las chicas.$"
 
 MtMoon_1F_Text_MiriamIntro::
-	.string "Wow! It's way bigger in here than\n"
-	.string "I thought!$"
+	.string "¡Vaya! ¡Esto es mucho más grande\n"
+	.string "de lo que creía!$"
 
 MtMoon_1F_Text_MiriamDefeat::
-	.string "Oh!\n"
-	.string "I lost it!$"
+	.string "¡Oh!\n"
+	.string "¡He perdido!$"
 
 MtMoon_1F_Text_MiriamPostBattle::
-	.string "How do you get out of here?\n"
-	.string "It's so big, I may get lost.$"
+	.string "¿Cómo se sale de aquí?\n"
+	.string "Es tan grande que igual me pierdo.$"
 
 MtMoon_1F_Text_JovanIntro::
-	.string "What!\n"
-	.string "Don't sneak up on me!$"
+	.string "¡Eh!\n"
+	.string "¡No te me acerques por detrás!$"
 
 MtMoon_1F_Text_JovanDefeat::
-	.string "My Pokémon won't do!$"
+	.string "¡Mis Pokémon no dan la talla!$"
 
 MtMoon_1F_Text_JovanPostBattle::
-	.string "I have to find stronger Pokémon.\n"
-	.string "Where might they be?$"
+	.string "Tengo que encontrar Pokémon más\n"
+	.string "fuertes. ¿Dónde estarán?$"
 
 MtMoon_1F_Text_IrisIntro::
-	.string "What?\n"
-	.string "I'm waiting for my friends to find\l"
-	.string "me here.$"
+	.string "¿Qué? Espero a que mis amigos me\n"
+	.string "encuentren aquí.$"
 
 MtMoon_1F_Text_IrisDefeat::
-	.string "I lost?$"
+	.string "¿He perdido?$"
 
 MtMoon_1F_Text_IrisPostBattle::
-	.string "I came because I heard there are\n"
-	.string "some very rare fossils here.$"
+	.string "He venido porque dicen que hay\n"
+	.string "fósiles muy raros.$"
 
 MtMoon_1F_Text_KentIntro::
-	.string "Are you here looking for fossils,\n"
-	.string "too? Then we're rivals!$"
+	.string "¿También buscas fósiles?\n"
+	.string "¡Entonces competimos!$"
 
 MtMoon_1F_Text_KentDefeat::
-	.string "You got me!$"
+	.string "¡Me has pillado!$"
 
 MtMoon_1F_Text_KentPostBattle::
-	.string "Team Rocket used to dig for fossils\n"
-	.string "in here. I saw them with my own eyes!$"
+	.string "El Team Rocket buscaba fósiles aquí.\n"
+	.string "¡Lo vi con mis propios ojos!$"
 
 MtMoon_1F_Text_RobbyIntro::
-	.string "You need to go through this cave\n"
-	.string "to get to Cerulean City.$"
+	.string "Hay que cruzar esta cueva para\n"
+	.string "llegar a Ciudad Celeste.$"
 
 MtMoon_1F_Text_RobbyDefeat::
-	.string "I lost.$"
+	.string "He perdido.$"
 
 MtMoon_1F_Text_RobbyPostBattle::
-	.string "Zubat is tough!\n"
-	.string "But if you can catch one, you'll\l"
-	.string "be able to count on it.$"
+	.string "¡Zubat es duro! Pero si atrapas uno,\n"
+	.string "podrás contar con él.$"
 
 MtMoon_1F_Text_ZubatIsABloodsucker::
-	.string "Beware!\n"
-	.string "Zubat is a bloodsucker!$"
+	.string "¡Cuidado!\n"
+	.string "¡Zubat chupa la sangre!$"
 
 MtMoon_1F_Text_BrockHelpsExcavateFossils::
-	.string "Hi, I'm excavating for fossils here\n"
-	.string "under Mt. Moon.\p"
-	.string "Sometimes, Brock of Pewter Gym\n"
-	.string "lends me a hand.$"
+	.string "Hola, estoy desenterrando fósiles\n"
+	.string "bajo el Monte Moon.\p"
+	.string "A veces Brock, el del Gimnasio de\n"
+	.string "Plateada, me echa una mano.$"

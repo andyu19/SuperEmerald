@@ -10,12 +10,12 @@ GalacticHQ_1F_EventScript_PtNpc1::
 	end
 
 GalacticHQ_1F_Text_PtNpc1_0::
-	.string "Welcome. This is Team Galactic Headqu…\p"
-	.string "I'm sorry, this is the Galactic\n"
-	.string "Veilstone Building.\p"
-	.string "Cosmic energy for the win!\p"
-	.string "Wouldn't it be wonderful if we could\n"
-	.string "harness that boundless energy?$"
+	.string "Hola. Esta es la Sede del Equipo Gala…\p"
+	.string "Perdón, este es el Edificio Galaxia\n"
+	.string "de Rocavelo.\p"
+	.string "¡La energía cósmica es el futuro!\p"
+	.string "¿No sería maravilloso poder aprovechar\n"
+	.string "esa energía ilimitada?$"
 
 GalacticHQ_1F_EventScript_PtNpc1_WeHaveNoPlansNow::
 	msgbox GalacticHQ_1F_Text_PtNpc1_1, MSGBOX_DEFAULT
@@ -23,11 +23,11 @@ GalacticHQ_1F_EventScript_PtNpc1_WeHaveNoPlansNow::
 	end
 
 GalacticHQ_1F_Text_PtNpc1_1::
-	.string "Welcome. This is Team Galactic Headqu…\p"
-	.string "I'm sorry, this is the Galactic\n"
-	.string "Veilstone Building.\p"
-	.string "I'm not certain if it's a good thing or\n"
-	.string "not, but we have no plans now.$"
+	.string "Hola. Esta es la Sede del Equipo Gala…\p"
+	.string "Perdón, este es el Edificio Galaxia\n"
+	.string "de Rocavelo.\p"
+	.string "No sé si es bueno o malo, pero ahora\n"
+	.string "no tenemos ningún plan.$"
 
 GalacticHQ_1F_EventScript_PtNpc2::
 	lock
@@ -38,10 +38,10 @@ GalacticHQ_1F_EventScript_PtNpc2::
 	end
 
 GalacticHQ_1F_Text_PtNpc2_0::
-	.string "Team Galactic conducts R&D around the\n"
-	.string "clock here.\p"
-	.string "We focus on the development of new\n"
-	.string "energy resources.$"
+	.string "El Equipo Galaxia investiga aquí\n"
+	.string "las 24 horas del día.\p"
+	.string "Nos centramos en desarrollar nuevas\n"
+	.string "fuentes de energía.$"
 
 GalacticHQ_1F_EventScript_PtNpc2_ThisIsWhereWeWork::
 	msgbox GalacticHQ_1F_Text_PtNpc2_1, MSGBOX_DEFAULT
@@ -49,12 +49,12 @@ GalacticHQ_1F_EventScript_PtNpc2_ThisIsWhereWeWork::
 	end
 
 GalacticHQ_1F_Text_PtNpc2_1::
-	.string "This is where we, Team Galactic, work.\n"
-	.string "What are we supposed to do?\p"
-	.string "I'm not sure how, but we're supposed to\n"
-	.string "chase our dream.\p"
-	.string "Our dream of making a wonderful new\n"
-	.string "world!$"
+	.string "Aquí trabajamos nosotros, el Equipo\n"
+	.string "Galaxia. ¿Qué se supone que hacemos?\p"
+	.string "No sé muy bien cómo, pero tenemos que\n"
+	.string "perseguir nuestro sueño.\p"
+	.string "¡El sueño de crear un mundo nuevo\n"
+	.string "y maravilloso!$"
 
 GalacticHQ_1F_EventScript_PtNpc3::
 	lock
@@ -65,8 +65,9 @@ GalacticHQ_1F_EventScript_PtNpc3::
 	end
 
 GalacticHQ_1F_Text_PtNpc3_0::
-	.string "You're too young for us… You can join\n"
-	.string "us when you're older.$"
+	.string "Eres demasiado joven\n"
+	.string "para unirte a nosotros…\l"
+	.string "Podrás hacerlo cuando crezcas.$"
 
 GalacticHQ_1F_EventScript_PtNpc3_IWonderWhereBossWent::
 	msgbox GalacticHQ_1F_Text_PtNpc3_1, MSGBOX_DEFAULT
@@ -74,7 +75,7 @@ GalacticHQ_1F_EventScript_PtNpc3_IWonderWhereBossWent::
 	end
 
 GalacticHQ_1F_Text_PtNpc3_1::
-	.string "I wonder where our boss went…$"
+	.string "¿Adónde habrá ido nuestro jefe…?$"
 
 GalacticHQ_1F_EventScript_PtNpc4::
 	lock
@@ -85,11 +86,10 @@ GalacticHQ_1F_EventScript_PtNpc4::
 	end
 
 GalacticHQ_1F_Text_PtNpc4_0::
-	.string "We, Team Galactic, will take everything\n"
-	.string "that can be taken!\p"
-	.string "We will eliminate everything that is\n"
-	.string "not needed!\p"
-	.string "That is Team Galactic's policy!$"
+	.string "¡El Equipo Galaxia tomará todo lo\n"
+	.string "que se pueda tomar!\p"
+	.string "¡Eliminaremos todo lo que no haga falta!\p"
+	.string "¡Esa es la política del Equipo Galaxia!$"
 
 GalacticHQ_1F_EventScript_PtNpc4_NothingLeftNow::
 	msgbox GalacticHQ_1F_Text_PtNpc4_1, MSGBOX_DEFAULT
@@ -97,20 +97,18 @@ GalacticHQ_1F_EventScript_PtNpc4_NothingLeftNow::
 	end
 
 GalacticHQ_1F_Text_PtNpc4_1::
-	.string "We, Team Galactic, will take everything\n"
-	.string "that can be taken!\p"
-	.string "We will eliminate everything that is\n"
-	.string "not needed!\p"
-	.string "That is Team Galactic's policy!\p"
-	.string "At least it used to be. There's nothing\n"
-	.string "left now…$"
+	.string "¡El Equipo Galaxia tomará todo lo\n"
+	.string "que se pueda tomar!\p"
+	.string "¡Eliminaremos todo lo que no haga falta!\p"
+	.string "¡Esa es la política del Equipo Galaxia!\p"
+	.string "O lo era. Ya no queda nada…$"
 
 GalacticHQ_1F_EventScript_PtSign1::
 	msgbox GalacticHQ_1F_Text_PtSign1, MSGBOX_SIGN
 	end
 
 GalacticHQ_1F_Text_PtSign1::
-	.string "The Team Galactic credo! Everything\n"
-	.string "belongs to Team Galactic!\p"
-	.string "Look beyond the world--space will\n"
-	.string "become Team Galactic's!$"
+	.string "¡El lema del Equipo Galaxia!\n"
+	.string "¡Todo pertenece al Equipo Galaxia!\p"
+	.string "¡Miremos más allá del mundo:\n"
+	.string "el espacio será del Equipo Galaxia!$"

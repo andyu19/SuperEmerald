@@ -81,24 +81,24 @@ SevenIsland_SevaultCanyon_House_EventScript_Chansey::
 	end
 
 SevenIsland_SevaultCanyon_House_Text_ChanseyDanceJoinIn::
-	.string "Dance, dance!\n"
-	.string "Chansey Dance!\p"
-	.string "You join in, too!\n"
-	.string "Dance, dance!$"
+	.string "¡Baila, baila!\n"
+	.string "¡El Baile de Chansey!\p"
+	.string "¡Únete tú también!\n"
+	.string "¡Baila, baila!$"
 
 SevenIsland_SevaultCanyon_House_Text_WouldYouLikeToDance::
-	.string "Would you like to dance?$"
+	.string "¿Quieres bailar?$"
 
 SevenIsland_SevaultCanyon_House_Text_ComeOnDance::
-	.string "Come on, dance!$"
+	.string "¡Venga, baila!$"
 
 SevenIsland_SevaultCanyon_House_Text_DancedChanseyDance::
-	.string "{PLAYER} danced the Chansey Dance!$"
+	.string "¡{PLAYER} bailó el Baile de Chansey!$"
 
 SevenIsland_SevaultCanyon_House_Text_YoureAllChipperNow::
-	.string "Ahahahaha!\p"
-	.string "There, you're all chipper now!\n"
-	.string "Lucky!$"
+	.string "¡Ja, ja, ja, ja!\p"
+	.string "¡Mira qué ánimo tienes ahora!\n"
+	.string "¡Qué suerte!$"
 
 SevenIsland_SevaultCanyon_House_Text_Chansey::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chansey:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Chansi! Chansi!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chansey:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Chansi! ¡Chansi!$"

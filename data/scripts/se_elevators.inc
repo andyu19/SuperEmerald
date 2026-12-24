@@ -106,7 +106,7 @@ SE_EventScript_LighthouseTo1F::
 	goto SE_EventScript_VeilstoneRide
 
 SE_Text_LighthouseTop:
-	.string "TOP$"
+	.string "CIMA$"
 
 SE_Text_ElevatorWhichFloor:
-	.string "Which floor would you like?$"
+	.string "¿A qué piso quieres ir?$"

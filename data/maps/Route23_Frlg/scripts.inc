@@ -13,6 +13,6 @@ SE_KH_Route23_Frlg_RuinsOfAlph_PuzzleAndRewardChambers_MapScript_StatueDescripti
 	end
 
 SE_KH_Route23_Frlg_RuinsOfAlph_PuzzleAndRewardChambers_MapScript_StatueDescription_Text:
-	.string "It's a replica of an ancient\n"
-	.string "POKéMON.$"
+	.string "Es una réplica de un POKéMON\n"
+	.string "antiguo.$"
 

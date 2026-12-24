@@ -7,22 +7,23 @@ OreburghCity_House2_EventScript_PtNpc1::
 	end
 
 OreburghCity_House2_Text_PtNpc1::
-	.string "Have you ever seen or heard about\n"
-	.string "differently colored Pokémon?\p"
-	.string "For instance, a regular Pikachu has a\n"
-	.string "yellow body, correct?\p"
-	.string "Well, the different-colored Pikachu\n"
-	.string "has a sort of orange body.$"
+	.string "¿Has visto u oído hablar de Pokémon\n"
+	.string "de otro color?\p"
+	.string "Por ejemplo, un Pikachu normal tiene\n"
+	.string "el cuerpo amarillo, ¿verdad?\p"
+	.string "Pues el Pikachu de otro color lo tiene\n"
+	.string "más bien anaranjado.$"
 
 OreburghCity_House2_EventScript_PtNpc2::
 	msgbox OreburghCity_House2_Text_PtNpc2, MSGBOX_NPC
 	end
 
 OreburghCity_House2_Text_PtNpc2::
-	.string "You know how Pokémon have different\n"
-	.string "natures like we have personalities?\p"
-	.string "I don't think it's surprising to see\n"
-	.string "Pokémon in different colors.$"
+	.string "¿Sabes que los Pokémon tienen\n"
+	.string "naturalezas, como nosotros\l"
+	.string "personalidades?\p"
+	.string "No me extraña que haya Pokémon de\n"
+	.string "distintos colores.$"
 
 OreburghCity_House2_EventScript_PtNpc3::
 	lock
@@ -35,4 +36,4 @@ OreburghCity_House2_EventScript_PtNpc3::
 	end
 
 OreburghCity_House2_Text_PtNpc3::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikaaah!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pikaaah!$"

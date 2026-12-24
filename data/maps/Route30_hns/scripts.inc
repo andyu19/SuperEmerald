@@ -12,7 +12,7 @@ Route30_EventScript_Poliwag::
 	end
 
 Route30_Text_Poliwag::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Poliwag:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wag waag!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Poliwag:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Uag uaag!$"
 
 Route30_EventScript_Boy::
 	lock
@@ -24,8 +24,8 @@ Route30_EventScript_Boy::
 	end
 
 Route30_Text_YoungsterDirectionsToMrPokemon::
-	.string "Mr. Pokémon's house?\n"
-	.string "It's a bit farther ahead.$"
+	.string "¿La casa del Sr. Pokémon?\n"
+	.string "Está un poco más adelante.$"
 
 Route30_EventScript_Boy2::
 	lock
@@ -36,9 +36,8 @@ Route30_EventScript_Boy2::
 	end
 
 Route30_Text_YoungsterEveryoneIsBattling::
-	.string "Everyone's having fun\n"
-	.string "battling!\p"
-	.string "You should too!$"
+	.string "¡Todos se lo pasan bien luchando!\p"
+	.string "¡Anímate tú también!$"
 
 Route30_EventScript_Youngster_Joey::
 	trainerbattle_single TRAINER_JOEY_HNS, Route30_Text_YoungsterJoey1Seen, Route30_Text_YoungsterJoey1Beaten, Route30_EventScript_RegisterJoey
@@ -48,10 +47,10 @@ Route30_EventScript_Youngster_Joey::
 	end
 
 Route30_Text_YoungsterJoey1After::
-	.string "Do I have to have more Pokémon\n"
-	.string "in order to battle better?\p"
-	.string "No! I'm sticking with this one\n"
-	.string "no matter what!$"
+	.string "¿Necesito más Pokémon para\n"
+	.string "luchar mejor?\p"
+	.string "¡No! ¡Pase lo que pase,\n"
+	.string "me quedo con este!$"
 
 Route30_EventScript_RematchJoey::
 	trainerbattle_rematch TRAINER_JOEY_HNS, Route30_Text_JoeyRematchIntro, Route30_Text_JoeyRematchDefeat
@@ -59,19 +58,18 @@ Route30_EventScript_RematchJoey::
 	end
 
 Route30_Text_JoeyPostRematch::
-	.string "I'm checking out my\n"
-	.string "Rattata's moves and devising\l"
-	.string "some strategies.\p"
-	.string "When I come up with a good\n"
-	.string "one, let's battle!$"
+	.string "Estoy mirando los movimientos de mi\n"
+	.string "Rattata y pensando estrategias.\p"
+	.string "Cuando se me ocurra una buena,\n"
+	.string "¡luchemos!$"
 
 Route30_Text_JoeyRematchDefeat::
-	.string "Ack! I lost again!\n"
-	.string "Doggone it!$"
+	.string "¡Aaah! ¡He vuelto a perder!\n"
+	.string "¡Mecachis!$"
 
 Route30_Text_JoeyRematchIntro::
-	.string "I promised things would be\n"
-	.string "different! Let's battle!$"
+	.string "¡Prometí que las cosas cambiarían!\n"
+	.string "¡Luchemos!$"
 
 Route30_EventScript_RegisterJoey::
 	special PlayerFaceTrainerAfterBattle
@@ -82,23 +80,22 @@ Route30_EventScript_RegisterJoey::
 	end
 
 Route30_Text_JoeyRegister::
-	.string "You're pretty good!\p"
-	.string "My Rattata's raring to go,\n"
-	.string "just like always.\p"
-	.string "It's the only one I have.\n"
-	.string "I'm going to become a great\l"
-	.string "trainer with it!\p"
-	.string "Let's battle again sometime!$"
+	.string "¡Se te da bastante bien!\p"
+	.string "Mi Rattata tiene tantas ganas\n"
+	.string "como siempre.\p"
+	.string "Es el único que tengo.\n"
+	.string "¡Con él seré un gran Entrenador!\p"
+	.string "¡Luchemos otra vez algún día!$"
 
 Route30_Text_YoungsterJoey1Beaten::
-	.string "Ack! I lost again!\n"
-	.string "Doggone it!$"
+	.string "¡Aaah! ¡He vuelto a perder!\n"
+	.string "¡Mecachis!$"
 
 Route30_Text_YoungsterJoey1Seen::
-	.string "I just lost, so I'm trying to\n"
-	.string "find more Pokémon.\p"
-	.string "Wait! You look weak! Come on,\n"
-	.string "let's battle!$"
+	.string "Acabo de perder, así que busco\n"
+	.string "más Pokémon.\p"
+	.string "¡Espera! ¡Tú pareces débil!\n"
+	.string "¡Venga, luchemos!$"
 
 Route30_EventScript_Girl::
 	lock
@@ -109,9 +106,9 @@ Route30_EventScript_Girl::
 	end
 
 Route30_Text_CooltrainerF::
-	.string "I'm not a trainer.\p"
-	.string "But if you look one in the\n"
-	.string "eyes, prepare to battle.$"
+	.string "Yo no soy Entrenador.\p"
+	.string "Pero si miras a uno a los ojos,\n"
+	.string "prepárate para luchar.$"
 
 Route30_EventScript_Bugcatcher_Don::
 	trainerbattle_single TRAINER_DON_HNS, Route30_Text_BugCatcherDonSeen, Route30_Text_BugCatcherDonBeaten
@@ -119,16 +116,16 @@ Route30_EventScript_Bugcatcher_Don::
 	end
 
 Route30_Text_BugCatcherDonAfter::
-	.string "I ran out of Poké Balls while\n"
-	.string "I was catching Pokémon.\p"
-	.string "I should've bought some more…$"
+	.string "Me quedé sin Poké Balls mientras\n"
+	.string "atrapaba Pokémon.\p"
+	.string "Tendría que haber comprado más…$"
 
 Route30_Text_BugCatcherDonBeaten::
-	.string "Argh! You're too strong!$"
+	.string "¡Argh! ¡Qué fuerza tienes!$"
 
 Route30_Text_BugCatcherDonSeen::
-	.string "Instead of a bug Pokémon,\n"
-	.string "I found a trainer!$"
+	.string "¡En vez de un Pokémon bicho,\n"
+	.string "he encontrado un rival!$"
 
 Route30_EventScript_Youngster_Mikey::
 	trainerbattle_single TRAINER_MIKEY_HNS, Route30_Text_YoungsterMikeySeen, Route30_Text_YoungsterMikeyBeaten
@@ -136,19 +133,17 @@ Route30_EventScript_Youngster_Mikey::
 	end
 
 Route30_Text_YoungsterMikeyAfter::
-	.string "Becoming a good trainer is\n"
-	.string "really tough.\p"
-	.string "I'm going to battle other\n"
-	.string "people to get better.$"
+	.string "Es muy difícil llegar a ser un buen\n"
+	.string "Entrenador.\p"
+	.string "Lucharé contra más gente para mejorar.$"
 
 Route30_Text_YoungsterMikeyBeaten::
-	.string "That's strange.\n"
-	.string "I won before.$"
+	.string "Qué raro.\n"
+	.string "La otra vez gané.$"
 
 Route30_Text_YoungsterMikeySeen::
-	.string "You're a Pokémon trainer,\n"
-	.string "right?\p"
-	.string "Then you have to battle!$"
+	.string "Entrenas Pokémon, ¿verdad?\p"
+	.string "¡Entonces tienes que luchar!$"
 
 Route30_EventScript_Sign::
 	lock
@@ -158,8 +153,8 @@ Route30_EventScript_Sign::
 	end
 
 Route30_Text_Sign::
-	.string "Route 30\p"
-	.string "Violet City - Cherrygrove City$"
+	.string "Ruta 30\p"
+	.string "Ciudad Malva - Ciudad Cerezo$"
 
 Route30_EventScript_TrainerTips::
 	lock
@@ -169,15 +164,14 @@ Route30_EventScript_TrainerTips::
 	end	
 
 Route30_Text_TrainerTips::
-	.string "TRAINER TIPS\p"
-	.string "No stealing other people's\n"
-	.string "POKéMON!\p"
-	.string "POKé BALLS are to be thrown\n"
-	.string "only at wild POKéMON!$"
+	.string "PISTAS PARA ENTRENADORES\p"
+	.string "¡No robes los POKéMON de los demás!\p"
+	.string "¡Lanza tus POKé BALLS solo a\n"
+	.string "POKéMON salvajes!$"
 
 Route30_EventScript_Mailbox::
 	msgbox Route30_Text_Mailbox, MSGBOX_SIGN
 	end
 
 Route30_Text_Mailbox::
-	.string "Mr. Pokémon's House$"
+	.string "Casa del Sr. Pokémon$"

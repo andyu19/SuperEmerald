@@ -10,8 +10,8 @@
 // mint: the hidden nature) or the gender of a party Pokémon.
 // In: VAR_0x8004 = party slot.
 
-static const u8 sText_Male[] = _("male");
-static const u8 sText_Female[] = _("female");
+static const u8 sText_Male[] = _("macho");
+static const u8 sText_Female[] = _("hembra");
 
 // VAR_RESULT: 0 = fine, 1 = Egg. STR_VAR_1 = nickname, STR_VAR_2 = current nature.
 void SE_TraitCheckMon(void)

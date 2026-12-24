@@ -26,22 +26,23 @@ MtPyre_1F_EventScript_Man::
 	end
 
 MtPyre_1F_Text_TakeThisForYourOwnGood:
-	.string "All sorts of beings wander the slopes\n"
-	.string "of Mt. Pyre…\p"
-	.string "There is no telling what may happen.\n"
-	.string "Take this. It's for your own good.$"
+	.string "Por las laderas del Monte Pírico\n"
+	.string "vagan seres de todo tipo…\p"
+	.string "Nunca se sabe qué puede pasar.\n"
+	.string "Toma esto. Es por tu bien.$"
 
 MtPyre_1F_Text_ExplainCleanseTag:
-	.string "Have a Pokémon hold that\n"
-	.string "CLEANSE TAG.\p"
-	.string "It will help ward off wild Pokémon.$"
+	.string "Haz que un Pokémon lleve ese AMULETO.\p"
+	.string "Te ayudará a ahuyentar a los\n"
+	.string "Pokémon salvajes.$"
 
 MtPyre_1F_Text_ComeToPayRespects:
-	.string "Did you come to pay your respect\n"
-	.string "to the spirits of departed Pokémon?\p"
-	.string "You must care for your Pokémon a lot.$"
+	.string "¿Has venido a presentar tus respetos\n"
+	.string "a los espíritus de los Pokémon que\l"
+	.string "nos dejaron?\p"
+	.string "Debes de querer mucho a tus Pokémon.$"
 
 MtPyre_1F_Text_RestingPlaceOfZigzagoon:
-	.string "This is the final resting place of my\n"
-	.string "Zigzagoon. I cherished it…$"
+	.string "Aquí descansa para siempre mi\n"
+	.string "Zigzagoon. Lo quería muchísimo…$"
 

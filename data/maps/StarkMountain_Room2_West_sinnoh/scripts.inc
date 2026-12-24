@@ -7,17 +7,17 @@ StarkMountain_Room2_EventScript_Keenan::
 	end
 
 StarkMountain_Room2_Text_KeenanPost::
-	.string "Perhaps there is no meaning to victory,\n"
-	.string "but still I will battle!\p"
-	.string "That is what makes me a trainer!$"
+	.string "Quizá ganar no tenga sentido,\n"
+	.string "¡pero aun así lucharé!\p"
+	.string "¡Eso es lo que me hace Entrenador!$"
 
 StarkMountain_Room2_Text_KeenanDefeat::
-	.string "I grow less certain still…$"
+	.string "Cada vez tengo menos certezas…$"
 
 StarkMountain_Room2_Text_KeenanIntro::
-	.string "What it means to win battles… That is\n"
-	.string "what I seek.\p"
-	.string "Teach me if you will!$"
+	.string "Qué significa ganar combates…\n"
+	.string "Eso es lo que busco.\p"
+	.string "¡Enséñamelo si quieres!$"
 
 StarkMountain_Room2_EventScript_Kassandra::
 	trainerbattle_single TRAINER_DALTON_2_SINNOH, StarkMountain_Room2_Text_KassandraIntro, StarkMountain_Room2_Text_KassandraDefeat
@@ -25,17 +25,17 @@ StarkMountain_Room2_EventScript_Kassandra::
 	end
 
 StarkMountain_Room2_Text_KassandraPost::
-	.string "The Pokémon here must battle each\n"
-	.string "other all the time.\p"
-	.string "That must be why they are so strong in\n"
-	.string "this area.$"
+	.string "Los Pokémon de aquí deben de luchar\n"
+	.string "entre ellos todo el tiempo.\p"
+	.string "Será por eso que son tan fuertes\n"
+	.string "en esta zona.$"
 
 StarkMountain_Room2_Text_KassandraDefeat::
-	.string "Your dedication won out.$"
+	.string "Tu dedicación ha vencido.$"
 
 StarkMountain_Room2_Text_KassandraIntro::
-	.string "You've come all this way for Pokémon?\n"
-	.string "You must be dedicated.$"
+	.string "¿Has venido hasta aquí por los\n"
+	.string "Pokémon? Eso sí que es dedicación.$"
 
 StarkMountain_Room2_EventScript_Stefan::
 	trainerbattle_single TRAINER_BERNIE_4_SINNOH, StarkMountain_Room2_Text_StefanIntro, StarkMountain_Room2_Text_StefanDefeat
@@ -43,16 +43,16 @@ StarkMountain_Room2_EventScript_Stefan::
 	end
 
 StarkMountain_Room2_Text_StefanPost::
-	.string "For me, time is the fabric woven by\n"
-	.string "memories, one after another…$"
+	.string "Para mí, el tiempo es la tela que tejen\n"
+	.string "los recuerdos, uno tras otro…$"
 
 StarkMountain_Room2_Text_StefanDefeat::
-	.string "Another memory… In a chain of\n"
-	.string "memories.$"
+	.string "Otro recuerdo…\n"
+	.string "en una cadena de recuerdos.$"
 
 StarkMountain_Room2_Text_StefanIntro::
-	.string "Let me ask to see if you know. What is\n"
-	.string "time?$"
+	.string "Te preguntaré, a ver si lo sabes.\n"
+	.string "¿Qué es el tiempo?$"
 
 StarkMountain_Room2_EventScript_Jasmin::
 	trainerbattle_single TRAINER_BERNIE_5_SINNOH, StarkMountain_Room2_Text_JasminIntro, StarkMountain_Room2_Text_JasminDefeat
@@ -60,15 +60,16 @@ StarkMountain_Room2_EventScript_Jasmin::
 	end
 
 StarkMountain_Room2_Text_JasminPost::
-	.string "For me, space is where memories are\n"
-	.string "made…$"
+	.string "Para mí, el espacio es donde nacen\n"
+	.string "los recuerdos…$"
 
 StarkMountain_Room2_Text_JasminDefeat::
-	.string "And another… A new memory was born.$"
+	.string "Y otro más…\n"
+	.string "Ha nacido un nuevo recuerdo.$"
 
 StarkMountain_Room2_Text_JasminIntro::
-	.string "Can you answer this for me? What is\n"
-	.string "space?$"
+	.string "¿Puedes responderme a esto?\n"
+	.string "¿Qué es el espacio?$"
 
 StarkMountain_Room2_EventScript_Drake::
 	trainerbattle_single TRAINER_ETHAN_1_SINNOH, StarkMountain_Room2_Text_DrakeIntro, StarkMountain_Room2_Text_DrakeDefeat
@@ -76,14 +77,15 @@ StarkMountain_Room2_EventScript_Drake::
 	end
 
 StarkMountain_Room2_Text_DrakePost::
-	.string "My Pokémon seem to like it here a lot.$"
+	.string "Parece que a mis Pokémon les gusta\n"
+	.string "mucho esto.$"
 
 StarkMountain_Room2_Text_DrakeDefeat::
-	.string "Losing isn't a happy occasion…$"
+	.string "Perder no es motivo de alegría…$"
 
 StarkMountain_Room2_Text_DrakeIntro::
-	.string "Dragons and a fiery mountain… It's a\n"
-	.string "totally classic setup!$"
+	.string "Dragones y una montaña de fuego…\n"
+	.string "¡Es un escenario de lo más clásico!$"
 
 StarkMountain_Room2_EventScript_Jarrett::
 	trainerbattle_single TRAINER_ETHAN_2_SINNOH, StarkMountain_Room2_Text_JarrettIntro, StarkMountain_Room2_Text_JarrettDefeat
@@ -91,16 +93,16 @@ StarkMountain_Room2_EventScript_Jarrett::
 	end
 
 StarkMountain_Room2_Text_JarrettPost::
-	.string "I love seeing people who love Pokémon\n"
-	.string "more than anything!$"
+	.string "¡Me encanta ver a gente que quiere a\n"
+	.string "los Pokémon más que a nada!$"
 
 StarkMountain_Room2_Text_JarrettDefeat::
-	.string "Losing made it clear to me. You're crazy\n"
-	.string "about Pokémon!$"
+	.string "Al perder lo he visto claro.\n"
+	.string "¡Los Pokémon son tu gran pasión!$"
 
 StarkMountain_Room2_Text_JarrettIntro::
-	.string "Hear the howl of my iron fists! Howdy!\n"
-	.string "I'm crazy for karate!$"
+	.string "¡Oye el aullido de mis puños de hierro!\n"
+	.string "¡El kárate me vuelve loco!$"
 
 StarkMountain_Room2_EventScript_Skylar::
 	trainerbattle_single TRAINER_DALTON_3_SINNOH, StarkMountain_Room2_Text_SkylarIntro, StarkMountain_Room2_Text_SkylarDefeat
@@ -108,20 +110,19 @@ StarkMountain_Room2_EventScript_Skylar::
 	end
 
 StarkMountain_Room2_Text_SkylarPost::
-	.string "You can level all you want, but that\n"
-	.string "won't guarantee you any wins.\p"
-	.string "But we keep trying to get better.\n"
-	.string "That's what makes us trainers.$"
+	.string "Puedes subir de nivel cuanto quieras,\n"
+	.string "pero eso no garantiza ganar.\p"
+	.string "Aun así, seguimos intentando mejorar.\n"
+	.string "Por eso somos Entrenadores.$"
 
 StarkMountain_Room2_Text_SkylarDefeat::
-	.string "We went down… We couldn't stick it\n"
-	.string "out…$"
+	.string "Hemos caído… No hemos aguantado…$"
 
 StarkMountain_Room2_Text_SkylarIntro::
-	.string "I was born in Floaroma Town. I'm sure\n"
-	.string "thrilled to be here.\p"
-	.string "It took a long time to get here. We're\n"
-	.string "not going to lose again!$"
+	.string "Nací en Pueblo Aromaflor.\n"
+	.string "¡Qué emoción estar aquí!\p"
+	.string "Tardé mucho en llegar.\n"
+	.string "¡No volveremos a perder!$"
 
 StarkMountain_Room2_EventScript_Natasha::
 	trainerbattle_single TRAINER_DALTON_4_SINNOH, StarkMountain_Room2_Text_NatashaIntro, StarkMountain_Room2_Text_NatashaDefeat
@@ -129,15 +130,15 @@ StarkMountain_Room2_EventScript_Natasha::
 	end
 
 StarkMountain_Room2_Text_NatashaPost::
-	.string "Train more at the Battle Tower… That's\n"
-	.string "what I'll do.$"
+	.string "Entrenar más en la Torre Batalla…\n"
+	.string "Eso es lo que haré.$"
 
 StarkMountain_Room2_Text_NatashaDefeat::
-	.string "But… I had a win streak going…$"
+	.string "Pero… Si iba de racha…$"
 
 StarkMountain_Room2_Text_NatashaIntro::
-	.string "I came here after winning my way\n"
-	.string "through the Battle Tower!$"
+	.string "¡He llegado aquí tras ganar en la\n"
+	.string "Torre Batalla!$"
 
 StarkMountain_Room2_EventScript_Chelsey::
 	trainerbattle_single TRAINER_DALTON_5_SINNOH, StarkMountain_Room2_Text_ChelseyIntro, StarkMountain_Room2_Text_ChelseyDefeat
@@ -145,18 +146,17 @@ StarkMountain_Room2_EventScript_Chelsey::
 	end
 
 StarkMountain_Room2_Text_ChelseyPost::
-	.string "Psychic power is a mystery that defies\n"
-	.string "explanation.\p"
-	.string "But if everything could be explained,\n"
-	.string "it would be a boring world.$"
+	.string "El poder psíquico es un misterio\n"
+	.string "inexplicable.\p"
+	.string "Pero, si todo pudiera explicarse,\n"
+	.string "el mundo sería aburrido.$"
 
 StarkMountain_Room2_Text_ChelseyDefeat::
-	.string "That's what I get for making idle\n"
-	.string "claims…$"
+	.string "Eso me pasa por hablar por hablar…$"
 
 StarkMountain_Room2_Text_ChelseyIntro::
-	.string "I'll use my mystifying psychic power to\n"
-	.string "pulverize you!$"
+	.string "¡Te pulverizaré con mi desconcertante\n"
+	.string "poder psíquico!$"
 
 StarkMountain_Room2_EventScript_Sterling::
 	trainerbattle_single TRAINER_BERNIE_1_SINNOH, StarkMountain_Room2_Text_SterlingIntro, StarkMountain_Room2_Text_SterlingDefeat
@@ -164,16 +164,16 @@ StarkMountain_Room2_EventScript_Sterling::
 	end
 
 StarkMountain_Room2_Text_SterlingPost::
-	.string "Is my sense of premonition nothing to\n"
-	.string "write home about?$"
+	.string "¿Mis premoniciones no son nada\n"
+	.string "del otro mundo?$"
 
 StarkMountain_Room2_Text_SterlingDefeat::
-	.string "There's nothing wonderful about this!$"
+	.string "¡Esto no tiene nada de maravilloso!$"
 
 StarkMountain_Room2_Text_SterlingIntro::
-	.string "I had a revelation this morning.\p"
-	.string "I knew that I would have a wonderful\n"
-	.string "encounter here today.$"
+	.string "Esta mañana tuve una revelación.\p"
+	.string "Supe que hoy tendría aquí un\n"
+	.string "encuentro maravilloso.$"
 
 StarkMountain_Room2_EventScript_Krystal::
 	trainerbattle_single TRAINER_BERNIE_2_SINNOH, StarkMountain_Room2_Text_KrystalIntro, StarkMountain_Room2_Text_KrystalDefeat
@@ -181,15 +181,15 @@ StarkMountain_Room2_EventScript_Krystal::
 	end
 
 StarkMountain_Room2_Text_KrystalPost::
-	.string "The HM FLY isn't useful inside caves.\n"
-	.string "It's such a shame.$"
+	.string "La MO VUELO no sirve dentro de las\n"
+	.string "cuevas. Qué lástima.$"
 
 StarkMountain_Room2_Text_KrystalDefeat::
-	.string "We failed to get off the ground…$"
+	.string "No hemos conseguido despegar…$"
 
 StarkMountain_Room2_Text_KrystalIntro::
-	.string "With one mighty flap, my birds blow\n"
-	.string "away the embers of aggression!$"
+	.string "¡De un fuerte aletazo, mis aves se\n"
+	.string "llevan las brasas de la agresión!$"
 
 StarkMountain_Room2_EventScript_Ray::
 	trainerbattle_single TRAINER_BERNIE_3_SINNOH, StarkMountain_Room2_Text_RayIntro, StarkMountain_Room2_Text_RayDefeat
@@ -197,16 +197,16 @@ StarkMountain_Room2_EventScript_Ray::
 	end
 
 StarkMountain_Room2_Text_RayPost::
-	.string "Even though my team could break bricks\n"
-	.string "and shatter boulders, they\p"
-	.string "failed to dent your spirits!$"
+	.string "Mi equipo puede romper ladrillos y\n"
+	.string "hacer añicos las rocas, ¡pero\p"
+	.string "no ha hecho mella en tu ánimo!$"
 
 StarkMountain_Room2_Text_RayDefeat::
-	.string "We weren't up to the task!$"
+	.string "¡No hemos dado la talla!$"
 
 StarkMountain_Room2_Text_RayIntro::
-	.string "My Pokémon can destroy anything. And\n"
-	.string "you think you can win?!$"
+	.string "Mis Pokémon pueden destruirlo todo.\n"
+	.string "¿¡Y crees que puedes ganar!?$"
 
 StarkMountain_Room2_EventScript_Abel::
 	trainerbattle_single TRAINER_ETHAN_3_SINNOH, StarkMountain_Room2_Text_AbelIntro, StarkMountain_Room2_Text_AbelDefeat
@@ -214,17 +214,16 @@ StarkMountain_Room2_EventScript_Abel::
 	end
 
 StarkMountain_Room2_Text_AbelPost::
-	.string "The Pokémon you'll meet here won't\n"
-	.string "make it easy for you to move onward.$"
+	.string "Los Pokémon de aquí no te pondrán\n"
+	.string "fácil seguir adelante.$"
 
 StarkMountain_Room2_Text_AbelDefeat::
-	.string "You're not a trainer that can be taken\n"
-	.string "lightly!$"
+	.string "¡No se te puede tomar a la ligera!$"
 
 StarkMountain_Room2_Text_AbelIntro::
-	.string "The trainers and Pokémon that gather\n"
-	.string "here aren't pushovers.\p"
-	.string "They all have tricks up their sleeves!$"
+	.string "Los Entrenadores y los Pokémon que se\n"
+	.string "reúnen aquí no son presa fácil.\p"
+	.string "¡Todos guardan un as en la manga!$"
 
 StarkMountain_Room2_EventScript_Monique::
 	trainerbattle_single TRAINER_ETHAN_4_SINNOH, StarkMountain_Room2_Text_MoniqueIntro, StarkMountain_Room2_Text_MoniqueDefeat
@@ -232,15 +231,14 @@ StarkMountain_Room2_EventScript_Monique::
 	end
 
 StarkMountain_Room2_Text_MoniquePost::
-	.string "We came completely unprepared for this\n"
-	.string "little adventure…$"
+	.string "Hemos venido a esta aventura sin\n"
+	.string "prepararnos nada…$"
 
 StarkMountain_Room2_Text_MoniqueDefeat::
-	.string "Aww… I'm out of useful items!$"
+	.string "Jo… ¡Me he quedado sin objetos útiles!$"
 
 StarkMountain_Room2_Text_MoniqueIntro::
-	.string "We're all good to go! We just have to\n"
-	.string "battle now!$"
+	.string "¡Todo listo! ¡Ya solo falta luchar!$"
 
 StarkMountain_Room2_EventScript_Harlan::
 	trainerbattle_single TRAINER_ETHAN_5_SINNOH, StarkMountain_Room2_Text_HarlanIntro, StarkMountain_Room2_Text_HarlanDefeat
@@ -248,17 +246,17 @@ StarkMountain_Room2_EventScript_Harlan::
 	end
 
 StarkMountain_Room2_Text_HarlanPost::
-	.string "You may find it odd, but the stink of\n"
-	.string "sulfur from the volcanic gas\p"
-	.string "is what draws me here.$"
+	.string "Quizá te parezca raro, pero el olor a\n"
+	.string "azufre de los gases volcánicos\p"
+	.string "es lo que me atrae de aquí.$"
 
 StarkMountain_Room2_Text_HarlanDefeat::
-	.string "You've earned the right to be here.\n"
-	.string "Both you and your Pokémon.$"
+	.string "Se han ganado el derecho a estar aquí.\n"
+	.string "Tanto tú como tus Pokémon.$"
 
 StarkMountain_Room2_Text_HarlanIntro::
-	.string "What do you expect to achieve here?\n"
-	.string "I'll be the one to make that call!$"
+	.string "¿Qué esperas conseguir aquí?\n"
+	.string "¡Seré yo quien lo decida!$"
 
 StarkMountain_Room2_EventScript_Kenny::
 	trainerbattle_single TRAINER_JEFFREY_1_SINNOH, StarkMountain_Room2_Text_KennyIntro, StarkMountain_Room2_Text_KennyDefeat
@@ -266,13 +264,13 @@ StarkMountain_Room2_EventScript_Kenny::
 	end
 
 StarkMountain_Room2_Text_KennyPost::
-	.string "The mythical Pokémon that sleeps deep\n"
-	.string "in a volcano…\p"
-	.string "Could it be a dragon Pokémon?$"
+	.string "El Pokémon mítico que duerme en lo\n"
+	.string "más hondo de un volcán…\p"
+	.string "¿Será un Pokémon dragón?$"
 
 StarkMountain_Room2_Text_KennyDefeat::
-	.string "There's nothing left…$"
+	.string "No queda nada…$"
 
 StarkMountain_Room2_Text_KennyIntro::
-	.string "Are you seeking the mythical Pokémon,\n"
-	.string "too? Let's battle, then!$"
+	.string "¿También buscas al Pokémon mítico?\n"
+	.string "¡Pues luchemos!$"

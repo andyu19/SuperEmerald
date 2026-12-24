@@ -214,6 +214,58 @@ u8 *CopyItemName(enum Item itemId, u8 *dst)
 
 const u8 sText_s[] =_("s");
 
+static bool32 IsSpanishVowel(u8 c)
+{
+    switch (c)
+    {
+    case CHAR_a: case CHAR_e: case CHAR_i: case CHAR_o: case CHAR_u:
+    case CHAR_a_ACUTE: case CHAR_e_ACUTE: case 0x6F: case CHAR_o_ACUTE: case CHAR_u_ACUTE:
+        return TRUE;
+    }
+    return FALSE;
+}
+
+// Plural en español: "... Ball" -> "... Balls"; si no, se pluraliza la primera palabra
+// ("Poción" -> "Pociones", "Baya Aranja" -> "Bayas Aranja", "MT01" no cambia).
+static u8 *CopySpanishPlural(u8 *dst, const u8 *name)
+{
+    static const u8 sText_Ball[] = _("Ball");
+    u32 len = StringLength(name), w = 0, i;
+    u8 *p;
+    u8 last;
+
+    if (len >= 4 && StringCompareN(&name[len - 4], sText_Ball, 4) == 0)
+    {
+        p = StringCopy(dst, name);
+        return StringCopy(p, sText_s);
+    }
+    while (name[w] != EOS && name[w] != CHAR_SPACE)
+        w++;
+    for (i = 0; i < w; i++)
+        dst[i] = name[i];
+    p = dst + w;
+    if (w >= 2 && name[w - 2] == CHAR_o_ACUTE && name[w - 1] == CHAR_n)
+    {
+        p[-2] = CHAR_o;
+        *p++ = CHAR_e;
+        *p++ = CHAR_s;
+    }
+    else if (w >= 1)
+    {
+        last = name[w - 1];
+        if (IsSpanishVowel(last))
+        {
+            *p++ = CHAR_s;
+        }
+        else if (last >= CHAR_a && last <= CHAR_z)
+        {
+            *p++ = CHAR_e;
+            *p++ = CHAR_s;
+        }
+    }
+    return StringCopy(p, &name[w]);
+}
+
 u8 *CopyItemNameHandlePlural(enum Item itemId, u8 *dst, u32 quantity)
 {
     if (quantity == 1)
@@ -226,8 +278,7 @@ u8 *CopyItemNameHandlePlural(enum Item itemId, u8 *dst, u32 quantity)
     }
     else
     {
-        u8 *end = StringCopy(dst, GetItemName(itemId));
-        return StringCopy(end, sText_s);
+        return CopySpanishPlural(dst, GetItemName(itemId));
     }
 }
 

@@ -14,130 +14,127 @@ Route13_EventScript_RouteSign::
 	end
 
 Route13_Text_SebastianIntro::
-	.string "My bird Pokémon want to battle\n"
-	.string "with you!$"
+	.string "¡Mis Pokémon ave quieren luchar\n"
+	.string "contigo!$"
 
 Route13_Text_SebastianDefeat::
-	.string "My Pidgey and Pidgeotto combo\n"
-	.string "lost?$"
+	.string "¿Mi dúo de Pidgey y Pidgeotto ha\n"
+	.string "perdido?$"
 
 Route13_Text_SebastianPostBattle::
-	.string "My Pokémon look happy even though\n"
-	.string "they lost.$"
+	.string "Mis Pokémon parecen felices aunque\n"
+	.string "hayan perdido.$"
 
 Route13_Text_SusieIntro::
-	.string "I'm told I'm good for a kid.$"
+	.string "Me dicen que soy muy bueno para mi edad.$"
 
 Route13_Text_SusieDefeat::
-	.string "Ohh!\n"
-	.string "I lost!$"
+	.string "¡Ohh!\n"
+	.string "¡He perdido!$"
 
 Route13_Text_SusiePostBattle::
-	.string "I want to become a good trainer.\n"
-	.string "I'll train hard, just watch.$"
+	.string "Quiero llegar lejos entrenando.\n"
+	.string "Me esforzaré, ya verás.$"
 
 Route13_Text_ValerieIntro::
-	.string "Wow!\n"
-	.string "Your badges are too cool!$"
+	.string "¡Vaya!\n"
+	.string "¡Cómo molan tus Medallas!$"
 
 Route13_Text_ValerieDefeat::
-	.string "Not enough!$"
+	.string "¡No ha bastado!$"
 
 Route13_Text_ValeriePostBattle::
-	.string "You got those badges from gym\n"
-	.string "leaders. I know!$"
+	.string "Esas Medallas te las dieron los Líderes\n"
+	.string "de Gimnasio. ¡Lo sé!$"
 
 Route13_Text_GwenIntro::
-	.string "My cute Pokémon wish to make your\n"
-	.string "acquaintance.$"
+	.string "Mis lindos Pokémon desean conocerte.$"
 
 Route13_Text_GwenDefeat::
-	.string "Good going!\n"
-	.string "You totally won!$"
+	.string "¡Bien hecho!\n"
+	.string "¡Victoria total!$"
 
 Route13_Text_GwenPostBattle::
-	.string "You have to make Pokémon battle\n"
-	.string "to toughen them up.$"
+	.string "Los Pokémon se fortalecen combatiendo.$"
 
 Route13_Text_AlmaIntro::
-	.string "I found CARBOS in a cave once\n"
-	.string "while I was spelunking.$"
+	.string "Una vez encontré CARBURANTE\n"
+	.string "explorando una cueva.$"
 
 Route13_Text_AlmaDefeat::
-	.string "Oh, too bad!\n"
-	.string "I just messed up!$"
+	.string "¡Oh, qué pena!\n"
+	.string "¡La he fastidiado!$"
 
 Route13_Text_AlmaPostBattle::
-	.string "CARBOS boosted the SPEED of my\n"
-	.string "Pokémon.$"
+	.string "El CARBURANTE aumentó la VELOCIDAD de\n"
+	.string "mis Pokémon.$"
 
 Route13_Text_PerryIntro::
-	.string "I'm not going to lose.\n"
-	.string "Not when the wind's blowing my way!$"
+	.string "No voy a perder.\n"
+	.string "¡Tengo el viento a favor!$"
 
 Route13_Text_PerryDefeat::
-	.string "The wind turned!$"
+	.string "¡Ha cambiado el viento!$"
 
 Route13_Text_PerryPostBattle::
-	.string "I'm beat.\n"
-	.string "I guess I'll FLY home.$"
+	.string "Estoy sin fuerzas.\n"
+	.string "Volveré a casa con VUELO.$"
 
 Route13_Text_LolaIntro::
-	.string "Sure, I'll play with you, sweetie.$"
+	.string "Claro que jugaré contigo, cielo.$"
 
 Route13_Text_LolaDefeat::
-	.string "Oh!\n"
-	.string "You little beast!$"
+	.string "¡Oh!\n"
+	.string "¡Menuda fiera!$"
 
 Route13_Text_LolaPostBattle::
-	.string "I wonder which is stronger, male or\n"
-	.string "female Pokémon?$"
+	.string "¿Quiénes serán más fuertes,\n"
+	.string "los Pokémon macho o las hembras?$"
 
 Route13_Text_SheilaIntro::
-	.string "Do you want to battle some\n"
-	.string "Pokémon with me?$"
+	.string "¿Quieres un combate Pokémon\n"
+	.string "conmigo?$"
 
 Route13_Text_SheilaDefeat::
-	.string "It's over already?$"
+	.string "¿Ya se ha acabado?$"
 
 Route13_Text_SheilaPostBattle::
-	.string "I don't know anything about\n"
-	.string "Pokémon actually.\p"
-	.string "The ones I use… I picked them\n"
-	.string "for their looks!$"
+	.string "En realidad no sé nada de Pokémon.\p"
+	.string "Los que uso…\n"
+	.string "¡los elegí por lo guapos que son!$"
 
 Route13_Text_JaredIntro::
-	.string "What're you lookin' at?$"
+	.string "¿Qué miras?$"
 
 Route13_Text_JaredDefeat::
-	.string "Dang!\n"
-	.string "Stripped gears!$"
+	.string "¡Porras!\n"
+	.string "¡Se me ha roto el cambio!$"
 
 Route13_Text_JaredPostBattle::
-	.string "Get lost!$"
+	.string "¡Lárgate!$"
 
 Route13_Text_RobertIntro::
-	.string "I always go with bird Pokémon.\n"
-	.string "I've dedicated myself to them.$"
+	.string "Yo siempre uso Pokémon ave.\n"
+	.string "Me dedico por completo a ellos.$"
 
 Route13_Text_RobertDefeat::
-	.string "Out of power!$"
+	.string "¡Sin fuerzas!$"
 
 Route13_Text_RobertPostBattle::
-	.string "I wish I could fly like Pidgey and\n"
+	.string "Ojalá pudiera volar como Pidgey y\n"
 	.string "Pidgeotto…$"
 
 Route13_Text_LookToLeftOfThatPost::
-	.string "TRAINER TIPS\p"
-	.string "Look, look!\n"
-	.string "Look to the left of that post!$"
+	.string "PISTAS PARA ENTRENADORES\p"
+	.string "¡Mira, mira!\n"
+	.string "¡Mira a la izquierda de ese poste!$"
 
 Route13_Text_SelectToSwitchItems::
-	.string "TRAINER TIPS\p"
-	.string "Use SELECT to switch items in the\n"
-	.string "ITEMS window.$"
+	.string "PISTAS PARA ENTRENADORES\p"
+	.string "Usa SELECT para cambiar de sitio\n"
+	.string "los objetos de la Mochila.$"
 
 Route13_Text_RouteSign::
-	.string "Route 13\n"
-	.string "North to SILENCE BRIDGE$"
+	.string "Ruta 13\n"
+	.string "Al norte, PUENTE SILENCIO$"
 

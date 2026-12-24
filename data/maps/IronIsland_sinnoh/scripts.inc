@@ -19,8 +19,8 @@ IronIsland_EventScript_SailorBackNo::
 	end
 
 IronIsland_Text_SailorBack::
-	.string "Shall we head back to\n"
-	.string "Canalave City?$"
+	.string "¿Volvemos ya a\n"
+	.string "Ciudad Canal?$"
 
 IronIsland_EventScript_SNRiley::
 	lock
@@ -36,11 +36,11 @@ IronIsland_EventScript_SNRiley::
 	end
 
 IronIsland_EventScript_SNRiley_T1::
-	.string "…You are?\p"
-	.string "OK, you're {PLAYER}. I'm Riley.\p"
-	.string "I'm a trainer, and yes, it is a bit odd\n"
-	.string "that I would be training here.\p"
-	.string "Anyway, it's always nice to meet\n"
-	.string "another trainer.\p"
-	.string "I'll be training inside. You can join me\n"
-	.string "if you'd like.$"
+	.string "…¿Y tú eres?\p"
+	.string "Bien, eres {PLAYER}. Yo soy Quinoa.\p"
+	.string "Entreno Pokémon y, sí, es un poco\n"
+	.string "raro que lo haga aquí.\p"
+	.string "En fin, siempre es un placer conocer a\n"
+	.string "alguien que también entrena.\p"
+	.string "Estaré entrenando dentro.\n"
+	.string "Puedes acompañarme si quieres.$"

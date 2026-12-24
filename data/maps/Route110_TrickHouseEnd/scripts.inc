@@ -271,110 +271,116 @@ Route110_TrickHouseEnd_Movement_TrickMasterSurprise:
 	step_end
 
 Route110_TrickHouseEnd_Text_YouveMadeItToMe:
-	.string "Aak!\n"
-	.string "You've made it to me?\l"
-	.string "Hmmm… You're sharp!$"
+	.string "¡Aaj! ¿Has llegado hasta mí? Mmm…\n"
+	.string "¡Qué perspicacia!$"
 
 Route110_TrickHouseEnd_Text_AllNightToPlantTrees:
-	.string "It took me all night to plant all those\n"
-	.string "trees…\p"
-	.string "You're almost my equal in greatness by\n"
-	.string "one, two, three, four, five, six places!$"
+	.string "Me pasé toda la noche plantando\n"
+	.string "todos esos árboles…\p"
+	.string "¡Casi alcanzas mi grandeza,\n"
+	.string "a falta de uno, dos, tres, cuatro,\l"
+	.string "cinco, seis puestos!$"
 
 Route110_TrickHouseEnd_Text_AllNightToMakeMaze:
-	.string "It took me all night to make the maze…\p"
-	.string "You're almost my equal in greatness by\n"
-	.string "one, two, three, four, five places!$"
+	.string "Me pasé toda la noche haciendo\n"
+	.string "el laberinto…\p"
+	.string "¡Casi alcanzas mi grandeza, a falta de\n"
+	.string "uno, dos, tres, cuatro, cinco puestos!$"
 
 Route110_TrickHouseEnd_Text_AllNightToPreparePanels:
-	.string "It took me all night to prepare\n"
-	.string "the wall panels…\p"
-	.string "You're almost my equal in greatness by\n"
-	.string "one, two, three, four places!$"
+	.string "Me pasé toda la noche preparando\n"
+	.string "los paneles de la pared…\p"
+	.string "¡Casi alcanzas mi grandeza, a falta de\n"
+	.string "uno, dos, tres, cuatro puestos!$"
 
 Route110_TrickHouseEnd_Text_AllNightToShoveBoulders:
-	.string "It took me all night to shove in those\n"
-	.string "boulders…\p"
-	.string "You're almost my equal in greatness by\n"
-	.string "one, two, three places!$"
+	.string "Me pasé toda la noche empujando\n"
+	.string "esas rocas…\p"
+	.string "¡Casi alcanzas mi grandeza,\n"
+	.string "a falta de uno, dos, tres puestos!$"
 
 Route110_TrickHouseEnd_Text_AllNightToMakeMechadolls:
-	.string "It took me all night to make MECHADOLLS\n"
-	.string "and another to think up the quiz…\p"
-	.string "You're almost my equal in greatness by\n"
-	.string "one, two places!$"
+	.string "Me pasé una noche haciendo los\n"
+	.string "MECAMUÑECOS y otra pensando el\l"
+	.string "examen…\p"
+	.string "¡Casi alcanzas mi grandeza,\n"
+	.string "a falta de uno, dos puestos!$"
 
 Route110_TrickHouseEnd_Text_AllNightToInstallDoors:
-	.string "It took me all night to install\n"
-	.string "the doors…\p"
-	.string "You're almost my equal in greatness!$"
+	.string "Me pasé toda la noche instalando\n"
+	.string "las puertas…\p"
+	.string "¡Casi alcanzas mi grandeza!$"
 
 Route110_TrickHouseEnd_Text_AllNightSettingUpArrows:
-	.string "It took me all night setting up arrows…\p"
-	.string "You're my equal in greatness!$"
+	.string "Me pasé toda la noche colocando\n"
+	.string "flechas…\p"
+	.string "¡Tu grandeza iguala la mía!$"
 
 Route110_TrickHouseEnd_Text_AllNightPolishingFloors:
-	.string "It took me all night polishing floors…\p"
-	.string "You're above me in greatness!\n"
-	.string "Possibly…$"
+	.string "Me pasé toda la noche puliendo suelos…\p"
+	.string "¡Tu grandeza supera la mía!\n"
+	.string "Posiblemente…$"
 
 Route110_TrickHouseEnd_Text_FountainOfIdeasRunDry:
-	.string "Wh-what should I do?\n"
-	.string "My fountain of ideas for tricks has\l"
-	.string "run dry…\p"
-	.string "Perhaps it is time I toured the country\n"
-	.string "on a quest to devise new tricks…$"
+	.string "¿Q-qué hago? Se me ha secado la fuente\n"
+	.string "de ideas para trampas…\p"
+	.string "Quizá sea hora de recorrer el país en\n"
+	.string "busca de nuevas trampas…$"
 
 Route110_TrickHouseEnd_Text_DefeatedMe:
-	.string "I hate to admit defeat, but you have\n"
-	.string "bested me!\p"
-	.string "Still, you must have been reeled in by\n"
-	.string "my charisma for you to visit me again\l"
-	.string "and again. Yes, you must have!\p"
-	.string "But that has nothing to do with my\n"
-	.string "losing!\p"
-	.string "In recognition of the friendship\n"
-	.string "between you, the driven, and the genius\l"
-	.string "that is myself, I demand that you take\l"
-	.string "these keepsakes!$"
+	.string "Odio admitir la derrota,\n"
+	.string "¡pero me has superado!\p"
+	.string "Aun así, mi carisma debe de haberte\n"
+	.string "atrapado para que vinieras a verme\l"
+	.string "una y otra vez. ¡Seguro que sí!\p"
+	.string "¡Pero eso no tiene nada que ver con\n"
+	.string "que yo haya perdido!\p"
+	.string "En reconocimiento a la amistad entre\n"
+	.string "tú, con tu tesón, y el genio que soy yo,\l"
+	.string "¡exijo que aceptes estos recuerdos!$"
 
 Route110_TrickHouseEnd_Text_TentHeldForLater:
-	.string "Your PC is full! I'll keep the RED TENT\n"
-	.string "for you until the final challenge.$"
+	.string "¡Tu PC está lleno! Te guardaré la TIENDA\n"
+	.string "ROJA hasta el desafío final.$"
 
 Route110_TrickHouseEnd_Text_NoRoomInPC:
-	.string "What? No room in your PC?\n"
-	.string "What am I to make of that?\p"
-	.string "I wish I could say that, but I am much\n"
-	.string "too kind and caring, so come back later!$"
+	.string "¿Qué? ¿No tienes sitio en el PC?\n"
+	.string "¿Qué se supone que debo pensar?\p"
+	.string "Me gustaría decir eso, pero soy\n"
+	.string "demasiado amable y considerado,\l"
+	.string "¡así que vuelve más tarde!$"
 
 Route110_TrickHouseEnd_Text_LeavingOnJourney:
 	.string "… … … … … …\p"
-	.string "I am leaving on a journey of discovery.\n"
-	.string "A quest in search of new tricks.\p"
-	.string "I wish that you will one day visit and\n"
-	.string "entertain me again.\p"
-	.string "And now, farewell!$"
+	.string "Me marcho en un viaje\n"
+	.string "de descubrimiento.\l"
+	.string "En busca de nuevas trampas.\p"
+	.string "Deseo que algún día vuelvas a\n"
+	.string "visitarme y a entretenerme.\p"
+	.string "¡Y ahora, adiós!$"
 
 Route110_TrickHouseEnd_Text_YouHaveEarnedThisReward:
-	.string "Fine!\n"
-	.string "You have earned this reward!$"
+	.string "¡Muy bien! ¡Te has ganado esta\n"
+	.string "recompensa!$"
 
 Route110_TrickHouseEnd_Text_NoRoomForThis:
-	.string "What? Have you no room for this?\n"
-	.string "What manner of items do you carry?\p"
-	.string "But fine, since you've reached me,\n"
-	.string "your reward will be with me till later.$"
+	.string "¿Qué? ¿No tienes sitio para esto?\n"
+	.string "¿Qué clase de objetos llevas?\p"
+	.string "Pero bueno, ya que has llegado hasta mí,\n"
+	.string "te guardaré la recompensa para\l"
+	.string "más tarde.$"
 
 Route110_TrickHouseEnd_Text_MakeNewTricksToStumpYou:
-	.string "Scrub that smug smirk from your face!\n"
-	.string "It's much too early to think you've won!\p"
-	.string "I'll make new tricks to stump you, I will.\n"
-	.string "You may mock me only when you're done.\p"
-	.string "Come back for the next exciting\n"
-	.string "installment!$"
+	.string "¡Quítate esa sonrisita de suficiencia!\n"
+	.string "¡Es demasiado pronto para creer\l"
+	.string "que has ganado!\p"
+	.string "Crearé nuevas trampas para dejarte\n"
+	.string "sin palabras, ya lo creo. Solo podrás\l"
+	.string "burlarte de mí cuando termines.\p"
+	.string "¡Vuelve para la próxima y emocionante\n"
+	.string "entrega!$"
 
 Route110_TrickHouseEnd_Text_YoureIgnoringMe:
-	.string "Now, now! You're ignoring me now?\n"
-	.string "Now that, I consider heartbreaking!$"
+	.string "¡Vamos, vamos! ¿Ahora me ignoras?\n"
+	.string "¡Eso me rompe el corazón!$"
 

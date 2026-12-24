@@ -180,219 +180,215 @@ LavaridgeTown_Gym_1F_EventScript_GymStatue::
 	end
 
 LavaridgeTown_Gym_1F_Text_GymGuideAdvice:
-	.string "Hey, how's it going, champion-\n"
-	.string "bound {PLAYER}?\p"
-	.string "Lavaridge's gym leader Flannery\n"
-	.string "uses FIRE-type Pokémon.\p"
-	.string "Her passion for Pokémon burns stronger\n"
-	.string "and hotter than a volcano.\p"
-	.string "Don't get too close to her--you'll burn!\n"
-	.string "Hose her down with water and then\l"
-	.string "go for it!$"
+	.string "¡Eh! ¿Qué tal te va, {PLAYER},\n"
+	.string "futura promesa del Campeonato?\p"
+	.string "Candela, la Líder del Gimnasio de\n"
+	.string "Lavacalda, usa Pokémon de tipo FUEGO.\p"
+	.string "Su pasión por los Pokémon arde con más\n"
+	.string "fuerza y calor que un volcán.\p"
+	.string "¡No te acerques\n"
+	.string "demasiado o te quemarás!\l"
+	.string "¡Remójala con agua y a por todas!$"
 
 LavaridgeTown_Gym_1F_Text_GymGuidePostVictory:
-	.string "Yow! That was a scorching-hot battle!$"
+	.string "¡Uf! ¡Eso ha sido un combate abrasador!$"
 
 LavaridgeTown_Gym_1F_Text_ColeIntro:
-	.string "Owowowowow!\n"
-	.string "Yikes, it's hot!$"
+	.string "¡Ayayayayay! ¡Madre mía, cómo quema!$"
 
 LavaridgeTown_Gym_1F_Text_ColeDefeat:
-	.string "I'm blinded by sweat in my eyes…$"
+	.string "El sudor me nubla la vista…$"
 
 LavaridgeTown_Gym_1F_Text_ColePostBattle:
-	.string "Being buried in hot sand promotes\n"
-	.string "circulation.\p"
-	.string "It's effective for healing pain in\n"
-	.string "your joints.$"
+	.string "Enterrarse en arena caliente mejora\n"
+	.string "la circulación.\p"
+	.string "Es eficaz para aliviar el dolor de\n"
+	.string "las articulaciones.$"
 
 LavaridgeTown_Gym_1F_Text_AxleIntro:
-	.string "I'm trying to relieve my stress.\n"
-	.string "Don't come along and stress me out!$"
+	.string "Estoy intentando relajarme.\n"
+	.string "¡No vengas a estresarme!$"
 
 LavaridgeTown_Gym_1F_Text_AxleDefeat:
-	.string "I hope Flannery flames you good!$"
+	.string "¡Espero que Candela te achicharre bien!$"
 
 LavaridgeTown_Gym_1F_Text_AxlePostBattle:
-	.string "Haaah… Whew…\p"
-	.string "If you spend too much time buried in\n"
-	.string "hot sand, it tuckers you out…$"
+	.string "Aaah… Uf…\p"
+	.string "Si pasas demasiado tiempo enterrado en\n"
+	.string "arena caliente, acabas agotado…$"
 
 LavaridgeTown_Gym_B1F_Text_KeeganIntro:
-	.string "You must be getting tired by now.\n"
-	.string "You'd like to rest in the hot sand,\l"
-	.string "wouldn't you?\p"
-	.string "But you should know that maintaining\n"
-	.string "your willpower is an important ability\l"
-	.string "for all trainers.$"
+	.string "El cansancio ya se te debe de notar,\n"
+	.string "¿eh? Te gustaría descansar en la\l"
+	.string "arena caliente, ¿verdad?\p"
+	.string "Pero has de saber que mantener la\n"
+	.string "fuerza de voluntad es una habilidad\l"
+	.string "importante para quien entrena Pokémon.$"
 
 LavaridgeTown_Gym_B1F_Text_KeeganDefeat:
-	.string "Play with fire, and be burned…$"
+	.string "Quien juega con fuego, se quema…$"
 
 LavaridgeTown_Gym_B1F_Text_KeeganPostBattle:
-	.string "Your skill is real…\n"
-	.string "But our leader Flannery is strong.\p"
-	.string "If you don't watch yourself, you'll be\n"
-	.string "burned seriously.$"
+	.string "Tu habilidad es real…\n"
+	.string "Pero nuestra Líder Candela es fuerte.\p"
+	.string "Si no te andas con cuidado,\n"
+	.string "te quemarás de verdad.$"
 
 LavaridgeTown_Gym_1F_Text_GeraldIntro:
-	.string "Can your Pokémon withstand\n"
-	.string "392-degree heat?$"
+	.string "¿Aguantarán tus Pokémon un calor\n"
+	.string "de 1.200 grados?$"
 
 LavaridgeTown_Gym_1F_Text_GeraldDefeat:
-	.string "It didn't burn hotly enough…$"
+	.string "No ha ardido con suficiente fuerza…$"
 
 LavaridgeTown_Gym_1F_Text_GeraldPostBattle:
-	.string "The temperature of magma is\n"
-	.string "392 degrees.\p"
-	.string "Your Pokémon beat me, so they should\n"
-	.string "easily survive in magma.$"
+	.string "La temperatura del magma es de\n"
+	.string "1.200 grados.\p"
+	.string "Tus Pokémon me han ganado,\n"
+	.string "así que deberían sobrevivir en el\l"
+	.string "magma sin problema.$"
 
 LavaridgeTown_Gym_1F_Text_DanielleIntro:
-	.string "Um…\n"
-	.string "Okay, I'll battle with you.$"
+	.string "Eh… Vale, combatiré contigo.$"
 
 LavaridgeTown_Gym_1F_Text_DanielleDefeat:
-	.string "Oh, but you're too strong.$"
+	.string "Oh, pero eres demasiado fuerte.$"
 
 LavaridgeTown_Gym_1F_Text_DaniellePostBattle:
-	.string "I'm going to be a pretty and strong\n"
-	.string "trainer just like Flannery.$"
+	.string "Voy a ser una Entrenadora guapa y\n"
+	.string "fuerte, igual que Candela.$"
 
 LavaridgeTown_Gym_B1F_Text_JaceIntro:
-	.string "Come on, get with it!\n"
-	.string "Let's go before my feelings cool!$"
+	.string "¡Venga, espabila! ¡Vamos antes de que\n"
+	.string "se me enfríen las ganas!$"
 
 LavaridgeTown_Gym_B1F_Text_JaceDefeat:
-	.string "It's so hot, and yet my heart is\n"
-	.string "clutched by ice…$"
+	.string "Hace tanto calor y, aun así,\n"
+	.string "siento el corazón helado…$"
 
 LavaridgeTown_Gym_B1F_Text_JacePostBattle:
-	.string "The way the battling spirit burns\n"
-	.string "within you, you may stand a chance\l"
-	.string "against our leader.$"
+	.string "Con lo que te arde el espíritu de lucha,\n"
+	.string "quizá tengas alguna posibilidad\l"
+	.string "contra nuestra Líder.$"
 
 LavaridgeTown_Gym_B1F_Text_JeffIntro:
-	.string "See how the flames blaze wildly?\n"
-	.string "They flare in anticipation of my win!$"
+	.string "¿Ves cómo arden las llamas?\n"
+	.string "¡Se avivan esperando mi victoria!$"
 
 LavaridgeTown_Gym_B1F_Text_JeffDefeat:
-	.string "Something didn't go right.$"
+	.string "Algo no ha salido bien.$"
 
 LavaridgeTown_Gym_B1F_Text_JeffPostBattle:
-	.string "Well, so what? I say so what?\n"
-	.string "I can walk on hot coals barefoot!\p"
-	.string "…Don't even think about trying it!$"
+	.string "Bueno, ¿y qué? ¡¿Y qué?!\n"
+	.string "¡Puedo caminar descalzo sobre brasas!\p"
+	.string "… ¡Ni se te ocurra intentarlo!$"
 
 LavaridgeTown_Gym_B1F_Text_EliIntro:
-	.string "As much as I love mountains,\n"
-	.string "I especially love volcanoes.$"
+	.string "Aunque me encantan las montañas,\n"
+	.string "los volcanes me gustan especialmente.$"
 
 LavaridgeTown_Gym_B1F_Text_EliDefeat:
-	.string "Well, it seems to me I lost without\n"
-	.string "ever being in control.$"
+	.string "Bueno, parece que he perdido sin\n"
+	.string "llegar a controlar nada.$"
 
 LavaridgeTown_Gym_B1F_Text_EliPostBattle:
-	.string "I stay here because I became a fan\n"
-	.string "of Flannery's power.\p"
-	.string "Hehehehe.$"
+	.string "Estoy aquí porque me hice fan del\n"
+	.string "poder de Candela.\p"
+	.string "Jejejeje.$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Flannery:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome… No, wait.\p"
-	.string "Puny trainer, how good to see you've\n"
-	.string "made it here!\p"
-	.string "I have been entrusted with the…\n"
-	.string "No, wait.\p"
-	.string "I am Flannery, and I'm the gym\n"
-	.string "leader here!\p"
-	.string "Uh…\n"
-	.string "Dare not underestimate me, though\l"
-	.string "I have been leader only a short time!\p"
-	.string "With skills inherited from my grand-\n"
-	.string "father, I shall, uh…demonstrate the\l"
-	.string "hot moves we have honed on this land!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candela:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bienvenid… No, espera.\p"
+	.string "¡Insignificante aspirante, qué bien\n"
+	.string "que hayas llegado hasta aquí!\p"
+	.string "Me han confiado el… No, espera.\p"
+	.string "¡Soy Candela, y soy la Líder de\n"
+	.string "este Gimnasio!\p"
+	.string "Eh… ¡No te atrevas a subestimarme,\n"
+	.string "aunque lleve poco tiempo como Líder!\p"
+	.string "¡Con las técnicas que heredé de\n"
+	.string "mi abuelo, te, eh… demostraré los\l"
+	.string "ardientes movimientos que hemos\l"
+	.string "perfeccionado en esta tierra!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryDefeat:
-	.string "Oh…\n"
-	.string "I guess I was trying too hard…\p"
-	.string "I… I've only recently become\n"
-	.string "a gym leader.\p"
-	.string "I tried too hard to be someone\n"
-	.string "I'm not.\p"
-	.string "I have to do things my natural way. If\n"
-	.string "I don't, my Pokémon will be confused.\p"
-	.string "Thanks for teaching me that.\n"
-	.string "For that, you deserve this.$"
+	.string "Oh… Creo que me estaba esforzando\n"
+	.string "demasiado…\p"
+	.string "Yo… Hace poco que soy Líder de\n"
+	.string "Gimnasio.\p"
+	.string "Intenté con demasiadas ganas ser\n"
+	.string "alguien que no soy.\p"
+	.string "Tengo que hacer las cosas a mi manera.\n"
+	.string "Si no, mis Pokémon se confundirán.\p"
+	.string "Gracias por enseñármelo.\n"
+	.string "Por eso, te mereces esto.$"
 
 LavaridgeTown_Gym_1F_Text_ReceivedHeatBadge:
-	.string "{PLAYER} received the Heat Badge\n"
-	.string "from Flannery.$"
+	.string "¡{PLAYER} ha recibido la Medalla\n"
+	.string "Calor de Candela!$"
 
 LavaridgeTown_Gym_1F_Text_ExplainHeatBadgeTakeThis:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Flannery:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you have a Heat Badge, all Pokémon\n"
-	.string "up to Level 50, even those you get in\l"
-	.string "trades from other people, will obey\l"
-	.string "you completely.\p"
-	.string "And, it lets Pokémon use the HM move\n"
-	.string "STRENGTH outside of battle.\p"
-	.string "This is a token of my appreciation.\n"
-	.string "Don't be shy about taking it!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candela:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Con la Medalla Calor, todos\n"
+	.string "los Pokémon hasta el nivel 50, incluso\l"
+	.string "los que consigas por intercambio,\l"
+	.string "te obedecerán por completo.\p"
+	.string "Además, permite a los Pokémon usar la\n"
+	.string "MO FUERZA fuera de los combates.\p"
+	.string "Esto es una muestra\n"
+	.string "de mi agradecimiento.\l"
+	.string "¡No te cortes y acéptalo!$"
 
 LavaridgeTown_Gym_1F_Text_ExplainOverheat:
-	.string "That TM50 contains OVERHEAT.\p"
-	.string "That move inflicts serious damage on\n"
-	.string "the opponent.\p"
-	.string "But it also sharply cuts the SP. ATK\n"
-	.string "of the Pokémon using it. It might not\l"
-	.string "be suitable for longer battles.$"
+	.string "Esa MT50 contiene SOFOCO.\p"
+	.string "Ese movimiento causa mucho daño\n"
+	.string "al rival.\p"
+	.string "Pero también baja mucho el AT. ESP.\n"
+	.string "del Pokémon que lo usa. Puede que no\l"
+	.string "sea adecuado para combates largos.$"
 
 LavaridgeTown_Gym_1F_Text_RegisteredFlannery:
-	.string "Registered gym leader Flannery\n"
-	.string "in the PokéNav.$"
+	.string "Has registrado a la Líder Candela\n"
+	.string "en el PokéNav.$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPostBattle:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Flannery:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your power reminds me of someone…\p"
-	.string "Oh! I know! You battle like Norman,\n"
-	.string "the gym leader of Petalburg.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candela:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tu fuerza me recuerda\n"
+	.string "a alguien…\p"
+	.string "¡Oh! ¡Ya sé! Combates como Norman,\n"
+	.string "el Líder del Gimnasio de Petalia.$"
 
 LavaridgeTown_Gym_1F_Text_GymStatue:
-	.string "Lavaridge Town POKéMON GYM$"
+	.string "GIMNASIO POKéMON de Pueblo Lavacalda$"
 
 LavaridgeTown_Gym_1F_Text_GymStatueCertified:
-	.string "Lavaridge Town POKéMON GYM\p"
-	.string "Flannery's Certified Trainers:\n"
+	.string "GIMNASIO POKéMON de Pueblo Lavacalda\p"
+	.string "Entrenadores reconocidos por Candela:\n"
 	.string "{PLAYER}$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPreRematch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Flannery:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Losing a battle isn't going\n"
-	.string "to deflate me.\p"
-	.string "I love Pokémon.\n"
-	.string "I love to battle.\l"
-	.string "And… I love this gym!\p"
-	.string "Let's exchange superhot moves\n"
-	.string "in another battle!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candela:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Perder un combate no me\n"
+	.string "va a desanimar.\p"
+	.string "Me encantan los Pokémon. Me encanta\n"
+	.string "combatir. Y… ¡me encanta este Gimnasio!\p"
+	.string "¡Intercambiemos movimientos\n"
+	.string "abrasadores en otro combate!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryRematchDefeat:
-	.string "Whew!\n"
-	.string "On the verge of eruption!$"
+	.string "¡Uf! ¡A punto de entrar en erupción!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPostRematch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Flannery:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I lost the match,\n"
-	.string "but I'm completely satisfied.\p"
-	.string "It's not often I get to enjoy a battle\n"
-	.string "this heated.\p"
-	.string "Let's have another one like this\n"
-	.string "again sometime!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candela:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} He perdido el combate,\n"
+	.string "pero estoy completamente satisfecha.\p"
+	.string "No suelo disfrutar de un combate\n"
+	.string "tan ardiente.\p"
+	.string "¡Repitamos uno así algún día!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryRematchNeedTwoMons:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Flannery:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Losing a battle isn't going\n"
-	.string "to deflate me.\p"
-	.string "I love Pokémon.\n"
-	.string "I love to battle.\l"
-	.string "And… I love this gym!\p"
-	.string "Let's exchange superhot moves\n"
-	.string "in another battle!\p"
-	.string "Oh, wait. Do you only have one Pokémon\n"
-	.string "that can battle?\p"
-	.string "I hate to say this, but when you come\n"
-	.string "see me, bring at least two Pokémon.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candela:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Perder un combate no me\n"
+	.string "va a desanimar.\p"
+	.string "Me encantan los Pokémon. Me encanta\n"
+	.string "combatir. Y… ¡me encanta este Gimnasio!\p"
+	.string "¡Intercambiemos movimientos\n"
+	.string "abrasadores en otro combate!\p"
+	.string "Oh, espera. ¿Solo tienes un Pokémon\n"
+	.string "que pueda combatir?\p"
+	.string "Siento decírtelo, pero cuando vengas\n"
+	.string "a verme, trae al menos dos Pokémon.$"

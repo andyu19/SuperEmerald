@@ -14,22 +14,22 @@ Route2_ViridianForest_NorthEntrance_EventScript_CooltrainerF::
 	end
 
 Route2_ViridianForest_NorthEntrance_Text_ManyMonsOnlyInForests::
-	.string "Many Pokémon live only in forests \n"
-	.string "and caves.\p"
-	.string "You need to be persistent and look\n"
-	.string "everywhere to get different kinds.$"
+	.string "Muchos Pokémon solo viven en\n"
+	.string "bosques y cuevas.\p"
+	.string "Hay que insistir y mirar en todas partes\n"
+	.string "para encontrar especies distintas.$"
 
 Route2_ViridianForest_NorthEntrance_Text_CanCutSkinnyTrees::
-	.string "Have you noticed the skinny trees\n"
-	.string "on the roadside?\p"
-	.string "They can be cut down by a special\n"
-	.string "Pokémon move, I hear.$"
+	.string "¿Has visto los arbolitos junto\n"
+	.string "al camino?\p"
+	.string "Dicen que se pueden cortar con un\n"
+	.string "movimiento Pokémon especial.$"
 
 Route2_ViridianForest_NorthEntrance_Text_CanCancelEvolution::
-	.string "Do you know the evolution-cancel\n"
-	.string "technique?\p"
-	.string "When a Pokémon is evolving, you\n"
-	.string "can stop the process.\p"
-	.string "It's a technique for raising\n"
-	.string "Pokémon the way they are.$"
+	.string "¿Conoces la técnica para cancelar\n"
+	.string "la evolución?\p"
+	.string "Cuando un Pokémon está evolucionando,\n"
+	.string "puedes detenerlo.\p"
+	.string "Es una técnica para criar a los\n"
+	.string "Pokémon tal como son.$"
 

@@ -88,69 +88,71 @@ FortreeCity_Movement_KecleonFlee:
 	step_end
 
 FortreeCity_Text_SawGiganticPokemonInSky:
-	.string "No one believes me, but I saw this\n"
-	.string "gigantic Pokémon in the sky.\p"
-	.string "It seemed to squirm as it flew toward\n"
-	.string "Route 131.\p"
-	.string "By the way… Sniff…\n"
-	.string "Um… You, uh…smell singed.\p"
-	.string "Were you at a volcano or something?$"
+	.string "Nadie me cree, pero vi un Pokémon\n"
+	.string "gigantesco en el cielo.\p"
+	.string "Parecía retorcerse mientras volaba\n"
+	.string "hacia la Ruta 131.\p"
+	.string "Por cierto… Snif… Eh… Hueles…\n"
+	.string "a chamuscado.\p"
+	.string "¿Estuviste en un volcán o algo así?$"
 
 FortreeCity_Text_SomethingBlockingGym:
-	.string "I want to go to the Pokémon gym,\n"
-	.string "but something's blocking the way.\p"
-	.string "After all the bother I went through\n"
-	.string "training on Route 120…$"
+	.string "Quiero ir al Gimnasio Pokémon,\n"
+	.string "pero algo me bloquea el paso.\p"
+	.string "¡Con todo lo que me costó entrenar\n"
+	.string "en la Ruta 120…!$"
 
 FortreeCity_Text_ThisTimeIllBeatWinona:
-	.string "I've got my pride-and-joy Pokémon\n"
-	.string "with me. This time, I'll beat Winona.$"
+	.string "Traigo a los Pokémon de\n"
+	.string "los que más orgullo siento.\l"
+	.string "Esta vez venceré a Alana.$"
 
 FortreeCity_Text_TreesGrowByDrinkingRainwater:
-	.string "The ground absorbs rainwater, and\n"
-	.string "trees grow by drinking that water…\p"
-	.string "Our Fortree City exists because\n"
-	.string "there's both water and soil.$"
+	.string "La tierra absorbe el agua de lluvia,\n"
+	.string "y los árboles crecen bebiendo esa agua…\p"
+	.string "Nuestra Ciudad Arborada existe\n"
+	.string "porque hay agua y tierra.$"
 
 FortreeCity_Text_EveryoneHealthyAndLively:
-	.string "The CITY consists of homes built on\n"
-	.string "trees.\p"
-	.string "Perhaps because of that lifestyle,\n"
-	.string "everyone is healthy and lively.\p"
-	.string "Why, even myself--I feel as if I've\n"
-	.string "grown thirty years younger.$"
+	.string "La CIUDAD está formada por casas\n"
+	.string "construidas en los árboles.\p"
+	.string "Quizá por ese estilo de vida, todo el\n"
+	.string "mundo está sano y lleno de energía.\p"
+	.string "Hasta yo… ¡Me siento treinta años\n"
+	.string "más joven!$"
 
 FortreeCity_Text_BugPokemonComeThroughWindow:
-	.string "Living on top of trees is okay.\p"
-	.string "But sometimes BUG Pokémon come in\n"
-	.string "through windows.\l"
-	.string "It can be really startling.$"
+	.string "Vivir en lo alto de los árboles\n"
+	.string "está bien.\p"
+	.string "Pero a veces entran Pokémon\n"
+	.string "de tipo BICHO por las ventanas.\l"
+	.string "Dan unos sustos…$"
 
 FortreeCity_Text_PokemonThatEvolveWhenTraded:
-	.string "There are Pokémon that evolve when\n"
-	.string "you trade them! That's what I heard.$"
+	.string "¡Hay Pokémon que evolucionan cuando\n"
+	.string "los intercambias! Eso he oído.$"
 
 FortreeCity_Text_SomethingUnseeable:
-	.string "Something unseeable is in the way.$"
+	.string "Algo invisible bloquea el paso.$"
 
 FortreeCity_Text_UnseeableUseDevonScope:
-	.string "Something unseeable is in the way.\p"
-	.string "Want to use the DEVON SCOPE?$"
+	.string "Algo invisible bloquea el paso.\p"
+	.string "¿Quieres usar el DETECTOR DEVON?$"
 
 FortreeCity_Text_UsedDevonScopePokemonFled:
-	.string "{PLAYER} used the DEVON SCOPE.\p"
-	.string "An invisible Pokémon became completely\n"
-	.string "visible!\p"
-	.string "The startled Pokémon fled!$"
+	.string "¡{PLAYER} ha usado el DETECTOR DEVON!\p"
+	.string "¡Un Pokémon invisible se ha vuelto\n"
+	.string "totalmente visible!\p"
+	.string "¡El Pokémon se ha asustado y ha huido!$"
 
 FortreeCity_Text_CitySign:
-	.string "Fortree City\n"
-	.string "“The treetop city that frolics with\l"
-	.string "nature.”$"
+	.string "Ciudad Arborada\n"
+	.string "“La ciudad en las copas de los árboles\l"
+	.string "que juega con la naturaleza.”$"
 
 FortreeCity_Text_GymSign:
-	.string "Fortree City POKéMON GYM\n"
-	.string "Leader: Winona\p"
-	.string "“The bird user taking flight into\n"
-	.string "the world.”$"
+	.string "GIMNASIO POKéMON de Ciudad Arborada\n"
+	.string "Líder: Alana\p"
+	.string "“La maestra de las aves que alza\n"
+	.string "el vuelo hacia el mundo.”$"
 

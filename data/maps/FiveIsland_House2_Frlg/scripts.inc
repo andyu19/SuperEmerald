@@ -16,23 +16,23 @@ FiveIsland_House2_EventScript_OldManBeforeQuest::
 	end
 
 FiveIsland_House2_Text_EmptyWarehouse::
-	.string "That MEADOW has belonged to our\n"
-	.string "family for generations.\p"
-	.string "Some shady company put a warehouse\n"
-	.string "on it years ago, then left it empty.\p"
-	.string "I'd like to see it torn down.$"
+	.string "Ese PRADO ha sido de nuestra familia\n"
+	.string "durante generaciones.\p"
+	.string "Una empresa turbia puso un almacén\n"
+	.string "hace años y luego lo dejó vacío.\p"
+	.string "Me gustaría que lo derribaran.$"
 
 FiveIsland_House2_Text_ThugsAreGone::
-	.string "That MEADOW has belonged to our\n"
-	.string "family for generations.\p"
-	.string "Those thugs are gone at last.\n"
-	.string "Thank you, young trainer!$"
+	.string "Ese PRADO ha sido de nuestra familia\n"
+	.string "durante generaciones.\p"
+	.string "¡Esos matones se han ido por fin!\n"
+	.string "¡Muchas gracias!$"
 
 FiveIsland_House2_Text_MeadowBelongedToFamily::
-	.string "That MEADOW has belonged to our\n"
-	.string "family for generations.\p"
-	.string "I should have had a giant mansion\n"
-	.string "built on it.\p"
-	.string "It would be preferable to having\n"
-	.string "those thugs run wild on it!$"
+	.string "Ese PRADO ha sido de nuestra familia\n"
+	.string "durante generaciones.\p"
+	.string "Tenía que haber construido una\n"
+	.string "mansión enorme.\p"
+	.string "¡Mejor eso que tener a esos matones\n"
+	.string "a sus anchas!$"
 

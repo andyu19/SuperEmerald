@@ -26,7 +26,7 @@ SE_EventScript_VermilionToSlateport::
 	end
 
 SE_Text_VermilionSailorWhere:
-	.string "Where would you like to sail?$"
+	.string "¿Adónde quieres zarpar?$"
 
 SFR_EventScript_VermilionHoennSailorDeclined::
 	msgbox SFR_Text_VermilionSailorComeBackAnytime, MSGBOX_DEFAULT
@@ -34,16 +34,15 @@ SFR_EventScript_VermilionHoennSailorDeclined::
 	end
 
 SFR_Text_VermilionSailorBoardToSlateport:
-	.string "The S.S. Tidal is bound for\n"
-	.string "Slateport City in Hoenn.\p"
-	.string "Would you like to board?$"
+	.string "El S.S. Marea se dirige a Ciudad Portual,\n"
+	.string "en Hoenn.\p"
+	.string "¿Quieres subir a bordo?$"
 
 SFR_Text_VermilionSailorAllAboard:
-	.string "All aboard!$"
+	.string "¡Todos a bordo!$"
 
 SFR_Text_VermilionSailorComeBackAnytime:
-	.string "Come back whenever you're ready\n"
-	.string "to set sail.$"
+	.string "Vuelve cuando quieras zarpar.$"
 
 @ Super Emerald: Kanto is reached from Johto now; Lilycove has no ferry to Kanto.
 SE_EventScript_LilycoveOfferKanto::
@@ -64,15 +63,15 @@ SFR_EventScript_BrockRematch::
 	end
 
 SFR_Text_BrockRematch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brock:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! I heard about your\n"
-	.string "win at the Pokémon League!\p"
-	.string "My rock-hard Pokémon have trained\n"
-	.string "harder than ever.\p"
-	.string "Want to test them?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brock:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}! ¡Me han contado tu\n"
+	.string "victoria en la Liga Pokémon!\p"
+	.string "Mis Pokémon, duros como la roca,\n"
+	.string "han entrenado más que nunca.\p"
+	.string "¿Quieres ponerlos a prueba?$"
 
 SFR_Text_BrockRematchDefeat:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brock:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My defense crumbled…\n"
-	.string "You're as solid as ever!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brock:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi defensa se ha desmoronado…\n"
+	.string "¡Sigues siendo una roca!$"
 
 SFR_EventScript_MistyRematch::
 	lock
@@ -87,14 +86,15 @@ SFR_EventScript_MistyRematch::
 	end
 
 SFR_Text_MistyRematch:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Misty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, it's you! I heard you\n"
-	.string "defeated Lance!\p"
-	.string "I've been training WATER Pokémon\n"
-	.string "from all over the world.\p"
-	.string "Care for a splash?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Misty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh, eres tú!\n"
+	.string "¡He oído que venciste a Lance!\p"
+	.string "He estado entrenando a Pokémon de\n"
+	.string "AGUA de todo el mundo.\p"
+	.string "¿Te apetece un chapuzón?$"
 
 SFR_Text_MistyRematchDefeat:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Misty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're still way too strong!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Misty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sigues teniendo demasiada\n"
+	.string "fuerza!$"
 
 SFR_EventScript_LtSurgeRematch::
 	lock
@@ -109,13 +109,14 @@ SFR_EventScript_LtSurgeRematch::
 	end
 
 SFR_Text_LtSurgeRematch:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Lt. Surge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, champion! Ready\n"
-	.string "for another battle?\p"
-	.string "My ELECTRIC troops are charged up\n"
-	.string "like never before! Wanna rumble?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Tte. Surge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh, tú!\n"
+	.string "¿Quieres otro combate?\p"
+	.string "¡Mis tropas ELÉCTRICAS están más\n"
+	.string "cargadas que nunca! ¿Nos damos caña?$"
 
 SFR_Text_LtSurgeRematchDefeat:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Lt. Surge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Whoa! You zapped us good!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Tte. Surge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Guau!\n"
+	.string "¡Nos has dejado fritos!$"
 
 SFR_EventScript_ErikaRematch::
 	lock
@@ -130,13 +131,13 @@ SFR_EventScript_ErikaRematch::
 	end
 
 SFR_Text_ErikaRematch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Erika:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, welcome back…\p"
-	.string "My garden has grown with flowers\n"
-	.string "from many lands.\p"
-	.string "Would you care for a battle?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Erika:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, qué alegría verte de nuevo…\p"
+	.string "Mi jardín se ha llenado de flores\n"
+	.string "de muchas tierras.\p"
+	.string "¿Te apetece un combate?$"
 
 SFR_Text_ErikaRematchDefeat:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Erika:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh my… Splendid, as always.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Erika:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cielos… Espléndido, como siempre.$"
 
 SFR_EventScript_KogaRematch::
 	lock
@@ -151,15 +152,14 @@ SFR_EventScript_KogaRematch::
 	end
 
 SFR_Text_KogaRematch:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufufu… The champion has\n"
-	.string "come back!\p"
-	.string "My father trained me even harder\n"
-	.string "after our last battle.\p"
-	.string "Will you face my new techniques?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Sachiko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufufu… ¡Has vuelto!\p"
+	.string "Mi padre me entrenó aún más duro\n"
+	.string "después de nuestro último combate.\p"
+	.string "¿Te enfrentarás a mis nuevas técnicas?$"
 
 SFR_Text_KogaRematchDefeat:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hmph… I still have a long\n"
-	.string "way to go!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Sachiko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hum…\n"
+	.string "¡Aún me queda mucho camino!$"
 
 SFR_EventScript_SabrinaRematch::
 	lock
@@ -174,14 +174,14 @@ SFR_EventScript_SabrinaRematch::
 	end
 
 SFR_Text_SabrinaRematch:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sabrina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I foresaw your return.\p"
-	.string "My psychic powers have grown\n"
-	.string "stronger still.\p"
-	.string "Shall we battle?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sabrina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Preví tu regreso.\p"
+	.string "Mis poderes psíquicos son aún\n"
+	.string "más fuertes.\p"
+	.string "¿Combatimos?$"
 
 SFR_Text_SabrinaRematchDefeat:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sabrina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Even my visions could not\n"
-	.string "foresee this outcome…$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Sabrina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ni mis visiones pudieron\n"
+	.string "prever este resultado…$"
 
 SFR_EventScript_BlaineRematch::
 	lock
@@ -196,13 +196,13 @@ SFR_EventScript_BlaineRematch::
 	end
 
 SFR_Text_BlaineRematch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blaine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hah! The champion is back!\p"
-	.string "My fiery Pokémon burn hotter than\n"
-	.string "any volcano! Ready to get scorched?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blaine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ja! ¡Has vuelto!\p"
+	.string "¡Mis Pokémon arden más que un volcán!\n"
+	.string "¿Quieres acabar achicharrándote?$"
 
 SFR_Text_BlaineRematchDefeat:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blaine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I've burned out!\n"
-	.string "You're a true flame, kid!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blaine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Me he consumido!\n"
+	.string "¡Tienes auténtico fuego dentro!$"
 
 SFR_EventScript_BlueRematch::
 	lock
@@ -217,14 +217,15 @@ SFR_EventScript_BlueRematch::
 	end
 
 SE_Text_BlueRematch:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Blue:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you beat Lance again…\p"
-	.string "Heh. I knew you had it in you.\p"
-	.string "But I've been training too.\n"
-	.string "Let's see who's stronger now!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Azul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Así que has vuelto a ganar\n"
+	.string "a Lance…\p"
+	.string "Je. Sabía que podías hacerlo.\p"
+	.string "Pero yo también he entrenado.\n"
+	.string "¡A ver quién es más fuerte ahora!$"
 
 SE_Text_BlueRematchDefeat:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Blue:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Tch. Still can't beat you.\n"
-	.string "Next time, for sure!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Azul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Tch. Sigo sin poder ganarte.\n"
+	.string "¡La próxima vez será!$"
 
 SFR_EventScript_KantoRematchDecline::
 	msgbox SFR_Text_KantoRematchDecline, MSGBOX_DEFAULT
@@ -232,11 +233,11 @@ SFR_EventScript_KantoRematchDecline::
 	end
 
 SFR_Text_KantoRematchDecline:
-	.string "Come back whenever you're ready.$"
+	.string "Vuelve cuando quieras.$"
 
 SFR_Text_KantoRematchAfter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}{STR_VAR_3}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That was a great battle!\n"
-	.string "Come challenge me again anytime.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}{STR_VAR_3}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ha sido un gran combate!\n"
+	.string "Vuelve a desafiarme cuando quieras.$"
 
 @ ---------------------------------------------------------------------------
 @ Prof. Oak after the Kanto League rematch: a Sinnoh starter, then the Shiny Charm
@@ -350,62 +351,62 @@ SFR_Text_Piplup:
 	.string "Piplup$"
 
 SFR_Text_OakSinnohStarterIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! You earned all\n"
-	.string "sixteen badges of Johto and Kanto\l"
-	.string "and beat the LEAGUE again!\p"
-	.string "You've come a long way since\n"
-	.string "Hoenn. Three regions conquered!\l"
-	.string "Remarkable!\p"
-	.string "To celebrate, I have a gift for you.\p"
-	.string "A friend of mine, Prof. Rowan, sent\n"
-	.string "me three Pokémon from Sinnoh.\p"
-	.string "Like the others, they hold an\n"
-	.string "EVERSTONE.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}! ¡Has conseguido las\n"
+	.string "dieciséis medallas de Johto y Kanto\l"
+	.string "y has vuelto a ganar la LIGA!\p"
+	.string "Has llegado muy lejos desde Hoenn.\n"
+	.string "¡Tres regiones conquistadas!\l"
+	.string "¡Extraordinario!\p"
+	.string "Para celebrarlo, tengo un regalo\n"
+	.string "para ti.\p"
+	.string "Un amigo, el Prof. Serbal, me ha enviado\n"
+	.string "tres Pokémon de Sinnoh.\p"
+	.string "Como los otros, llevan una PIEDRA\n"
+	.string "ETERNA.$"
 
 SFR_Text_OakSinnohStarterIntroFour:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! You earned all\n"
-	.string "sixteen badges of Johto and Kanto\l"
-	.string "and beat the LEAGUE again!\p"
-	.string "Hoenn, Johto, Kanto and Sinnoh…\n"
-	.string "Four regions conquered! Remarkable!\p"
-	.string "To celebrate, I have a gift for you.\p"
-	.string "Prof. Rowan, whom you've met in\n"
-	.string "Sinnoh, sent me three Pokémon.\p"
-	.string "Like the others, they hold an\n"
-	.string "EVERSTONE.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}! ¡Has conseguido las\n"
+	.string "dieciséis medallas de Johto y Kanto\l"
+	.string "y has vuelto a ganar la LIGA!\p"
+	.string "Hoenn, Johto, Kanto y Sinnoh…\n"
+	.string "¡Cuatro regiones conquistadas!\l"
+	.string "¡Extraordinario!\p"
+	.string "Para celebrarlo, tengo un regalo\n"
+	.string "para ti.\p"
+	.string "El Prof. Serbal, a quien conociste en\n"
+	.string "Sinnoh, me ha enviado tres Pokémon.\p"
+	.string "Como los otros, llevan una PIEDRA\n"
+	.string "ETERNA.$"
 
 SFR_Text_OakWhichSinnohStarter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Which one will you choose?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Cuál eliges?$"
 
 SFR_Text_OakSoYouWant:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So, you want {STR_VAR_1}?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Así que quieres a {STR_VAR_1}, ¿no?$"
 
 SFR_Text_ReceivedSinnohStarter:
-	.string "{PLAYER} received the {STR_VAR_1}\n"
-	.string "from Prof. Oak!$"
+	.string "¡{PLAYER} recibió a {STR_VAR_1} del Prof.\n"
+	.string "Oak!$"
 
 SFR_Text_OakAfterSinnohStarter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There are so many Pokémon out\n"
-	.string "there, from every corner of the world.\p"
-	.string "Oh, and there's one more thing\n"
-	.string "I'd like you to have.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hay muchísimos Pokémon ahí fuera,\n"
+	.string "en todos los rincones del mundo.\p"
+	.string "Oh, y hay una cosa más que quiero darte.$"
 
 SFR_Text_OakShinyCharmFour:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A trainer who has conquered\n"
-	.string "four regions deserves something\l"
-	.string "special.\p"
-	.string "Please, take this!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Quien ha conquistado cuatro\n"
+	.string "regiones merece algo especial.\p"
+	.string "Toma, ¡acéptalo!$"
 
 SFR_Text_OakShinyCharm:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A trainer who has conquered\n"
-	.string "three regions deserves something\l"
-	.string "special.\p"
-	.string "Please, take this!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Quien ha conquistado tres regiones\n"
+	.string "merece algo especial.\p"
+	.string "Toma, ¡acéptalo!$"
 
 SFR_Text_OakExplainShinyCharm:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That's the SHINY CHARM.\p"
-	.string "It makes rare, differently colored\n"
-	.string "Pokémon appear more often.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Es el AMULETO IRIS.\p"
+	.string "Hace que aparezcan más a menudo\n"
+	.string "Pokémon raros, de distinto color.$"
 
 @ ---------------------------------------------------------------------------
 @ New Regis: Regieleki (Ancient Tomb) and Regidrago (Desert Ruins) appear once the three
@@ -590,20 +591,20 @@ SE_EventScript_CozmoMetVisitor::
 	end
 
 SE_Text_CozmoBirthIslandNotYet:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Have you been to\n"
-	.string "Birth Island yet?\p"
-	.string "Show your AURORA TICKET at the\n"
-	.string "harbor in Lilycove City.\p"
-	.string "If something moves on the island,\n"
-	.string "stop and see where it goes.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cosmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Ya has estado en\n"
+	.string "Isla Origen?\p"
+	.string "Enseña tu ORI-TICKET en el puerto\n"
+	.string "de Ciudad Calagua.\p"
+	.string "Si algo se mueve en la isla,\n"
+	.string "párate y mira adónde va.$"
 
 SE_Text_CozmoBirthIslandMet:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You met the visitor on\n"
-	.string "Birth Island? So it was a Pokémon!\p"
-	.string "Those traces in the METEORITE…\n"
-	.string "Could they have come from it?\p"
-	.string "Thank you, {PLAYER}! That gives me\n"
-	.string "something new to look for.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cosmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Conociste al visitante de\n"
+	.string "Isla Origen? ¡Así que era un Pokémon!\p"
+	.string "Los rastros del METEORITO…\n"
+	.string "¿Serían suyos?\p"
+	.string "¡Gracias, {PLAYER}!\n"
+	.string "Ahora tengo algo nuevo que buscar.$"
 
 SE_EventScript_WallyMysticTicket::
 	checkitem ITEM_MYSTIC_TICKET
@@ -618,51 +619,51 @@ SE_EventScript_WallyUnlockMysticTicket:
 	return
 
 SE_Text_RivalEonTicket:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}! Congratulations,\n"
-	.string "champion!\p"
-	.string "Dad got this from a friend, but I\n"
-	.string "think you should have it.\p"
-	.string "It's an EON TICKET. It takes you to\n"
-	.string "an island in the south where a rare\l"
-	.string "Pokémon is said to live.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}!\n"
+	.string "¡Enhorabuena por ganar la Liga!\p"
+	.string "A papá se lo dio un amigo, pero creo\n"
+	.string "que debes tenerlo tú.\p"
+	.string "Es un TICKET EÓN.\n"
+	.string "Te lleva a una isla del sur donde dicen\l"
+	.string "que vive un Pokémon raro.$"
 
 SE_Text_BrineyOldSeaMap:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahoy, champion!\p"
-	.string "While tidying up, I found this old\n"
-	.string "map. It shows an island I've never\l"
-	.string "sailed to.\p"
-	.string "Mind you, that coast doesn't show\n"
-	.string "itself easily. Keep sailing past\l"
-	.string "where the chart goes blank, and the\l"
-	.string "island will find you.\p"
-	.string "An adventurer like you should have\n"
-	.string "it!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah del barco!\p"
+	.string "Ordenando, encontré este viejo mapa.\n"
+	.string "Muestra una isla a la que nunca\l"
+	.string "he navegado.\p"
+	.string "Eso sí, esa costa no\n"
+	.string "se deja ver fácilmente.\l"
+	.string "Sigue navegando donde la carta se\l"
+	.string "queda en blanco y la isla te encontrará.\p"
+	.string "¡Alguien con tu espíritu aventurero\n"
+	.string "debe tenerlo!$"
 
 SE_Text_CozmoAuroraTicket:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, the new champion!\p"
-	.string "I've traced other meteorite falls.\n"
-	.string "One of the stones landed far out\l"
-	.string "at sea, on Birth Island.\p"
-	.string "Something's been seen moving there.\n"
-	.string "Could you go take a look? I've got\l"
-	.string "a ticket for you.\p"
-	.string "If something moves, watch where it\n"
-	.string "goes before you take another step.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cosmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah, si has ganado la Liga!\p"
+	.string "He rastreado otras caídas de\n"
+	.string "meteoritos. Una de las piedras cayó\l"
+	.string "mar adentro, en Isla Origen.\p"
+	.string "Han visto moverse algo allí.\n"
+	.string "¿Podrías ir a echar un vistazo?\l"
+	.string "Tengo un ticket para ti.\p"
+	.string "Si algo se mueve, mira adónde va\n"
+	.string "antes de dar otro paso.$"
 
 SE_Text_WallyMysticTicket:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! You're the champion\n"
-	.string "now. That's amazing!\p"
-	.string "My uncle got this ticket, but I'm\n"
-	.string "not strong enough to use it yet.\p"
-	.string "A sailor told him the cave inside\n"
-	.string "splits in two. One path climbs to\l"
-	.string "the summit, the other sinks deep\l"
-	.string "below, and something waits at both.\p"
-	.string "I want you to have it!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Blasco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}! Has ganado la Liga.\n"
+	.string "¡Es increíble!\p"
+	.string "Mi tío consiguió este ticket, pero aún\n"
+	.string "no soy lo bastante fuerte para usarlo.\p"
+	.string "Un marinero le dijo que la cueva se\n"
+	.string "divide en dos: un camino sube a la cima,\l"
+	.string "el otro se hunde en las profundidades,\l"
+	.string "y algo espera en ambos.\p"
+	.string "¡Quiero que lo tengas tú!$"
 
 SE_Text_TicketUseAtLilycove:
-	.string "Show it at Lilycove City's harbor\n"
-	.string "to set sail.$"
+	.string "Enséñalo en el puerto de Ciudad\n"
+	.string "Calagua para zarpar.$"
 
 @ ---------------------------------------------------------------------------
 @ Kanto, the first time the player sails there: the FireRed story is over
@@ -986,59 +987,59 @@ SE_Text_Squirtle:
 	.string "Squirtle$"
 
 SE_Text_VermilionOakWelcomeShip:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, you must be {PLAYER}!\n"
-	.string "Welcome to Kanto!\p"
-	.string "How was the crossing from Olivine?\n"
-	.string "I hear the sea was kind today.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah, tú debes de ser {PLAYER}!\n"
+	.string "¡Te doy la bienvenida a Kanto!\p"
+	.string "¿Qué tal la travesía desde Olivo?\n"
+	.string "Dicen que hoy el mar estaba en calma.$"
 
 SE_Text_VermilionOakWelcomeOverland:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, you must be {PLAYER}!\n"
-	.string "Welcome to Kanto!\p"
-	.string "You came overland from Johto, I see.\n"
-	.string "I expected you on the ship from\l"
-	.string "Olivine, so I waited here.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah, tú debes de ser {PLAYER}!\n"
+	.string "¡Te doy la bienvenida a Kanto!\p"
+	.string "Veo que has venido por tierra desde\n"
+	.string "Johto. Te esperaba en el barco de Olivo,\l"
+	.string "por eso estaba aquí.$"
 
 SE_Text_VermilionOakWelcome:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm Prof. Oak. Birch told me\n"
-	.string "all about the champion of Hoenn, who\l"
-	.string "conquered Johto as well!\p"
-	.string "Kanto has eight gyms of its own.\n"
-	.string "Win all eight badges and the\l"
-	.string "Pokémon League will welcome you\l"
-	.string "back for a tougher challenge.\p"
-	.string "To start you off, I'd like you\n"
-	.string "to have one of these Pokémon.\p"
-	.string "They're well trained, and each\n"
-	.string "one holds an EVERSTONE.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Soy el Prof. Oak. Abedul me ha\n"
+	.string "contado que ganaste la Liga de Hoenn,\l"
+	.string "¡y que también conquistaste Johto!\p"
+	.string "Kanto tiene sus propios ocho gimnasios.\n"
+	.string "Consigue las ocho medallas y la\l"
+	.string "Liga Pokémon te recibirá con un\l"
+	.string "desafío aún más duro.\p"
+	.string "Para empezar, me gustaría darte\n"
+	.string "uno de estos Pokémon.\p"
+	.string "Están bien entrenados y cada uno\n"
+	.string "lleva una PIEDRA ETERNA.$"
 
 SE_Text_OakWhichKantoStarter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Which one will you choose?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Cuál eliges?$"
 
 SE_Text_ReceivedKantoStarter:
-	.string "{PLAYER} received the {STR_VAR_1}\n"
-	.string "from Prof. Oak!$"
+	.string "¡{PLAYER} recibió a {STR_VAR_1} del Prof.\n"
+	.string "Oak!$"
 
 SE_Text_VermilionOakBill:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, and my friend Bill asked\n"
-	.string "about you.\p"
-	.string "He's staying at his SEA COTTAGE on\n"
-	.string "Cerulean Cape, north of Cerulean.\p"
-	.string "He goes to the Sevii Islands all the\n"
-	.string "time. Why don't you pay him a visit?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, y mi amigo Bill ha preguntado\n"
+	.string "por ti.\p"
+	.string "Está en su CASA DEL MAR, en el Cabo\n"
+	.string "Celeste, al norte de Ciudad Celeste.\p"
+	.string "Va a las Islas Sete cada dos por tres.\n"
+	.string "¿Por qué no le haces una visita?$"
 
 SE_Text_VermilionOakBillMet:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, and Bill tells me you've\n"
-	.string "already visited his SEA COTTAGE.\p"
-	.string "With his RAINBOW PASS, the ferry\n"
-	.string "here can take you to the Sevii\l"
-	.string "Islands whenever you like.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, y Bill me ha dicho que ya\n"
+	.string "pasaste por su CASA DEL MAR.\p"
+	.string "Con su IRIS-TICKET, el ferri de\n"
+	.string "aquí puede llevarte a las Islas Sete\l"
+	.string "siempre que quieras.$"
 
 SE_Text_VermilionOakGoodbye:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My lab is in Pallet Town.\n"
-	.string "Come and visit me anytime!\p"
-	.string "And if you beat the LEAGUE again\n"
-	.string "with all eight Kanto badges, I'll\l"
-	.string "have something special for you.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi laboratorio está en Pueblo\n"
+	.string "Paleta. ¡Ven a visitarme cuando quieras!\p"
+	.string "Y, si vuelves a ganar la LIGA\n"
+	.string "con las ocho medallas de Kanto,\l"
+	.string "tendré algo especial para ti.$"
 
 @ ---------------------------------------------------------------------------
 @ Bill's Sea Cottage on Cerulean Cape: the Rainbow Pass to the Sevii Islands
@@ -1065,20 +1066,20 @@ SE_EventScript_SeaCottageBillAfter::
 	end
 
 SE_Text_SeaCottageBillPass:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hiya! You must be {PLAYER}!\n"
-	.string "Prof. Oak told me all about you.\p"
-	.string "I just got back from the Sevii\n"
-	.string "Islands. My friend Celio lives on\l"
-	.string "One Island.\p"
-	.string "You should see them for yourself!\n"
-	.string "Here, take this.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Muy buenas!\n"
+	.string "¡Tú debes de ser {PLAYER}! El Prof.\l"
+	.string "Oak me ha hablado mucho de ti.\p"
+	.string "Acabo de volver de las Islas Sete.\n"
+	.string "Mi amigo Celio vive en Isla Prima.\p"
+	.string "¡Deberías verlas!\n"
+	.string "Toma, quédate con esto.$"
 
 SE_Text_SeaCottageBillAfterPass:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That RAINBOW PASS works on\n"
-	.string "the Seagallop ferries.\p"
-	.string "Show it to the crew at Vermilion's\n"
-	.string "port and they'll take you to every\l"
-	.string "one of the Sevii Islands!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ese IRIS-TICKET sirve para\n"
+	.string "los ferris Surcamar.\p"
+	.string "¡Enséñaselo a la tripulación en el\n"
+	.string "puerto de Carmín y te llevarán a\l"
+	.string "cualquiera de las Islas Sete!$"
 
 @ ---------------------------------------------------------------------------
 @ Saffron City Dojo: four Gym Leaders of Kanto and Johto come to train each day
@@ -1139,9 +1140,9 @@ SE_EventScript_DojoChangeover::
 	end
 
 SE_Text_DojoChangeover::
-	.string "My training for the day is done.\n"
-	.string "Step outside and come back to meet\l"
-	.string "today's group.$"
+	.string "Mi entrenamiento de hoy ha terminado.\n"
+	.string "Sal y vuelve a entrar para conocer\l"
+	.string "al grupo de hoy.$"
 
 SE_EventScript_DojoBrock::
 	goto_if_set FLAG_DAILY_SE_DOJO_BROCK, SE_EventScript_DojoDoneToday
@@ -1341,12 +1342,12 @@ SE_EventScript_DojoDoneToday::
 	end
 
 SE_Text_DojoAfter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}{STR_VAR_3}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What a battle! I'll keep training\n"
-	.string "here. Come back tomorrow!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}{STR_VAR_3}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Qué combate! Seguiré\n"
+	.string "entrenando aquí. ¡Vuelve mañana!$"
 
 SE_Text_DojoDoneToday:
-	.string "That was a great battle today.\p"
-	.string "Let's have another one tomorrow!$"
+	.string "Hoy ha sido un gran combate.\p"
+	.string "¡Repitamos mañana!$"
 
 @ ---------------------------------------------------------------------------
 @ Rivals: Oro waits outside the Indigo Plateau (after the Kanto League) and Lucas at the
@@ -1420,36 +1421,36 @@ SE_EventScript_LucasRematchNo::
 	end
 
 SE_Text_OroRematch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gold:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, {PLAYER}! I knew you'd\n"
-	.string "show up here sooner or later.\p"
-	.string "I've been training on Mt. Silver.\n"
-	.string "My team's never been stronger!\p"
-	.string "Come on, one more battle!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh, {PLAYER}! Sabía que\n"
+	.string "aparecerías por aquí tarde o temprano.\p"
+	.string "He entrenado en el Monte Plateado.\n"
+	.string "¡Mi equipo nunca ha sido tan fuerte!\p"
+	.string "¡Venga, otro combate!$"
 
 SE_Text_OroRematchDefeat:
-	.string "Argh! You're still ahead of me!$"
+	.string "¡Argh! ¡Sigues por delante de mí!$"
 
 SE_Text_OroRematchDone:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gold:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That was awesome! I'll be here\n"
-	.string "again tomorrow. Don't keep me waiting!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ha sido genial! Mañana volveré a\n"
+	.string "estar aquí. ¡No me hagas esperar!$"
 
 SE_Text_OroRematchNo:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gold:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Huh? Not today? Fine, I'll be\n"
-	.string "right here!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Eh? ¿Hoy no?\n"
+	.string "Vale, ¡estaré aquí mismo!$"
 
 SE_Text_LucasRematch:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! I've been training\n"
-	.string "with the people at the Battleground.\p"
-	.string "I want to see how far I've come.\n"
-	.string "Will you battle me?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}León:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}! He entrenado con la\n"
+	.string "gente de la Zona de Combate.\p"
+	.string "Quiero ver cuánto he avanzado.\n"
+	.string "¿Combates conmigo?$"
 
 SE_Text_LucasRematchDefeat:
-	.string "You're amazing, as always!$"
+	.string "¡Increíble, como siempre!$"
 
 SE_Text_LucasRematchDone:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thanks for the battle!\n"
-	.string "Let's do it again tomorrow!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}León:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gracias por el combate!\n"
+	.string "¡Repitamos mañana!$"
 
 SE_Text_LucasRematchNo:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, OK. I'll keep training\n"
-	.string "here for now.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}León:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, vale.\n"
+	.string "Seguiré entrenando aquí por ahora.$"

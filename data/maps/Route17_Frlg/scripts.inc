@@ -26,133 +26,132 @@ Route17_EventScript_CyclingRoadSign::
 	end
 
 Route17_Text_RaulIntro::
-	.string "There's no getting rich quick in\n"
-	.string "battling kids.$"
+	.string "Nadie se hace rico luchando\n"
+	.string "contra críos.$"
 
 Route17_Text_RaulDefeat::
-	.string "Burned out!$"
+	.string "¡Quemado!$"
 
 Route17_Text_RaulPostBattle::
-	.string "You can find good stuff lying\n"
-	.string "around on Cycling Road.\p"
-	.string "There's good money in picking them\n"
-	.string "up and selling them.$"
+	.string "En el Camino Ciclista hay cosas buenas\n"
+	.string "tiradas por el suelo.\p"
+	.string "Se saca una buena pasta recogiéndolas\n"
+	.string "y vendiéndolas.$"
 
 Route17_Text_IsaiahIntro::
-	.string "I'm mighty proud of my bod, kiddo.\n"
-	.string "Come on!$"
+	.string "Qué orgulloso estoy de mi cuerpazo.\n"
+	.string "¡Venga!$"
 
 Route17_Text_IsaiahDefeat::
-	.string "Whoo!$"
+	.string "¡Uuuh!$"
 
 Route17_Text_IsaiahPostBattle::
-	.string "I could belly-bump you outta\n"
-	.string "here!$"
+	.string "¡Te podría echar de aquí a barrigazos!$"
 
 Route17_Text_VirgilIntro::
-	.string "You heading to Fuchsia?$"
+	.string "¿Vas a Fucsia?$"
 
 Route17_Text_VirgilDefeat::
-	.string "Crash and burn!$"
+	.string "¡Me la he pegado!$"
 
 Route17_Text_VirgilPostBattle::
-	.string "I love racing downhill!$"
+	.string "¡Me encanta bajar a toda pastilla!$"
 
 Route17_Text_BillyIntro::
-	.string "We're BIKERS!\n"
-	.string "We rule the roads, man!$"
+	.string "¡Somos MOTORISTAS!\n"
+	.string "¡Los reyes de la carretera, tío!$"
 
 Route17_Text_BillyDefeat::
-	.string "Smoked!$"
+	.string "¡Hecho humo!$"
 
 Route17_Text_BillyPostBattle::
-	.string "Are you looking for adventure?$"
+	.string "¿Buscas aventuras?$"
 
 Route17_Text_NikolasIntro::
-	.string "Let Voltorb electrify you!$"
+	.string "¡Que te electrice Voltorb!$"
 
 Route17_Text_NikolasDefeat::
-	.string "Grounded out!$"
+	.string "¡A tierra!$"
 
 Route17_Text_NikolasPostBattle::
-	.string "I got my Voltorb at the abandoned\n"
-	.string "Power Plant.$"
+	.string "Conseguí mi Voltorb en la Central\n"
+	.string "Energía abandonada.$"
 
 Route17_Text_ZeekIntro::
-	.string "I leveled up my Pokémon, but it\n"
-	.string "won't evolve. Why?$"
+	.string "He subido de nivel a mi Pokémon,\n"
+	.string "pero no evoluciona. ¿Por qué?$"
 
 Route17_Text_ZeekDefeat::
-	.string "Why, you!$"
+	.string "¡Serás…!$"
 
 Route17_Text_ZeekPostBattle::
-	.string "Maybe some Pokémon need element\n"
-	.string "STONES to evolve.$"
+	.string "Quizá algunos Pokémon necesiten\n"
+	.string "PIEDRAS para evolucionar.$"
 
 Route17_Text_JamalIntro::
-	.string "I need a little exercise!$"
+	.string "¡Me hace falta un poco de ejercicio!$"
 
 Route17_Text_JamalDefeat::
-	.string "Whew!\n"
-	.string "Good workout!$"
+	.string "¡Uf!\n"
+	.string "¡Buen ejercicio!$"
 
 Route17_Text_JamalPostBattle::
-	.string "I'm sure I lost weight there!$"
+	.string "¡Seguro que he adelgazado!$"
 
 Route17_Text_CoreyIntro::
-	.string "Be a rebel!$"
+	.string "¡Rebélate!$"
 
 Route17_Text_CoreyDefeat::
-	.string "Aaaargh!$"
+	.string "¡Aaaargh!$"
 
 Route17_Text_CoreyPostBattle::
-	.string "Be ready to fight for your beliefs!$"
+	.string "¡Hay que luchar por lo que uno cree!$"
 
 Route17_Text_JaxonIntro::
-	.string "Nice BIKE!\n"
-	.string "How's it handle?$"
+	.string "¡Bonita BICI!\n"
+	.string "¿Qué tal va?$"
 
 Route17_Text_JaxonDefeat::
-	.string "Shoot!$"
+	.string "¡Jo!$"
 
 Route17_Text_JaxonPostBattle::
-	.string "The slope makes it hard to steer.$"
+	.string "Con esta cuesta es difícil girar.$"
 
 Route17_Text_WilliamIntro::
-	.string "Get lost, kid!\n"
-	.string "I'm bushed!$"
+	.string "¡Lárgate!\n"
+	.string "¡Estoy molido!$"
 
 Route17_Text_WilliamDefeat::
-	.string "Are you satisfied?$"
+	.string "¿Ya te has quedado a gusto?$"
 
 Route17_Text_WilliamPostBattle::
-	.string "I need to catch a few z's!$"
+	.string "¡Necesito echar una cabezadita!$"
 
 Route17_Text_WatchOutForDiscardedItems::
-	.string "It's a notice.\p"
-	.string "Watch out for discarded items.$"
+	.string "Es un aviso.\p"
+	.string "Atención a los objetos tirados.$"
 
 Route17_Text_SameSpeciesGrowDifferentRates::
-	.string "TRAINER TIPS\p"
-	.string "All POKéMON are unique.\p"
-	.string "Even POKéMON of the same species\n"
-	.string "and level grow at different rates.$"
+	.string "PISTAS PARA ENTRENADORES\p"
+	.string "Cada POKéMON es único.\p"
+	.string "Hasta los de la misma especie y nivel\n"
+	.string "crecen a ritmos distintos.$"
 
 Route17_Text_PressBToStayInPlace::
-	.string "TRAINER TIPS\p"
-	.string "Press the B Button to stay in place\n"
-	.string "while on a slope.$"
+	.string "PISTAS PARA ENTRENADORES\p"
+	.string "Mantén pulsado el Botón B para no bajar\n"
+	.string "cuando estés en una cuesta.$"
 
 Route17_Text_RouteSign::
-	.string "Route 17\n"
-	.string "Celadon City - Fuchsia City$"
+	.string "Ruta 17\n"
+	.string "Ciudad Azulona - Ciudad Fucsia$"
 
 Route17_Text_DontThrowGameThrowBalls::
-	.string "It's a notice!\p"
-	.string "Don't throw the game, throw POKé\n"
-	.string "BALLS instead!$"
+	.string "¡Es un aviso!\p"
+	.string "¡No tires la toalla, tira POKé\n"
+	.string "BALLS!$"
 
 Route17_Text_CyclingRoadSign::
-	.string "Cycling Road\n"
-	.string "Slope ends here!$"
+	.string "Camino Ciclista\n"
+	.string "¡Fin de la cuesta!$"
 

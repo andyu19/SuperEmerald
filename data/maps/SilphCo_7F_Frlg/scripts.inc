@@ -118,56 +118,54 @@ SilphCo_7F_EventScript_FloorSign::
 	end
 
 SilphCo_7F_Text_LaprasNeedsTrainer::
-	.string "We raised a Lapras here at Silph.\p"
-	.string "I'd like it to see the world with\n"
-	.string "a trainer from Hoenn. Will you\l"
-	.string "look after it?$"
+	.string "Hemos criado un Lapras aquí, en Silph.\p"
+	.string "Me gustaría que viera mundo con alguien\n"
+	.string "de Hoenn. ¿Cuidarás de él?$"
 
 SilphCo_7F_Text_ObtainedLaprasFromEmployee::
-	.string "{PLAYER} obtained a Lapras from\n"
-	.string "the Silph employee!$"
+	.string "¡{PLAYER} obtuvo un Lapras del\n"
+	.string "empleado de Silph!$"
 
 SilphCo_7F_Text_ExplainLapras::
-	.string "It's a Lapras.\n"
-	.string "It's a very intelligent Pokémon.\p"
-	.string "We kept it in our lab, but it will\n"
-	.string "be much better off with you.\p"
-	.string "I think you will be a good trainer\n"
-	.string "for Lapras!\p"
-	.string "It's a good swimmer.\n"
-	.string "It'll give you a lift across water!$"
+	.string "Es un Lapras.\n"
+	.string "Es un Pokémon muy inteligente.\p"
+	.string "Lo teníamos en el laboratorio,\n"
+	.string "pero contigo estará mucho mejor.\p"
+	.string "¡Creo que sabrás cuidar bien de él!\p"
+	.string "Nada muy bien. ¡Te llevará por el agua!$"
 
 SilphCo_7F_Text_LaprasFarewell::
-	.string "I hope Lapras gets to swim in the\n"
-	.string "waters around Hoenn someday.$"
+	.string "Ojalá Lapras nade algún día en las\n"
+	.string "aguas de Hoenn.$"
 
 SilphCo_7F_Text_RocketsAfterMasterBall::
-	.string "Team Rocket was after the Master\n"
-	.string "Ball, which catches any Pokémon.$"
+	.string "El Team Rocket iba tras la Master Ball,\n"
+	.string "que atrapa cualquier Pokémon.$"
 
 SilphCo_7F_Text_CanceledMasterBallProject::
-	.string "We kept the Master Ball project\n"
-	.string "under wraps after the break-in.$"
+	.string "Tras el asalto mantuvimos en secreto\n"
+	.string "el proyecto de la Master Ball.$"
 
 SilphCo_7F_Text_BadIfTeamRocketTookOver::
-	.string "It would be bad if Team Rocket\n"
-	.string "took over Silph or our Pokémon.$"
+	.string "Sería terrible que el Team Rocket\n"
+	.string "se apoderara de Silph o de nuestros\l"
+	.string "Pokémon.$"
 
 SilphCo_7F_Text_RocketsGone::
-	.string "Team Rocket is gone from Silph.\n"
-	.string "Now we can get back to work.$"
+	.string "El Team Rocket se ha ido de Silph.\n"
+	.string "Ya podemos volver al trabajo.$"
 
 SilphCo_7F_Text_ReallyDangerousHere::
-	.string "You!\n"
-	.string "It's really dangerous here!\p"
-	.string "You came to save me?\n"
-	.string "You can't!$"
+	.string "¡Tú!\n"
+	.string "¡Aquí corres mucho peligro!\p"
+	.string "¿Has venido a salvarme?\n"
+	.string "¡No puedes!$"
 
 SilphCo_7F_Text_VisitorsWelcome::
-	.string "We've had visitors again since\n"
-	.string "Silph reopened. Welcome!$"
+	.string "Volvemos a tener visitas desde que\n"
+	.string "Silph reabrió. ¡Hola!$"
 
 SilphCo_7F_Text_FloorSign::
-	.string "Silph Co. Head Office\n"
-	.string "7F$"
+	.string "Sede central de Silph S.A.\n"
+	.string "7P$"
 

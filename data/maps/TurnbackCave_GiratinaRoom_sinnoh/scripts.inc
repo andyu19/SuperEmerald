@@ -45,10 +45,11 @@ TurnbackCave_GiratinaRoom_EventScript_PtSign1::
 	end
 
 TurnbackCave_GiratinaRoom_Text_PtSign1::
-	.string "This is…\p"
-	.string "That where life sparkles… That where\n"
-	.string "life has faded…\p"
-	.string "A place where two worlds overlap…$"
+	.string "Este es…\p"
+	.string "El lugar donde la vida brilla…\n"
+	.string "El lugar donde la vida se apaga…\p"
+	.string "Un lugar donde se superponen\n"
+	.string "dos mundos…$"
 
 TurnbackCave_GiratinaRoom_EventScript_PtSign2::
 	call_if_set FLAG_SE_CORONET_STARTED, SE_Coronet_ReadCave
@@ -56,10 +57,11 @@ TurnbackCave_GiratinaRoom_EventScript_PtSign2::
 	end
 
 TurnbackCave_GiratinaRoom_Text_PtSign2::
-	.string "This is…\p"
-	.string "That where life sparkles… That where\n"
-	.string "life has faded…\p"
-	.string "A place where two worlds overlap…$"
+	.string "Este es…\p"
+	.string "El lugar donde la vida brilla…\n"
+	.string "El lugar donde la vida se apaga…\p"
+	.string "Un lugar donde se superponen\n"
+	.string "dos mundos…$"
 
 TurnbackCave_GiratinaRoom_EventScript_PtSign3::
 	call_if_set FLAG_SE_CORONET_STARTED, SE_Coronet_ReadCave
@@ -67,20 +69,21 @@ TurnbackCave_GiratinaRoom_EventScript_PtSign3::
 	end
 
 TurnbackCave_GiratinaRoom_Text_PtSign3::
-	.string "This is…\p"
-	.string "That where life sparkles… That where\n"
-	.string "life has faded…\p"
-	.string "A place where two worlds overlap…$"
+	.string "Este es…\p"
+	.string "El lugar donde la vida brilla…\n"
+	.string "El lugar donde la vida se apaga…\p"
+	.string "Un lugar donde se superponen\n"
+	.string "dos mundos…$"
 
 TurnbackCave_GiratinaRoom_EventScript_PtSign4::
 	msgbox TurnbackCave_GiratinaRoom_Text_PtSign4, MSGBOX_SIGN
 	end
 
 TurnbackCave_GiratinaRoom_Text_PtSign4::
-	.string "It's a portal leading to the Distortion\n"
-	.string "World…\p"
-	.string "It seems to have closed. The way\n"
-	.string "through is shut tight.$"
+	.string "Es un portal que lleva al Mundo\n"
+	.string "Distorsión…\p"
+	.string "Parece que se ha cerrado.\n"
+	.string "El paso está sellado.$"
 
 
 SE_Coronet_ReadCave:
@@ -92,7 +95,7 @@ SE_Coronet_ReadCave:
 	return
 
 SE_Coronet_Text_CaveNote:
-	.string "The third mark lies on the far side.\p"
-	.string "When the two powers are pulled apart,\n"
-	.string "the other side draws closer.\p"
-	.string "{PLAYER} copied the inscription.$"
+	.string "La tercera marca está al otro lado.\p"
+	.string "Cuando los dos poderes se separan,\n"
+	.string "el otro lado se acerca.\p"
+	.string "{PLAYER} copió la inscripción.$"

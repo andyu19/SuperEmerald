@@ -27,20 +27,19 @@ FuchsiaCity_PokemonCenter_1F_EventScript_Youngster::
 	end
 
 FuchsiaCity_PokemonCenter_1F_Text_CantBecomeGoodTrainerWithOneMon::
-	.string "You can't become a good trainer\n"
-	.string "with just one strong Pokémon.\p"
-	.string "But raising many Pokémon evenly\n"
-	.string "is no easy task, either.$"
+	.string "Con un solo Pokémon fuerte no llegarás\n"
+	.string "a ser un buen Entrenador.\p"
+	.string "Pero criar a muchos por igual\n"
+	.string "tampoco es fácil.$"
 
 FuchsiaCity_PokemonCenter_1F_Text_PokemonLeagueWestOfViridian::
-	.string "There's a narrow trail west of\n"
-	.string "Viridian City.\p"
-	.string "It goes to the Pokémon League HQ.\n"
-	.string "The HQ governs all trainers.$"
+	.string "Al oeste de Ciudad Verde hay un\n"
+	.string "camino estrecho.\p"
+	.string "Lleva a la SEDE de la Liga Pokémon, que\n"
+	.string "supervisa a todos los Entrenadores.$"
 
 FuchsiaCity_PokemonCenter_1F_Text_VisitSafariZoneForPokedex::
-	.string "If you're working on a Pokédex,\n"
-	.string "visit the Safari Zone.\p"
-	.string "All sorts of rare Pokémon breed\n"
-	.string "there.$"
+	.string "Si estás completando la Pokédex,\n"
+	.string "ve a la Zona Safari.\p"
+	.string "Allí se crían Pokémon rarísimos.$"
 

@@ -63,9 +63,9 @@ GoldenrodCity_DepartmentStoreBasement_EventScript_BlackBelt2::
 	end
 
 GoldenrodDeptStore_Text_B1FBlackBelt2::
-    .string "I lose my passion for work if\n"
-    .string "someone's watching.\p"
-    .string "Come on, kid, scoot!$"
+    .string "Pierdo la pasión por el trabajo si\n"
+    .string "alguien me mira.\p"
+    .string "¡Venga, largo!$"
 
 GoldenrodCity_DepartmentStoreBasement_EventScript_BlackBelt2_Mid::
 	checkitem ITEM_CARD_KEY
@@ -104,7 +104,7 @@ GoldenrodCity_DepartmentStoreBasement_Movement_Boulder2::
 	step_end
 
 GoldenrodDeptStore_Text_BlackBeltMove::
-	.string "Machoke, help us move that boulder!$"
+	.string "¡Machoke, ayúdanos a mover esa roca!$"
 
 GoldenrodCity_DepartmentStoreBasement_EventScript_BlackBelt1::
 	lock
@@ -116,9 +116,9 @@ GoldenrodCity_DepartmentStoreBasement_EventScript_BlackBelt1::
 	end
 
 GoldenrodDeptStore_Text_B1FBlackBelt1::
-    .string "Hey, kid! You're holding us up!\p"
-    .string "Our policy is to work behind the\n"
-    .string "scenes where no one can see us!$"
+    .string "¡Eh! ¡Nos estás retrasando!\p"
+    .string "¡Nuestra norma es trabajar entre\n"
+    .string "bastidores, donde nadie nos vea!$"
 
 GoldenrodCity_DepartmentStoreBasement_EventScript_MachokeMoveBoulder1::
 	msgbox GoldenrodDeptStore_Text_BlackBeltMove, MSGBOX_DEFAULT
@@ -161,9 +161,9 @@ GoldenrodCity_DepartmentStoreBasement_EventScript_BlackBelt3::
 	end
 
 GoldenrodDeptStore_Text_B1FBlackBelt3After::
-    .string "Oohah! Oohah!\p"
-    .string "The stuff on the ground's junk.\p"
-    .string "Take it if you want it!$"
+    .string "¡Uh, ah! ¡Uh, ah!\p"
+    .string "Lo del suelo son trastos.\p"
+    .string "¡Llévatelos si quieres!$"
 
 GoldenrodCity_DepartmentStoreBasement_EventScript_MachokeMoveBoulder3::
 	msgbox GoldenrodDeptStore_Text_BlackBeltMove, MSGBOX_DEFAULT
@@ -206,4 +206,4 @@ GoldenrodCity_DepartmentStoreBasement_EventScript_Machoke::
 	end
 
 GoldenrodDeptStore_Text_B1FMachoke::
-    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machoke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Maaacho!$"
+    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machoke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Maaacho!$"

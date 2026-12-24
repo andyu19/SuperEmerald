@@ -9,8 +9,8 @@ SproutTower_2F_EventScript_Statue::
 	end
 
 SproutTower_Text_2F_Statue::
-	.string "A POKéMON statue…\p"
-	.string "It looks very distinguished.$"
+	.string "Una estatua POKéMON…\p"
+	.string "Parece muy distinguida.$"
 
 SproutTower_2F_EventScript_SageEdmond::
 	trainerbattle_single TRAINER_EDMOND_HNS, SproutTower_Text_SageEdmond_Seen, SproutTower_Text_SageEdmond_Beaten
@@ -18,15 +18,15 @@ SproutTower_2F_EventScript_SageEdmond::
 	end
 
 SproutTower_Text_SageEdmond_AfterBattle::
-	.string "I tried to copy Bellsprout's\n"
-	.string "gentle movements for battle…\p"
-	.string "But I didn't train well enough.$"
+	.string "Intenté copiar los suaves movimientos\n"
+	.string "de Bellsprout para luchar…\p"
+	.string "Pero no entrené lo suficiente.$"
 
 SproutTower_Text_SageEdmond_Beaten::
-	.string "Oh, I'm weak!$"
+	.string "¡Oh, qué débil soy!$"
 
 SproutTower_Text_SageEdmond_Seen::
-	.string "…Sway like leaves in the wind…$"
+	.string "…Mecerse como las hojas al viento…$"
 
 SproutTower_2F_EventScript_SageNico::
 	trainerbattle_single TRAINER_NICO_HNS, SproutTower_Text_SageNico_Seen, SproutTower_Text_SageNico_Beaten
@@ -34,15 +34,16 @@ SproutTower_2F_EventScript_SageNico::
 	end
 
 SproutTower_Text_SageNico_AfterBattle::
-	.string "The flexible pillar protects the\n"
-	.string "TOWER, even from earthquakes.$"
+	.string "El pilar flexible protege la\n"
+	.string "TORRE hasta de los terremotos.$"
 
 SproutTower_Text_SageNico_Beaten::
-	.string "I fought hard but I'm too weak.$"
+	.string "He luchado con ganas, pero soy\n"
+	.string "demasiado débil.$"
 
 SproutTower_Text_SageNico_Seen::
-	.string "However hard we battle,\n"
-	.string "the TOWER will stand strong.$"
+	.string "Por muy duro que luchemos,\n"
+	.string "la TORRE se mantendrá firme.$"
 
 SproutTower_2F_EventScript_Xdefend::
 	finditem ITEM_X_DEFEND

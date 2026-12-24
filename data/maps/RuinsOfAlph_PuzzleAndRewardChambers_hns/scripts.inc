@@ -10,8 +10,8 @@ RuinsOfAlph_PuzzleAndRewardChambers_MapScript_StatueDescription::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Statue::
-	.string "It's a replica of an ancient\n"
-	.string "POKéMON.$"
+	.string "Es una réplica de un POKéMON\n"
+	.string "antiguo.$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_MapScript_UnownText::
 	lock
@@ -20,7 +20,7 @@ RuinsOfAlph_PuzzleAndRewardChambers_MapScript_UnownText::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_UnownText::
-	.string "It's Unown text!$"
+	.string "¡Es escritura Unown!$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_EventScript_Receptionist::
 	lock
@@ -33,15 +33,14 @@ RuinsOfAlph_PuzzleAndRewardChambers_EventScript_Receptionist::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist1::
-	.string "Welcome to this chamber.\p"
-	.string "There are sliding panels that depict\n"
-	.string "a Pokémon drawn by the ancients.\p"
-	.string "Slide the panels around to form\n"
-	.string "the picture.\p"
-	.string "To the left is a description of\n"
-	.string "the Pokémon.\p"
-	.string "Scientists in the lab are examin-\n"
-	.string "-ing some newly found patterns.$"
+	.string "Estás en una cámara con historia.\p"
+	.string "Hay paneles deslizantes con el dibujo\n"
+	.string "de un Pokémon hecho en la antigüedad.\p"
+	.string "Mueve los paneles para formar la imagen.\p"
+	.string "A la izquierda hay una descripción\n"
+	.string "del Pokémon.\p"
+	.string "Los científicos del laboratorio\n"
+	.string "estudian unos dibujos recién hallados.$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_EventScript_Receptionist2::
 	msgbox RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist2, MSGBOX_DEFAULT
@@ -50,8 +49,8 @@ RuinsOfAlph_PuzzleAndRewardChambers_EventScript_Receptionist2::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist2::
-	.string "A hole just opened up in the floor!\n"
-	.string "I'd better tell the others.$"
+	.string "¡Se ha abierto un agujero en el suelo!\n"
+	.string "Mejor aviso a los demás.$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_EventScript_Receptionist3::
 	msgbox RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist3, MSGBOX_DEFAULT
@@ -60,8 +59,8 @@ RuinsOfAlph_PuzzleAndRewardChambers_EventScript_Receptionist3::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist3::
-	.string "Now a hole in the wall too?!\n"
-	.string "This is getting spooky.$"
+	.string "¿¡Y ahora un agujero en la pared!?\n"
+	.string "Esto empieza a dar miedo.$"
 
 RuinsOfAlph_EventScript_Item_LifeOrb::
 	finditem ITEM_LIFE_ORB
@@ -140,8 +139,8 @@ RuinsOfAlph_PuzzleAndRewardChambers_MapScript_HoohDescription::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Hooh::
-	.string "A Pokémon that flew gracefully on\n"
-	.string "rainbow-colored wings.$"
+	.string "Un Pokémon que volaba con elegancia\n"
+	.string "con sus alas de arcoíris.$"
 
 @==========================================================================================================================================================
 @ Hooh
@@ -153,8 +152,9 @@ RuinsOfAlph_PuzzleAndRewardChambers_MapScript_KabutoDescripton::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Kabuto::
-	.string "A Pokémon that hid on the sea floor.\n"
-	.string "Eyes on its back scanned the area.$"
+	.string "Un Pokémon que se ocultaba en el\n"
+	.string "fondo del mar y vigilaba con los\l"
+	.string "ojos de su lomo.$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_MapScript_OmanyteDescription::
 	lock
@@ -163,8 +163,8 @@ RuinsOfAlph_PuzzleAndRewardChambers_MapScript_OmanyteDescription::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Omanyte::
-	.string "This Pokémon drifted in the sea\n"
-	.string "by twisting its ten tentacles.$"
+	.string "Un Pokémon que flotaba en el mar\n"
+	.string "retorciendo sus diez tentáculos.$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_MapScript_AerodactylDescription::
 	lock
@@ -173,8 +173,8 @@ RuinsOfAlph_PuzzleAndRewardChambers_MapScript_AerodactylDescription::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Aerodactyl::
-	.string "This flying Pokémon attacked its\n"
-	.string "prey with saw-like fangs.$"
+	.string "Un Pokémon volador que atacaba a sus\n"
+	.string "presas con colmillos como sierras.$"
 
 SE_J_RuinsOfAlph_PuzzleAndRewardChambers_hns_RuinsOfAlph_PuzzleAndRewardChambers_EventScript_HooHPuzzle::
 	end
@@ -199,8 +199,8 @@ RuinsOfAlph_PuzzleAndRewardChambers_EventScript_CheckHooh::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Mon::
-	.string "Some kind of ancient sensor.\n"
-	.string "What is it looking for?$"
+	.string "Una especie de sensor antiguo.\n"
+	.string "¿Qué estará buscando?$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_EventScript_RewardHooh::
 	setvar VAR_0x8004, 1  @ vertical pan
@@ -219,8 +219,8 @@ RuinsOfAlph_PuzzleAndRewardChambers_EventScript_RewardHooh::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Reward::
-	.string "The chamber reacts!\n"
-	.string "The way is open.$"
+	.string "¡La cámara reacciona!\n"
+	.string "El camino está abierto.$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_EventScript_RewardGotten::
 	msgbox RuinsOfAlph_PuzzleAndRewardChambers_Text_Solved, MSGBOX_DEFAULT
@@ -229,7 +229,7 @@ RuinsOfAlph_PuzzleAndRewardChambers_EventScript_RewardGotten::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Solved::
-	.string "The way is open.$"
+	.string "El camino está abierto.$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_EventScript_CheckKabuto::
 	lock

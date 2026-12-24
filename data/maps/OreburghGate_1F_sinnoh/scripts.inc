@@ -8,16 +8,16 @@ OreburghGate_1F_EventScript_Diana::
 	end
 
 OreburghGate_1F_Text_DianaPost::
-	.string "Getting through that cave feels like\n"
-	.string "an adventure.$"
+	.string "Cruzar esa cueva parece toda una\n"
+	.string "aventura.$"
 
 OreburghGate_1F_Text_DianaDefeat::
-	.string "Well, I guess losing is something to\n"
-	.string "commemorate, too…$"
+	.string "Bueno, supongo que perder también\n"
+	.string "merece un recuerdo…$"
 
 OreburghGate_1F_Text_DianaIntro::
-	.string "To celebrate my getting through this\n"
-	.string "cave, I'm going to battle you!$"
+	.string "¡Para celebrar que he cruzado esta\n"
+	.string "cueva, lucharé contigo!$"
 
 OreburghGate_1F_EventScript_Curtis::
 	trainerbattle_single TRAINER_TED_SINNOH, OreburghGate_1F_Text_CurtisIntro, OreburghGate_1F_Text_CurtisDefeat
@@ -25,16 +25,15 @@ OreburghGate_1F_EventScript_Curtis::
 	end
 
 OreburghGate_1F_Text_CurtisPost::
-	.string "Pokémon can appear anywhere in a\n"
-	.string "cave. It's not like the tall grass by\l"
-	.string "roads.$"
+	.string "En las cuevas salen Pokémon por todas\n"
+	.string "partes. No es como en la hierba alta.$"
 
 OreburghGate_1F_Text_CurtisDefeat::
-	.string "Hmm… Insufficiently raised?$"
+	.string "Mmm… ¿Me falta entrenamiento?$"
 
 OreburghGate_1F_Text_CurtisIntro::
-	.string "We trainers will accept challenges\n"
-	.string "anywhere! It's what we do.$"
+	.string "¡Los Entrenadores aceptamos desafíos\n"
+	.string "en cualquier parte! Es lo nuestro.$"
 
 @ Super Emerald: the two hikers had the same job (ROCK SMASH and the COAL BADGE). This one now
 @ points to the basement; the other one keeps the HM gift.
@@ -43,11 +42,11 @@ OreburghGate_1F_EventScript_PtNpc1::
 	end
 
 OreburghGate_1F_Text_PtNpc1::
-	.string "Those stairs up north lead down to\n"
-	.string "the gate's basement.\p"
-	.string "There's treasure down there, but\n"
-	.string "you'll need ROCK SMASH and STRENGTH\l"
-	.string "to reach all of it!$"
+	.string "Esas escaleras del norte bajan\n"
+	.string "al sótano.\p"
+	.string "¡Ahí abajo hay tesoros,\n"
+	.string "pero necesitarás GOLPE ROCA y FUERZA\l"
+	.string "para llegar a todos!$"
 
 OreburghGate_1F_EventScript_HikerHM::
 	@ Super Emerald: HMs are only found in Hoenn, so the hiker no longer gives ROCK SMASH
@@ -55,12 +54,12 @@ OreburghGate_1F_EventScript_HikerHM::
 	end
 
 OreburghGate_1F_Text_Hiker::
-	.string "That PokéNav! That look on your face!\n"
-	.string "You're new around here, aren't you?\p"
-	.string "But it's all good! You're a new fellow\n"
-	.string "friend of Pokémon!\p"
-	.string "If your Pokémon know ROCK SMASH, the\n"
-	.string "boulders in this gate are no problem.\p"
-	.string "With your Hoenn badges, they can\n"
-	.string "already use it outside of battle!$"
+	.string "¡Ese PokéNav! ¡Esa cara!\n"
+	.string "No eres de por aquí, ¿verdad?\p"
+	.string "¡Pero qué bien!\n"
+	.string "¡Otra alma amiga de los Pokémon!\p"
+	.string "Si tus Pokémon saben GOLPE ROCA,\n"
+	.string "las rocas de aquí no serán un problema.\p"
+	.string "¡Con tus Medallas de Hoenn ya pueden\n"
+	.string "usarlo fuera de combate!$"
 

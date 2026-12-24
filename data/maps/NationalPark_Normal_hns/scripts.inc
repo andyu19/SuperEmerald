@@ -11,9 +11,9 @@ NationalPark_Normal_EventScript_Lass::
 	end
 
 NationalPark_Normal_Text_Lass::
-	.string "Look! Check out my bag!\p"
-	.string "I printed out my favorites from my\n"
-	.string "Pokédex and stuck them on my bag.$"
+	.string "¡Mira! ¡Fíjate en mi bolso!\p"
+	.string "Imprimí mis favoritos de la Pokédex\n"
+	.string "y los pegué en él.$"
 
 NationalPark_Normal_EventScript_Youngster2::
 	lock
@@ -24,8 +24,8 @@ NationalPark_Normal_EventScript_Youngster2::
 	end
 
 NationalPark_Normal_Text_Youngster2::
-	.string "I get the other guy's Pokédex sticker\n"
-	.string "if I win.$"
+	.string "Si gano, me quedo con su pegatina\n"
+	.string "de la Pokédex.$"
 
 NationalPark_Normal_EventScript_Youngster1::
 	lock
@@ -36,8 +36,8 @@ NationalPark_Normal_EventScript_Youngster1::
 	end
 
 NationalPark_Normal_Text_Youngster1::
-	.string "I'm playing with stickers I printed\n"
-	.string "from my Pokédex.$"
+	.string "Juego con pegatinas que he impreso\n"
+	.string "de mi Pokédex.$"
 
 NationalPark_Normal_EventScript_TeacherQuickclaw::
 	lock
@@ -50,12 +50,12 @@ NationalPark_Normal_EventScript_TeacherQuickclaw::
 	goto NationalPark_Normal_EventScript_TeacherQuickclaw2
 
 NationalPark_Normal_Text_Teacher1::
-	.string "Pay attention, please!\p"
-	.string "…Oops, I have to quit thinking like\n"
-	.string "a teacher all the time.\p"
-	.string "You must be a Pokémon trainer.\p"
-	.string "Since you're working so hard, I\n"
-	.string "want you to have this.$"
+	.string "¡Atención, por favor!\p"
+	.string "…Uy, tengo que dejar de pensar como\n"
+	.string "profesora todo el rato.\p"
+	.string "Tú debes de entrenar Pokémon.\p"
+	.string "Como te esfuerzas tanto,\n"
+	.string "quiero que tengas esto.$"
 
 NationalPark_Normal_EventScript_TeacherQuickclaw2::
 	msgbox NationalPark_Normal_Text_Teacher1_QuickClaw, MSGBOX_DEFAULT
@@ -64,9 +64,8 @@ NationalPark_Normal_EventScript_TeacherQuickclaw2::
 	end
 
 NationalPark_Normal_Text_Teacher1_QuickClaw::
-	.string "Let a Pokémon hold that QUICK CLAW.\p"
-	.string "Sometimes it will strike first\n"
-	.string "during battle.$"
+	.string "Dale esa GARRA RÁPIDA a un Pokémon.\p"
+	.string "A veces atacará primero en combate.$"
 
 NationalPark_Normal_EventScript_Persian::
 	lock
@@ -79,19 +78,19 @@ NationalPark_Normal_EventScript_Persian::
 	end
 
 NationalPark_Normal_Text_Persian::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Persian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufushaa!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Persian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Fufushaa!$"
 
 NationalPark_Normal_Text_PokefanFBeverly1_Seen::
-	.string "My Pokémon are simply darling.\p"
-	.string "Let me tell you how proud my\n"
-	.string "darlings make me.$"
+	.string "Mis Pokémon son un amor.\p"
+	.string "Deja que te cuente lo orgullosa que\n"
+	.string "estoy de mis tesoros.$"
 
 NationalPark_Normal_Text_PokefanFBeverly1_Beaten::
-	.string "I can beat you in pride, but…$"
+	.string "En orgullo te gano yo, pero…$"
 
 NationalPark_Normal_Text_PokefanFBeverly_After::
-	.string "I must say, your Pokémon are quite\n"
-	.string "cute, too.$"
+	.string "Tengo que reconocer que tus Pokémon\n"
+	.string "también son muy lindos.$"
 
 SE_J_NationalPark_Normal_hns_NationalPark_Normal_EventScript_Beverly::
 	trainerbattle_single TRAINER_BEVERLY_HNS, NationalPark_Normal_Text_PokefanFBeverly1_Seen, NationalPark_Normal_Text_PokefanFBeverly1_Beaten
@@ -106,10 +105,11 @@ NationalPark_Normal_EventScript_Jack::
 	end
 
 NationalPark_Normal_Text_SchoolboyJack_After::
-	.string "There is a lot to learn.\p"
-	.string "For example…\p"
-	.string "There are 50 kinds of TMs.\p"
-	.string "Traded Pokémon level up faster.$"
+	.string "Hay mucho que aprender.\p"
+	.string "Por ejemplo…\p"
+	.string "Hay 50 clases de MT.\p"
+	.string "Los Pokémon intercambiados suben\n"
+	.string "antes de nivel.$"
 
 NationalPark_Normal_EventScript_RematchJack::
 	trainerbattle_rematch TRAINER_JACK_HNS, NationalPark_Normal_Text_JackRematchIntro, NationalPark_Normal_Text_JackRematchDefeat
@@ -117,17 +117,18 @@ NationalPark_Normal_EventScript_RematchJack::
 	end
 
 NationalPark_Normal_Text_JackPostRematch::
-	.string "There is a lot to learn.\p"
-	.string "For example…\p"
-	.string "There are 50 kinds of TMs.\p"
-	.string "Traded Pokémon level up faster.$"
+	.string "Hay mucho que aprender.\p"
+	.string "Por ejemplo…\p"
+	.string "Hay 50 clases de MT.\p"
+	.string "Los Pokémon intercambiados suben\n"
+	.string "antes de nivel.$"
 
 NationalPark_Normal_Text_JackRematchDefeat::
-	.string "Wha-wha-what?$"
+	.string "¿Q-q-qué?$"
 
 NationalPark_Normal_Text_JackRematchIntro::
-	.string "I've learned a lot since we\n"
-	.string "last battled! Let's go!$"
+	.string "¡He aprendido mucho desde nuestro\n"
+	.string "último combate! ¡Vamos!$"
 
 NationalPark_Normal_EventScript_RegisterJack::
 	special PlayerFaceTrainerAfterBattle
@@ -138,19 +139,20 @@ NationalPark_Normal_EventScript_RegisterJack::
 	end
 
 NationalPark_Normal_Text_JackRegister::
-	.string "There is a lot to learn.\p"
-	.string "For example…\p"
-	.string "There are 50 kinds of TMs.\p"
-	.string "Traded Pokémon level up faster.$"
+	.string "Hay mucho que aprender.\p"
+	.string "Por ejemplo…\p"
+	.string "Hay 50 clases de MT.\p"
+	.string "Los Pokémon intercambiados suben\n"
+	.string "antes de nivel.$"
 
 NationalPark_Normal_Text_SchoolboyJack1_Beaten::
-	.string "Wha-wha-what?$"
+	.string "¿Q-q-qué?$"
 
 NationalPark_Normal_Text_SchoolboyJack1_Seen::
-	.string "The world of Pokémon is deep.\p"
-	.string "There are still lots of things we\n"
-	.string "don't know.\p"
-	.string "But I know more than you do!$"
+	.string "El mundo de los Pokémon es profundo.\p"
+	.string "Todavía hay muchas cosas que\n"
+	.string "no sabemos.\p"
+	.string "¡Pero yo sé más que tú!$"
 
 NationalPark_Normal_EventScript_Krise::
 	trainerbattle_single TRAINER_KRISE_HNS, NationalPark_Normal_Text_LassKrise_Seen, NationalPark_Normal_Text_LassKrise_Beaten
@@ -158,15 +160,15 @@ NationalPark_Normal_EventScript_Krise::
 	end
 
 NationalPark_Normal_Text_LassKrise_After::
-	.string "I thought you were staring at me\n"
-	.string "because I'm cute!$"
+	.string "¡Creía que me mirabas por lo linda\n"
+	.string "que soy!$"
 
 NationalPark_Normal_Text_LassKrise_Beaten::
-	.string "…Hmmm…$"
+	.string "…Mmm…$"
 
 NationalPark_Normal_Text_LassKrise_Seen::
-	.string "Hello? Why are you staring at me?\p"
-	.string "Oh, a battle?$"
+	.string "¿Hola? ¿Por qué me miras así?\p"
+	.string "¿Oh, un combate?$"
 
 NationalPark_Normal_EventScript_William::
 	trainerbattle_single TRAINER_WILLIAM_HNS, NationalPark_Normal_Text_PokefanmWilliam_Seen, NationalPark_Normal_Text_PokefanmWilliam_Beaten
@@ -174,16 +176,16 @@ NationalPark_Normal_EventScript_William::
 	end
 
 NationalPark_Normal_Text_PokefanmWilliam_After::
-	.string "I lost the battle, but my Pokémon win\n"
-	.string "the prize for being most lovely.$"
+	.string "He perdido, pero mis Pokémon se llevan\n"
+	.string "el premio a los más adorables.$"
 
 NationalPark_Normal_Text_PokefanmWilliam_Beaten::
-	.string "M-my Pokémon!$"
+	.string "¡M-mis Pokémon!$"
 
 NationalPark_Normal_Text_PokefanmWilliam_Seen::
-	.string "We adore our Pokémon, even if they\n"
-	.string "dislike us.\p"
-	.string "That's what being a FAN is about.$"
+	.string "Adoramos a nuestros Pokémon aunque\n"
+	.string "ellos no nos quieran.\p"
+	.string "Eso es ser un FAN.$"
 
 NationalPark_Normal_EventScript_Teacher2::
 	lock
@@ -195,11 +197,12 @@ NationalPark_Normal_EventScript_Teacher2::
 	end
 
 NationalPark_Normal_Text_Teacher2::
-	.string "I take walks in the PARK, but I\n"
-	.string "never go into the grass.\p"
-	.string "Trainers always want to battle…\p"
-	.string "You must have been in many battles.\n"
-	.string "Let me heal your Pokémon for you.$"
+	.string "Paseo por el PARQUE, pero nunca\n"
+	.string "piso la hierba.\p"
+	.string "Los Entrenadores siempre quieren\n"
+	.string "luchar…\p"
+	.string "Tú habrás tenido muchos combates.\n"
+	.string "Deja que cure a tus Pokémon.$"
 
 SE_J_NationalPark_Normal_hns_NationalPark_Normal_EventScript_TM_Dig::
 	finditem ITEM_TM_DIG

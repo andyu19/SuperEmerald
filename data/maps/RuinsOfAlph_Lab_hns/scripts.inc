@@ -11,10 +11,10 @@ RuinsOfAlph_Lab_EventScript_Scientist2::
 	end
 
 RuinsOfAlph_Lab_Text_Scientist2::
-	.string "There are odd patterns drawn on\n"
-	.string "on the walls of the RUINS.\p"
-	.string "They must be the keys for\n"
-	.string "unraveling the RUINS' mystery.$"
+	.string "En las paredes de las RUINAS hay\n"
+	.string "dibujos extraños.\p"
+	.string "Tienen que ser la clave para resolver\n"
+	.string "el misterio de las RUINAS.$"
 
 RuinsOfAlph_Lab_EventScript_Scientist1::
 	lock
@@ -24,14 +24,15 @@ RuinsOfAlph_Lab_EventScript_Scientist1::
 	end
 
 RuinsOfAlph_Lab_Text_Scientist1::
-	.string "The RUINS are about 1500 years old.\p"
-	.string "But it's not known why they were\n"
-	.string "built--or by whom.$"
+	.string "Las RUINAS tienen unos 1500 años.\p"
+	.string "Pero no se sabe por qué se\n"
+	.string "construyeron, ni quién lo hizo.$"
 
 RuinsOfAlph_Lab_Text_DevelopDeviceToResurrectFossils::
-	.string "I've been trying to develop a device\n"
-	.string "that resurrects Pokémon from fossils…\p"
-	.string "And, it's working!$"
+	.string "He estado intentando desarrollar un\n"
+	.string "aparato que devuelva la vida a los\l"
+	.string "Pokémon a partir de fósiles…\p"
+	.string "¡Y funciona!$"
 
 @ Super Emerald: the lab revives every kind of fossil (like Devon in Rustboro).
 @ The POKéMON is ready once the player has left the lab.
@@ -102,8 +103,8 @@ RuinsOfAlph_Lab_EventScript_Fossils::
 	end
 
 RuinsOfAlph_Lab_Text_Fossils::
-	.string "Fossils found within the RUINS.\n"
-	.string "Maybe there are more somewhere…$"
+	.string "Fósiles hallados en las RUINAS.\n"
+	.string "Quizá haya más por ahí…$"
 
 SE_J_RuinsOfAlph_Lab_hns_EventScript_FakePC::
 	msgbox Text_BootUpPC, MSGBOX_SIGN
@@ -220,28 +221,28 @@ RuinsOfAlph_Lab_EventScript_AskAmaura::
 	goto RuinsOfAlph_Lab_EventScript_StartRevive
 
 RuinsOfAlph_Lab_Text_ReviveThisFossil:
-	.string "Oh! That's a {STR_VAR_1}!\n"
-	.string "Shall I bring it back to life?$"
+	.string "¡Oh! ¡Es un {STR_VAR_1}!\n"
+	.string "¿Lo devuelvo a la vida?$"
 
 RuinsOfAlph_Lab_Text_BringFossil:
-	.string "If you find a fossil, bring it to me.\n"
-	.string "I can revive any kind of fossil!$"
+	.string "Si encuentras un fósil, tráemelo.\n"
+	.string "¡Puedo revivir cualquiera!$"
 
 RuinsOfAlph_Lab_Text_FossilTakes:
-	.string "Leave it to me! It will take a little\n"
-	.string "while. Go for a walk and come back!$"
+	.string "¡Déjamelo a mí! Tardará un poco.\n"
+	.string "¡Date un paseo y vuelve!$"
 
 RuinsOfAlph_Lab_Text_FossilWorking:
-	.string "The machine is still working.\n"
-	.string "Please come back a bit later.$"
+	.string "La máquina sigue trabajando.\n"
+	.string "Vuelve un poco más tarde.$"
 
 RuinsOfAlph_Lab_Text_FossilDone:
-	.string "There you are! The fossil came back\n"
-	.string "to life as {STR_VAR_1}!$"
+	.string "¡Ya estás aquí! ¡El fósil ha vuelto a\n"
+	.string "la vida como {STR_VAR_1}!$"
 
 RuinsOfAlph_Lab_Text_ReceivedFossilMon:
-	.string "{PLAYER} received {STR_VAR_1}!$"
+	.string "¡{PLAYER} recibió {STR_VAR_1}!$"
 
 RuinsOfAlph_Lab_Text_FossilNoRoom:
-	.string "Your party is full. Come back when\n"
-	.string "you have room for one more Pokémon.$"
+	.string "Tu equipo está completo. Vuelve cuando\n"
+	.string "tengas sitio para otro Pokémon.$"

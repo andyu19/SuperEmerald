@@ -31,17 +31,17 @@ PewterCity_House1_EventScript_DoNidoranCry::
 	return
 
 PewterCity_House1_Text_Nidoran::
-	.string "Nidoran♂: Bowbow!$"
+	.string "Nidoran♂: ¡Bubú!$"
 
 PewterCity_House1_Text_NidoranSit::
-	.string "NIDORAN, sit!$"
+	.string "¡NIDORAN, siéntate!$"
 
 PewterCity_House1_Text_TradeMonsAreFinicky::
-	.string "Our Pokémon's an outsider, so it's\n"
-	.string "finicky and hard to handle.\p"
-	.string "An outsider is a Pokémon that you\n"
-	.string "get in a trade.\p"
-	.string "It grows fast, but it may ignore an\n"
-	.string "unskilled trainer in battle.\p"
-	.string "If only we had some badges…$"
+	.string "Nuestro Pokémon es de fuera, así que\n"
+	.string "es quisquilloso y difícil de tratar.\p"
+	.string "Un Pokémon de fuera es el que recibes\n"
+	.string "en un intercambio.\p"
+	.string "Crece deprisa, pero puede ignorarte en\n"
+	.string "combate si no tienes experiencia.\p"
+	.string "Si tuviéramos alguna Medalla…$"
 

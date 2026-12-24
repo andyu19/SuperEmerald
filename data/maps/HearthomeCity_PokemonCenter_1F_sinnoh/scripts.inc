@@ -19,10 +19,10 @@ HearthomeCity_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 HearthomeCity_PokemonCenter_1F_Text_PtNpc1_0::
-	.string "Have you checked out the Global\n"
-	.string "Terminal in Jubilife City?\p"
-	.string "They say it links trainers from\n"
-	.string "every region. It's wicked!$"
+	.string "¿Has visto la Terminal Global de\n"
+	.string "Ciudad Jubileo?\p"
+	.string "Dicen que conecta a Entrenadores de\n"
+	.string "todas las regiones. ¡Qué pasada!$"
 
 HearthomeCity_PokemonCenter_1F_EventScript_PtNpc2::
 	lock
@@ -32,10 +32,10 @@ HearthomeCity_PokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 HearthomeCity_PokemonCenter_1F_Text_PtNpc2_0::
-	.string "Hello, do you have a POKéBLOCK CASE?\p"
-	.string "If you haven't got one, you really must\n"
-	.string "visit the POKéBLOCK HOUSE here.\p"
-	.string "They'll give you one for free!$"
+	.string "Hola, ¿tienes un TUBO POKéCUBOS?\p"
+	.string "Si no lo tienes, pásate sin falta por\n"
+	.string "la CASA DE LOS POKéCUBOS.\p"
+	.string "¡Allí te dan uno gratis!$"
 
 HearthomeCity_PokemonCenter_1F_EventScript_PtNpc3::
 	lock
@@ -45,10 +45,10 @@ HearthomeCity_PokemonCenter_1F_EventScript_PtNpc3::
 	end
 
 HearthomeCity_PokemonCenter_1F_Text_PtNpc3_0::
-	.string "Fantina, the gym leader, likes\n"
-	.string "contests, too.\p"
-	.string "That lady has a huge appetite for\n"
-	.string "experiencing everything in life!$"
+	.string "A Fantina, la Líder del Gimnasio,\n"
+	.string "también le gustan los concursos.\p"
+	.string "¡Esa mujer tiene unas ganas enormes\n"
+	.string "de probarlo todo en la vida!$"
 
 SE_HearthomeCity_PC_OnTransition::
 	setrespawn HEAL_LOCATION_HEARTHOME_CITY_SINNOH

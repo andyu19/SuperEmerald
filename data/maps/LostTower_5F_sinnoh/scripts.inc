@@ -21,16 +21,16 @@ LostTower_5F_EventScript_PtNpc1_FantinaIsARegularVisitor::
 	end
 
 LostTower_5F_Text_PtNpc1_2::
-	.string "That Fantina… It's hard to tell what\n"
-	.string "she's thinking.\p"
-	.string "But she has a compassionate heart. You\n"
-	.string "know, she's a regular visitor.$"
+	.string "Esa Fantina…\n"
+	.string "Cuesta saber lo que piensa.\p"
+	.string "Pero tiene un corazón compasivo.\n"
+	.string "¿Sabes? Viene aquí a menudo.$"
 
 LostTower_5F_Text_PtNpc1_0::
-	.string "Oh! The fog is gone and, with it, all\n"
-	.string "doubt in my heart!\p"
-	.string "This is my thanks. Don't be shy! Take\n"
-	.string "it!$"
+	.string "¡Oh! ¡La niebla se ha ido y, con ella,\n"
+	.string "todas las dudas de mi corazón!\p"
+	.string "Así te lo agradezco. ¡Sin vergüenza!\n"
+	.string "¡Tómalo!$"
 
 LostTower_5F_EventScript_PtNpc1_ThisFogObscuresEverything::
 	msgbox LostTower_5F_Text_PtNpc1_1, MSGBOX_DEFAULT
@@ -38,10 +38,9 @@ LostTower_5F_EventScript_PtNpc1_ThisFogObscuresEverything::
 	end
 
 LostTower_5F_Text_PtNpc1_1::
-	.string "I can't see! This fog obscures\n"
-	.string "everything!\p"
-	.string "I wish this fog could be blown away like\n"
-	.string "the doubt in my heart!$"
+	.string "¡No veo nada! ¡La niebla lo tapa todo!\p"
+	.string "¡Ojalá se disipara esta niebla,\n"
+	.string "como las dudas de mi corazón!$"
 
 LostTower_5F_EventScript_PtNpc2::
 	lock
@@ -61,16 +60,15 @@ LostTower_5F_EventScript_PtNpc2_PokemonFindSolaceHere::
 	end
 
 LostTower_5F_Text_PtNpc2_2::
-	.string "The Lost Tower is where the spirits of\n"
-	.string "departed Pokémon are put to rest.\p"
-	.string "Those that enjoyed long lives… Those\n"
-	.string "whose times were short…\p"
-	.string "All the departed Pokémon shall find\n"
-	.string "solace here…$"
+	.string "En la Torre Perdida descansan los\n"
+	.string "espíritus de los Pokémon que se fueron.\p"
+	.string "Los que tuvieron una vida larga…\n"
+	.string "Los que tuvieron poco tiempo…\p"
+	.string "Todos hallarán aquí consuelo…$"
 
 LostTower_5F_Text_PtNpc2_0::
-	.string "Let me make your journey out of this\n"
-	.string "place less frightening. Take this.$"
+	.string "Deja que haga menos temible tu camino\n"
+	.string "de vuelta. Toma esto.$"
 
 LostTower_5F_EventScript_PtNpc2_ThisFogObscuresEverything2::
 	msgbox LostTower_5F_Text_PtNpc2_1, MSGBOX_DEFAULT
@@ -78,7 +76,6 @@ LostTower_5F_EventScript_PtNpc2_ThisFogObscuresEverything2::
 	end
 
 LostTower_5F_Text_PtNpc2_1::
-	.string "I can't see! This fog obscures\n"
-	.string "everything!\p"
-	.string "I wish this fog could be blown away like\n"
-	.string "the doubt in my heart!$"
+	.string "¡No veo nada! ¡La niebla lo tapa todo!\p"
+	.string "¡Ojalá se disipara esta niebla,\n"
+	.string "como las dudas de mi corazón!$"

@@ -8,15 +8,15 @@ OreburghGate_B1F_EventScript_Grant::
 	end
 
 OreburghGate_B1F_Text_GrantPost::
-	.string "I'll always remain young at heart.\n"
-	.string "Never let them say you're too old!$"
+	.string "Siempre seré joven de corazón.\n"
+	.string "¡Que nadie te diga que es tarde!$"
 
 OreburghGate_B1F_Text_GrantDefeat::
-	.string "Grrr… So young, and yet so talented!$"
+	.string "Grrr… ¡Tan joven y con tanto talento!$"
 
 OreburghGate_B1F_Text_GrantIntro::
-	.string "I'm a Veteran, yes, but don't you dare\n"
-	.string "treat me like a senior citizen!$"
+	.string "¡Soy Veterano, sí, pero no te atrevas\n"
+	.string "a tratarme como a un abuelete!$"
 
 OreburghGate_B1F_EventScript_PtNpc1::
 	lock
@@ -26,6 +26,6 @@ OreburghGate_B1F_EventScript_PtNpc1::
 	end
 
 OreburghGate_B1F_Text_PtNpc1_0::
-	.string "Do you see those bumps on the ground?\p"
-	.string "It feels awesome taking those fast on\n"
-	.string "a Bicycle.$"
+	.string "¿Ves esos baches del suelo?\p"
+	.string "Es genial pasarlos a toda velocidad\n"
+	.string "en Bicicleta.$"

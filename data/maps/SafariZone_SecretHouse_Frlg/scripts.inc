@@ -25,23 +25,23 @@ SafariZone_SecretHouse_EventScript_ExplainSurf::
 	end
 
 SafariZone_SecretHouse_Text_CongratsYouveWon::
-	.string "Ah! Finally!\p"
-	.string "You're the first person to reach\n"
-	.string "the SECRET HOUSE!\p"
-	.string "Although I made a campaign\n"
-	.string "for our grand opening,\p"
-	.string "I was getting worried that no one\n"
-	.string "would win our campaign prize.\p"
-	.string "Congratulations!\n"
-	.string "You have won!$"
+	.string "¡Ah! ¡Por fin!\p"
+	.string "¡Eres la primera persona que llega\n"
+	.string "a la CASA SECRETA!\p"
+	.string "Aunque organicé una campaña para\n"
+	.string "nuestra gran inauguración,\p"
+	.string "empezaba a temer que nadie ganara\n"
+	.string "el premio.\p"
+	.string "¡Enhorabuena! ¡Has ganado!$"
 
 SafariZone_SecretHouse_Text_ExplainSurf::
-	.string "An Ability Capsule switches a\n"
-	.string "Pokémon's Ability to its other one.\p"
-	.string "You're super lucky for winning this\n"
-	.string "fabulous prize!$"
+	.string "Una Cápsula Habilidad cambia la\n"
+	.string "habilidad de un Pokémon por la otra\l"
+	.string "que puede tener.\p"
+	.string "¡Qué suerte has tenido al ganar\n"
+	.string "este premio fabuloso!$"
 
 SafariZone_SecretHouse_Text_DontHaveRoomForPrize::
-	.string "You don't have room for this\n"
-	.string "fabulous prize!$"
+	.string "¡No tienes sitio para este premio\n"
+	.string "fabuloso!$"
 

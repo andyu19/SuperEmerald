@@ -3,10 +3,10 @@ CianwoodHouse3_hns_MapScripts::
 
 
 CianwoodCity_Text_ManiacAskShuckle::
-	.string "See that shelf? It used to be full\n"
-	.string "of souvenirs from my travels.\p"
-	.string "Now I keep berries there. My Shuckle\n"
-	.string "likes to turn them into juice.$"
+	.string "¿Ves ese estante? Antes estaba lleno\n"
+	.string "de recuerdos de mis viajes.\p"
+	.string "Ahora guardo bayas. A mi Shuckle le\n"
+	.string "gusta hacer zumo con ellas.$"
 
 SE_J_CianwoodHouse3_hns_CianwoodCity_EventScript_Kirk::
 	msgbox CianwoodCity_Text_ManiacAskShuckle, MSGBOX_NPC

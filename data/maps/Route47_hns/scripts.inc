@@ -8,17 +8,16 @@ Route47_EventScript_Hiker::
 	end
 
 Route47_Text_HikerAfter::
-	.string "After a battle you should always leave\n"
-	.string "with a parting laugh!$"
+	.string "¡Tras un combate hay que despedirse\n"
+	.string "siempre con una carcajada!$"
 
 Route47_Text_HikerBeaten::
-	.string "Wahaha!$"
+	.string "¡Juajajá!$"
 
 Route47_Text_HikerSeen::
-	.string "Longing for others is…\n"
-	.string "what it is. \p"
-	.string "But battles are battles,\n"
-	.string "so let's go!$"
+	.string "Echar de menos a alguien es… lo que es.\p"
+	.string "¡Pero un combate es un combate,\n"
+	.string "así que vamos!$"
 
 Route47_EventScript_Camper::
 	trainerbattle_single TRAINER_GRANT_HNS, Route47_Text_CamperSeen, Route47_Text_CamperBeaten
@@ -26,16 +25,15 @@ Route47_EventScript_Camper::
 	end
 
 Route47_Text_CamperAfter::
-	.string "See ya!$"
+	.string "¡Hasta luego!$"
 
 Route47_Text_CamperBeaten::
-	.string "I should be headed deeper into the\n"
-	.string "mountain I guess…$"
+	.string "Supongo que debería adentrarme\n"
+	.string "más en la montaña…$"
 
 Route47_Text_CamperSeen::
-	.string "I'm not good with large crowds, so\n"
-	.string "I'm camping out here with my\l"
-	.string "Pokémon!$"
+	.string "No me gustan las multitudes,\n"
+	.string "¡así que acampo aquí con mis Pokémon!$"
 
 Route47_EventScript_Item_Revive::
     finditem ITEM_REVIVE
@@ -48,19 +46,19 @@ Route47_EventScript_Kae::
 	end
 
 Route47_Text_Couple1After2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kae:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I figured you were an ordinary\n"
-	.string "lone trainer. Boy was I wrong!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kae:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Creía que eras uno más de los que\n"
+	.string "viajan a solas. ¡Vaya si me equivoqué!$"
 
 Route47_Text_Couple1Beaten::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Thom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That wasn't what I expected.\l"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kae:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're unusual too!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Thom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No me lo esperaba.\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kae:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Tú también te sales de lo común!$"
 
 Route47_Text_Couple1Seen::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Thom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} One plus one is two. But the\n"
-	.string "two of us together is much\l"
-	.string "stronger!\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kae:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The two of us aren't just some\n"
-	.string "boring pair!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Thom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Uno más uno son dos.\n"
+	.string "¡Pero nosotros dos juntos somos\l"
+	.string "mucho más fuertes!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kae:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡No somos una pareja aburrida\n"
+	.string "cualquiera!$"
 
 Route47_EventScript_Thom::
 	trainerbattle_double TRAINER_THOM_AND_KAE_HNS, Route47_Text_Couple1Seen, Route47_Text_Couple1Beaten, SE_Text_NeedsTwoMons_Thom
@@ -69,8 +67,8 @@ Route47_EventScript_Thom::
 	end
 
 Route47_Text_Couple1After1::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Thom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It seems your power is\n"
-	.string "impossible to predict!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Thom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Parece que tu poder es\n"
+	.string "impredecible!$"
 
 Route47_EventScript_Item_WhiteFlute::
     finditem ITEM_WHITE_FLUTE
@@ -85,28 +83,23 @@ Route47_EventScript_Sage::
 	end
 
 EmbeddedTower_Text_OldManIntro::
-	.string "Well, hello!\p"
-	.string "It's said that past this hole used to\n"
-	.string "be a huge tower reaching far into\l"
-	.string "the sky.\p"
-	.string "They say that it was a rather strange\n"
-	.string "tower with half of it embedded\l"
-	.string "in the cliff.\p"
-	.string "It was not just a tall tower reaching\n"
-	.string "up to the sky, but also reaching deep\l"
-	.string "down underground!\p"
-	.string "It is rumored that it even reached\n"
-	.string "the bottom of the ocean!\p"
-	.string "In short, the ruins used to connect\n"
-	.string "the sky, the land, and the sea to\l"
-	.string "each other…\p"
-	.string "Most of the tower is now crumbled,\n"
-	.string "and the only things that remain are\l"
-	.string "the entrance and its interior, where\l"
-	.string "you'll see strange patterns.\p"
-	.string "Lately, people say a golden ring\n"
-	.string "floats in there… Who knows where\l"
-	.string "it leads?$"
+	.string "¡Vaya, hola!\p"
+	.string "Dicen que pasado este agujero\n"
+	.string "había una torre enorme que llegaba\l"
+	.string "hasta el cielo.\p"
+	.string "Cuentan que era muy extraña,\n"
+	.string "con la mitad metida en el acantilado.\p"
+	.string "¡No solo subía hacia el cielo, también\n"
+	.string "bajaba a lo más hondo de la tierra!\p"
+	.string "¡Se rumorea que llegaba hasta el\n"
+	.string "fondo del mar!\p"
+	.string "En resumen: estas ruinas unían el cielo,\n"
+	.string "la tierra y el mar…\p"
+	.string "Casi toda la torre se ha derrumbado.\n"
+	.string "Solo quedan la entrada y su interior,\l"
+	.string "donde verás extraños dibujos.\p"
+	.string "Últimamente dicen que ahí dentro flota\n"
+	.string "un anillo dorado… ¿Adónde llevará?$"
 
 Route47_EventScript_Duff::
 	trainerbattle_double TRAINER_DUFF_AND_EDA_HNS, Route47_Text_Couple2Seen, Route47_Text_Couple2Beaten, SE_Text_NeedsTwoMons_Duff
@@ -115,19 +108,18 @@ Route47_EventScript_Duff::
 	end
 
 Route47_Text_Couple2After1::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Duff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thank you for the awe-\n"
-	.string "inspiring battle! Bye!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Duff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gracias por este combate tan\n"
+	.string "imponente! ¡Adiós!$"
 
 Route47_Text_Couple2Beaten::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Duff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I was no match for you…\l"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You are really something…$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Duff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No era rival para ti…\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Eres increíble…$"
 
 Route47_Text_Couple2Seen::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Duff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Watching over my girlfriend\n"
-	.string "makes my heart soar!\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My heart's feelings for my\n"
-	.string "boyfriend are as wide and deep\l"
-	.string "the ocean!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Duff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Velar por mi novia hace volar\n"
+	.string "mi corazón!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Lo que siento por mi novio es tan\n"
+	.string "ancho y profundo como el mar!$"
 
 Route47_EventScript_Eda::
 	trainerbattle_double TRAINER_DUFF_AND_EDA_HNS, Route47_Text_Couple2Seen, Route47_Text_Couple2Beaten, SE_Text_NeedsTwoMons_Eda
@@ -135,8 +127,8 @@ Route47_EventScript_Eda::
 	end
 
 Route47_Text_Couple2After2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You should really find a\n"
-	.string "wonderful partner, too!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ojalá tú también encuentres\n"
+	.string "a alguien maravilloso!$"
 
 Route47_EventScript_Item_Pearl::
     finditem ITEM_PEARL
@@ -157,7 +149,7 @@ Route47_EventScript_Chinchou::
 	end
 
 Route47_Text_Chinchou::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Chinchou:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Chou!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Chinchou:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Chou!$"
 
 Route47_EventScript_Item_LuckyPunch::
 	finditem ITEM_LUCKY_PUNCH

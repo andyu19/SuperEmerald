@@ -18,19 +18,18 @@ FuchsiaCity_House1_EventScript_LittleBoy::
 	end
 
 FuchsiaCity_House1_Text_WardenIsOldHasFalseTeeth::
-	.string "The Safari Zone's WARDEN is old, \n"
-	.string "but he's still very much active.\p"
-	.string "All his teeth are false, though.$"
+	.string "El GUARDA de la Zona Safari es mayor,\n"
+	.string "pero sigue muy activo.\p"
+	.string "Eso sí, lleva toda la dentadura postiza.$"
 
 FuchsiaCity_House1_Text_BillIsMyGrandson::
-	.string "Hmm?\n"
-	.string "You've met Bill?\p"
-	.string "He's my grandson!\p"
-	.string "He always liked collecting things,\n"
-	.string "even as a child!$"
+	.string "¿Mmm? ¿Conoces a Bill?\p"
+	.string "¡Es mi nieto!\p"
+	.string "¡De niño ya le gustaba coleccionar\n"
+	.string "cosas!$"
 
 FuchsiaCity_House1_Text_BillFilesHisOwnMonData::
-	.string "Bill files his own Pokémon data on\n"
-	.string "his PC.\p"
-	.string "Did he show you?$"
+	.string "Bill guarda los datos de sus\n"
+	.string "Pokémon en su PC.\p"
+	.string "¿Te los ha enseñado?$"
 

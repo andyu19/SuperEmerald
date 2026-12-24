@@ -61,50 +61,45 @@ Route10_PokemonCenter_1F_EventScript_GetAideRequestInfo::
 	return
 
 Route10_PokemonCenter_1F_Text_EveryTypeStrongerThanOthers::
-	.string "The types of Pokémon match up\n"
-	.string "differently with each other.\p"
-	.string "Every type is stronger than some\n"
-	.string "types and weaker than others.$"
+	.string "Los tipos de Pokémon se relacionan\n"
+	.string "entre sí de formas distintas.\p"
+	.string "Cada tipo es fuerte contra unos y\n"
+	.string "débil contra otros.$"
 
 Route10_PokemonCenter_1F_Text_NuggetUselessSoldFor5000::
-	.string "A NUGGET is totally useless.\n"
-	.string "So I sold it for ¥5000.$"
+	.string "Una PEPITA no sirve para nada.\n"
+	.string "Así que la vendí por 5000 ¥.$"
 
 Route10_PokemonCenter_1F_Text_HeardGhostsHauntLavender::
-	.string "I heard that ghosts haunt\n"
-	.string "Lavender Town.$"
+	.string "Dicen que hay fantasmas en\n"
+	.string "Pueblo Lavanda.$"
 
 Route10_PokemonCenter_1F_Text_GiveEverstoneIfCaught20Mons::
-	.string "Oh… {PLAYER}!\n"
-	.string "I've been looking for you!\p"
-	.string "It's me, one of the ever-present\n"
-	.string "AIDES to Prof. Oak.\p"
-	.string "If your Pokédex has complete data\n"
-	.string "on twenty species, I'm supposed to\l"
-	.string "give you a reward from Prof. Oak.\p"
-	.string "He entrusted me with this\n"
-	.string "EVERSTONE.\p"
-	.string "So, {PLAYER}, let me ask you.\p"
-	.string "Have you gathered data on at least\n"
-	.string "twenty kinds of Pokémon?$"
+	.string "¡Oh… {PLAYER}! ¡Te estaba buscando!\p"
+	.string "Soy yo, uno de los omnipresentes\n"
+	.string "AYUDANTES del Prof. Oak.\p"
+	.string "Si tu Pokédex tiene datos completos\n"
+	.string "de veinte especies, debo darte un\l"
+	.string "premio de parte del Prof. Oak.\p"
+	.string "Me confió esta PIEDRA ETERNA.\p"
+	.string "Así que dime, {PLAYER}.\p"
+	.string "¿Has reunido datos de al menos veinte\n"
+	.string "especies de Pokémon?$"
 
 Route10_PokemonCenter_1F_Text_GreatHereYouGo::
-	.string "Great! You have caught or owned\n"
-	.string "{STR_VAR_3} kinds of Pokémon!\p"
-	.string "Congratulations!\n"
-	.string "Here you go!$"
+	.string "¡Genial! ¡Has atrapado o tenido\n"
+	.string "{STR_VAR_3} especies de Pokémon!\p"
+	.string "¡Enhorabuena! ¡Aquí tienes!$"
 
 Route10_PokemonCenter_1F_Text_ReceivedEverstoneFromAide::
-	.string "{PLAYER} received the EVERSTONE\n"
-	.string "from the AIDE.$"
+	.string "¡{PLAYER} recibió la PIEDRA ETERNA\n"
+	.string "del AYUDANTE!$"
 
 Route10_PokemonCenter_1F_Text_ExplainEverstone::
-	.string "Making Pokémon evolve certainly\n"
-	.string "can add to the Pokédex.\p"
-	.string "However, at times, you may not\n"
-	.string "want a certain Pokémon to evolve.\p"
-	.string "In that case, give the EVERSTONE\n"
-	.string "to that Pokémon.\p"
-	.string "It will prevent evolution according\n"
-	.string "to the professor.$"
+	.string "Hacer evolucionar a los Pokémon ayuda\n"
+	.string "a completar la Pokédex.\p"
+	.string "Pero a veces no querrás que un\n"
+	.string "Pokémon evolucione.\p"
+	.string "En ese caso, dale la PIEDRA ETERNA.\p"
+	.string "Según el profesor, impide la evolución.$"
 

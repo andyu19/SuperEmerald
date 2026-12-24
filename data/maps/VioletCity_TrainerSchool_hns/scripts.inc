@@ -10,10 +10,10 @@ VioletCity_TrainerSchool_EventScript_Boy1::
 	end
 
 VioletCity_TrainerSchool_Text_GameboyKid1::
-	.string "Notable Pokémon available in an\n"
-	.string "area can be seen in the overworld!\p"
-	.string "But make sure to check routes\n"
-	.string "at DAY and NIGHT!$"
+	.string "¡Los Pokémon destacados de una zona\n"
+	.string "se ven a simple vista!\p"
+	.string "¡Pero no olvides mirar las rutas de\n"
+	.string "DÍA y de NOCHE!$"
 
 VioletCity_TrainerSchool_EventScript_Boy2::
 	lock
@@ -24,12 +24,12 @@ VioletCity_TrainerSchool_EventScript_Boy2::
 	end
 
 VioletCity_TrainerSchool_Text_GameboyKid2::
-	.string "Berries in the Johto region are\n"
-	.string "good for healing and making BALLS.\p"
-	.string "Berries in Kanto are good for\n"
-	.string "reducing a Pokémon's stats.\p"
-	.string "The DOJO in Kanto helps Pokémon\n"
-	.string "perfect individual stats.$"
+	.string "Las bayas de Johto sirven para curar\n"
+	.string "y para hacer BALLS.\p"
+	.string "Las de Kanto sirven para reducir las\n"
+	.string "características de un Pokémon.\p"
+	.string "El DOJO de Kanto ayuda a los Pokémon\n"
+	.string "a perfeccionarlas una a una.$"
 
 VioletCity_TrainerSchool_EventScript_Girl::
 	lock
@@ -40,10 +40,10 @@ VioletCity_TrainerSchool_EventScript_Girl::
 	end
 
 VioletCity_TrainerSchool_Text_Youngster2::
-	.string "Be aware that your opponents\n"
-	.string "now use teams with better type\l"
-	.string "coverage, so expect a much\l"
-	.string "more challenging journey ahead.$"
+	.string "Ten en cuenta que ahora tus rivales\n"
+	.string "llevan equipos con mejor cobertura\l"
+	.string "de tipos, así que el viaje será\l"
+	.string "mucho más difícil.$"
 
 VioletCity_TrainerSchool_EventScript_Kid::
 	lock
@@ -54,16 +54,15 @@ VioletCity_TrainerSchool_EventScript_Kid::
 	end
 
 VioletCity_TrainerSchool_Text_Youngster1::
-	.string "Pokémon previously thought to\n"
-	.string "only evolve through trade can\p"
-	.string "evolve through leveling.\n"
-	.string "Machoke and Graveler evolve\p"
-	.string "at LVL 38, while Kadabra and\n"
-	.string "Haunter evolve at LVL 42.\p"
-	.string "Some items, like the METAL\n"
-	.string "COAT, have also been found to\p"
-	.string "evolve certain Pokémon\n"
-	.string "while holding and leveling up.$"
+	.string "Los Pokémon que antes solo\n"
+	.string "evolucionaban por intercambio\p"
+	.string "ahora evolucionan subiendo de nivel.\n"
+	.string "Machoke y Graveler,\p"
+	.string "al NIV. 38; Kadabra y Haunter, al NIV. 42.\p"
+	.string "También se sabe que objetos como el\n"
+	.string "REVEST. METÁLICO hacen\p"
+	.string "evolucionar a ciertos Pokémon si lo\n"
+	.string "llevan al subir de nivel.$"
 
 VioletCity_TrainerSchool_EventScript_Teacher::
 	lock
@@ -74,38 +73,37 @@ VioletCity_TrainerSchool_EventScript_Teacher::
 	end
 
 VioletCity_TrainerSchool_Text_Teacher::
-	.string "Certain Pokémon start off weak and\n"
-	.string "require much more EXP to become\l"
-	.string "strong than others do.\p"
-	.string "For example, Larvitar is quite weak\n"
-	.string "but will eventually become a\l"
-	.string "mighty Tyranitar, at the cost of\l"
-	.string "much EXP.\p"
-	.string "Only the most dedicated trainers\n"
-	.string "should attempt to train such a\l"
-	.string "Pokémon.$"
+	.string "Algunos Pokémon empiezan débiles\n"
+	.string "y necesitan mucha más EXP.\l"
+	.string "que otros para ser fuertes.\p"
+	.string "Por ejemplo, Larvitar es bastante\n"
+	.string "débil, pero con mucha EXP.\l"
+	.string "acabará siendo un poderoso Tyranitar.\p"
+	.string "Solo los Entrenadores más entregados\n"
+	.string "deberían intentar criarlo.$"
 
 VioletCity_TrainerSchool_EventScript_Twin::
 	msgbox VioletCity_TrainerSchool_Text_Twin, MSGBOX_NPC
 	end
 
 VioletCity_TrainerSchool_Text_Twin::
-	.string "I'm not a GBA kid, but I love\n"
-	.string "playing Pokémon games!\p"
-	.string "In the old games, you had to battle\n"
-	.string "a lot of wild Pokémon to get enough\l"
-	.string "EXP.\p"
-	.string "But in newer games, the EXP. SHARE\n"
-	.string "makes your Pokémon level up too fast.\p"
-	.string "In this game, the EXP. SHARE is\n"
-	.string "balanced to put your Pokémon at just\l"
-	.string "the right level. Or slightly higher,\l"
-	.string "depending on how many battles you do.\p"
-	.string "If you want a traditional GEN 1-4\n"
-	.string "experience, turn EXP. SHARE off.\l"
-	.string "If you want a modern experience,\l"
-	.string "turn EXP. SHARE ON.\p"
-	.string "You choose how you want to play!$"
+	.string "No soy de la época de la GBA, ¡pero me\n"
+	.string "encantan los juegos de Pokémon!\p"
+	.string "En los antiguos había que luchar\n"
+	.string "contra muchos Pokémon salvajes\l"
+	.string "para ganar EXP.\p"
+	.string "Pero en los nuevos, con el REPARTIR\n"
+	.string "EXP tus Pokémon suben de nivel\l"
+	.string "demasiado rápido.\p"
+	.string "En este, el REPARTIR EXP está\n"
+	.string "equilibrado para dejarlos justo en\l"
+	.string "el nivel adecuado, o algo más según\l"
+	.string "cuánto luches.\p"
+	.string "Si quieres una experiencia clásica,\n"
+	.string "de la 1.ª a la 4.ª GEN.,\l"
+	.string "desactiva el REPARTIR EXP.\l"
+	.string "Si la quieres moderna, actívalo.\p"
+	.string "¡Tú eliges cómo jugar!$"
 
 VioletCity_TrainerSchool_EventScript_BlackBoard::
 	lock
@@ -115,7 +113,7 @@ VioletCity_TrainerSchool_EventScript_BlackBoard::
 	end
 
 VioletCity_TrainerSchool_Text_Blackboard::
-	.string "The blackboard describes\n"
-	.string "Pokémon HM moves.\p"
-	.string "HMs, once unlocked, don't need to\n"
-	.string "be taught to be used.$"
+	.string "La pizarra explica los movimientos\n"
+	.string "de las MO.\p"
+	.string "Una vez desbloqueadas, no hace falta\n"
+	.string "enseñar las MO para usarlas.$"

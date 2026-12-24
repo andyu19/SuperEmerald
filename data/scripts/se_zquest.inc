@@ -98,26 +98,24 @@ SE_ZQ_EventScript_HauArrivalTalk::
 	goto SE_ZQ_EventScript_HauArrival
 
 SE_ZQ_Text_HauArrival::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola! You're a Trainer, right?\n"
-	.string "I'm Hau! Nice to meet you!\p"
-	.string "I came over from Alola with\n"
-	.string "Professor Kukui and Professor Burnet.\p"
-	.string "They're studying the Alolan Pokémon\n"
-	.string "that live on these islands!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tilo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Alola! Entrenas Pokémon, ¿verdad?\n"
+	.string "¡Soy Tilo! ¡Encantado!\p"
+	.string "He venido de Alola con el profesor\n"
+	.string "Kukui y la profesora Pimpinela.\p"
+	.string "¡Están estudiando a los Pokémon de\n"
+	.string "Alola que viven en estas islas!$"
 
 SE_ZQ_Text_HauOfferToGuide::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} They're in the house west of the\n"
-	.string "Pokémon Center. Want me to take\l"
-	.string "you there?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tilo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Están en la casa al oeste del\n"
+	.string "Centro Pokémon. ¿Quieres que te lleve?$"
 
 SE_ZQ_Text_HauFollowMe::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Awesome! Come on, this way!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tilo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Genial! ¡Vamos, por aquí!$"
 
 SE_ZQ_Text_HauSeeYouThere::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No worries! Have a look around.\p"
-	.string "It's the house west of the Pokémon\n"
-	.string "Center. I'll tell the professors\l"
-	.string "you're coming!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tilo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sin problema! Date una vuelta.\p"
+	.string "Es la casa al oeste del Centro Pokémon.\n"
+	.string "¡Les diré a los profesores que vas a ir!$"
 
 @ The neighbour by the harbor points at the house while the player hasn't met the expedition
 SE_ZQ_EventScript_OneIslandOldMan::
@@ -133,10 +131,10 @@ SE_ZQ_EventScript_OneIslandOldManUsual::
 	goto OneIsland_EventScript_OldMan
 
 SE_ZQ_Text_OldManPointsHouse::
-	.string "Some visitors from Alola rented the\n"
-	.string "house west of the Pokémon Center.\p"
-	.string "A professor, his wife and a cheerful\n"
-	.string "boy. They're looking for Trainers!$"
+	.string "Unos visitantes de Alola han alquilado\n"
+	.string "la casa al oeste del Centro Pokémon.\p"
+	.string "Un profesor, su mujer y un chico muy\n"
+	.string "alegre. ¡Buscan Entrenadores!$"
 
 @ The lass who lived in House2 now enjoys the island outside
 SE_ZQ_EventScript_OneIslandLass::
@@ -144,11 +142,11 @@ SE_ZQ_EventScript_OneIslandLass::
 	end
 
 SE_ZQ_Text_OneIslandLass::
-	.string "I lent my house to the visitors from\n"
-	.string "Alola. They're so lively!\p"
-	.string "Young people all want to go off to\n"
-	.string "big cities. But I want to stay here\l"
-	.string "forever!$"
+	.string "Les he dejado mi casa a los visitantes\n"
+	.string "de Alola. ¡Son animadísimos!\p"
+	.string "Todos los jóvenes quieren irse a las\n"
+	.string "grandes ciudades. ¡Pero yo quiero\l"
+	.string "quedarme aquí para siempre!$"
 
 @ ---------------------------------------------------------------------------------------------
 @ House2: the introduction (VAR_TEMP_1 = 1 set by House2's OnTransition while VAR_SE_ZQ_STATE < 2)
@@ -208,85 +206,87 @@ SE_ZQ_Movement_HauLeaveHouse::
 	step_end
 
 SE_ZQ_Text_IntroHau::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Professors! I found a Trainer\n"
-	.string "by the harbor!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tilo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Profesores! ¡He encontrado a\n"
+	.string "alguien que entrena, en el puerto!$"
 
 SE_ZQ_Text_IntroKukui::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola, cousin!\n"
-	.string "I'm Kukui, a Pokémon professor.\p"
-	.string "This is my wife, Professor Burnet.\n"
-	.string "We came all the way from Alola!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Alola!\n"
+	.string "Soy Kukui, profesor Pokémon.\p"
+	.string "Esta es mi mujer, la profesora Pimpinela.\n"
+	.string "¡Venimos nada menos que de Alola!$"
 
 SE_ZQ_Text_IntroBurnet::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Burnet:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi there!\p"
-	.string "Ships from Alola have docked here\n"
-	.string "for generations.\p"
-	.string "The Pokémon on board stayed, and\n"
-	.string "their Alolan forms took root on\l"
-	.string "every island of Sevii.\p"
-	.string "We're here to find out how they\n"
-	.string "settled in, island by island!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pimpinela:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola!\p"
+	.string "Los barcos de Alola han atracado\n"
+	.string "aquí durante generaciones.\p"
+	.string "Los Pokémon que iban a bordo se\n"
+	.string "quedaron, y sus formas de Alola echaron\l"
+	.string "raíces en todas las Islas Sete.\p"
+	.string "¡Queremos averiguar cómo se adaptaron,\n"
+	.string "isla por isla!$"
 
 SE_ZQ_Text_IntroZMoves::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} And where there are Alolan\n"
-	.string "Pokémon, there's Alolan battling!\p"
-	.string "Ever heard of Z-Moves? They're the\n"
-	.string "big finish of an Alolan battle!\p"
-	.string "Give a Z-Crystal to a Pokémon that\n"
-	.string "knows a move of the crystal's type.\p"
-	.string "Wear a Z-Power Ring, and that move\n"
-	.string "can become a Z-Move!\p"
-	.string "It takes everything you and your\n"
-	.string "Pokémon have, so you only get one\l"
-	.string "Z-Move per battle. Pick your moment!\p"
-	.string "Here, this is for you!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Y donde hay Pokémon de Alola,\n"
+	.string "hay combates al estilo Alola!\p"
+	.string "¿Has oído hablar de los movimientos Z?\n"
+	.string "¡Son el gran final de un combate\l"
+	.string "de Alola!\p"
+	.string "Dale un Cristal Z a un Pokémon que sepa\n"
+	.string "un movimiento del tipo del cristal.\p"
+	.string "Ponte una Superpulsera Z ¡y ese\n"
+	.string "movimiento podrá convertirse en\l"
+	.string "un movimiento Z!\p"
+	.string "Exige todo lo que tú y tus Pokémon\n"
+	.string "tienen, así que solo hay un movimiento\l"
+	.string "Z por combate. ¡Elige el momento!\p"
+	.string "¡Toma, esto es para ti!$"
 
 SE_ZQ_Text_IntroCrystal::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} And a crystal to go with it!\n"
-	.string "The {STR_VAR_1} suits your team.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Y un cristal a juego!\n"
+	.string "{STR_VAR_1} le va bien a tu equipo.$"
 
 SE_ZQ_Text_IntroHowToHold::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Open your Bag, choose the crystal\n"
-	.string "and GIVE it to your Pokémon.\p"
-	.string "In battle, pick a move of the same\n"
-	.string "type and press START to power it\l"
-	.string "up into a Z-Move!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Abre la Mochila, elige el cristal\n"
+	.string "y DÁSELO a tu Pokémon.\p"
+	.string "En combate, elige un movimiento\n"
+	.string "del mismo tipo y pulsa START para\l"
+	.string "convertirlo en un movimiento Z.$"
 
 SE_ZQ_Text_IntroHauPractice::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Let's try it out for real!\n"
-	.string "I'll wait for you by the door!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tilo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vamos a probarlo de verdad!\n"
+	.string "¡Te espero junto a la puerta!$"
 
 SE_ZQ_Text_IntroTrials::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Burnet:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} One more thing!\p"
-	.string "Seven friends from Alola came along,\n"
-	.string "one for each island, and each one\l"
-	.string "has a trial for you.\p"
-	.string "Kiawe is at the top of Mt. Ember,\n"
-	.string "right here on One Island.\p"
-	.string "Sophocles is at Cape Brink, on Two\n"
-	.string "Island. Mallow is in Berry Forest,\l"
-	.string "on Three Island.\p"
-	.string "Lana is by Icefall Cave, on Four\n"
-	.string "Island. Ilima is in the town of\l"
-	.string "Five Island.\p"
-	.string "Olivia is in Ruin Valley, on Six\n"
-	.string "Island. And Mina is on Seven Island.\p"
-	.string "Our map on the wall shows where\n"
-	.string "they are. You can take them on in\l"
-	.string "any order!\p"
-	.string "Come and tell me once you've\n"
-	.string "cleared all seven, okay?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pimpinela:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Una cosa más!\p"
+	.string "Han venido siete amigos de Alola,\n"
+	.string "uno por isla, y cada uno tiene una\l"
+	.string "prueba para ti.\p"
+	.string "Kiawe está en la cima del Monte Ascuas,\n"
+	.string "aquí mismo, en Isla Prima.\p"
+	.string "Chrys está en Cabo Extremo, en Isla\n"
+	.string "Secunda. Lulú está en el Bosque Baya,\l"
+	.string "en Isla Tera.\p"
+	.string "Nereida está junto a la\n"
+	.string "Cueva Helada, en Isla Quarta.\l"
+	.string "Liam está en el pueblo de Isla Quinta.\p"
+	.string "Mayla está en el Valle Ruinas,\n"
+	.string "en Isla Exta. Y Rika está en Isla Sétima.\p"
+	.string "El mapa de la pared muestra dónde\n"
+	.string "están. ¡Puedes hacerlas en el orden\l"
+	.string "que quieras!\p"
+	.string "Ven a contármelo cuando hayas\n"
+	.string "superado las siete, ¿vale?$"
 
 SE_ZQ_Text_IntroNearestTrial::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The closest one is Kiawe's,\n"
-	.string "up on Mt. Ember. The climb is part\l"
-	.string "of his trial!\p"
-	.string "All seven trials can be done in\n"
-	.string "any order. Go where you like!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} La más cercana es la\n"
+	.string "de Kiawe, en el Monte Ascuas.\l"
+	.string "¡La subida es parte de su prueba!\p"
+	.string "Las siete pruebas se pueden hacer en\n"
+	.string "cualquier orden. ¡Ve adonde quieras!$"
 
 SE_ZQ_Text_BagFullComeBack::
-	.string "Oh, your Bag is full!\n"
-	.string "Come back for it when there's room.$"
+	.string "¡Oh, tienes la Mochila llena!\n"
+	.string "Vuelve a por ello cuando tengas sitio.$"
 
 @ ---------------------------------------------------------------------------------------------
 @ House2: Kukui
@@ -389,65 +389,67 @@ SE_ZQ_EventScript_KukuiNeedTwo::
 	end
 
 SE_ZQ_Text_ChoiceZMoves::
-	.string "Z-Moves$"
+	.string "Movimientos Z$"
 SE_ZQ_Text_ChoiceStarters::
-	.string "Alolan partners$"
+	.string "Iniciales de Alola$"
 SE_ZQ_Text_ChoiceDouble::
-	.string "Double battle$"
+	.string "Combate doble$"
 SE_ZQ_Text_ChoiceBye::
-	.string "See you$"
+	.string "Hasta luego$"
 
 SE_ZQ_Text_KukuiHello::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola, cousin! What's up?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Alola! ¿Qué tal todo?$"
 
 SE_ZQ_Text_HereIsYourCrystal::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There's room in your Bag now?\n"
-	.string "Then here's your {STR_VAR_1}!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Ya tienes sitio en la Mochila?\n"
+	.string "¡Pues aquí tienes: {STR_VAR_1}!$"
 
 SE_ZQ_Text_KukuiZMovesAgain::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A Z-Move needs three things:\p"
-	.string "The Z-Power Ring, a Z-Crystal held\n"
-	.string "by your Pokémon, and a move of the\l"
-	.string "crystal's type.\p"
-	.string "Pick that move, press START, and\n"
-	.string "let it rip! Only once per battle,\l"
-	.string "so save it for the right moment.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Un movimiento Z necesita\n"
+	.string "tres cosas:\p"
+	.string "La Superpulsera Z, un Cristal Z que\n"
+	.string "lleve tu Pokémon y un movimiento\l"
+	.string "del tipo del cristal.\p"
+	.string "Elige ese movimiento, pulsa START ¡y a\n"
+	.string "por todas! Solo una vez por combate,\l"
+	.string "así que guárdalo para el momento justo.$"
 
 SE_ZQ_Text_KukuiBye::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Keep pushing, cousin!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sigue dándolo todo!$"
 
 SE_ZQ_Text_KukuiDoubleOffer::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared the trials!\p"
-	.string "Burnet and I make a pretty good\n"
-	.string "team, you know.\p"
-	.string "Want to take us on in a double\n"
-	.string "battle?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Has superado las pruebas!\p"
+	.string "Pimpinela y yo formamos muy buen\n"
+	.string "equipo, ¿sabes?\p"
+	.string "¿Quieres enfrentarte a nosotros\n"
+	.string "en un combate doble?$"
 
 SE_ZQ_Text_KukuiDoubleGo::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Woo! Give it everything you've got!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Uuuh! ¡Dalo todo!$"
 
 SE_ZQ_Text_KukuiDefeat::
-	.string "Yeah! That's what I call a battle!$"
+	.string "¡Sí! ¡A eso lo llamo yo un combate!$"
 
 SE_ZQ_Text_BurnetDefeat::
-	.string "We fought as one, and still lost!$"
+	.string "¡Luchamos como uno solo y aun\n"
+	.string "así perdimos!$"
 
 SE_ZQ_Text_KukuiDoubleWon::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your team really clicked!\n"
-	.string "Come back for a rematch anytime!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Tu equipo se compenetra de\n"
+	.string "maravilla! ¡Vuelve a por la revancha\l"
+	.string "cuando quieras!$"
 
 SE_ZQ_Text_KukuiDoubleReward::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That's a little thank-you from the\n"
-	.string "both of us!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Es un pequeño agradecimiento\n"
+	.string "de parte de los dos!$"
 
 SE_ZQ_Text_KukuiDoubleLost::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Good battle, cousin!\n"
-	.string "We're here whenever you want\l"
-	.string "another shot!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Buen combate! ¡Aquí estaremos\n"
+	.string "cuando quieras volver a intentarlo!$"
 
 SE_ZQ_Text_KukuiNeedTwo::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You'll need at least two Pokémon\n"
-	.string "that can battle!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kukui:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Necesitas al menos dos Pokémon\n"
+	.string "que puedan combatir!$"
 
 @ ---------------------------------------------------------------------------------------------
 @ House2: Burnet, the wall map and the notes
@@ -543,7 +545,7 @@ SE_ZQ_EventScript_SetBurnetSpeaker::
 	return
 
 SE_ZQ_Text_SpeakerBurnet:
-	.string "Burnet$"
+	.string "Pimpinela$"
 
 SE_ZQ_EventScript_WallMap::
 	lockall
@@ -591,107 +593,113 @@ SE_ZQ_EventScript_NotesReported::
 	end
 
 SE_ZQ_Text_BurnetTrialsLeft::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Burnet:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} How are the trials going?\n"
-	.string "These are the ones left:$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pimpinela:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué tal van las pruebas?\n"
+	.string "Te quedan estas:$"
 
 SE_ZQ_Text_ListMallow::
-	.string "Mallow, Berry Forest,\n"
-	.string "Three Island.$"
+	.string "Lulú, Bosque Baya,\n"
+	.string "Isla Tera.$"
 SE_ZQ_Text_ListLana::
-	.string "Lana, by Icefall Cave,\n"
-	.string "Four Island.$"
+	.string "Nereida, junto a la Cueva Helada,\n"
+	.string "Isla Quarta.$"
 SE_ZQ_Text_ListOlivia::
-	.string "Olivia, Ruin Valley,\n"
-	.string "Six Island.$"
+	.string "Mayla, Valle Ruinas,\n"
+	.string "Isla Exta.$"
 SE_ZQ_Text_ListMina::
-	.string "Mina, Seven Island.$"
+	.string "Rika, Isla Sétima.$"
 SE_ZQ_Text_ListSophocles::
-	.string "Sophocles, Cape Brink,\n"
-	.string "Two Island.$"
+	.string "Chrys, Cabo Extremo,\n"
+	.string "Isla Secunda.$"
 SE_ZQ_Text_ListIlima::
-	.string "Ilima, the town of\n"
-	.string "Five Island.$"
+	.string "Liam, el pueblo de\n"
+	.string "Isla Quinta.$"
 SE_ZQ_Text_ListKiawe::
-	.string "Kiawe, Mt. Ember's summit,\n"
-	.string "One Island.$"
+	.string "Kiawe, cima del Monte Ascuas,\n"
+	.string "Isla Prima.$"
 
 SE_ZQ_Text_BurnetReport::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Burnet:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared all seven trials?\n"
-	.string "That's amazing!\p"
-	.string "And just in time. Our sensors have\n"
-	.string "picked up two things.\p"
-	.string "First, the island guardians, the\n"
-	.string "Tapus, have been seen around Sevii,\l"
-	.string "each one in a different place.\p"
-	.string "Second, strange anomalies, like the\n"
-	.string "ones where Ultra Beasts show up in\l"
-	.string "Alola, on several islands.\p"
-	.string "Lusamine went to Cape Brink, on Two\n"
-	.string "Island, to look into one of them.\p"
-	.string "I've marked everything we know on\n"
-	.string "the map and in my notes!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pimpinela:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Has superado las siete\n"
+	.string "pruebas? ¡Es increíble!\p"
+	.string "Y justo a tiempo. Nuestros sensores\n"
+	.string "han detectado dos cosas.\p"
+	.string "Primero, a los guardianes de las islas,\n"
+	.string "los Tapus, se los ha visto por las Islas\l"
+	.string "Sete, cada uno en un lugar distinto.\p"
+	.string "Segundo, anomalías extrañas,\n"
+	.string "como las de los Ultraentes en Alola,\l"
+	.string "en varias islas.\p"
+	.string "Samina fue a Cabo Extremo,\n"
+	.string "en Isla Secunda, a investigar una.\p"
+	.string "¡He marcado todo lo que sabemos en\n"
+	.string "el mapa y en mis notas!$"
 
 SE_ZQ_Text_BurnetKukuiWantsBattle::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Burnet:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, and Kukui's been itching to\n"
-	.string "battle you. Go say hi!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pimpinela:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, y Kukui se muere de ganas\n"
+	.string "de combatir contigo. ¡Ve a saludarlo!$"
 
 SE_ZQ_Text_BurnetNewFriends::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Burnet:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Three more friends from Alola\n"
-	.string "have come to help: Ilima, Kiawe and\l"
-	.string "Sophocles. Each one has a trial too!\p"
-	.string "These are the ones left:$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pimpinela:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tres amigos más de Alola han\n"
+	.string "venido a ayudar: Liam, Kiawe y Chrys.\l"
+	.string "¡Cada uno tiene también una prueba!\p"
+	.string "Te quedan estas:$"
 
 SE_ZQ_Text_BurnetSevenDone::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Burnet:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared all seven trials!\n"
-	.string "One on every island of Sevii.\p"
-	.string "Thanks to you, we know how Alolan\n"
-	.string "Pokémon live on each of them.\l"
-	.string "The expedition is complete!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pimpinela:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Has superado\n"
+	.string "las siete pruebas!\l"
+	.string "Una en cada una de las Islas Sete.\p"
+	.string "Gracias a ti, sabemos cómo viven\n"
+	.string "en ellas los Pokémon de Alola.\l"
+	.string "¡La expedición está completa!$"
 
 SE_ZQ_Text_BurnetHints::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Burnet:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The guardians like places\n"
-	.string "that feel like home to them.\p"
-	.string "A long road of hot springs, a forest\n"
-	.string "full of Berries, a beach where things\l"
-	.string "wash up, a memorial by the sea…\p"
-	.string "As for the anomalies, my notes have\n"
-	.string "every reading we've had so far!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pimpinela:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A los guardianes les\n"
+	.string "gustan los lugares que les recuerdan\l"
+	.string "a su hogar.\p"
+	.string "Un largo camino de aguas termales,\n"
+	.string "un bosque lleno de bayas,\l"
+	.string "una playa a la que llegan objetos,\l"
+	.string "un monumento junto al mar…\p"
+	.string "En cuanto a las anomalías,\n"
+	.string "¡mis notas tienen todas las lecturas\l"
+	.string "que hemos obtenido!$"
 
 SE_ZQ_Text_WallMapEmpty::
-	.string "It's a map of the Sevii Islands,\n"
-	.string "covered in notes about Alolan forms.$"
+	.string "Es un mapa de las Islas Sete, lleno de\n"
+	.string "notas sobre las formas de Alola.$"
 
 SE_ZQ_Text_WallMapTrials::
-	.string "A map of the Sevii Islands.\n"
-	.string "Pins mark the trials left:$"
+	.string "Un mapa de las Islas Sete.\n"
+	.string "Las chinchetas marcan las pruebas\l"
+	.string "que quedan:$"
 
 SE_ZQ_Text_WallMapAllDone::
-	.string "All seven pins have a check mark.\n"
-	.string "Better tell Burnet!$"
+	.string "Las siete chinchetas están marcadas.\n"
+	.string "¡Hay que decírselo a Pimpinela!$"
 
 SE_ZQ_Text_WallMapGuardians::
-	.string "New pins on the map…\p"
-	.string "Guardians: Kindle Road, Berry Forest,\n"
-	.string "Treasure Beach, Memorial Pillar.\p"
-	.string "Anomalies: Cape Brink, Mt. Ember,\n"
-	.string "Treasure Beach, Berry Forest, Pattern\l"
-	.string "Bush, Water Path, Sevault Canyon.$"
+	.string "Chinchetas nuevas en el mapa…\p"
+	.string "Guardianes: Camino Candente, Bosque\n"
+	.string "Baya, Playa Tesoro, Pilar Recuerdo.\p"
+	.string "Anomalías: Cabo Extremo, Monte Ascuas,\n"
+	.string "Playa Tesoro, Bosque Baya, Bosque\l"
+	.string "Trazado, Vía Acuática, Cañón Sétimo.$"
 
 SE_ZQ_Text_NotesForms::
-	.string "Burnet's notes: “Alolan Raichu,\n"
-	.string "Exeggutor and Marowak appear when\l"
-	.string "their kind evolves on these islands.\p"
-	.string "Sevii's wild Pokémon carry a bit of\n"
-	.string "Alola, just like the old sailors\l"
-	.string "say at the harbor.”$"
+	.string "Notas de Pimpinela: “Raichu, Exeggutor\n"
+	.string "y Marowak de Alola aparecen cuando los\l"
+	.string "suyos evolucionan en estas islas.\p"
+	.string "Los Pokémon salvajes de las Islas Sete\n"
+	.string "llevan algo de Alola, como cuentan los\l"
+	.string "viejos marineros del puerto”.$"
 
 SE_ZQ_Text_NotesAnomalies::
-	.string "Burnet's notes: “Readings are\n"
-	.string "strongest at Cape Brink.\p"
-	.string "Lusamine says anomalies come and go\n"
-	.string "where the land feels out of place:\l"
-	.string "A volcano summit, a canyon, a bush\l"
-	.string "in strange patterns, open water…”$"
+	.string "Notas de Pimpinela: “Las lecturas son\n"
+	.string "más fuertes en Cabo Extremo.\p"
+	.string "Samina dice que las anomalías van y\n"
+	.string "vienen donde la tierra parece fuera de\l"
+	.string "lugar: la cima de un volcán, un cañón,\l"
+	.string "un bosque de dibujos extraños,\l"
+	.string "mar abierto…”$"
 
 @ ---------------------------------------------------------------------------------------------
 @ One Island: Hau's Z-Move practice outside House2
@@ -759,56 +767,57 @@ SE_ZQ_EventScript_HauNeedsRecovery::
 	end
 
 SE_ZQ_Text_HauMissingRing::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You'll need a Z-Power Ring first!\p"
-	.string "Go see Professor Kukui inside.\n"
-	.string "I'll be here when you're ready!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tilo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Primero necesitas una\n"
+	.string "Superpulsera Z!\p"
+	.string "Ve a ver al profesor Kukui, dentro.\n"
+	.string "¡Aquí estaré cuando quieras!$"
 
 SE_ZQ_Text_HauNeedsRecovery::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You've got the right move!\p"
-	.string "Make sure the Pokémon holding the\n"
-	.string "crystal can battle and has PP left\l"
-	.string "for that move. Then let's practice!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tilo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Tienes el movimiento adecuado!\p"
+	.string "Comprueba que el Pokémon que lleva\n"
+	.string "el cristal pueda combatir y que a ese\l"
+	.string "movimiento le queden PP. ¡Y a practicar!$"
 
 SE_ZQ_Text_HauReady::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ready for some Z-Move practice?\p"
-	.string "Pick a move of your crystal's type\n"
-	.string "and press START before choosing it.\l"
-	.string "I'll show you mine too!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tilo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Practicamos los movimientos Z?\p"
+	.string "Elige un movimiento del tipo de tu\n"
+	.string "cristal y pulsa START antes de usarlo.\l"
+	.string "¡Yo también te enseñaré el mío!$"
 
 SE_ZQ_Text_HauRematch::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Want to go again? I've been\n"
-	.string "practicing my Z-Move!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tilo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Otra vez?\n"
+	.string "¡He estado practicando mi movimiento Z!$"
 
 SE_ZQ_Text_HauGo::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola! Here I come!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tilo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Alola! ¡Allá voy!$"
 
 SE_ZQ_Text_HauDefeat::
-	.string "Whoa! What a Z-Move!$"
+	.string "¡Hala! ¡Menudo movimiento Z!$"
 
 SE_ZQ_Text_HauWon::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You've totally got it!\p"
-	.string "Remember, only one per battle.\n"
-	.string "Good luck with the trials!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tilo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Lo tienes dominado!\p"
+	.string "Recuerda, solo uno por combate.\n"
+	.string "¡Suerte con las pruebas!$"
 
 SE_ZQ_Text_HauLost::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That was fun! Rest up and try\n"
-	.string "again whenever you want!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tilo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Qué divertido! ¡Descansa y vuelve\n"
+	.string "a intentarlo cuando quieras!$"
 
 SE_ZQ_Text_HauLater::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No problem! I'll be right here.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tilo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sin problema! Estaré aquí.$"
 
 SE_ZQ_Text_HauGiveCrystalFirst::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hold on! None of your Pokémon\n"
-	.string "is holding a Z-Crystal.\p"
-	.string "Open your Bag, choose the crystal\n"
-	.string "and GIVE it to a Pokémon.\p"
-	.string "Then come back and we'll practice!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tilo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Espera! Ninguno de tus Pokémon\n"
+	.string "lleva un Cristal Z.\p"
+	.string "Abre la Mochila, elige el cristal y\n"
+	.string "DÁSELO a un Pokémon.\p"
+	.string "¡Luego vuelve y practicamos!$"
 
 SE_ZQ_Text_HauWrongMove::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hau:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your crystal needs a\n"
-	.string "{STR_VAR_1}-type move to work!\p"
-	.string "Give it to a Pokémon that knows one,\n"
-	.string "or teach it a move of that type.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tilo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Tu cristal necesita un movimiento\n"
+	.string "de tipo {STR_VAR_1} para funcionar!\p"
+	.string "Dáselo a un Pokémon que sepa uno,\n"
+	.string "o enséñale un movimiento de ese tipo.$"
 
 @ ---------------------------------------------------------------------------------------------
 @ Before Kukui's introduction, the captains send the player to One Island
@@ -819,14 +828,13 @@ SE_ZQ_EventScript_MallowNotYet::
 	end
 
 SE_ZQ_Text_MallowNotYet::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mallow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola! I'm Mallow, a Trial\n"
-	.string "Captain from Alola.\p"
-	.string "Professor Kukui is holding a Sevii\n"
-	.string "Islands challenge: Seven trials with\l"
-	.string "Z-Crystals as prizes!\p"
-	.string "If you want to take part, talk to\n"
-	.string "him first. He's on One Island, in\l"
-	.string "the house west of the Pokémon Center.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lulú:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Alola! Soy Lulú, Capitana de Alola.\p"
+	.string "El profesor Kukui ha organizado un\n"
+	.string "desafío en las Islas Sete: ¡siete\l"
+	.string "pruebas con Cristales Z como premio!\p"
+	.string "Si quieres participar, habla antes con\n"
+	.string "él. Está en Isla Prima, en la casa al\l"
+	.string "oeste del Centro Pokémon.$"
 
 SE_ZQ_EventScript_LanaNotYet::
 	msgbox SE_ZQ_Text_LanaNotYet
@@ -834,14 +842,14 @@ SE_ZQ_EventScript_LanaNotYet::
 	end
 
 SE_ZQ_Text_LanaNotYet::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Alola. I'm Lana, a Trial\n"
-	.string "Captain from Alola.\p"
-	.string "Professor Kukui is holding a Sevii\n"
-	.string "Islands challenge: Seven trials with\l"
-	.string "Z-Crystals as prizes!\p"
-	.string "If you want to take part, talk to\n"
-	.string "him first. He's on One Island, in\l"
-	.string "the house west of the Pokémon Center.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nereida:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Alola.\n"
+	.string "Soy Nereida, Capitana de Alola.\p"
+	.string "El profesor Kukui ha organizado un\n"
+	.string "desafío en las Islas Sete: ¡siete\l"
+	.string "pruebas con Cristales Z como premio!\p"
+	.string "Si quieres participar, habla antes con\n"
+	.string "él. Está en Isla Prima, en la casa al\l"
+	.string "oeste del Centro Pokémon.$"
 
 SE_ZQ_EventScript_OliviaNotYet::
 	msgbox SE_ZQ_Text_OliviaNotYet
@@ -849,14 +857,14 @@ SE_ZQ_EventScript_OliviaNotYet::
 	end
 
 SE_ZQ_Text_OliviaNotYet::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, hello! I'm Olivia,\n"
-	.string "a Kahuna from Alola.\p"
-	.string "Professor Kukui is holding a Sevii\n"
-	.string "Islands challenge: Seven trials with\l"
-	.string "Z-Crystals as prizes!\p"
-	.string "If you want to take part, talk to\n"
-	.string "him first. He's on One Island, in\l"
-	.string "the house west of the Pokémon Center.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mayla:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vaya, hola!\n"
+	.string "Soy Mayla, Kahuna de Alola.\p"
+	.string "El profesor Kukui ha organizado un\n"
+	.string "desafío en las Islas Sete: ¡siete\l"
+	.string "pruebas con Cristales Z como premio!\p"
+	.string "Si quieres participar, habla antes con\n"
+	.string "él. Está en Isla Prima, en la casa al\l"
+	.string "oeste del Centro Pokémon.$"
 
 SE_ZQ_EventScript_MinaNotYet::
 	msgbox SE_ZQ_Text_MinaNotYet
@@ -864,14 +872,14 @@ SE_ZQ_EventScript_MinaNotYet::
 	end
 
 SE_ZQ_Text_MinaNotYet::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hey. I'm Mina. I paint,\n"
-	.string "and sometimes I give trials.\p"
-	.string "Professor Kukui is holding a Sevii\n"
-	.string "Islands challenge: Seven trials with\l"
-	.string "Z-Crystals as prizes!\p"
-	.string "If you want to take part, talk to\n"
-	.string "him first. He's on One Island, in\l"
-	.string "the house west of the Pokémon Center.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Rika:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, hola. Soy Rika.\n"
+	.string "Pinto y, a veces, pongo pruebas.\p"
+	.string "El profesor Kukui ha organizado un\n"
+	.string "desafío en las Islas Sete: ¡siete\l"
+	.string "pruebas con Cristales Z como premio!\p"
+	.string "Si quieres participar, habla antes con\n"
+	.string "él. Está en Isla Prima, en la casa al\l"
+	.string "oeste del Centro Pokémon.$"
 
 @ ---------------------------------------------------------------------------------------------
 @ The seven trials. Each one: a question about the place, then a battle. The crystal is the reward.
@@ -909,39 +917,39 @@ SE_ZQ_EventScript_MallowDone::
 	end
 
 SE_ZQ_Text_MallowIntro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mallow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola! I'm Mallow, a Trial\n"
-	.string "Captain. Grass types are my thing!\p"
-	.string "This forest is a chef's dream,\n"
-	.string "Berries everywhere!\p"
-	.string "Ready to take my trial?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lulú:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Alola! Soy Lulú, Capitana.\n"
+	.string "¡Lo mío es el tipo Planta!\p"
+	.string "Este bosque es el sueño de cualquier\n"
+	.string "cocinera, ¡hay bayas por todas partes!\p"
+	.string "¿Quieres hacer mi prueba?$"
 
 SE_ZQ_Text_MallowQuestion::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mallow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} First, a cooking question!\n"
-	.string "Which Berry wakes up a sleepy\l"
-	.string "Pokémon?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lulú:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Primero, una pregunta de cocina!\n"
+	.string "¿Qué baya despierta a un Pokémon\l"
+	.string "dormido?$"
 
 SE_ZQ_Text_BerryCheri::
-	.string "Cheri Berry$"
+	.string "Baya Zreza$"
 SE_ZQ_Text_BerryChesto::
-	.string "Chesto Berry$"
+	.string "Baya Atania$"
 SE_ZQ_Text_BerryPecha::
-	.string "Pecha Berry$"
+	.string "Baya Meloc$"
 
 SE_ZQ_Text_MallowRight::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mallow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Right! Chesto Berries are hard,\n"
-	.string "but they work every time.\p"
-	.string "Now for the main course!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lulú:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Correcto! Las Bayas Atania son\n"
+	.string "duras, pero no fallan nunca.\p"
+	.string "¡Y ahora, el plato fuerte!$"
 
 SE_ZQ_Text_MallowDefeat::
-	.string "Well done! A perfect dish!$"
+	.string "¡Muy bien! ¡Un plato perfecto!$"
 
 SE_ZQ_Text_MallowCleared::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mallow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared my trial!\n"
-	.string "Here's the Grassium Z!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lulú:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Has superado mi prueba!\n"
+	.string "¡Aquí tienes el Fitostal Z!$"
 
 SE_ZQ_Text_MallowDone::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mallow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Try the Berries around here.\n"
-	.string "Some only grow in this forest!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lulú:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Prueba las bayas de por aquí.\n"
+	.string "¡Algunas solo crecen en este bosque!$"
 
 SE_ZQ_EventScript_Lana::
 	lock
@@ -976,15 +984,15 @@ SE_ZQ_EventScript_LanaDone::
 	end
 
 SE_ZQ_Text_LanaIntro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Alola. I'm Lana, the Water\n"
-	.string "Trial Captain.\p"
-	.string "The cave behind me is full of\n"
-	.string "Pokémon that love the cold sea.\p"
-	.string "Will you take my trial?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nereida:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Alola.\n"
+	.string "Soy Nereida, Capitana de tipo Agua.\p"
+	.string "La cueva que tengo detrás está llena\n"
+	.string "de Pokémon que adoran el mar frío.\p"
+	.string "¿Harás mi prueba?$"
 
 SE_ZQ_Text_LanaQuestion::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Three Pokémon live around Icefall\n"
-	.string "Cave. Which one is not a Water type?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nereida:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cerca de la Cueva Helada viven\n"
+	.string "tres Pokémon. ¿Cuál no es de tipo Agua?$"
 
 SE_ZQ_Text_MonLapras::
 	.string "Lapras$"
@@ -994,20 +1002,21 @@ SE_ZQ_Text_MonDelibird::
 	.string "Delibird$"
 
 SE_ZQ_Text_LanaRight::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That's right. Delibird is Ice and\n"
-	.string "Flying. It just likes the cold.\p"
-	.string "Now, let's battle. I won't go easy.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nereida:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Correcto. Delibird es Hielo y\n"
+	.string "Volador. Es que le gusta el frío.\p"
+	.string "Ahora, combatamos.\n"
+	.string "No te lo pondré fácil.$"
 
 SE_ZQ_Text_LanaDefeat::
-	.string "…You reeled me in.$"
+	.string "…He picado el anzuelo.$"
 
 SE_ZQ_Text_LanaCleared::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You passed. This Waterium Z\n"
-	.string "is yours.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nereida:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Has aprobado.\n"
+	.string "Este Hidrostal Z es tuyo.$"
 
 SE_ZQ_Text_LanaDone::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Some say there's a crystal\n"
-	.string "that shines like ice in the cave.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nereida:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Dicen que en la cueva hay un\n"
+	.string "cristal que brilla como el hielo.$"
 
 SE_ZQ_EventScript_Olivia::
 	lock
@@ -1088,63 +1097,62 @@ SE_ZQ_EventScript_OliviaDoneOld::
 	end
 
 SE_ZQ_Text_OliviaIntro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You read both stones? Then\n"
-	.string "let's see how sharp your eyes are!\p"
-	.string "Shall we start my trial?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mayla:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Has leído las dos piedras?\n"
+	.string "¡Pues a ver qué vista tienes!\p"
+	.string "¿Empezamos mi prueba?$"
 
 SE_ZQ_Text_OliviaGoLook::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, hello! I'm Olivia, a\n"
-	.string "Kahuna from Alola.\p"
-	.string "These ruins are as old as the rocks\n"
-	.string "of my island. I love them!\p"
-	.string "Here's my trial: Two stones of this\n"
-	.string "valley bear old carvings.\p"
-	.string "Find them, read them both, and come\n"
-	.string "back to me!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mayla:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vaya, hola!\n"
+	.string "Soy Mayla, Kahuna de Alola.\p"
+	.string "Estas ruinas son tan antiguas como las\n"
+	.string "rocas de mi isla. ¡Me encantan!\p"
+	.string "Esta es mi prueba: dos piedras de este\n"
+	.string "valle tienen grabados antiguos.\p"
+	.string "¡Encuéntralas, léelas y vuelve conmigo!$"
 
 SE_ZQ_Text_OliviaGoLookAgain::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Two carved stones, somewhere\n"
-	.string "around these ruins. Look closely!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mayla:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Dos piedras grabadas, en algún\n"
+	.string "lugar de estas ruinas. ¡Fíjate bien!$"
 
 SE_ZQ_Text_OliviaQuestion::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What do the carvings on the two\n"
-	.string "stones show?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mayla:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué muestran los grabados\n"
+	.string "de las dos piedras?$"
 
 SE_ZQ_Text_MarksFireWater::
-	.string "Fire and water$"
+	.string "Fuego y agua$"
 SE_ZQ_Text_MarksSunMoon::
-	.string "The sun and the moon$"
+	.string "El sol y la luna$"
 SE_ZQ_Text_MarksTwoStars::
-	.string "Two stars$"
+	.string "Dos estrellas$"
 
 SE_ZQ_Text_MarkSun::
-	.string "A sun is carved into this stone.\n"
-	.string "Its rays reach for the sky.$"
+	.string "Hay un sol grabado en esta piedra.\n"
+	.string "Sus rayos se alzan hacia el cielo.$"
 
 SE_ZQ_Text_MarkMoon::
-	.string "A crescent moon is carved into\n"
-	.string "this stone, worn smooth by time.$"
+	.string "Hay una luna creciente grabada en esta\n"
+	.string "piedra, pulida por el tiempo.$"
 
 SE_ZQ_Text_OliviaRight::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sharp as a gem! Now show me what\n"
-	.string "your team is made of!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mayla:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vista de lince! ¡Ahora enséñame\n"
+	.string "de qué es capaz tu equipo!$"
 
 SE_ZQ_Text_OliviaDefeat::
-	.string "Rock solid. I'm impressed!$"
+	.string "Sólido como una roca.\n"
+	.string "¡Me has impresionado!$"
 
 SE_ZQ_Text_OliviaCleared::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Take this crystal.\n"
-	.string "Make it shine!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mayla:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Toma este cristal.\n"
+	.string "¡Haz que brille!$"
 
 SE_ZQ_Text_OliviaDone::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The sun and the moon… Some say\n"
-	.string "two Pokémon of light sleep in\l"
-	.string "this valley.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mayla:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El sol y la luna… Dicen que dos\n"
+	.string "Pokémon de luz duermen en este valle.$"
 
 SE_ZQ_Text_OliviaDoneOld::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, it's you! You already\n"
-	.string "passed my trial. Rock solid!\p"
-	.string "These ruins are lovely, aren't they?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mayla:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh, eres tú!\n"
+	.string "Ya superaste mi prueba. ¡Como una roca!\p"
+	.string "Qué bonitas son estas ruinas, ¿verdad?$"
 
 SE_ZQ_EventScript_Mina::
 	lock
@@ -1179,17 +1187,17 @@ SE_ZQ_EventScript_MinaDone::
 	end
 
 SE_ZQ_Text_MinaIntro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hey. I'm Mina. I paint,\n"
-	.string "and sometimes I give trials.\p"
-	.string "I'm painting a Fairy-type Pokémon,\n"
-	.string "but it's not done yet.\p"
-	.string "Want to try my trial?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Rika:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, hola. Soy Rika.\n"
+	.string "Pinto y, a veces, pongo pruebas.\p"
+	.string "Estoy pintando un Pokémon de tipo\n"
+	.string "Hada, pero aún no está terminado.\p"
+	.string "¿Quieres hacer mi prueba?$"
 
 SE_ZQ_Text_MinaQuestion::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Look at my painting. It's round and\n"
-	.string "pink, with big eyes, and it's\l"
-	.string "singing everyone to sleep.\p"
-	.string "Who is it?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Rika:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mira mi cuadro. Es redondo y rosa,\n"
+	.string "tiene los ojos grandes y está durmiendo\l"
+	.string "a todos con su canto.\p"
+	.string "¿Quién es?$"
 
 SE_ZQ_Text_MonJigglypuff::
 	.string "Jigglypuff$"
@@ -1199,19 +1207,19 @@ SE_ZQ_Text_MonSnubbull::
 	.string "Snubbull$"
 
 SE_ZQ_Text_MinaRight::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yup. You've got a good eye.\n"
-	.string "Now let's see your battling.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Rika:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Eso es. Tienes buen ojo.\n"
+	.string "Ahora, a ver cómo combates.$"
 
 SE_ZQ_Text_MinaDefeat::
-	.string "Nice colors. I like your style.$"
+	.string "Bonitos colores. Me gusta tu estilo.$"
 
 SE_ZQ_Text_MinaCleared::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Trial cleared.\n"
-	.string "Here, the Fairium Z.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Rika:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Prueba superada.\n"
+	.string "Toma, el Feeristal Z.$"
 
 SE_ZQ_Text_MinaDone::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll paint your team next.\n"
-	.string "Hold still… just kidding.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Rika:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahora pintaré a tu equipo.\n"
+	.string "No te muevas… Es broma.$"
 
 SE_ZQ_EventScript_TrialLater::
 	msgbox SE_ZQ_Text_TrialLater
@@ -1229,39 +1237,40 @@ SE_ZQ_EventScript_TrialNoRoom::
 	end
 
 SE_ZQ_Text_TrialLater::
-	.string "Come back whenever you're ready!$"
+	.string "¡Vuelve cuando quieras!$"
 
 SE_ZQ_Text_TrialWrong::
-	.string "Hmm, not quite! Think it over and\n"
-	.string "talk to me again.$"
+	.string "Mmm, ¡no exactamente!\n"
+	.string "Piénsalo y habla conmigo otra vez.$"
 
 SE_ZQ_Text_TrialNoRoom::
-	.string "Your Bag is full! Make some room and\n"
-	.string "come back for your crystal.$"
+	.string "¡Tienes la Mochila llena!\n"
+	.string "Haz sitio y vuelve a por tu cristal.$"
 
 SE_ZQ_Text_SpeakerMallow:
-	.string "Mallow$"
+	.string "Lulú$"
 
 SE_ZQ_Text_SpeakerLana:
-	.string "Lana$"
+	.string "Nereida$"
 
 SE_ZQ_Text_SpeakerOlivia:
-	.string "Olivia$"
+	.string "Mayla$"
 
 SE_ZQ_Text_SpeakerMina:
-	.string "Mina$"
+	.string "Rika$"
 
 SE_ZQ_Text_SpeakerSophocles:
-	.string "Sophocles$"
+	.string "Chrys$"
 
 SE_ZQ_Text_SpeakerIlima:
-	.string "Ilima$"
+	.string "Liam$"
 
 SE_ZQ_Text_SpeakerKiawe:
 	.string "Kiawe$"
 
 SE_ZQ_Text_TrialReturnToBurnet::
-	.string "Tell Burnet you cleared this trial!$"
+	.string "¡Dile a Pimpinela que has superado\n"
+	.string "esta prueba!$"
 
 @ ---------------------------------------------------------------------------------------------
 @ Z-Crystals found on the isles (object flag = FLAG_SE_ZC_*)
@@ -1320,22 +1329,22 @@ SE_ZQ_EventScript_KarateFanDone::
 	end
 
 SE_ZQ_Text_KarateFanAsk::
-	.string "I came to Sevii to train like the\n"
-	.string "Black Belts of the canyon!\p"
-	.string "Show me a Pokémon that knows a\n"
-	.string "Fighting-type move!$"
+	.string "¡He venido a las Islas Sete a entrenar\n"
+	.string "como los Karatekas del cañón!\p"
+	.string "¡Enséñame un Pokémon que sepa un\n"
+	.string "movimiento de tipo Lucha!$"
 
 SE_ZQ_Text_KarateFanNotYet::
-	.string "None of your Pokémon knows one?\n"
-	.string "Come back when one does!$"
+	.string "¿Ninguno de tus Pokémon sabe uno?\n"
+	.string "¡Vuelve cuando alguno lo sepa!$"
 
 SE_ZQ_Text_KarateFanThanks::
-	.string "Hiyah! What form! Take this crystal,\n"
-	.string "it's wasted on me!$"
+	.string "¡Hiyah! ¡Qué estilo! ¡Toma este cristal,\n"
+	.string "conmigo se desperdicia!$"
 
 SE_ZQ_Text_KarateFanDone::
-	.string "One day, I'll unleash my own\n"
-	.string "Z-Move! Hiyah!$"
+	.string "¡Algún día desataré mi propio\n"
+	.string "movimiento Z! ¡Hiyah!$"
 
 @ ---------------------------------------------------------------------------------------------
 @ Lusamine: Two Island's market, then Cape Brink after the report
@@ -1392,54 +1401,55 @@ SE_ZQ_EventScript_LusamineLater::
 	end
 
 SE_ZQ_Text_LusamineTown::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lusamine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I am Lusamine, of the\n"
-	.string "Aether Foundation.\p"
-	.string "I came with Kukui's expedition to\n"
-	.string "watch over the Pokémon of Sevii.\p"
-	.string "This market sells such charming\n"
-	.string "things… Isn't that lovely?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Samina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Soy Samina, de la Fundación\n"
+	.string "Aether.\p"
+	.string "Vine con la expedición de Kukui para\n"
+	.string "velar por los Pokémon de las Islas Sete.\p"
+	.string "Este mercado vende cosas\n"
+	.string "encantadoras… ¿No es adorable?$"
 
 SE_ZQ_Text_LusamineCape::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lusamine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, it's you.\p"
-	.string "The readings here are unlike\n"
-	.string "anything else in Sevii.\p"
-	.string "In Alola, such anomalies open the\n"
-	.string "way for Ultra Beasts, creatures from\l"
-	.string "another world.\p"
-	.string "One seems to have settled right\n"
-	.string "here, on this cape.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Samina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, eres tú.\p"
+	.string "Las lecturas de aquí no se parecen\n"
+	.string "a nada en las Islas Sete.\p"
+	.string "En Alola, estas anomalías\n"
+	.string "abren paso a los Ultraentes,\l"
+	.string "criaturas de otro mundo.\p"
+	.string "Uno parece haberse instalado aquí\n"
+	.string "mismo, en este cabo.$"
 
 SE_ZQ_Text_LusamineNihilegoCaught::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lusamine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, you caught the Nihilego here.\p"
-	.string "There's still more to learn about\n"
-	.string "the other anomalies.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Samina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, has atrapado al Nihilego\n"
+	.string "de aquí.\p"
+	.string "Aún queda mucho por aprender de\n"
+	.string "las otras anomalías.$"
 
 SE_ZQ_Text_LusamineAnomalyHints::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lusamine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Other Ultra Beasts may be resting\n"
-	.string "where the land feels strange:\l"
-	.string "A summit, a canyon, the open water…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Samina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Otros Ultraentes podrían\n"
+	.string "descansar donde la tierra se\l"
+	.string "sienta extraña: una cima, un cañón,\l"
+	.string "mar abierto…$"
 
 SE_ZQ_Text_LusamineOffer::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lusamine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Before you go looking, show me how\n"
-	.string "you treat your Pokémon.\l"
-	.string "Will you battle me?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Samina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Antes de que vayas a buscarlos,\n"
+	.string "muéstrame cómo tratas a tus Pokémon.\l"
+	.string "¿Combatirás conmigo?$"
 
 SE_ZQ_Text_LusamineGo::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lusamine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} How delightful. Let us begin.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Samina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Qué delicia. Empecemos.$"
 
 SE_ZQ_Text_LusamineDefeat::
-	.string "Such beautiful bonds…$"
+	.string "Qué vínculos tan hermosos…$"
 
 SE_ZQ_Text_LusamineReward::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lusamine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You've earned this.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Samina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Te lo has ganado.$"
 
 SE_ZQ_Text_LusamineAfter::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lusamine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Be careful with the\n"
-	.string "Ultra Beasts. They are not\l"
-	.string "from our world.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Samina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ten cuidado con los Ultraentes.\n"
+	.string "No son de nuestro mundo.$"
 
 SE_ZQ_Text_LusamineLater::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lusamine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} As you wish.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Samina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Como desees.$"
 
 @ ---------------------------------------------------------------------------------------------
 @ Gladion: Five Island, once Team Rocket's case is closed
@@ -1478,35 +1488,34 @@ SE_ZQ_EventScript_GladionLater::
 	end
 
 SE_ZQ_Text_GladionIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladion:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …So you're the one who\n"
-	.string "ran Team Rocket off these islands.\p"
-	.string "I'm Gladion. I came with Kukui's\n"
-	.string "expedition, though not for the\l"
-	.string "research.\p"
-	.string "My mother runs the Aether\n"
-	.string "Foundation. Lusamine.\p"
-	.string "When she gets interested in\n"
-	.string "something, I like to keep an eye\l"
-	.string "on it myself.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Así que fuiste tú quien echó\n"
+	.string "al Team Rocket de estas islas.\p"
+	.string "Soy Gladio. Vine con la expedición de\n"
+	.string "Kukui, aunque no por la investigación.\p"
+	.string "Mi madre dirige la Fundación Aether.\n"
+	.string "Samina.\p"
+	.string "Cuando algo despierta su interés,\n"
+	.string "prefiero vigilarlo yo mismo.$"
 
 SE_ZQ_Text_GladionOffer::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladion:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Enough talk. Battle me.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Basta de charla.\n"
+	.string "Combate conmigo.$"
 
 SE_ZQ_Text_GladionGo::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladion:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Don't hold back.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No te contengas.$"
 
 SE_ZQ_Text_GladionDefeat::
-	.string "…Not bad. Not bad at all.$"
+	.string "…No está mal. Nada mal.$"
 
 SE_ZQ_Text_GladionReward::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladion:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Take it. I don't need two.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Quédatelo. No necesito dos.$"
 
 SE_ZQ_Text_GladionAfter::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladion:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you see my mother on\n"
-	.string "Two Island, tell her… never mind.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si ves a mi madre en Isla\n"
+	.string "Secunda, dile… Olvídalo.$"
 
 SE_ZQ_Text_GladionLater::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladion:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tch. Suit yourself.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gladio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tch. Tú sabrás.$"
 
 @ ---------------------------------------------------------------------------------------------
 @ The three trials added later (AUDIT pass 39). Each one moves an island crystal to its reward:
@@ -1964,82 +1973,80 @@ SE_ZQ_EventScript_KahiliLater::
 @ --- Texts ------------------------------------------------------------------------------------
 
 SE_ZQ_Text_SophoclesNotYet::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh! H-hi. I'm Sophocles,\n"
-	.string "a Trial Captain from Alola.\p"
-	.string "Professor Kukui is holding a Sevii\n"
-	.string "Islands challenge: Seven trials with\l"
-	.string "Z-Crystals as prizes!\p"
-	.string "If you want to take part, talk to\n"
-	.string "him first. He's on One Island, in\l"
-	.string "the house west of the Pokémon Center.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chrys:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh! H-hola.\n"
+	.string "Soy Chrys, Capitán de Alola.\p"
+	.string "El profesor Kukui ha organizado un\n"
+	.string "desafío en las Islas Sete: ¡siete\l"
+	.string "pruebas con Cristales Z como premio!\p"
+	.string "Si quieres participar, habla antes con\n"
+	.string "él. Está en Isla Prima, en la casa al\l"
+	.string "oeste del Centro Pokémon.$"
 
 SE_ZQ_Text_IlimaNotYet::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola! I'm Ilima, a Trial\n"
-	.string "Captain from Alola.\p"
-	.string "Professor Kukui is holding a Sevii\n"
-	.string "Islands challenge: Seven trials with\l"
-	.string "Z-Crystals as prizes!\p"
-	.string "If you want to take part, talk to\n"
-	.string "him first. He's on One Island, in\l"
-	.string "the house west of the Pokémon Center.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liam:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Alola! Soy Liam, Capitán de Alola.\p"
+	.string "El profesor Kukui ha organizado un\n"
+	.string "desafío en las Islas Sete: ¡siete\l"
+	.string "pruebas con Cristales Z como premio!\p"
+	.string "Si quieres participar, habla antes con\n"
+	.string "él. Está en Isla Prima, en la casa al\l"
+	.string "oeste del Centro Pokémon.$"
 
 SE_ZQ_Text_KiaweNotYet::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola. I'm Kiawe, a Trial\n"
-	.string "Captain from Alola.\p"
-	.string "Professor Kukui is holding a Sevii\n"
-	.string "Islands challenge: Seven trials with\l"
-	.string "Z-Crystals as prizes!\p"
-	.string "If you want to take part, talk to\n"
-	.string "him first. He's down in One Island\l"
-	.string "town, in the house west of the\l"
-	.string "Pokémon Center. Get your Z-Power\l"
-	.string "Ring there, then climb back up!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola. Soy Kiawe, Capitán de Alola.\p"
+	.string "El profesor Kukui ha organizado un\n"
+	.string "desafío en las Islas Sete: ¡siete\l"
+	.string "pruebas con Cristales Z como premio!\p"
+	.string "Si quieres participar, habla antes\n"
+	.string "con él. Está abajo, en el pueblo de\l"
+	.string "Isla Prima, en la casa al oeste del\l"
+	.string "Centro Pokémon. ¡Consigue allí tu\l"
+	.string "Superpulsera Z y vuelve a subir!$"
 
 SE_ZQ_Text_AlreadyHaveCrystal::
-	.string "This crystal was once lying on the\n"
-	.string "island… and you found it already?\p"
-	.string "Then take this instead!$"
+	.string "Este cristal estaba tirado en la isla…\n"
+	.string "¿y ya lo has encontrado?\p"
+	.string "¡Entonces, toma esto en su lugar!$"
 
 SE_ZQ_Text_PrizeNoRoom::
-	.string "Your Bag is full! Make some room and\n"
-	.string "come back for your prize.$"
+	.string "¡Tienes la Mochila llena!\n"
+	.string "Haz sitio y vuelve a por tu premio.$"
 
 SE_ZQ_Text_SophoclesIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're the Trainer doing the\n"
-	.string "trials? Great timing!\p"
-	.string "I built sensors for Burnet's study\n"
-	.string "and set three of them on the cape.\p"
-	.string "But one of them keeps sending crazy\n"
-	.string "numbers, and I can't tell which!\p"
-	.string "Will you take on my trial and help\n"
-	.string "me find out?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chrys:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Eres quien está haciendo las\n"
+	.string "pruebas? ¡En buen momento!\p"
+	.string "Hice unos sensores para el estudio de\n"
+	.string "Pimpinela y puse tres en el cabo.\p"
+	.string "Pero uno no deja de enviar números\n"
+	.string "absurdos, ¡y no sé cuál es!\p"
+	.string "¿Harás mi prueba y me ayudarás a\n"
+	.string "averiguarlo?$"
 
 SE_ZQ_Text_SophoclesTask::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thanks! The sensors are small\n"
-	.string "posts with red stickers.\p"
-	.string "One is west of the house up north,\n"
-	.string "one is in the grass on the west path,\l"
-	.string "and one is by the steps halfway up.\p"
-	.string "Check all three, then show the\n"
-	.string "readings to my cousin Molayne.\l"
-	.string "He's great at reading data!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chrys:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gracias! Los sensores son\n"
+	.string "postes pequeños con pegatinas rojas.\p"
+	.string "Uno está al oeste de la casa del norte,\n"
+	.string "otro en la hierba del camino del\l"
+	.string "oeste y otro junto a los escalones,\l"
+	.string "a media subida.\p"
+	.string "Mira los tres y enséñale las\n"
+	.string "lecturas a mi primo Denio.\l"
+	.string "¡Se le da genial leer datos!$"
 
 SE_ZQ_Text_SophoclesSensorsLeft::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Look for the red posts west\n"
-	.string "of the house, in the grass on the\l"
-	.string "west path and by the middle steps.\p"
-	.string "Check all three, then talk to\n"
-	.string "Molayne!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chrys:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Busca los postes rojos: al oeste\n"
+	.string "de la casa, en la hierba del camino del\l"
+	.string "oeste y junto a los escalones del medio.\p"
+	.string "¡Mira los tres y habla con Denio!$"
 
 SE_ZQ_Text_SophoclesAskMolayne::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You've got all three readings?\n"
-	.string "Show them to Molayne!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chrys:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Tienes las tres lecturas?\n"
+	.string "¡Enséñaselas a Denio!$"
 
 SE_ZQ_Text_SophoclesQuestion::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Molayne figured it out? So\n"
-	.string "the sensor isn't broken at all!\p"
-	.string "Then tell me: Which Pokémon was\n"
-	.string "behind the crazy numbers?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chrys:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Denio lo ha descubierto?\n"
+	.string "¡Así que el sensor no está roto!\p"
+	.string "Entonces, dime: ¿qué Pokémon causaba\n"
+	.string "los números absurdos?$"
 
 SE_ZQ_Text_MonTogedemaru::
 	.string "Togedemaru$"
@@ -2049,105 +2056,110 @@ SE_ZQ_Text_MonCharjabug::
 	.string "Charjabug$"
 
 SE_ZQ_Text_SophoclesRight::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Right! A Pom-Pom Oricorio,\n"
-	.string "dancing on my sensor!\p"
-	.string "They came for the flowers, and now\n"
-	.string "they live here. That's real data!\p"
-	.string "Okay… now the battle part of the\n"
-	.string "trial. My Electric types are ready!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chrys:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Correcto! ¡Un Oricorio Animado\n"
+	.string "que bailaba sobre mi sensor!\p"
+	.string "Vinieron por las flores y ahora viven\n"
+	.string "aquí. ¡Eso sí que son datos!\p"
+	.string "Vale… Ahora, la parte del combate.\n"
+	.string "¡Mis Pokémon Eléctricos están listos!$"
 
 SE_ZQ_Text_SophoclesDefeat::
-	.string "My calculations were off…$"
+	.string "Mis cálculos fallaron…$"
 
 SE_ZQ_Text_SophoclesCleared::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared my trial!\n"
-	.string "Here's your prize!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chrys:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Has superado mi prueba!\n"
+	.string "¡Aquí tienes tu premio!$"
 
 SE_ZQ_Text_SophoclesDone::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm adding an Oricorio filter\n"
-	.string "to my sensors. No more crazy numbers!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chrys:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Voy a añadir un filtro\n"
+	.string "de Oricorio a mis sensores.\l"
+	.string "¡Se acabaron los números absurdos!$"
 
 SE_ZQ_Text_SensorIdle::
-	.string "A small post with a sticker that\n"
-	.string "says “Sophocles”. It hums quietly.$"
+	.string "Un poste pequeño con una pegatina\n"
+	.string "que dice “Chrys”. Zumba bajito.$"
 
 SE_ZQ_Text_SensorNormal::
-	.string "You checked the sensor.\n"
-	.string "The readings look steady.$"
+	.string "Has mirado el sensor.\n"
+	.string "Las lecturas parecen estables.$"
 
 SE_ZQ_Text_SensorOdd::
-	.string "You checked the sensor.\n"
-	.string "The readings jump up and down!\p"
-	.string "There are bright feathers all\n"
-	.string "around the post…$"
+	.string "Has mirado el sensor.\n"
+	.string "¡Las lecturas suben y bajan sin parar!\p"
+	.string "Hay plumas de colores vivos alrededor\n"
+	.string "del poste…$"
 
 SE_ZQ_Text_MolayneHello::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Molayne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello. I'm Molayne, of Alola's\n"
-	.string "Elite Four.\p"
-	.string "My cousin Sophocles asked me to\n"
-	.string "help with his sensors. He's a\l"
-	.string "genius, but he worries a lot.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Denio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hola. Soy Denio, del Alto\n"
+	.string "Mando de Alola.\p"
+	.string "Mi primo Chrys me pidió\n"
+	.string "ayuda con sus sensores.\l"
+	.string "Es un genio, pero se preocupa mucho.$"
 
 SE_ZQ_Text_MolayneCheckThem::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Molayne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll need the readings of all\n"
-	.string "three sensors to tell what's wrong.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Denio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Necesitaré las lecturas de los\n"
+	.string "tres sensores para saber qué falla.$"
 
 SE_ZQ_Text_MolayneReading::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Molayne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Let's see… Two sensors read\n"
-	.string "steady. The one by the rocks jumps.\p"
-	.string "Jumps of static, bright feathers\n"
-	.string "and a field full of flowers…\p"
-	.string "An Electric Pokémon that dances\n"
-	.string "over flowers, from Alola.\p"
-	.string "The sensor works fine. A Pokémon\n"
-	.string "made this place its home!\p"
-	.string "Go tell Sophocles. He'll be relieved.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Denio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A ver…\n"
+	.string "Dos sensores dan lecturas estables.\l"
+	.string "El que está junto a las rocas da saltos.\p"
+	.string "Saltos de electricidad estática, plumas\n"
+	.string "de colores y un campo lleno de flores…\p"
+	.string "Un Pokémon Eléctrico de Alola que\n"
+	.string "baila sobre las flores.\p"
+	.string "El sensor funciona bien. ¡Un Pokémon\n"
+	.string "ha hecho de este sitio su hogar!\p"
+	.string "Ve a decírselo a Chrys.\n"
+	.string "Le quitarás un peso de encima.$"
 
 SE_ZQ_Text_MolayneTellSophocles::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Molayne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tell Sophocles what we found.\n"
-	.string "The battle part of the trial is his.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Denio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cuéntale a Chrys\n"
+	.string "lo que hemos descubierto.\l"
+	.string "La parte del combate es cosa suya.$"
 
 SE_ZQ_Text_MolayneOffer::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Molayne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thanks for helping my cousin.\p"
-	.string "His sensors gave me some ideas for\n"
-	.string "my own Steel types. Want to see\l"
-	.string "them in a battle?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Denio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gracias por ayudar a mi primo.\p"
+	.string "Sus sensores me han dado ideas\n"
+	.string "para mis Pokémon de Acero.\l"
+	.string "¿Quieres verlos en combate?$"
 
 SE_ZQ_Text_MolayneGo::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Molayne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then let's run the test!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Denio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pues hagamos la prueba!$"
 
 SE_ZQ_Text_MolayneDefeat::
-	.string "The data doesn't lie. You're strong.$"
+	.string "Los datos no mienten.\n"
+	.string "Tienes mucha fuerza.$"
 
 SE_ZQ_Text_MolayneAfter::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Molayne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Come back for another test\n"
-	.string "whenever you like.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Denio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vuelve cuando quieras para\n"
+	.string "otra prueba.$"
 
 SE_ZQ_Text_IlimaIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola! I'm Ilima, the Trial\n"
-	.string "Captain of Five Island.\p"
-	.string "My trial is a field study: A good\n"
-	.string "Trainer knows the Pokémon around\l"
-	.string "them.\p"
-	.string "Will you take it on?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liam:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Alola!\n"
+	.string "Soy Liam, Capitán en Isla Quinta.\p"
+	.string "Mi prueba es un estudio de campo:\n"
+	.string "un buen Entrenador conoce a los\l"
+	.string "Pokémon que lo rodean.\p"
+	.string "¿La aceptas?$"
 
 SE_ZQ_Text_IlimaTask::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Splendid! An Alolan Pokémon\n"
-	.string "has settled in the meadow east of\l"
-	.string "town. Which one is it?\p"
-	.string "The lady who looks after the meadow\n"
-	.string "lives in the west of town, near the\l"
-	.string "fisherman. Ask her!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liam:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Espléndido!\n"
+	.string "Un Pokémon de Alola se ha instalado en\l"
+	.string "el prado al este del pueblo. ¿Cuál es?\p"
+	.string "La señora que cuida del prado vive al\n"
+	.string "oeste del pueblo, cerca del pescador.\l"
+	.string "¡Pregúntale!$"
 
 SE_ZQ_Text_IlimaWaiting::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The lady who looks after the\n"
-	.string "meadow is in the west of town.\l"
-	.string "Ask her about the meadow!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liam:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} La señora que cuida del\n"
+	.string "prado está al oeste del pueblo.\l"
+	.string "¡Pregúntale por el prado!$"
 
 SE_ZQ_Text_IlimaQuestion::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You talked to her? Then tell\n"
-	.string "me: Which Pokémon settled in the\l"
-	.string "meadow?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liam:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Has hablado con ella?\n"
+	.string "Entonces, dime: ¿qué Pokémon se\l"
+	.string "instaló en el prado?$"
 
 SE_ZQ_Text_MonStufful::
 	.string "Stufful$"
@@ -2157,137 +2169,139 @@ SE_ZQ_Text_MonYungoos::
 	.string "Yungoos$"
 
 SE_ZQ_Text_IlimaRight::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Exactly! Rockruff, the puppy\n"
-	.string "with a rock collar.\p"
-	.string "Now let's see if you battle as well\n"
-	.string "as you observe!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liam:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Exacto! Rockruff, el perrito\n"
+	.string "con un collar de roca.\p"
+	.string "¡Ahora veamos si combates tan bien\n"
+	.string "como observas!$"
 
 SE_ZQ_Text_IlimaDefeat::
-	.string "Splendid! You truly are strong.$"
+	.string "¡Espléndido! Cuánta fuerza tienes.$"
 
 SE_ZQ_Text_IlimaCleared::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared my trial! I found\n"
-	.string "this crystal in Lost Cave.\l"
-	.string "It's yours!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liam:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Has superado mi prueba!\n"
+	.string "Encontré este cristal en la Cueva\l"
+	.string "Perdida. ¡Es tuyo!$"
 
 SE_ZQ_Text_IlimaDone::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm writing down all I learn\n"
-	.string "about this island. Splendid place!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liam:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Anoto todo lo que aprendo sobre\n"
+	.string "esta isla. ¡Qué lugar tan espléndido!$"
 
 SE_ZQ_Text_NeighborClue::
-	.string "The meadow? I walk there every day.\p"
-	.string "Some years ago, puppies with a rock\n"
-	.string "collar came from the harbor.\p"
-	.string "Now there's a whole pack! At dusk,\n"
-	.string "they all howl at the sky.$"
+	.string "¿El prado? Paseo por allí todos\n"
+	.string "los días.\p"
+	.string "Hace unos años llegaron desde el puerto\n"
+	.string "unos perritos con un collar de roca.\p"
+	.string "¡Ahora hay toda una manada!\n"
+	.string "Al anochecer, todos aúllan al cielo.$"
 
 SE_ZQ_Text_NeighborUsual::
-	.string "I look after the meadow east of\n"
-	.string "town. The Pokémon there are like\l"
-	.string "family to me.$"
+	.string "Cuido del prado al este del pueblo. Los\n"
+	.string "Pokémon de allí son como de la familia.$"
 
 SE_ZQ_Text_KiaweIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola. I'm Kiawe, a Trial\n"
-	.string "Captain, and a fire dancer.\p"
-	.string "The climb up here was part of the\n"
-	.string "trial. Now comes the trial of flames!\p"
-	.string "Will you take it on?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola. Soy Kiawe, Capitán y\n"
+	.string "bailarín del fuego.\p"
+	.string "La subida hasta aquí\n"
+	.string "era parte de la prueba.\l"
+	.string "¡Ahora llega la prueba de las llamas!\p"
+	.string "¿La aceptas?$"
 
 SE_ZQ_Text_KiaweDemo1::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Three fire vents smolder on this\n"
-	.string "summit. Watch the order, closely!\p"
-	.string "First, the vent by the rocks on\n"
-	.string "the left…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tres respiraderos de\n"
+	.string "fuego humean en esta cima.\l"
+	.string "¡Fíjate bien en el orden!\p"
+	.string "Primero, el que está junto a las\n"
+	.string "rocas de la izquierda…$"
 
 SE_ZQ_Text_KiaweDemo2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then, the one on the right…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Luego, el de la derecha…$"
 
 SE_ZQ_Text_KiaweDemo3::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} And last, the one in the middle!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Y por último, el del centro!$"
 
 SE_ZQ_Text_KiaweDemo4::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Left, right, middle. Light them\n"
-	.string "in that order, and the fire of the\l"
-	.string "mountain will answer you.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Izquierda, derecha, centro.\n"
+	.string "Enciéndelos en ese orden y el fuego\l"
+	.string "de la montaña te responderá.$"
 
 SE_ZQ_Text_KiaweAgain::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Shall I show you the order of\n"
-	.string "the vents again?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Te muestro otra vez el orden\n"
+	.string "de los respiraderos?$"
 
 SE_ZQ_Text_KiaweGoOn::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Light the three vents in the\n"
-	.string "right order. I'm watching!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Enciende los tres respiraderos\n"
+	.string "en el orden correcto. ¡Te estoy mirando!$"
 
 SE_ZQ_Text_KiaweOffer::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The whole summit is burning!\n"
-	.string "You've got the rhythm of fire.\p"
-	.string "Will you battle me now?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Toda la cima está ardiendo!\n"
+	.string "Llevas el ritmo del fuego.\p"
+	.string "¿Combates conmigo ahora?$"
 
 SE_ZQ_Text_KiaweRight::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then face the fire of my\n"
-	.string "own Pokémon!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Entonces enfréntate al fuego\n"
+	.string "de mis propios Pokémon!$"
 
 SE_ZQ_Text_KiaweDefeat::
-	.string "My flames… burned out.$"
+	.string "Mis llamas… se han consumido.$"
 
 SE_ZQ_Text_KiaweCleared::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You cleared my trial! This was\n"
-	.string "on the way up the mountain.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Has superado mi prueba!\n"
+	.string "Esto estaba en el camino que sube\l"
+	.string "a la montaña.$"
 
 SE_ZQ_Text_KiaweFoundOnTheWay::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You already cleared my trial,\n"
-	.string "right?\p"
-	.string "I found this on the way up the\n"
-	.string "mountain. Take it!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ya superaste mi prueba, ¿verdad?\p"
+	.string "Encontré esto subiendo la montaña.\n"
+	.string "¡Quédatelo!$"
 
 SE_ZQ_Text_KiaweDone::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} From up here, you can see all\n"
-	.string "of One Island. The fire of this\l"
-	.string "mountain keeps it warm.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Desde aquí se ve toda Isla Prima.\n"
+	.string "El fuego de esta montaña le da calor.$"
 
 SE_ZQ_Text_VentUsual::
-	.string "Hot air rises from a crack in\n"
-	.string "the rock.$"
+	.string "Sale aire caliente de una grieta\n"
+	.string "en la roca.$"
 
 SE_ZQ_Text_VentLit::
-	.string "Flames shoot up from the vent!$"
+	.string "¡Salen llamaradas del respiradero!$"
 
 SE_ZQ_Text_VentAllLit::
-	.string "Flames shoot up from the vent!\p"
-	.string "The three vents burn together.\n"
-	.string "Kiawe is waiting for you!$"
+	.string "¡Salen llamaradas del respiradero!\p"
+	.string "Los tres respiraderos arden a la vez.\n"
+	.string "¡Kiawe te espera!$"
 
 SE_ZQ_Text_VentWrong::
-	.string "The flames sputter and die out…\p"
-	.string "That wasn't the right order. Start\n"
-	.string "again from the first vent!$"
+	.string "Las llamas chisporrotean y se apagan…\p"
+	.string "Ese no era el orden correcto. ¡Vuelve a\n"
+	.string "empezar por el primer respiradero!$"
 
 SE_ZQ_Text_VentBurning::
-	.string "The vent is burning brightly.$"
+	.string "El respiradero arde con fuerza.$"
 
 SE_ZQ_Text_KahiliHello::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Kahili:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola. I'm Kahili, of Alola's\n"
-	.string "Elite Four.\p"
-	.string "I flew from island to island with\n"
-	.string "my bird Pokémon to get here.\p"
-	.string "The Pikipek here nest on the bridge\n"
-	.string "pillars. Back home, they use trees.\p"
-	.string "Birds always find a way to make a\n"
-	.string "new place their own.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Kahili:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola. Soy Kahili,\n"
+	.string "del Alto Mando de Alola.\p"
+	.string "He volado de isla en isla con mis\n"
+	.string "Pokémon ave para llegar aquí.\p"
+	.string "Los Pikipek de aquí anidan\n"
+	.string "en los pilares del puente.\l"
+	.string "En casa usan los árboles.\p"
+	.string "Las aves siempre encuentran la forma\n"
+	.string "de hacer suyo un lugar nuevo.$"
 
 SE_ZQ_Text_KahiliOffer::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Kahili:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Burnet told me about your\n"
-	.string "report. Would you battle me?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Kahili:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pimpinela me habló de tu informe.\n"
+	.string "¿Combatirías conmigo?$"
 
 SE_ZQ_Text_KahiliGo::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Kahili:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then let the wind decide!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Kahili:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Entonces, que decida el viento!$"
 
 SE_ZQ_Text_KahiliDefeat::
-	.string "A clean shot. Well played.$"
+	.string "Un golpe limpio. Bien jugado.$"
 
 SE_ZQ_Text_KahiliAfter::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Kahili:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll stay here a while longer.\n"
-	.string "Battle me again anytime.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Kahili:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me quedaré aquí un tiempo más.\n"
+	.string "Combate conmigo cuando quieras.$"
 
 SE_ZQ_Text_KahiliLater::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Kahili:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Another time, then.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Kahili:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} En otra ocasión, entonces.$"

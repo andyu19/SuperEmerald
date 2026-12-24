@@ -7,7 +7,7 @@ Route215_Access_EventScript_PtNpc1::
 	end
 
 Route215_Access_Text_PtNpc1::
-	.string "Some Psyduck used to block the way\n"
-	.string "to Celestic Town.\p"
-	.string "They've finally moved on, so I can\n"
-	.string "get going at last!$"
+	.string "Unos Psyduck cortaban el paso a\n"
+	.string "Pueblo Caelestis.\p"
+	.string "¡Por fin se han ido y puedo seguir\n"
+	.string "mi camino!$"

@@ -6,156 +6,151 @@ Route19_EventScript_RouteSign::
 	end
 
 Route19_Text_RichardIntro::
-	.string "I have to exercise and warm up\n"
-	.string "before going out for a swim.$"
+	.string "Tengo que hacer ejercicio y calentar\n"
+	.string "antes de ir a nadar.$"
 
 Route19_Text_RichardDefeat::
-	.string "All warmed up!$"
+	.string "¡Ya he calentado!$"
 
 Route19_Text_RichardPostBattle::
-	.string "Thanks, kid!\n"
-	.string "I'm ready for a swim.$"
+	.string "¡Gracias!\n"
+	.string "Ya puedo ir a nadar.$"
 
 Route19_Text_ReeceIntro::
-	.string "Wait! Slow down!\n"
-	.string "You'll have a heart attack!$"
+	.string "¡Espera! ¡Despacio!\n"
+	.string "¡Te va a dar algo!$"
 
 Route19_Text_ReeceDefeat::
-	.string "Ooh!\n"
-	.string "That's chilly!$"
+	.string "¡Uuuh!\n"
+	.string "¡Qué fría está!$"
 
 Route19_Text_ReecePostBattle::
-	.string "Watch out for Tentacool.\n"
-	.string "They sting so painfully.$"
+	.string "Cuidado con Tentacool.\n"
+	.string "Su picadura duele mucho.$"
 
 Route19_Text_MatthewIntro::
-	.string "I love swimming!\n"
-	.string "What about you?$"
+	.string "¡Me encanta nadar!\n"
+	.string "¿Y a ti?$"
 
 Route19_Text_MatthewDefeat::
-	.string "Belly flop!$"
+	.string "¡Planchazo!$"
 
 Route19_Text_MatthewPostBattle::
-	.string "I can beat even marine Pokémon\n"
-	.string "at swimming.$"
+	.string "Nadando gano hasta a los Pokémon\n"
+	.string "marinos.$"
 
 Route19_Text_DouglasIntro::
-	.string "What's beyond the horizon?$"
+	.string "¿Qué habrá más allá del horizonte?$"
 
 Route19_Text_DouglasDefeat::
-	.string "Glub!$"
+	.string "¡Glub!$"
 
 Route19_Text_DouglasPostBattle::
-	.string "I see a couple of islands over\n"
-	.string "yonder!$"
+	.string "¡Veo un par de islas a lo lejos!$"
 
 Route19_Text_DavidIntro::
-	.string "I tried diving for Pokémon, but it\n"
-	.string "was a no-go.$"
+	.string "Intenté bucear en busca de Pokémon,\n"
+	.string "pero no hubo manera.$"
 
 Route19_Text_DavidDefeat::
-	.string "Help!$"
+	.string "¡Socorro!$"
 
 Route19_Text_DavidPostBattle::
-	.string "I guess you have to fish for sea\n"
-	.string "Pokémon.$"
+	.string "Supongo que los Pokémon marinos hay\n"
+	.string "que pescarlos.$"
 
 Route19_Text_TonyIntro::
-	.string "I look at the sea to forget all\n"
-	.string "the bad things that happened.$"
+	.string "Miro el mar para olvidar todo lo malo\n"
+	.string "que me ha pasado.$"
 
 Route19_Text_TonyDefeat::
-	.string "Ooh!\n"
-	.string "Traumatic!$"
+	.string "¡Ay!\n"
+	.string "¡Qué trauma!$"
 
 Route19_Text_TonyPostBattle::
-	.string "I'm looking at the sea to forget\n"
-	.string "the bad thing that happened!$"
+	.string "¡Miro el mar para olvidar lo malo que\n"
+	.string "me acaba de pasar!$"
 
 Route19_Text_AnyaIntro::
-	.string "Oh, I just love your ride!\n"
-	.string "Can I have it if I win?$"
+	.string "¡Oh, me encanta tu montura!\n"
+	.string "¿Me la das si gano?$"
 
 Route19_Text_AnyaDefeat::
-	.string "Oh! I lost!$"
+	.string "¡Oh! ¡He perdido!$"
 
 Route19_Text_AnyaPostBattle::
-	.string "It's still a long way to go to\n"
-	.string "Seafoam Islands…\p"
-	.string "I want to go back to Fuchsia…$"
+	.string "Todavía falta mucho para las\n"
+	.string "Islas Espuma…\p"
+	.string "Quiero volver a Fucsia…$"
 
 Route19_Text_AliceIntro::
-	.string "Swimming's great!\n"
-	.string "Sunburns aren't!$"
+	.string "¡Nadar es genial!\n"
+	.string "¡Quemarse no!$"
 
 Route19_Text_AliceDefeat::
-	.string "Shocker!$"
+	.string "¡Qué impresión!$"
 
 Route19_Text_AlicePostBattle::
-	.string "My boyfriend wanted to swim to\n"
-	.string "Seafoam Islands.$"
+	.string "Mi novio quería ir nadando a las\n"
+	.string "Islas Espuma.$"
 
 Route19_Text_AxleIntro::
-	.string "Ahoy, there!\n"
-	.string "These waters are treacherous!$"
+	.string "¡Ah del barco!\n"
+	.string "¡Estas aguas son traicioneras!$"
 
 Route19_Text_AxleDefeat::
-	.string "Ooh!\n"
-	.string "Dangerous!$"
+	.string "¡Uuuh!\n"
+	.string "¡Qué peligro!$"
 
 Route19_Text_AxlePostBattle::
-	.string "M-my legs! They cramped up!\n"
+	.string "¡Mis p-piernas! ¡Me ha dado un calambre!\n"
 	.string "Glub, glub…$"
 
 Route19_Text_ConnieIntro::
-	.string "I swam here with my friends…\n"
-	.string "I'm tired…$"
+	.string "He venido nadando con mis amigas…\n"
+	.string "Qué cansancio…$"
 
 Route19_Text_ConnieDefeat::
-	.string "I'm exhausted…$"
+	.string "Estoy agotada…$"
 
 Route19_Text_ConniePostBattle::
-	.string "If I were to ride a Pokémon on\n"
-	.string "the sea, I'd like a Lapras.\p"
-	.string "Lapras is so big, I bet it\n"
-	.string "would keep me dry on water.$"
+	.string "Si fuera por el mar en un Pokémon,\n"
+	.string "querría un Lapras.\p"
+	.string "Es tan grande que seguro que ni\n"
+	.string "me mojaría.$"
 
 Route19_Text_RouteSign::
-	.string "SEA Route 19\n"
-	.string "Fuchsia City - Seafoam Islands$"
+	.string "Ruta marina 19\n"
+	.string "Ciudad Fucsia - Islas Espuma$"
 
 Route19_Text_LiaIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm looking after my brother.\n"
-	.string "He just became a trainer.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cuido de mi hermano.\n"
+	.string "Acaba de hacerse Entrenador.$"
 
 Route19_Text_LiaDefeat::
-	.string "Lia: That's no way to treat my\n"
-	.string "little brother!$"
+	.string "Lia: ¡Así no se trata a mi hermanito!$"
 
 Route19_Text_LiaPostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Do you have a younger\n"
-	.string "brother?\p"
-	.string "I hope you're teaching him all\n"
-	.string "sorts of things.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Tienes un hermano pequeño?\p"
+	.string "Espero que le enseñes muchas cosas.$"
 
 Route19_Text_LiaNotEnoughMons::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I want to battle together\n"
-	.string "with my little brother.\p"
-	.string "Don't you have two Pokémon?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Quiero luchar junto a mi hermanito.\p"
+	.string "¿No tienes dos Pokémon?$"
 
 Route19_Text_LucIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luc:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My big sis taught me how\n"
-	.string "to swim and train Pokémon.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luc:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi hermana mayor me enseñó a\n"
+	.string "nadar y a entrenar Pokémon.$"
 
 Route19_Text_LucDefeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luc:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, wow!\n"
-	.string "Someone tougher than my big sis!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luc:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh, vaya!\n"
+	.string "¡Más fuerza que mi hermana!$"
 
 Route19_Text_LucPostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luc:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My big sis is strong and nice.\n"
-	.string "I think she's awesome!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luc:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi hermana es fuerte y buena.\n"
+	.string "¡Es genial!$"
 
 Route19_Text_LucNotEnoughMons::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luc:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I don't want to if I can't\n"
-	.string "battle you with my big sis.\p"
-	.string "Don't you have two Pokémon?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luc:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si no es con mi hermana,\n"
+	.string "no quiero luchar.\p"
+	.string "¿No tienes dos Pokémon?$"

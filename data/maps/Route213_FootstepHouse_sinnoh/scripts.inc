@@ -11,12 +11,12 @@ Route213_FootstepHouse_EventScript_PtNpc1::
 	end
 
 Route213_FootstepHouse_Text_DrFootstepName:
-	.string "Dr. Footstep$"
+	.string "Dr. Huella$"
 
 Route213_FootstepHouse_Text_PtNpc1::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dr. Footstep:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Do you want to know the\n"
-	.string "feelings of your Pokémon?\p"
-	.string "Let your lead Pokémon walk in front\n"
-	.string "of me…\p"
-	.string "From its footprints, I can tell how\n"
-	.string "it feels about you!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dr. Huella:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Quieres saber qué\n"
+	.string "siente tu Pokémon?\p"
+	.string "Haz que el primero de tu equipo\n"
+	.string "camine delante de mí…\p"
+	.string "¡Por sus huellas sabré lo que\n"
+	.string "siente por ti!$"

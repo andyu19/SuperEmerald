@@ -7,40 +7,39 @@ EternaCity_UndergroundManHouse_EventScript_PtNpc1::
 	end
 
 EternaCity_UndergroundManHouse_Text_PtNpc1::
-	.string "The underground tunnels go\n"
-	.string "everywhere!\p"
-	.string "Grab your friends and let's play\n"
-	.string "together someday!$"
+	.string "¡Los túneles subterráneos llegan\n"
+	.string "a todas partes!\p"
+	.string "¡Algún día trae a tus amigos y\n"
+	.string "jugamos todos juntos!$"
 
 EternaCity_UndergroundManHouse_EventScript_PtNpc2::
 	msgbox EternaCity_UndergroundManHouse_Text_PtNpc2, MSGBOX_NPC
 	end
 
 EternaCity_UndergroundManHouse_Text_PtNpc2::
-	.string "We study the fossils found\n"
-	.string "underground.$"
+	.string "Estudiamos los fósiles que se\n"
+	.string "encuentran bajo tierra.$"
 
 EternaCity_UndergroundManHouse_EventScript_PtNpc3::
 	msgbox EternaCity_UndergroundManHouse_Text_PtNpc3, MSGBOX_NPC
 	end
 
 EternaCity_UndergroundManHouse_Text_PtNpc3::
-	.string "The UNDERGROUND is full of\n"
-	.string "treasure, if you know where to\l"
-	.string "dig.$"
+	.string "El SUBSUELO está lleno de tesoros,\n"
+	.string "si sabes dónde excavar.$"
 
 EternaCity_UndergroundManHouse_EventScript_PtNpc4::
 	msgbox EternaCity_UndergroundManHouse_Text_PtNpc4, MSGBOX_NPC
 	end
 
 EternaCity_UndergroundManHouse_Text_PtNpc4::
-	.string "All I ever unearth are Armor Fossils.\n"
-	.string "My buddy only digs up Skull Fossils.\p"
-	.string "I wonder why that happens?\p"
-	.string "It doesn't matter though. I can just\n"
-	.string "swap them with my buddy.\p"
-	.string "I simply let a Pokémon hold an Armor\n"
-	.string "Fossil and trade it to him.$"
+	.string "Solo desentierro Fósiles Coraza.\n"
+	.string "Mi amigo solo encuentra Fósiles Cráneo.\p"
+	.string "¿Por qué será?\p"
+	.string "Pero da igual.\n"
+	.string "Se los puedo cambiar a mi amigo.\p"
+	.string "Basta con darle un Fósil Coraza a un\n"
+	.string "Pokémon e intercambiarlo.$"
 
 EternaCity_UndergroundManHouse_EventScript_UndergroundMan::
 	goto EternaCity_UndergroundManHouse_EventScript_SNFossilGift
@@ -48,12 +47,12 @@ EternaCity_UndergroundManHouse_EventScript_UndergroundMan::
 	end
 
 EternaCity_UndergroundManHouse_Text_Man::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Underground Man:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hohoh! I've dug\n"
-	.string "tunnels under all of Sinnoh!\p"
-	.string "The UNDERGROUND is closed to\n"
-	.string "visitors for now, but come back\l"
-	.string "someday. There are treasures down\n"
-	.string "there!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hombre del Subsuelo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Jo, jo!\n"
+	.string "¡He excavado túneles por debajo\l"
+	.string "de todo Sinnoh!\p"
+	.string "Por ahora el SUBSUELO está cerrado\n"
+	.string "a las visitas, pero vuelve algún día.\l"
+	.string "¡Ahí abajo hay tesoros!$"
 
 EternaCity_UndergroundManHouse_EventScript_SNFossilGift_End::
 	release
@@ -86,27 +85,30 @@ EternaCity_UndergroundManHouse_EventScript_SNFossilGift::
 	goto EternaCity_UndergroundManHouse_EventScript_SNFossilGift_Fossil
 
 EternaCity_UndergroundManHouse_Text_SNSecretPower2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Underground Man:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The tunnels are too dangerous for\n"
-	.string "visitors right now, though.\p"
-	.string "But come and see me every day.\n"
-	.string "I find FOSSILS while digging!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hombre del Subsuelo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahora mismo los\n"
+	.string "túneles son demasiado peligrosos\l"
+	.string "para las visitas.\p"
+	.string "Pero ven a verme todos los días.\n"
+	.string "¡Al excavar encuentro FÓSILES!$"
 
 EternaCity_UndergroundManHouse_Text_SNSecretPower1::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Underground Man:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh! A new face!\n"
-	.string "I'm the UNDERGROUND MAN!\p"
-	.string "I've dug tunnels under all of Sinnoh!\p"
-	.string "SECRET BASES, you say? Ah, those are\n"
-	.string "a Hoenn thing. Here in Sinnoh, we\l"
-	.string "dig for treasure instead!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hombre del Subsuelo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh! ¡Una cara\n"
+	.string "nueva! ¡Soy el HOMBRE DEL SUBSUELO!\p"
+	.string "¡He excavado túneles por debajo\n"
+	.string "de todo Sinnoh!\p"
+	.string "¿BASES SECRETAS, dices?\n"
+	.string "Ah, eso es cosa de Hoenn. ¡En Sinnoh\l"
+	.string "excavamos en busca de tesoros!$"
 
 EternaCity_UndergroundManHouse_EventScript_SNFossilGift_T2::
-	.string "The scientist at the Oreburgh Mining\n"
-	.string "Museum can bring Fossils back to life!$"
+	.string "¡El científico del Museo Minero\n"
+	.string "de Pirita puede devolver la vida\l"
+	.string "a los Fósiles!$"
 
 EternaCity_UndergroundManHouse_EventScript_SNFossilGift_T1::
-	.string "Hey there! I dig underground every\n"
-	.string "day. Look what I found today! Here, you\l"
-	.string "can have it!$"
+	.string "¡Hola, hola! Excavo bajo tierra todos\n"
+	.string "los días. ¡Mira lo que he encontrado\l"
+	.string "hoy! ¡Toma, para ti!$"
 
 EternaCity_UndergroundManHouse_EventScript_SNFossilGift_Done::
 	msgbox EternaCity_UndergroundManHouse_EventScript_SNFossilGift_T3, MSGBOX_DEFAULT
@@ -114,5 +116,4 @@ EternaCity_UndergroundManHouse_EventScript_SNFossilGift_Done::
 	end
 
 EternaCity_UndergroundManHouse_EventScript_SNFossilGift_T3::
-	.string "I already gave you today's find. Come\n"
-	.string "back tomorrow!$"
+	.string "Ya te he dado lo de hoy. ¡Vuelve mañana!$"

@@ -3,10 +3,9 @@ OreburghCity_Gym_sinnoh_MapScripts::
 
 
 OreburghCity_Gym_Text_RoarkPost::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roark:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} In this region of Sinnoh, there are\n"
-	.string "seven other gym leaders.\p"
-	.string "I should warn you--they're a lot\n"
-	.string "tougher than I am!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} En la región de Sinnoh hay otros\n"
+	.string "siete Líderes de Gimnasio.\p"
+	.string "Te aviso: ¡son mucho más duros que yo!$"
 
 SE_S_OreburghCity_Gym_OreburghCity_Gym_EventScript_Roark::
 	msgbox OreburghCity_Gym_Text_RoarkPost, MSGBOX_NPC
@@ -18,16 +17,16 @@ OreburghCity_Gym_EventScript_Jonathon::
 	end
 
 OreburghCity_Gym_Text_JonathonPost::
-	.string "The path behind the rocks would have\n"
-	.string "kept you out of my sight, you know!$"
+	.string "¡Por el camino de detrás de las rocas\n"
+	.string "no te habría visto!$"
 
 OreburghCity_Gym_Text_JonathonDefeat::
-	.string "Now I understand why you decided to\n"
-	.string "battle with me.$"
+	.string "Ahora entiendo por qué decidiste\n"
+	.string "luchar conmigo.$"
 
 OreburghCity_Gym_Text_JonathonIntro::
-	.string "You came straight down the dig?\n"
-	.string "Then you're ready to battle!$"
+	.string "¿Has venido directamente por la\n"
+	.string "excavación? ¡Entonces quieres luchar!$"
 
 OreburghCity_Gym_EventScript_Darius::
 	trainerbattle_single TRAINER_TOMMY_SINNOH, OreburghCity_Gym_Text_DariusIntro, OreburghCity_Gym_Text_DariusDefeat
@@ -35,15 +34,14 @@ OreburghCity_Gym_EventScript_Darius::
 	end
 
 OreburghCity_Gym_Text_DariusPost::
-	.string "One day, I'm going to become a tough\n"
-	.string "trainer like you.$"
+	.string "Algún día tendré tanta fuerza como tú.$"
 
 OreburghCity_Gym_Text_DariusDefeat::
-	.string "Gggh… This is humiliating!$"
+	.string "Gggh… ¡Qué humillación!$"
 
 OreburghCity_Gym_Text_DariusIntro::
-	.string "Only those who want to win can\n"
-	.string "challenge a Pokémon gym!$"
+	.string "¡Solo quien quiere ganar puede desafiar\n"
+	.string "un Gimnasio Pokémon!$"
 
 OreburghCity_Gym_EventScript_Guide::
 	lock
@@ -55,40 +53,41 @@ OreburghCity_Gym_EventScript_Guide::
 	end
 
 OreburghCity_Gym_Text_SNGuideInfo::
-	.string "Let me tell you about this gym!\p"
-	.string "The gym leader is Roark, the\n"
-	.string "Rock-Loving Honor Student. He is also\l"
-	.string "the young boss of the Oreburgh Mine.\p"
-	.string "He uses Rock-type Pokémon like\n"
-	.string "Geodude, Onix and his partner\l"
-	.string "Cranidos.\p"
-	.string "Rock types are weak to Water, Grass,\n"
-	.string "Fighting, Ground and Steel moves!\p"
-	.string "This gym is a mine dig. Twice, the\n"
-	.string "rocks squeeze the tunnel into a gap,\l"
-	.string "and a trainer keeps watch over it.\p"
-	.string "Walk through the gap and you'll have\n"
-	.string "to battle.\p"
-	.string "But every rock pile hides a short way\n"
-	.string "around. Take it and you can reach\l"
-	.string "Roark without a fight. Your call!$"
+	.string "¡Deja que te hable de este Gimnasio!\p"
+	.string "El Líder es Roco, el alumno modelo que\n"
+	.string "adora las rocas. También es el joven\l"
+	.string "jefe de la Mina Pirita.\p"
+	.string "Usa Pokémon de tipo Roca como Geodude,\n"
+	.string "Onix y su compañero Cranidos.\p"
+	.string "¡El tipo Roca es débil contra los\n"
+	.string "movimientos de Agua, Planta, Lucha,\l"
+	.string "Tierra y Acero!\p"
+	.string "Este Gimnasio es una excavación.\n"
+	.string "En dos puntos las rocas estrechan el\l"
+	.string "túnel, y alguien vigila el paso.\p"
+	.string "Si cruzas por ahí, tendrás que luchar.\p"
+	.string "Pero cada montón de rocas esconde un\n"
+	.string "pequeño rodeo. Por él puedes llegar\l"
+	.string "hasta Roco sin luchar. ¡Tú decides!$"
 
 OreburghCity_Gym_Text_Guide::
-	.string "Howdy! How's it going, champion?\p"
-	.string "The gym leader is a user of Rock-type\n"
-	.string "Pokémon.\p"
-	.string "Well, listen. Rock-type Pokémon really\n"
-	.string "hate water, all right?\p"
-	.string "They're also weak to Grass-type moves.\p"
-	.string "Gee, they sure have weaknesses!\p"
-	.string "But don't think it will be easy.\p"
-	.string "You don't get to be a gym leader\n"
-	.string "without covering for weaknesses.\p"
-	.string "Going after a Rock-type Pokémon with\n"
-	.string "a Fire-type Pokémon won't be\p"
-	.string "easy, either.\p"
-	.string "That's all the advice I can give.\n"
-	.string "Thanks for listening!$"
+	.string "¡Muy buenas! ¿Cómo va todo,\n"
+	.string "leyenda de la Liga?\p"
+	.string "El Líder del Gimnasio usa Pokémon\n"
+	.string "de tipo Roca.\p"
+	.string "Escucha. Los Pokémon de tipo Roca\n"
+	.string "odian el agua, ¿vale?\p"
+	.string "También son débiles contra los\n"
+	.string "movimientos de tipo Planta.\p"
+	.string "¡Sí que tienen puntos débiles!\p"
+	.string "Pero no creas que será fácil.\p"
+	.string "Nadie llega a ser Líder sin cubrir\n"
+	.string "sus debilidades.\p"
+	.string "Y enfrentar un Pokémon de tipo Fuego\n"
+	.string "a uno de Roca tampoco\p"
+	.string "será fácil.\p"
+	.string "Eso es todo lo que puedo decirte.\n"
+	.string "¡Gracias por escucharme!$"
 
 OreburghCity_Gym_EventScript_GuideWon::
 	msgbox OreburghCity_Gym_Text_GuideWon, MSGBOX_DEFAULT
@@ -96,12 +95,11 @@ OreburghCity_Gym_EventScript_GuideWon::
 	end
 
 OreburghCity_Gym_Text_GuideWon::
-	.string "Oh! {PLAYER}! You've taken care of the\n"
-	.string "gym leader!\p"
-	.string "So, did my advice come in handy or\n"
-	.string "what?\p"
-	.string "If my advice was useful, it'd be great\n"
-	.string "if you'd become my fan!$"
+	.string "¡Oh! ¡{PLAYER}!\n"
+	.string "¡Te has ocupado del Líder del Gimnasio!\p"
+	.string "Qué, ¿te sirvió mi consejo o no?\p"
+	.string "Si te fue útil, ¡sería genial que te\n"
+	.string "hicieras fan mío!$"
 
 OreburghCity_Gym_EventScript_GymStatue::
 	lockall
@@ -111,10 +109,10 @@ OreburghCity_Gym_EventScript_GymStatue::
 	end
 
 OreburghCity_Gym_Text_GymStatue::
-	.string "Oreburgh City POKéMON GYM\n"
-	.string "Leader: Roark\p"
-	.string "Certified TRAINERS:\n"
-	.string "Barry, Lucas$"
+	.string "GIMNASIO POKéMON de Ciudad Pirita\n"
+	.string "Líder: Roco\p"
+	.string "ENTRENADORES certificados:\n"
+	.string "Israel, León$"
 
 OreburghCity_Gym_EventScript_GymStatuePostVictory::
 	msgbox OreburghCity_Gym_Text_GymStatuePlayerWon, MSGBOX_DEFAULT
@@ -122,7 +120,7 @@ OreburghCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 OreburghCity_Gym_Text_GymStatuePlayerWon::
-	.string "Oreburgh City POKéMON GYM\n"
-	.string "Leader: Roark\p"
-	.string "Certified TRAINERS:\n"
-	.string "Barry, Lucas, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Ciudad Pirita\n"
+	.string "Líder: Roco\p"
+	.string "ENTRENADORES certificados: Israel,\n"
+	.string "León, {PLAYER}$"

@@ -11,10 +11,9 @@ EcruteakCity_SageOffice1_OnTransition_End::
 
 
 EcruteakTinTowerEntrance_Text_WanderingSage::
-	.string "The Tin Tower ahead is a nine-\n"
-	.string "tier tower of divine beauty.\p"
-	.string "It soothes the soul of all who\n"
-	.string "see it.$"
+	.string "Ahí delante está la Torre Hojalata,\n"
+	.string "de nueve pisos y belleza divina.\p"
+	.string "Calma el alma de quien la contempla.$"
 
 SE_J_EcruteakCity_SageOffice1_hns_EcruteakCity_SageOffice2_EventScript_SageB::
 	msgbox EcruteakTinTowerEntrance_Text_WanderingSage, MSGBOX_NPC
@@ -29,14 +28,14 @@ EcruteakCity_SageOffice2_EventScript_SageC::
 	end
 
 EcruteakTinTowerEntrance_Text_Gramps::
-	.string "When the tower burned, both Pokémon\n"
-	.string "flew away. For generations, we have\l"
-	.string "kept watch for their return.$"
+	.string "Cuando ardió la torre, los dos\n"
+	.string "Pokémon se fueron volando. Llevamos\l"
+	.string "generaciones esperando su regreso.$"
 
 EcruteakTinTowerEntrance_Text_SageNoBadge::
-	.string "Tin Tower is off limits to the\n"
-	.string "unworthy. Sorry but you'll have\l"
-	.string "to leave.$"
+	.string "Quien no es digno no puede\n"
+	.string "entrar en la Torre Hojalata.\l"
+	.string "Lo siento, tienes que irte.$"
 
 SE_J_EcruteakCity_SageOffice1_hns_EcruteakCity_SageOffice2_EventScript_SageA::
 	goto_if_set FLAG_JOHTO_BADGE4_GET, EcruteakCity_SageOffice1_EventScript_Pass
@@ -48,14 +47,15 @@ EcruteakCity_SageOffice1_EventScript_Sign::
 	end
 
 EcruteakCity_SageOffice1_Text_Sign::
-	.string "The bell of tin rings clearly for\n"
-	.string "those under the tower's wing.$"
+	.string "La campana de hojalata suena clara\n"
+	.string "para quienes ampara la torre.$"
 
 EcruteakCity_SageOffice1_EventScript_Pass::
 	msgbox EcruteakTinTowerEntrance_Text_FogBadge, MSGBOX_NPC
 	end
 
 EcruteakTinTowerEntrance_Text_FogBadge::
-	.string "That FOGBADGE bears Morty's mark.\p"
-	.string "You may pass. Tread quietly as you\n"
-	.string "approach the tower.$"
+	.string "Esa MEDALLA NIEBLA lleva la marca\n"
+	.string "de Morti.\p"
+	.string "Puedes pasar.\n"
+	.string "Acércate a la torre en silencio.$"

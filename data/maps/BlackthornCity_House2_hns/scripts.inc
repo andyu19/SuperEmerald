@@ -12,8 +12,8 @@ BlackthornCity_House2_EventScript_Emy::
 	end
 
 BlackthornCity_House2_Text_MonYouTakeCare::
-	.string "Yay! I got myself {STR_VAR_1}!\p"
-	.string "{STR_VAR_2}, you take care!$"
+	.string "¡Yupi! ¡Ya tengo un {STR_VAR_1}!\p"
+	.string "¡Cuídate, {STR_VAR_2}!$"
 
 BlackthornCity_House2_EventScript_NotRequestedMon::
 	bufferspeciesname STR_VAR_1, VAR_0x8009
@@ -22,8 +22,9 @@ BlackthornCity_House2_EventScript_NotRequestedMon::
 	end
 
 BlackthornCity_House2_Text_ThisIsntAMon::
-	.string "Uh, no, I don't think so.\n"
-	.string "That isn't a {STR_VAR_1}.$"
+	.string "Eh, no, creo que no.\n"
+	.string "Eso no es un\l"
+	.string "{STR_VAR_1}.$"
 
 BlackthornCity_House2_EventScript_DeclineTrade::
 	msgbox BlackthornCity_House2_Text_YouWontTradeMe, MSGBOX_DEFAULT
@@ -31,13 +32,12 @@ BlackthornCity_House2_EventScript_DeclineTrade::
 	end
 
 BlackthornCity_House2_Text_YouWontTradeMe::
-	.string "You don't want to trade? Aww…$"
+	.string "¿No quieres cambiarlo? Jo…$"
 
 BlackthornCity_House2_Text_YouWillTradeWontYou::
-	.string "I collect Pokémon!\n"
-	.string "Do you have a {STR_VAR_1}?\p"
-	.string "Want to trade it for my\n"
-	.string "{STR_VAR_2}?$"
+	.string "¡Colecciono Pokémon!\n"
+	.string "¿Tienes un {STR_VAR_1}?\p"
+	.string "¿Me lo cambias por mi {STR_VAR_2}?$"
 
 BlackthornCity_House2_EventScript_TradeCompleted::
 	msgbox BlackthornCity_House2_Text_After, MSGBOX_DEFAULT
@@ -45,4 +45,4 @@ BlackthornCity_House2_EventScript_TradeCompleted::
 	end
 
 BlackthornCity_House2_Text_After::
-	.string "Hi, how's my old MR MIME doing?$"
+	.string "Hola, ¿qué tal está mi MR. MIME?$"

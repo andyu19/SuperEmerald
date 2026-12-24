@@ -15,11 +15,11 @@ VioletCity_PokemonCenter_EventScript_Gentleman::
 	end
 
 VioletCity_PokeCenter_Text_Gentleman::
-	.string "It was around three years ago.\p"
-	.string "Team Rocket was up to no good\n"
-	.string "with Pokémon.\p"
-	.string "But justice prevailed--a young\n"
-	.string "kid broke 'em up.$"
+	.string "Fue hace unos tres años.\p"
+	.string "El Team Rocket hacía de las suyas\n"
+	.string "con los Pokémon.\p"
+	.string "Pero se hizo justicia: un chico los\n"
+	.string "desarticuló.$"
 
 VioletCity_PokemonCenter_EventScript_Man::
 	lock
@@ -30,10 +30,10 @@ VioletCity_PokemonCenter_EventScript_Man::
 	end
 
 VioletCity_PokeCenter_Text_Youngster::
-	.string "Pokémon are smart. They won't\n"
-	.string "obey a trainer they don't respect.\p"
-	.string "Without the right gym badges,\n"
-	.string "they will just do as they please.$"
+	.string "Los Pokémon son listos.\n"
+	.string "No obedecen a quien no respetan.\p"
+	.string "Sin las Medallas adecuadas,\n"
+	.string "harán lo que les dé la gana.$"
 
 VioletCity_PokemonCenter_EVentScript_Kid::
 	lock
@@ -44,8 +44,8 @@ VioletCity_PokemonCenter_EVentScript_Kid::
 	end
 
 VioletCity_PokeCenter_Text_GameboyKid::
-	.string "A guy named Bill made the\n"
-	.string "Pokémon PC storage system.$"
+	.string "Un tal Bill creó el sistema de\n"
+	.string "almacenamiento de Pokémon del PC.$"
 
 VioletCity_PokemonCenter_Text_BookshelfWoman::
 	lock
@@ -56,5 +56,5 @@ VioletCity_PokemonCenter_Text_BookshelfWoman::
 	end
 
 VioletCity_PokeCenter_Text_BooksAreGreat::
-	.string "While my Pokémon are recovering\n"
-	.string "I love to read a good book.$"
+	.string "Mientras mis Pokémon se recuperan,\n"
+	.string "me encanta leer un buen libro.$"

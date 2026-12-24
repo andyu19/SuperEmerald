@@ -16,29 +16,29 @@ SilphCo_2F_EventScript_FloorSign::
 	end
 
 Text_ThunderWaveTeach::
-	.string "Welcome to Silph!\p"
-	.string "We work with all sorts of Pokémon\n"
-	.string "here. I teach moves in my spare time.\p"
-	.string "Would you like me to teach one of\n"
-	.string "yours THUNDER WAVE?$"
+	.string "¡Te doy la bienvenida a Silph!\p"
+	.string "Aquí trabajamos con\n"
+	.string "todo tipo de Pokémon.\l"
+	.string "En mis ratos libres enseño movimientos.\p"
+	.string "¿Quieres que le enseñe ONDA TRUENO\n"
+	.string "a uno de los tuyos?$"
 
 Text_ThunderWaveDeclined::
 	.string "Oh…\n"
-	.string "But THUNDER WAVE is convenient…$"
+	.string "Pero ONDA TRUENO es muy útil…$"
 
 Text_ThunderWaveWhichMon::
-	.string "Which Pokémon should I teach\n"
-	.string "THUNDER WAVE?$"
+	.string "¿A qué Pokémon le enseño\n"
+	.string "ONDA TRUENO?$"
 
 Text_ThunderWaveTaught::
-	.string "THUNDER WAVE causes paralysis in\n"
-	.string "the target Pokémon.\p"
-	.string "A paralyzed Pokémon may be unable\n"
-	.string "to move in battle.\p"
-	.string "It's an ELECTRIC-type move, so it\n"
-	.string "won't work on some Pokémon.$"
+	.string "ONDA TRUENO paraliza al objetivo.\p"
+	.string "Un Pokémon paralizado a veces no\n"
+	.string "puede moverse en combate.\p"
+	.string "Es un movimiento de tipo ELÉCTRICO, así\n"
+	.string "que con algunos Pokémon no funciona.$"
 
 SilphCo_2F_Text_FloorSign::
-	.string "Silph Co. Head Office\n"
-	.string "2F$"
+	.string "Sede central de Silph S.A.\n"
+	.string "2P$"
 

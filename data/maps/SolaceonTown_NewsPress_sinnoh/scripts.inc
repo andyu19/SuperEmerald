@@ -40,9 +40,9 @@ SolaceonTown_NewsPress_EventScript_SNEditor_Great1::
 	goto SolaceonTown_NewsPress_EventScript_SNEditor_Scale
 
 SolaceonTown_NewsPress_EventScript_SNEditor_Great::
-	.string "Oh! That's a fine {STR_VAR_1}! This will\n"
-	.string "make a great front page! Here, a little\l"
-	.string "reward!$"
+	.string "¡Oh! ¡Qué buen {STR_VAR_1}!\n"
+	.string "¡Será una gran portada!\l"
+	.string "¡Toma, una pequeña recompensa!$"
 
 SolaceonTown_NewsPress_EventScript_SNEditor_Wait::
 	msgbox SolaceonTown_NewsPress_EventScript_SNEditor_WaitT, MSGBOX_DEFAULT
@@ -50,14 +50,14 @@ SolaceonTown_NewsPress_EventScript_SNEditor_Wait::
 	end
 
 SolaceonTown_NewsPress_EventScript_SNEditor_WaitT::
-	.string "Bring me a {STR_VAR_1} today, please!\n"
-	.string "I'll make it worth your while!$"
+	.string "¡Tráeme hoy un {STR_VAR_1}, por favor!\n"
+	.string "¡Haré que te merezca la pena!$"
 
 SolaceonTown_NewsPress_EventScript_SNEditor_Ask::
-	.string "I'm the editor of the Sinnoh Now\n"
-	.string "newspaper! For today's edition, I need\l"
-	.string "a photo of a {STR_VAR_1}.\p"
-	.string "If you have one with you, show it to me!$"
+	.string "¡Soy el director del periódico Sinnoh\n"
+	.string "Hoy! Para la edición de hoy necesito\l"
+	.string "una foto de un {STR_VAR_1}.\p"
+	.string "Si llevas uno, ¡enséñamelo!$"
 
 SolaceonTown_NewsPress_EventScript_SNEditor_Done::
 	msgbox SolaceonTown_NewsPress_EventScript_SNEditor_DoneT, MSGBOX_DEFAULT
@@ -65,8 +65,8 @@ SolaceonTown_NewsPress_EventScript_SNEditor_Done::
 	end
 
 SolaceonTown_NewsPress_EventScript_SNEditor_DoneT::
-	.string "Today's edition is already printed!\n"
-	.string "Come back tomorrow!$"
+	.string "¡La edición de hoy ya está impresa!\n"
+	.string "¡Vuelve mañana!$"
 
 SolaceonTown_NewsPress_EventScript_PtNpc2::
 	lock
@@ -76,6 +76,6 @@ SolaceonTown_NewsPress_EventScript_PtNpc2::
 	end
 
 SolaceonTown_NewsPress_Text_PtNpc2_0::
-	.string "The Sinnoh region's newspaper is tiny,\n"
-	.string "but it has many fans.\p"
-	.string "That newspaper is printed right here!$"
+	.string "El periódico de la región de Sinnoh es\n"
+	.string "diminuto, pero tiene muchos fans.\p"
+	.string "¡Y se imprime aquí mismo!$"

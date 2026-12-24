@@ -632,167 +632,159 @@ DewfordTown_EventScript_PhraseNotTrendyEnough::
 	end
 
 DewfordTown_Text_TinyIslandCommunity:
-	.string "Dewford is a tiny island community.\p"
-	.string "My grandpa says that long ago, ships\n"
-	.string "from a faraway place called Alola\l"
-	.string "stopped at islands like ours.\p"
-	.string "They sailed on to the Sevii Islands,\n"
-	.string "near Kanto. Some never came back!$"
+	.string "Azuliza es una pequeña comunidad\n"
+	.string "isleña.\p"
+	.string "Mi abuelo dice que hace mucho,\n"
+	.string "barcos de un lugar lejano llamado Alola\l"
+	.string "hacían escala en islas como la nuestra.\p"
+	.string "Luego seguían hasta las\n"
+	.string "Islas Sete, cerca de Kanto.\l"
+	.string "¡Algunos nunca volvieron!$"
 
 DewfordTown_Text_TownSign:
-	.string "Dewford Town\n"
-	.string "“A tiny island in the blue sea.”$"
+	.string "Pueblo Azuliza\n"
+	.string "“Islita en el mar azul.”$"
 
 DewfordTown_Text_GymSign:
-	.string "Dewford Town POKéMON GYM\n"
-	.string "Leader: Brawly\l"
-	.string "“A big wave in fighting!”$"
+	.string "GIMNASIO POKéMON de Pueblo Azuliza\n"
+	.string "Líder: Marcial\l"
+	.string "“¡Una gran ola de lucha!”$"
 
 DewfordTown_Text_HallSign:
-	.string "Dewford HALL\n"
-	.string "“Everyone's information exchange!”$"
+	.string "SALÓN de Azuliza\n"
+	.string "“¡Intercambio de noticias!”$"
 
 Route104_Text_LandedInDewfordDeliverLetter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahoy!\n"
-	.string "We've hit land in Dewford.\p"
-	.string "I suppose you're off to deliver that\n"
-	.string "LETTER to, who was it now, Steven!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah del barco!\n"
+	.string "Hemos llegado a Azuliza.\p"
+	.string "Supongo que vas a entregar esa CARTA\n"
+	.string "a… ¿quién era? ¡Ah, sí, a Máximo!$"
 
 DewfordTown_Text_SetSailBackToPetalburg:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Have you delivered your\n"
-	.string "LETTER?\p"
-	.string "Or were you meaning to sail back to\n"
-	.string "Petalburg?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Has entregado tu CARTA?\p"
+	.string "¿O querías volver a Petalia?$"
 
 DewfordTown_Text_PetalburgWereSettingSail2:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Petalburg it is, then!\p"
-	.string "Anchors aweigh!\n"
-	.string "Peeko, we're setting sail, my darling!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pues a Petalia!\p"
+	.string "¡Leven anclas!\n"
+	.string "¡Peeko, zarpamos, querida!$"
 
 DewfordTown_Text_GoDeliverIllBeWaiting:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then you go on and deliver\n"
-	.string "the LETTER. I'll be waiting.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Entonces ve a entregar\n"
+	.string "la CARTA. Aquí te espero.$"
 
 DewfordTown_Text_BrineyLandedInDewford:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahoy!\n"
-	.string "We've hit land in Dewford!\p"
-	.string "You just go on and tell me whenever\n"
-	.string "you want to set sail again!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah del barco!\n"
+	.string "¡Hemos llegado a Azuliza!\p"
+	.string "¡Avísame cuando quieras volver\n"
+	.string "a zarpar!$"
 
 DewfordTown_Text_WhereAreWeBound:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahoy!\n"
-	.string "For you, I'll go out to sea anytime!\p"
-	.string "Now, my friend, where are we bound?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah del barco!\n"
+	.string "¡Por ti me hago a la mar cuando sea!\p"
+	.string "Y bien, ¿adónde vamos?$"
 
 DewfordTown_Text_PetalburgWereSettingSail:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Petalburg, is it?\p"
-	.string "Anchors aweigh!\n"
-	.string "Peeko, we're setting sail, my darling!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿A Petalia, dices?\p"
+	.string "¡Leven anclas!\n"
+	.string "¡Peeko, zarpamos, querida!$"
 
 DewfordTown_Text_SlateportWereSettingSail:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Slateport, is it?\p"
-	.string "Anchors aweigh!\n"
-	.string "Peeko, we're setting sail, my darling!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿A Portual, dices?\p"
+	.string "¡Leven anclas!\n"
+	.string "¡Peeko, zarpamos, querida!$"
 
 DewfordTown_Text_JustTellMeWhenYouNeedToSetSail:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You just tell me whenever\n"
-	.string "you need to set sail again!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Avísame cuando quieras\n"
+	.string "volver a zarpar!$"
 
 DewfordTown_Text_GettingItchToFish:
-	.string "This is a renowned fishing spot.\n"
-	.string "Are you getting the itch to fish?$"
+	.string "Este es un lugar de pesca famoso.\n"
+	.string "¿No te entran ganas de pescar?$"
 
 DewfordTown_Text_GiveYouOneOfMyRods:
-	.string "I hear you, and I like what\n"
-	.string "you're saying!\p"
-	.string "I'll give you one of my fishing RODS.$"
+	.string "¡Así me gusta!\n"
+	.string "¡Eso es lo que quería oír!\p"
+	.string "Te daré una de mis CAÑAS de pescar.$"
 
 DewfordTown_Text_ThrowInFishingAdvice:
-	.string "And, as an added bonus, I'll even throw\n"
-	.string "in a little fishing advice!\p"
-	.string "First, you want to face the water,\n"
-	.string "then use the Rod.\p"
-	.string "Focus your mind…\n"
-	.string "If you get a bite, pull on the Rod.\p"
-	.string "Sometimes you can snag something\n"
-	.string "immediately, but with bigger catches,\l"
-	.string "you need to time the pulls on your Rod\l"
-	.string "to haul them in.$"
+	.string "¡Y, de regalo, te daré también un\n"
+	.string "consejo de pesca!\p"
+	.string "Primero, ponte de cara al agua y\n"
+	.string "usa la caña.\p"
+	.string "Concéntrate… Si pican, tira de la caña.\p"
+	.string "A veces sacas algo enseguida,\n"
+	.string "pero con las piezas grandes tienes que\l"
+	.string "calcular bien cuándo tirar de la caña.$"
 
 DewfordTown_Text_ThatsTooBadThen:
-	.string "Oh, is that so?\n"
-	.string "That's too bad, then.$"
+	.string "Ah, ¿no? Bueno, qué se le va a hacer.$"
 
 DewfordTown_Text_HowsYourFishing:
-	.string "Yo!\n"
-	.string "How's your fishing?$"
+	.string "¡Eh! ¿Qué tal la pesca?$"
 
 DewfordTown_Text_GreatHaulInSomeBigOnes:
-	.string "Is that right! That's great!\n"
-	.string "Haul in some big ones!$"
+	.string "¿En serio? ¡Genial!\n"
+	.string "¡A por las piezas grandes!$"
 
 DewfordTown_Text_FishingAdvice:
-	.string "Oh, hey, don't get down on yourself!\n"
-	.string "I'll give you a little fishing advice.\p"
-	.string "First, you want to face the water,\n"
-	.string "then use the Rod.\p"
-	.string "Focus your mind…\n"
-	.string "If you get a bite, pull the Rod.\p"
-	.string "Sometimes you can snag something\n"
-	.string "immediately, but with bigger catches,\l"
-	.string "you need to time the pulls on your Rod\l"
-	.string "to haul them in.$"
+	.string "¡Eh, no te desanimes!\n"
+	.string "Te daré un consejo de pesca.\p"
+	.string "Primero, ponte de cara al agua y\n"
+	.string "usa la caña.\p"
+	.string "Concéntrate… Si pican, tira de la caña.\p"
+	.string "A veces sacas algo enseguida,\n"
+	.string "pero con las piezas grandes tienes que\l"
+	.string "calcular bien cuándo tirar de la caña.$"
 
 DewfordTown_Text_XIsTheBiggestHappeningThingRight:
-	.string "I like what's hip, happening, and trendy.\n"
-	.string "I'm always checking it out.\p"
-	.string "Listen, have you heard about this new\n"
+	.string "Me gusta lo que está de moda, lo que\n"
+	.string "se lleva. Siempre estoy al día.\p"
+	.string "Oye, ¿has oído hablar de lo nuevo,\n"
 	.string "“{STR_VAR_1}”?\p"
-	.string "That's right!\n"
-	.string "Of course you know!\p"
-	.string "I mean, sheesh,\n"
+	.string "¡Eso es! ¡Claro que lo conoces!\p"
+	.string "O sea, vamos,\n"
 	.string "“{STR_VAR_1}”…\l"
-	.string "It's the hottest thing in cool!\p"
-	.string "Wherever you're from,\n"
+	.string "¡Es lo más de lo más!\p"
+	.string "Vengas de donde vengas,\n"
 	.string "“{STR_VAR_1}”\l"
-	.string "is the biggest happening thing, right?$"
+	.string "es lo que más se lleva, ¿verdad?$"
 
 DewfordTown_Text_TellMeWhatsNewAndIn:
-	.string "Hunh?\n"
-	.string "It's not the hip and happening thing?\p"
-	.string "Well, hey, you have to tell me,\n"
-	.string "what's new and what's “in”?$"
+	.string "¿Eh? ¿Que no es lo que más se lleva?\p"
+	.string "Bueno, pues tienes que contármelo:\n"
+	.string "¿qué es lo nuevo, lo que está de moda?$"
 
 DewfordTown_Text_OfCourseIKnowAboutThat:
-	.string "Hunh?\n"
-	.string "“{STR_VAR_2}”?\p"
+	.string "¿Eh?\n"
+	.string "¿“{STR_VAR_2}”?\p"
 	.string "… …\p"
-	.string "…Uh… Yeah! That's right!\n"
-	.string "Yeah, I knew that! Knew it all along!\p"
-	.string "Of course I know about that!\n"
-	.string "“{STR_VAR_2},” right?\p"
-	.string "Yeah, that's it, it's there!\n"
-	.string "Isn't “{STR_VAR_2}”\l"
-	.string "the coolest, or what?\p"
-	.string "It's the hippest thing in hip.\n"
-	.string "You think I'd not know about it?\p"
+	.string "… Eh… ¡Sí! ¡Eso es!\n"
+	.string "¡Sí, ya lo sabía! ¡Desde siempre!\p"
+	.string "¡Claro que lo conozco!\n"
+	.string "“{STR_VAR_2}”, ¿verdad?\p"
+	.string "¡Sí, eso es! ¿A que\n"
+	.string "“{STR_VAR_2}”\l"
+	.string "es lo más guay?\p"
+	.string "Es lo último de lo último.\n"
+	.string "¿Crees que no lo iba a conocer?\p"
 	.string "“{STR_VAR_1}”…\n"
-	.string "It's, like, so five minutes ago.\p"
-	.string "Now, “{STR_VAR_2}” is\n"
-	.string "what's vital and in tune with the times!$"
+	.string "Eso ya está pasadísimo.\p"
+	.string "Ahora lo que se lleva es\n"
+	.string "“{STR_VAR_2}”.$"
 
 DewfordTown_Text_XHuhIThinkYIsCool:
-	.string "Hmm…\n"
-	.string "“{STR_VAR_2},” huh?\p"
-	.string "But personally, I think\n"
+	.string "Mmm…\n"
+	.string "“{STR_VAR_2}”, ¿eh?\p"
+	.string "Pero yo creo que\n"
 	.string "“{STR_VAR_1}”\l"
-	.string "is what's real in cool.$"
+	.string "es lo verdaderamente guay.$"
 
 DewfordTown_Text_HearOfAnyTrendsComeShareWithMe:
-	.string "Well, if you hear of any happening new\n"
-	.string "trends, come share them with me, okay?$"
+	.string "Bueno, si te enteras de alguna moda\n"
+	.string "nueva, ven a contármela, ¿vale?$"
 
 DewfordTown_Text_YeahDefinitionOfInRightNow:
-	.string "Yeah, absolutely right!\p"
-	.string "“{STR_VAR_1}” is the\n"
-	.string "definition of “in” right now.$"
+	.string "¡Sí, exacto!\p"
+	.string "“{STR_VAR_1}” es\n"
+	.string "ahora mismo lo que está de moda.$"

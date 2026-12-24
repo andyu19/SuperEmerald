@@ -18,14 +18,15 @@ SurvivalArea_House2_EventScript_PtNpc1_ExplainFacade::
 	end
 
 SurvivalArea_House2_Text_PtNpc1_1::
-	.string "Facade's a good move for your Pokémon\n"
-	.string "to have.\p"
-	.string "Your opponent will think twice about\n"
-	.string "poisoning or paralyzing your Pokémon.$"
+	.string "Fachada es un buen movimiento\n"
+	.string "para tu Pokémon.\p"
+	.string "Tu rival se lo pensará dos veces antes\n"
+	.string "de envenenarlo o paralizarlo.$"
 
 SurvivalArea_House2_Text_PtNpc1_0::
-	.string "There's a move that doubles in power if\n"
-	.string "the Pokémon using it is poisoned,\p"
-	.string "paralyzed, or burned.\p"
-	.string "I've got the Technical Machine for it\n"
-	.string "right here. You want it?$"
+	.string "Hay un movimiento que duplica\n"
+	.string "su potencia si el Pokémon está\l"
+	.string "envenenado,\p"
+	.string "paralizado o quemado.\p"
+	.string "Tengo aquí mismo la Máquina Técnica.\n"
+	.string "¿La quieres?$"

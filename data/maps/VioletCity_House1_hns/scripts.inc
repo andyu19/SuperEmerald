@@ -11,14 +11,15 @@ VioletCity_House1_EventScript_Kyle::
 	end
 
 VioletCity_House1_Text_PokefanM::
-	.string "A Pokémon you get in a trade\n"
-	.string "grows quickly.\p"
-	.string "But if you don't have the right\n"
-	.string "gym badge, they may disobey you.$"
+	.string "Un Pokémon recibido en un intercambio\n"
+	.string "crece deprisa.\p"
+	.string "Pero, sin la Medalla adecuada,\n"
+	.string "quizá no te obedezca.$"
 
 VioletCity_House1_Text_ThisIsntAMon::
-	.string "Uh, no, I don't think so.\n"
-	.string "That isn't a {STR_VAR_1}.$"
+	.string "Eh, no, creo que no.\n"
+	.string "Eso no es un\l"
+	.string "{STR_VAR_1}.$"
 
 SE_J_VioletCity_House1_hns_VioletCity_House1_EventScript_Rudy::
 	msgbox VioletCity_House1_Text_ThisIsntAMon, MSGBOX_NPC

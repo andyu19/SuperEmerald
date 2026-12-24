@@ -49,10 +49,9 @@ GoldenrodDeptStore2_EventScript_Gent::
 	end
 
 GoldenrodDeptStore_Text_2FGentleman::
-    .string "This DEPT.STORE makes me realize\n"
-    .string "that Goldenrod is a big city.\p"
-    .string "The selection here is unmatched\n"
-    .string "anywhere else.$"
+    .string "Con este CENTRO COMERCIAL me doy\n"
+    .string "cuenta de lo grande que es Trigal.\p"
+    .string "En ningún sitio hay tanto donde elegir.$"
 
 GoldenrodDeptStore2_EventScript_Youngster::
 	lock
@@ -63,10 +62,9 @@ GoldenrodDeptStore2_EventScript_Youngster::
 	end
 
 GoldenrodDeptStore_Text_2FYoungster::
-    .string "A PokéNav can store lots of phone\n"
-    .string "numbers.\p"
-    .string "It's hard to decide which numbers\n"
-    .string "to keep.$"
+    .string "En el PokéNav caben muchos números\n"
+    .string "de teléfono.\p"
+    .string "Cuesta decidir cuáles guardar.$"
 
 GoldenrodDeptStore2_EventScript_CooltrainerF::
 	lock
@@ -77,8 +75,8 @@ GoldenrodDeptStore2_EventScript_CooltrainerF::
 	end
 
 GoldenrodDeptStore_Text_2FCooltrainerF::
-    .string "I got my Abra at the Game Corner.\p"
-    .string "Now it's my best partner.$"
+    .string "Conseguí mi Abra en el Casino.\p"
+    .string "Ahora es mi mejor compañero.$"
 
 GoldenrodDeptStore2_EventScript_Sign::
 	lock
@@ -89,8 +87,8 @@ GoldenrodDeptStore2_EventScript_Sign::
 	end
 
 GoldenrodDeptStore_Text_2FDirectory::
-    .string "Your Travel Companion\p"
-    .string "2F TRAINER'S MARKET$"
+    .string "Su compañero de viaje\p"
+    .string "2P MERCADO DEL ENTRENADOR$"
 
 SE_J_GoldenrodCity_DepartmentStore_2F_hns_GoldenrodDeptStore_EventScript_VendingMachine::
 	goto LilycoveCity_DepartmentStoreRooftop_EventScript_VendingMachine

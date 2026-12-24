@@ -30,18 +30,19 @@ FourIsland_Mart_EventScript_Camper::
 	end
 
 FourIsland_Mart_Text_LoreleiGrewUpOnThisIsland::
-	.string "We've had a great and powerful\n"
-	.string "trainer grow up on this island.\p"
-	.string "I bet even you'd know her. It's\n"
-	.string "Lorelei, who was in the Elite Four!\p"
-	.string "When Lorelei was just a tyke,\n"
-	.string "I taught her about Pokémon.$"
+	.string "En esta isla creció una Entrenadora\n"
+	.string "muy poderosa.\p"
+	.string "Seguro que la conoces. ¡Es Lorelei,\n"
+	.string "la que estuvo en el Alto Mando!\p"
+	.string "Cuando era pequeñita, yo le enseñé\n"
+	.string "cosas sobre los Pokémon.$"
 
 FourIsland_Mart_Text_IcefallCaveIsFrigid::
-	.string "The Sevii Islands are in a warm\n"
-	.string "region overall.\p"
-	.string "But there is one exception you\n"
-	.string "need to know about.\p"
-	.string "The Icefall Cave is frigid because\n"
-	.string "of the Pokémon that live in it.$"
+	.string "Las Islas Sete están en una zona\n"
+	.string "cálida.\p"
+	.string "Pero hay una excepción que debes\n"
+	.string "conocer.\p"
+	.string "En la Cueva Helada hace un frío\n"
+	.string "tremendo por los Pokémon que\l"
+	.string "viven allí.$"
 

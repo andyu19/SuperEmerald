@@ -63,11 +63,10 @@ PalPark_EventScript_MoltresGalar::
 	end
 
 PalPark_Text_Ranger:
-	.string "Welcome to the Pal Park!\p"
-	.string "Different Pokémon live in each area:\n"
-	.string "The FIELD, the FOREST, the LAKE…\p"
-	.string "and up the stairs, the HIGHLANDS.\p"
-	.string "They say three strange birds from\n"
-	.string "Galar have made the park their home.\l"
-	.string "One in the FIELD, one in the FOREST\l"
-	.string "and one on the HIGHLANDS.$"
+	.string "¡Este es el Parque Compi!\p"
+	.string "En cada zona viven Pokémon distintos:\n"
+	.string "la PRADERA, el BOSQUE, el LAGO…\p"
+	.string "y, subiendo las escaleras, las ALTURAS.\p"
+	.string "Dicen que tres extrañas aves de Galar\n"
+	.string "viven en el parque. Una en la PRADERA,\l"
+	.string "otra en el BOSQUE y otra en las ALTURAS.$"

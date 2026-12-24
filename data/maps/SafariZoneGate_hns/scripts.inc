@@ -12,7 +12,7 @@ SafariZoneGate_EventScript_Silent::
 
 SafariZone_Text_SilentNPC::
 	.string "………………\p"
-	.string "(I am not a talker.)$"
+	.string "(No soy de muchas palabras).$"
 
 SE_J_SafariZoneGate_hns_SafariZoneGate_EventScript_IncenseClerk::
 	msgbox gText_HowMayIServeYou, MSGBOX_NPC
@@ -42,8 +42,9 @@ SafariZoneGate_Pokemart_VitaminGuru::
 	end
 
 SafariZoneGate_Text_VitaminGuruSellWhatYouNeed::
-	.string "I'm the ENERGY GURU! I'll go for it and\n"
-	.string "sell you what you need!$"
+	.string "¡Soy el GURÚ DE LA ENERGÍA!\n"
+	.string "¡Me esforzaré para venderte lo\l"
+	.string "que necesitas!$"
 
 SafariZoneGate_EventScript_SlowpokeLady::
 	lock
@@ -54,10 +55,10 @@ SafariZoneGate_EventScript_SlowpokeLady::
 	end
 
 SafariZone_Text_SlowpokeFan::
-	.string "There are many Pokémon to choose from,\n"
-	.string "but nothing beats the cuteness of\l"
-	.string "Slowpoke.\p"
-	.string "People often say that I look like one!$"
+	.string "Hay muchos Pokémon para elegir, pero\n"
+	.string "nada supera lo mono que es Slowpoke.\p"
+	.string "¡La gente suele decir que me\n"
+	.string "parezco a uno!$"
 
 SafariZoneGate_EventScript_WorkerM::
 	lock
@@ -68,10 +69,9 @@ SafariZoneGate_EventScript_WorkerM::
 	end
 
 SafariZone_Text_ForeignFeeling::
-	.string "Safari Zone…\n"
-	.string "It makes me feel like I am in a\l"
-	.string "foreign country.\p"
-	.string "It brings up a strange feeling.$"
+	.string "La Zona Safari… Me hace sentir como\n"
+	.string "si estuviera en otro país.\p"
+	.string "Me da una sensación extraña.$"
 
 SafariZoneGate_EventScript_Girl::
 	lock
@@ -82,8 +82,8 @@ SafariZoneGate_EventScript_Girl::
 	end
 
 SafariZone_Text_FirstCatch::
-	.string "I have always wanted to catch my first\n"
-	.string "Pokémon at the Safari Zone.$"
+	.string "Siempre he querido atrapar mi primer\n"
+	.string "Pokémon en la Zona Safari.$"
 
 SafariZoneGate_EventScript_Kangaskhan::
 	lock
@@ -107,6 +107,7 @@ SafariZoneGate_EventScript_Engineer::
 	end
 
 SafariZone_Text_JigglypuffTrainer::
-	.string "This Safari Zone is great!\n"
-	.string "I just kept going after Pokémon!\p"
-	.string "That made my Jigglypuff upset though.$"
+	.string "¡Esta Zona Safari es genial!\n"
+	.string "¡No paraba de perseguir Pokémon!\p"
+	.string "Aunque eso hizo enfadar a mi\n"
+	.string "Jigglypuff.$"

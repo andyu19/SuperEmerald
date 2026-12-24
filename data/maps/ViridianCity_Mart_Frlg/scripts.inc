@@ -84,28 +84,28 @@ ViridianCity_Mart_EventScript_Youngster::
 	end
 
 ViridianCity_Mart_Text_YouCameFromPallet::
-	.string "Hey!\n"
-	.string "You came from Pallet Town?$"
+	.string "¡Eh!\n"
+	.string "¿Vienes de Pueblo Paleta?$"
 
 ViridianCity_Mart_Text_TakeThisToProfOak::
-	.string "You know Prof. Oak, right?\p"
-	.string "His order came in.\n"
-	.string "Can I get you to take it to him?$"
+	.string "Conoces al Prof. Oak, ¿verdad?\p"
+	.string "Ha llegado su pedido.\n"
+	.string "¿Se lo puedes llevar?$"
 
 ViridianCity_Mart_Text_ReceivedOaksParcelFromClerk::
-	.string "{PLAYER} received Oak's PARCEL\n"
-	.string "from the Pokémon MART clerk.$"
+	.string "{PLAYER} recibió el PAQUETE de Oak\n"
+	.string "del empleado de la TIENDA Pokémon.$"
 
 ViridianCity_Mart_Text_SayHiToOakForMe::
-	.string "Okay, thanks! Please say hi to\n"
-	.string "Prof. Oak for me, too.$"
+	.string "¡Vale, gracias! Y saluda al\n"
+	.string "Prof. Oak de mi parte.$"
 
 ViridianCity_Mart_Text_ShopDoesGoodBusinessInAntidotes::
-	.string "This shop does good business in\n"
-	.string "ANTIDOTES, I've heard.$"
+	.string "Dicen que en esta tienda se venden\n"
+	.string "muchos ANTÍDOTOS.$"
 
 ViridianCity_Mart_Text_GotToBuySomePotions::
-	.string "I've got to buy some POTIONS.\p"
-	.string "You never know when your Pokémon\n"
-	.string "will need quick healing.$"
+	.string "Tengo que comprar POCIONES.\p"
+	.string "Nunca se sabe cuándo habrá que curar\n"
+	.string "deprisa a un Pokémon.$"
 

@@ -76,46 +76,46 @@ SilphCo_6F_EventScript_FloorSign::
 	end
 
 SilphCo_6F_Text_RocketsTookOverBuilding::
-	.string "The ROCKETS came and took over\n"
-	.string "the building!$"
+	.string "¡Los ROCKET vinieron y tomaron\n"
+	.string "el edificio!$"
 
 SilphCo_6F_Text_BetterGetBackToWork::
-	.string "Well, better get back to work.$"
+	.string "Bueno, mejor vuelvo al trabajo.$"
 
 SilphCo_6F_Text_HelpMePlease::
-	.string "Oh dear, oh dear.\n"
-	.string "Help me, please!$"
+	.string "Ay, madre, ay, madre.\n"
+	.string "¡Ayúdame, por favor!$"
 
 SilphCo_6F_Text_WeGotEngaged::
-	.string "We got engaged.\n"
-	.string "Heheh!$"
+	.string "Nos hemos prometido.\n"
+	.string "¡Ji, ji!$"
 
 SilphCo_6F_Text_ThatManIsSuchACoward::
-	.string "That man next to me…\n"
-	.string "He's such a coward!$"
+	.string "El hombre que tengo al lado…\n"
+	.string "¡Es un cobarde!$"
 
 SilphCo_6F_Text_NeedsMeToLookAfterHim::
-	.string "He's so helpless, he needed\n"
-	.string "someone like me to look after him.$"
+	.string "Es tan inútil que necesitaba a alguien\n"
+	.string "como yo que lo cuidara.$"
 
 SilphCo_6F_Text_RocketsTryingToConquerWorld::
-	.string "Team Rocket is trying to conquer\n"
-	.string "the world with Pokémon.$"
+	.string "El Team Rocket intenta conquistar\n"
+	.string "el mundo con los Pokémon.$"
 
 SilphCo_6F_Text_ResearchResumed::
-	.string "We had to stop our research during\n"
-	.string "the occupation.\p"
-	.string "It feels good to be working again.$"
+	.string "Tuvimos que parar la investigación\n"
+	.string "durante la ocupación.\p"
+	.string "Da gusto volver a trabajar.$"
 
 SilphCo_6F_Text_TargetedSilphForOurMonProducts::
-	.string "They must have targeted Silph for\n"
-	.string "our Pokémon products.$"
+	.string "Seguro que fueron a por Silph por\n"
+	.string "nuestros productos Pokémon.$"
 
 SilphCo_6F_Text_ComeWorkForSilphWhenYoureOlder::
-	.string "Come work for Silph when you\n"
-	.string "get older.$"
+	.string "Ven a trabajar a Silph cuando\n"
+	.string "seas mayor.$"
 
 SilphCo_6F_Text_FloorSign::
-	.string "Silph Co. Head Office\n"
-	.string "6F$"
+	.string "Sede central de Silph S.A.\n"
+	.string "6P$"
 

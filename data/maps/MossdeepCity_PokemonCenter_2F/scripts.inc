@@ -23,7 +23,7 @@ MossdeepCity_PokemonCenter_2F_EventScript_Woman5::
 	end
 
 MossdeepCity_PokemonCenter_2F_Text_Woman5:
-	.string "If I win a whole lot of link battles\n"
-	.string "and show everyone how good I am,\l"
-	.string "I might get a fan following!$"
+	.string "¡Si gano un montón de combates por\n"
+	.string "conexión y demuestro a todo el mundo\l"
+	.string "lo buena que soy, quizá tenga fans!$"
 

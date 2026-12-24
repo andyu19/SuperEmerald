@@ -33,16 +33,16 @@ VermilionCity_Mart_Items::
 	end
 
 VermilionCity_Mart_Text_TeamRocketAreWickedPeople::
-	.string "There are wicked people who will use\n"
-	.string "Pokémon for criminal acts.\p"
-	.string "Team Rocket trafficked in rare\n"
-	.string "Pokémon, for example.\p"
-	.string "They also abandoned Pokémon that\n"
-	.string "they considered useless.\p"
-	.string "That's the sort of horrid people\n"
-	.string "they were, Team Rocket.$"
+	.string "Hay gente malvada que usa a los\n"
+	.string "Pokémon para delinquir.\p"
+	.string "El Team Rocket traficaba con Pokémon\n"
+	.string "raros, por ejemplo.\p"
+	.string "Y abandonaba a los que consideraba\n"
+	.string "inútiles.\p"
+	.string "Así de horribles eran los del\n"
+	.string "Team Rocket.$"
 
 VermilionCity_Mart_Text_MonsGoodOrBadDependingOnTrainer::
-	.string "I think Pokémon can be good or\n"
-	.string "bad. It depends on the trainer.$"
+	.string "Creo que los Pokémon pueden ser buenos\n"
+	.string "o malos. Depende del Entrenador.$"
 

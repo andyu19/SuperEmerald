@@ -25,16 +25,16 @@ SlateportCity_PokemonCenter_1F_EventScript_Woman::
 	end
 
 SlateportCity_PokemonCenter_1F_Text_RaiseDifferentTypesOfPokemon:
-	.string "Want a tip for battling?\p"
-	.string "I'd say it's raising different kinds\n"
-	.string "of Pokémon in a balanced manner.\p"
-	.string "It's no good to make just one\n"
-	.string "Pokémon strong.\p"
-	.string "If it has a type disadvantage,\n"
-	.string "it might not stand a chance.$"
+	.string "¿Quieres un consejo para combatir?\p"
+	.string "Yo diría que es criar distintos tipos\n"
+	.string "de Pokémon de forma equilibrada.\p"
+	.string "No sirve de nada hacer fuerte a\n"
+	.string "un solo Pokémon.\p"
+	.string "Si tiene desventaja de tipo,\n"
+	.string "puede que no tenga ninguna posibilidad.$"
 
 SlateportCity_PokemonCenter_1F_Text_TradedMonWithFriend:
-	.string "I trade Pokémon with my friends.\p"
-	.string "If a traded Pokémon is holding an\n"
-	.string "item, it makes me twice as happy!$"
+	.string "Intercambio Pokémon con mis amigos.\p"
+	.string "¡Si el Pokémon que recibo lleva un\n"
+	.string "objeto, me hace el doble de ilusión!$"
 

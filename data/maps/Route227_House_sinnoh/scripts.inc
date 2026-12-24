@@ -13,11 +13,10 @@ Route227_House_EventScript_PtNpc1::
 	end
 
 Route227_House_Text_Rested::
-	.string "There! Your Pokémon look full of\n"
-	.string "energy again. Take care out there!$"
+	.string "¡Ya está! Tus Pokémon vuelven a estar\n"
+	.string "llenos de energía. ¡Cuídate!$"
 
 Route227_House_Text_PtNpc1::
-	.string "Oh, dear, are your Pokémon feeling\n"
-	.string "tired?\p"
-	.string "You should rest up. Yes, good idea!\n"
-	.string "Rest up here!$"
+	.string "Oh, vaya, ¿están cansados tus Pokémon?\p"
+	.string "Deberías descansar. ¡Sí, buena idea!\n"
+	.string "¡Descansa aquí!$"

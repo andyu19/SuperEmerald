@@ -7,18 +7,18 @@ AmitySquare_EventScript_PtNpc1::
 	end
 
 AmitySquare_Text_PtNpc1::
-	.string "Your Pokémon looks quite pleased\n"
-	.string "following you around.\p"
-	.string "It really is adorable!$"
+	.string "Se nota que tu Pokémon está contento\n"
+	.string "de ir contigo.\p"
+	.string "¡Es adorable de verdad!$"
 
 AmitySquare_EventScript_PtNpc2::
 	msgbox AmitySquare_Text_PtNpc2, MSGBOX_NPC
 	end
 
 AmitySquare_Text_PtNpc2::
-	.string "Your Pokémon looks quite pleased\n"
-	.string "following you around.\p"
-	.string "It really is adorable!$"
+	.string "Se nota que tu Pokémon está contento\n"
+	.string "de ir contigo.\p"
+	.string "¡Es adorable de verdad!$"
 
 AmitySquare_EventScript_PtNpc3::
 	lock
@@ -28,8 +28,8 @@ AmitySquare_EventScript_PtNpc3::
 	end
 
 AmitySquare_Text_PtNpc3_0::
-	.string "These ruins are from a long, long time\n"
-	.string "ago.$"
+	.string "Estas ruinas son de hace muchísimo\n"
+	.string "tiempo.$"
 
 AmitySquare_EventScript_PtNpc4::
 	lock
@@ -40,7 +40,7 @@ AmitySquare_EventScript_PtNpc4::
 	end
 
 AmitySquare_Text_PtNpc4_0::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Drifloon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Foon!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Drifloon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Fluun!$"
 
 AmitySquare_EventScript_PtNpc5::
 	lock
@@ -50,7 +50,7 @@ AmitySquare_EventScript_PtNpc5::
 	end
 
 AmitySquare_Text_PtNpc5_0::
-	.string "Happiny appears to be drowsy.$"
+	.string "Parece que Happiny tiene sueño.$"
 
 AmitySquare_EventScript_PtNpc6::
 	lock
@@ -60,10 +60,10 @@ AmitySquare_EventScript_PtNpc6::
 	end
 
 AmitySquare_Text_PtNpc6_0::
-	.string "I come here with my Happiny every\n"
-	.string "single day!\p"
-	.string "I can let it run free without any\n"
-	.string "worries at all.$"
+	.string "¡Vengo aquí con mi Happiny todos\n"
+	.string "los días!\p"
+	.string "Puedo dejarlo correr a sus anchas\n"
+	.string "sin preocuparme de nada.$"
 
 AmitySquare_EventScript_PtNpc7::
 	lock
@@ -73,11 +73,11 @@ AmitySquare_EventScript_PtNpc7::
 	end
 
 AmitySquare_Text_PtNpc7_0::
-	.string "Ooh, I just can't believe it! I'm so\n"
-	.string "overjoyed with my Pikachu!\p"
-	.string "Wherever I go, my Pikachu follows me\n"
-	.string "without hesitation!\p"
-	.string "Ahaha! It's just the two of us! Woohoo!$"
+	.string "¡Oh, no me lo puedo creer!\n"
+	.string "¡Mi Pikachu me hace tan feliz!\p"
+	.string "Vaya donde vaya, ¡mi Pikachu me\n"
+	.string "sigue sin dudarlo!\p"
+	.string "¡Ja, ja, ja! ¡Solo él y yo! ¡Yujuuu!$"
 
 AmitySquare_EventScript_PtNpc8::
 	lock
@@ -88,7 +88,7 @@ AmitySquare_EventScript_PtNpc8::
 	end
 
 AmitySquare_Text_PtNpc8_0::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikka pika!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pikka pika!$"
 
 AmitySquare_EventScript_PtNpc9::
 	lock
@@ -98,8 +98,8 @@ AmitySquare_EventScript_PtNpc9::
 	end
 
 AmitySquare_Text_PtNpc9_0::
-	.string "You should talk to your Pokémon. It\n"
-	.string "can occasionally find things.$"
+	.string "Deberías hablar con tu Pokémon.\n"
+	.string "A veces encuentra cosas.$"
 
 AmitySquare_EventScript_PtNpc10::
 	lock
@@ -110,8 +110,8 @@ AmitySquare_EventScript_PtNpc10::
 	end
 
 AmitySquare_Text_PtNpc10_0::
-	.string "There is something shiny in Clefairy's\n"
-	.string "hands…$"
+	.string "Clefairy tiene algo brillante en\n"
+	.string "las manos…$"
 
 AmitySquare_EventScript_SNDailyGift::
 	lock
@@ -150,8 +150,9 @@ AmitySquare_EventScript_SNDailyGift_B0::
 	goto AmitySquare_EventScript_SNDailyGift_Set
 
 AmitySquare_EventScript_SNDailyGift_Hello::
-	.string "My Pokémon keeps finding things on our\n"
-	.string "walks! Here, you can have today's find!$"
+	.string "¡Mi Pokémon siempre encuentra\n"
+	.string "cosas en nuestros paseos!\l"
+	.string "¡Toma, te doy lo de hoy!$"
 
 AmitySquare_EventScript_SNDailyGift_Done::
 	msgbox AmitySquare_EventScript_SNDailyGift_DoneT, MSGBOX_DEFAULT
@@ -159,5 +160,5 @@ AmitySquare_EventScript_SNDailyGift_Done::
 	end
 
 AmitySquare_EventScript_SNDailyGift_DoneT::
-	.string "Come back tomorrow! My Pokémon might\n"
-	.string "find something else!$"
+	.string "¡Vuelve mañana!\n"
+	.string "¡Quizá mi Pokémon encuentre otra cosa!$"

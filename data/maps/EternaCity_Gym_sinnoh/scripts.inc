@@ -33,22 +33,22 @@ EternaCity_Gym_EventScript_GardenerDefeatedEnd::
 	end
 
 EternaCity_Gym_Text_GateOpened::
-	.string "Creak…\p"
-	.string "The garden gate north of the\n"
-	.string "clearing swung open!$"
+	.string "Ñiiic…\p"
+	.string "¡La verja del jardín, al norte del claro,\n"
+	.string "se ha abierto!$"
 
 EternaCity_Gym_EventScript_GardenNotice::
 	msgbox EternaCity_Gym_Text_GardenNotice, MSGBOX_SIGN
 	end
 
 EternaCity_Gym_Text_GardenNotice::
-	.string "GARDEN NOTICE\p"
-	.string "Defeat all three gardeners to open\n"
-	.string "the gate to Gardenia's garden.\p"
-	.string "From the main junction, take the\n"
-	.string "west and east paths to find two.\p"
-	.string "For the third, look west of the\n"
-	.string "path near the entrance.$"
+	.string "AVISO DEL JARDÍN\p"
+	.string "Vence a los tres jardineros para abrir\n"
+	.string "la verja del jardín de Gardenia.\p"
+	.string "Desde el cruce principal, sigue los\n"
+	.string "caminos oeste y este para dar con dos.\p"
+	.string "El tercero está al oeste del camino,\n"
+	.string "cerca de la entrada.$"
 
 
 EternaCity_Gym_EventScript_Caroline::
@@ -57,14 +57,14 @@ EternaCity_Gym_EventScript_Caroline::
 	end
 
 EternaCity_Gym_Text_CarolinePost::
-	.string "Gardenia loves GRASS-type Pokémon\n"
-	.string "more than anything.$"
+	.string "A Gardenia le gustan los Pokémon de\n"
+	.string "tipo PLANTA más que nada.$"
 
 EternaCity_Gym_Text_CarolineDefeat::
-	.string "My petals fell…$"
+	.string "Han caído mis pétalos…$"
 
 EternaCity_Gym_Text_CarolineIntro::
-	.string "Welcome! Without further ado, let's go!$"
+	.string "¡Hola! Sin más preámbulos, ¡vamos allá!$"
 
 EternaCity_Gym_EventScript_Jenna::
 	trainerbattle_single TRAINER_OWEN_SINNOH, EternaCity_Gym_Text_JennaIntro, EternaCity_Gym_Text_JennaDefeat, EternaCity_Gym_EventScript_GardenerDefeated
@@ -72,16 +72,16 @@ EternaCity_Gym_EventScript_Jenna::
 	end
 
 EternaCity_Gym_Text_JennaPost::
-	.string "FIRE and FLYING moves are strong\n"
-	.string "against GRASS Pokémon.$"
+	.string "Los movimientos de FUEGO y VOLADOR son\n"
+	.string "fuertes contra los Pokémon de PLANTA.$"
 
 EternaCity_Gym_Text_JennaDefeat::
-	.string "Wilted…$"
+	.string "Me he marchitado…$"
 
 EternaCity_Gym_Text_JennaIntro::
-	.string "My Grass-type Pokémon can dole out\n"
-	.string "some serious special attacks…\p"
-	.string "I won't let you win…easily!$"
+	.string "Mis Pokémon de tipo Planta tienen\n"
+	.string "ataques especiales temibles…\p"
+	.string "¡No te dejaré ganar… fácilmente!$"
 
 EternaCity_Gym_EventScript_Angela::
 	trainerbattle_single TRAINER_WARREN_SINNOH, EternaCity_Gym_Text_AngelaIntro, EternaCity_Gym_Text_AngelaDefeat, EternaCity_Gym_EventScript_GardenerDefeated
@@ -89,15 +89,15 @@ EternaCity_Gym_EventScript_Angela::
 	end
 
 EternaCity_Gym_Text_AngelaPost::
-	.string "Gardenia's Roserade is her\n"
-	.string "strongest Pokémon.$"
+	.string "El Pokémon más fuerte de Gardenia\n"
+	.string "es Roserade.$"
 
 EternaCity_Gym_Text_AngelaDefeat::
-	.string "You're really strong!$"
+	.string "¡Qué fuerza tienes!$"
 
 EternaCity_Gym_Text_AngelaIntro::
-	.string "You can't win when you're distracted by\n"
-	.string "the lovely aromas of Pokémon!$"
+	.string "¡No puedes ganar si te distrae el\n"
+	.string "delicioso aroma de los Pokémon!$"
 
 EternaCity_Gym_EventScript_Gardenia::
 	goto_if_set FLAG_SYS_GAME_CLEAR, EternaCity_Gym_EventScript_SNRematch
@@ -108,10 +108,10 @@ EternaCity_Gym_EventScript_Gardenia::
 	end
 
 EternaCity_Gym_Text_GardeniaPost::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yup! If there's one thing I can tell\n"
-	.string "about you, it's this!\p"
-	.string "You and your Pokémon are gonna get\n"
-	.string "even tougher, and I mean seriously!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sí!\n"
+	.string "¡Si algo tengo claro de ti, es esto!\p"
+	.string "¡Tú y tus Pokémon se van a hacer aún\n"
+	.string "más fuertes, y lo digo en serio!$"
 
 EternaCity_Gym_EventScript_GiveTM::
 	msgbox EternaCity_Gym_Text_GiveTM, MSGBOX_DEFAULT
@@ -123,18 +123,18 @@ EternaCity_Gym_EventScript_GiveTM::
 	end
 
 EternaCity_Gym_Text_TMInfo::
-	.string "That TM86 contains the move GRASS\n"
-	.string "KNOT.\p"
-	.string "It's one of my favorite moves.\p"
-	.string "The heavier the foe, the more damage\n"
-	.string "this move will cause.$"
+	.string "Esa MT86 contiene el movimiento\n"
+	.string "HIERBA LAZO.\p"
+	.string "Es uno de mis favoritos.\p"
+	.string "Cuanto más pesado sea el rival,\n"
+	.string "más daño hará.$"
 
 EternaCity_Gym_Text_GiveTM::
-	.string "With the Forest badge, your Pokémon\n"
-	.string "can use the hidden move CUT outside\p"
-	.string "of battle.\p"
-	.string "I've also got something else. It's a\n"
-	.string "gift from me!$"
+	.string "Con la Medalla Bosque, tus Pokémon\n"
+	.string "pueden usar el movimiento oculto\l"
+	.string "CORTE fuera\p"
+	.string "de combate.\p"
+	.string "Y tengo algo más. ¡Es un regalo mío!$"
 
 EternaCity_Gym_EventScript_GardeniaDefeated::
 	message EternaCity_Gym_Text_ReceivedBadge
@@ -146,29 +146,29 @@ EternaCity_Gym_EventScript_GardeniaDefeated::
 	end
 
 EternaCity_Gym_Text_ReceivedBadge::
-	.string "{PLAYER} received the Forest badge\n"
-	.string "from Gardenia!$"
+	.string "¡{PLAYER} recibió la Medalla Bosque\n"
+	.string "de Gardenia!$"
 
 EternaCity_Gym_Text_GardeniaDefeat::
-	.string "I might've said it before, but you're\n"
-	.string "really tough!\p"
-	.string "Wasn't it hard for you to raise your\n"
-	.string "Pokémon to be so good?\p"
-	.string "I guess that's a measure of how much\n"
-	.string "you love your Pokémon.\p"
-	.string "In recognition of that, I proudly grant\n"
-	.string "you this!$"
+	.string "Quizá ya te lo dije, ¡pero tienes\n"
+	.string "mucha fuerza!\p"
+	.string "¿No fue difícil criar tan bien a\n"
+	.string "tus Pokémon?\p"
+	.string "Supongo que eso muestra cuánto\n"
+	.string "los quieres.\p"
+	.string "En reconocimiento, ¡te entrego\n"
+	.string "esto con orgullo!$"
 
 EternaCity_Gym_Text_GardeniaIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You kept me waiting!\p"
-	.string "I'm Eterna's gym leader, Gardenia, the\n"
-	.string "Grass-type master!\p"
-	.string "When I first saw you, I was convinced\n"
-	.string "you'd find your way to me.\p"
-	.string "My hunch was right on the money. You\n"
-	.string "have a winning aura about you.\p"
-	.string "So, anyway, this will be fun. Let's have\n"
-	.string "our battle!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Me has hecho esperar!\p"
+	.string "¡Soy Gardenia, la Líder de Vetusta,\n"
+	.string "la maestra del tipo Planta!\p"
+	.string "La primera vez que te vi, tuve claro\n"
+	.string "que acabarías viniendo a verme.\p"
+	.string "Mi corazonada dio en el clavo.\n"
+	.string "Tienes un aura ganadora.\p"
+	.string "En fin, será divertido.\n"
+	.string "¡Empecemos el combate!$"
 
 EternaCity_Gym_EventScript_SNRematch::
 	lock
@@ -183,14 +183,15 @@ EternaCity_Gym_EventScript_SNRematch::
 	end
 
 EternaCity_Gym_EventScript_SNRematch_After::
-	.string "That was a great battle! Come back\n"
-	.string "anytime for another match!$"
+	.string "¡Ha sido un gran combate!\n"
+	.string "¡Vuelve cuando quieras la revancha!$"
 
 EternaCity_Gym_EventScript_SNRematch_Defeat::
-	.string "Amazing… You really are the CHAMPION!$"
+	.string "Increíble… ¡De verdad ganaste la LIGA!$"
 
 EternaCity_Gym_EventScript_SNRematch_Go::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then I won't hold back this time!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Entonces esta vez no\n"
+	.string "me contendré!$"
 
 EternaCity_Gym_EventScript_SNRematch_No::
 	msgbox EternaCity_Gym_EventScript_SNRematch_NoT, MSGBOX_DEFAULT
@@ -198,14 +199,14 @@ EternaCity_Gym_EventScript_SNRematch_No::
 	end
 
 EternaCity_Gym_EventScript_SNRematch_NoT::
-	.string "Come back whenever you're ready!$"
+	.string "¡Vuelve cuando quieras!$"
 
 EternaCity_Gym_EventScript_SNRematch_Ask::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You became the champion!\n"
-	.string "Welcome back!\p"
-	.string "I've been training even harder since\n"
-	.string "our last battle.\p"
-	.string "Will you battle me again?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Has ganado la Liga!\n"
+	.string "¡Qué bien que hayas vuelto!\p"
+	.string "Desde nuestro último combate he\n"
+	.string "entrenado aún más duro.\p"
+	.string "¿Lucharás otra vez conmigo?$"
 
 EternaCity_Gym_EventScript_Guide::
 	lock
@@ -217,30 +218,30 @@ EternaCity_Gym_EventScript_Guide::
 	end
 
 EternaCity_Gym_Text_SNGuideInfo::
-	.string "Let me tell you about this gym!\p"
-	.string "The gym leader is Gardenia, the\n"
-	.string "Grass-Type Lover. Her gym is a big\l"
-	.string "greenhouse of glass and iron.\p"
-	.string "She uses Grass-type Pokémon like\n"
-	.string "Turtwig, Cherrim and Roserade.\p"
-	.string "Grass types are weak to Fire, Flying,\n"
-	.string "Ice, Poison and Bug moves!\p"
-	.string "Gardenia's garden is behind a gate\n"
-	.string "north of the central clearing.\p"
-	.string "It only opens once you've beaten\n"
-	.string "her three gardeners.\p"
-	.string "Each one tends a different corner:\n"
-	.string "The Red roses by the white bench,\l"
-	.string "the tall YELLOW sunflowers, and the\l"
-	.string "Blue flowers around the lily pond.\p"
-	.string "The notice in the clearing tells you\n"
-	.string "where to look.$"
+	.string "¡Deja que te hable de este Gimnasio!\p"
+	.string "La Líder es Gardenia, la amante del\n"
+	.string "tipo Planta. Su Gimnasio es un gran\l"
+	.string "invernadero de cristal y hierro.\p"
+	.string "Usa Pokémon de tipo Planta como\n"
+	.string "Turtwig, Cherrim y Roserade.\p"
+	.string "¡El tipo Planta es débil contra los\n"
+	.string "movimientos de Fuego, Volador, Hielo,\l"
+	.string "Veneno y Bicho!\p"
+	.string "El jardín de Gardenia está tras una\n"
+	.string "verja, al norte del claro central.\p"
+	.string "Solo se abre cuando vences a sus\n"
+	.string "tres jardineros.\p"
+	.string "Cada uno cuida un rincón: las rosas\n"
+	.string "Rojas junto al banco blanco, los altos\l"
+	.string "girasoles AMARILLOS y las flores Azules\l"
+	.string "del estanque de nenúfares.\p"
+	.string "El aviso del claro te dice dónde buscar.$"
 
 EternaCity_Gym_Text_Guide::
-	.string "Hey, there! How's it going,\n"
-	.string "champion?\p"
-	.string "I'm the gym guide! I help out trainers\n"
-	.string "who come to challenge the gym leader.$"
+	.string "¡Eh, hola! ¿Cómo va todo,\n"
+	.string "leyenda de la Liga?\p"
+	.string "¡Soy el guía del Gimnasio! Ayudo a\n"
+	.string "quienes vienen a desafiar al Líder.$"
 
 EternaCity_Gym_EventScript_GuideWon::
 	msgbox EternaCity_Gym_Text_GuideWon, MSGBOX_DEFAULT
@@ -248,11 +249,11 @@ EternaCity_Gym_EventScript_GuideWon::
 	end
 
 EternaCity_Gym_Text_GuideWon::
-	.string "Oh! {PLAYER}! You've beaten the gym\n"
-	.string "leader!\p"
-	.string "Your Pokémon look much tougher than\n"
-	.string "when they went in, too!\p"
-	.string "At least that's how I see it!$"
+	.string "¡Oh! ¡{PLAYER}!\n"
+	.string "¡Has vencido a la Líder del Gimnasio!\p"
+	.string "¡Tus Pokémon parecen mucho más duros\n"
+	.string "que cuando entraron!\p"
+	.string "¡Al menos, así lo veo yo!$"
 
 EternaCity_Gym_EventScript_GymStatue::
 	lockall
@@ -262,10 +263,10 @@ EternaCity_Gym_EventScript_GymStatue::
 	end
 
 EternaCity_Gym_Text_GymStatue::
-	.string "Eterna City POKéMON GYM\n"
-	.string "Leader: Gardenia\p"
-	.string "Certified TRAINERS:\n"
-	.string "Barry, Lucas$"
+	.string "GIMNASIO POKéMON de Ciudad Vetusta\n"
+	.string "Líder: Gardenia\p"
+	.string "ENTRENADORES certificados:\n"
+	.string "Israel, León$"
 
 EternaCity_Gym_EventScript_GymStatuePostVictory::
 	msgbox EternaCity_Gym_Text_GymStatuePlayerWon, MSGBOX_DEFAULT
@@ -273,7 +274,7 @@ EternaCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 EternaCity_Gym_Text_GymStatuePlayerWon::
-	.string "Eterna City POKéMON GYM\n"
-	.string "Leader: Gardenia\p"
-	.string "Certified TRAINERS:\n"
-	.string "Barry, Lucas, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Ciudad Vetusta\n"
+	.string "Líder: Gardenia\p"
+	.string "ENTRENADORES certificados: Israel,\n"
+	.string "León, {PLAYER}$"

@@ -36,23 +36,22 @@ FiveIsland_Meadow_EventScript_SetWarehouseDoorUnlocked::
 	return
 
 FiveIsland_Meadow_Text_DoorNeedsTwoPasswords::
-	.string "とびらを　あけるには\n"
-	.string "パスワードが　2つ　いるようだ$"
+	.string "Parece que hacen falta 2 contraseñas\n"
+	.string "para abrir la puerta.$"
 
 FiveIsland_Meadow_Text_EnteredPasswordAnotherNeeded::
-	.string "{PLAYER} entered a password.\p"
-	.string "“Goldeen need log.”\p"
-	.string "… …  … …  … …\p"
-	.string "Another password is needed to\n"
-	.string "open the door…$"
+	.string "{PLAYER} introdujo una contraseña.\p"
+	.string "“Goldeen necesita un tronco.”\p"
+	.string "… … … … … …\p"
+	.string "Hace falta otra contraseña para\n"
+	.string "abrir la puerta…$"
 
 FiveIsland_Meadow_Text_EnteredPasswordDoorOpened::
-	.string "{PLAYER} entered two passwords.\p"
-	.string "“Goldeen need log.”\n"
-	.string "“Yes, nah, Chansey.”\p"
-	.string "… …  … …  … …\p"
-	.string "The WAREHOUSE's door opened!$"
+	.string "{PLAYER} introdujo dos contraseñas.\p"
+	.string "“Goldeen necesita un tronco.” “Sí,\n"
+	.string "no, Chansey.”\p"
+	.string "… … … … … …\p"
+	.string "¡La puerta del ALMACÉN se ha abierto!$"
 
 FiveIsland_Meadow_Text_WarehouseDoorAlreadyOpen::
-	.string "The WAREHOUSE's door is already\n"
-	.string "open.$"
+	.string "La puerta del ALMACÉN ya está abierta.$"

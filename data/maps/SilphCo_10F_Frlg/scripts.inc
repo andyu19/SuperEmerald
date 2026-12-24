@@ -24,15 +24,15 @@ SilphCo_10F_EventScript_FloorSign::
 	end
 
 SilphCo_10F_Text_WaaaImScared::
-	.string "Waaaaa!\n"
-	.string "I'm scared!$"
+	.string "¡Buaaa!\n"
+	.string "¡Qué miedo!$"
 
 SilphCo_10F_Text_NewStaff::
-	.string "I started here after Silph reopened.\p"
-	.string "The warp panels help when I get\n"
-	.string "sent from floor to floor.$"
+	.string "Empecé aquí cuando Silph volvió a abrir.\p"
+	.string "Los paneles teletransporte vienen bien\n"
+	.string "cuando me mandan de planta en planta.$"
 
 SilphCo_10F_Text_FloorSign::
-	.string "Silph Co. Head Office\n"
-	.string "10F$"
+	.string "Sede central de Silph S.A.\n"
+	.string "10P$"
 

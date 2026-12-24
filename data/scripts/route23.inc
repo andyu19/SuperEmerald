@@ -212,31 +212,28 @@ Route23_Movement_WalkDown::
 	step_end
 
 Text_OnlySkilledTrainersAllowedThrough::
-	.string "Only truly skilled trainers are\n"
-	.string "allowed through.\p"
-	.string "You don't have the {STR_VAR_1}\n"
-	.string "yet!$"
+	.string "Solo pueden pasar Entrenadores de\n"
+	.string "verdadero talento.\p"
+	.string "¡Aún no tienes la {STR_VAR_1}!$"
 
 Text_CantLetYouPass::
-	.string "Rules are rules.\n"
-	.string "I can't let you pass.$"
+	.string "Las normas son las normas.\n"
+	.string "No puedes pasar.$"
 
 Text_OhThatsBadgeGoRightAhead::
-	.string "Oh! That is the {STR_VAR_1}!\n"
-	.string "Go right ahead.$"
+	.string "¡Oh! ¡Es la {STR_VAR_1}!\n"
+	.string "Adelante.$"
 
 Text_OnlyPassWithBadgeDontHaveYet::
-	.string "You can pass here only if you have\n"
-	.string "the {STR_VAR_1}.\p"
-	.string "You don't have the {STR_VAR_1}\n"
-	.string "yet.\p"
-	.string "You have to have it to get to\n"
-	.string "the Pokémon League.$"
+	.string "Solo puedes pasar si tienes la\n"
+	.string "{STR_VAR_1}.\p"
+	.string "Aún no tienes la {STR_VAR_1}.\p"
+	.string "La necesitas para llegar a la Liga\n"
+	.string "Pokémon.$"
 
 Text_OnlyPassWithBadgeOhGoAhead::
-	.string "You can pass here only if you have\n"
-	.string "the {STR_VAR_1}.\p"
-	.string "Oh! That is the {STR_VAR_1}!{PAUSE_MUSIC}{PLAY_BGM}{MUS_LEVEL_UP}{PAUSE 0x60}{RESUME_MUSIC}\p"
-	.string "Okay, then.\n"
-	.string "Please, go right ahead.$"
+	.string "Solo puedes pasar si tienes la\n"
+	.string "{STR_VAR_1}.\p"
+	.string "¡Oh! ¡Es la {STR_VAR_1}!{PAUSE_MUSIC}{PLAY_BGM}{MUS_LEVEL_UP}{PAUSE 0x60}{RESUME_MUSIC}\p"
+	.string "Muy bien. Adelante.$"
 

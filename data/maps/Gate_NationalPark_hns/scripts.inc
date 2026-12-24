@@ -237,81 +237,79 @@ Gate_NationalPark_Movement_Player_EnterParkBotB:
 	step_end
 
 Route35NationalParkGate_Text_OfficerAskToParticipate:
-	.string "Hello trainer! The Bug-Catching\n"
-	.string "Contest is on today.\p"
-	.string "The rules are simple.\p"
-	.string "Using one of your Pokémon, catch a\n"
-	.string "bug Pokémon to be judged.\p"
-	.string "Would you like to give it a try?$"
+	.string "¡Hola! Hoy se celebra el Concurso\n"
+	.string "de Cazabichos.\p"
+	.string "Las reglas son sencillas.\p"
+	.string "Con uno de tus Pokémon, atrapa un\n"
+	.string "Pokémon bicho para que lo valoremos.\p"
+	.string "¿Quieres probar?$"
 
 Route35NationalParkGate_Text_OfficerGiveSportBalls:
-	.string "If you save and resume, you will\n"
-	.string "leave with your original party.\p"
-	.string "Any EXP your Pokémon gains during\n"
-	.string "the contest will be reverted when\l"
-	.string "you leave.\p"
-	.string "Here are the SPORT BALLS for the\n"
-	.string "Contest.$"
+	.string "Si guardas y sigues más tarde,\n"
+	.string "saldrás con tu equipo original.\p"
+	.string "La EXP. que gane tu Pokémon en el\n"
+	.string "concurso se perderá al salir.\p"
+	.string "Aquí tienes las COMPETI BALLS\n"
+	.string "del Concurso.$"
 
 Route35NationalParkGate_Text_ReceivedSportBalls:
-	.string "{PLAYER} received SPORT BALLS.$"
+	.string "{PLAYER} recibió COMPETI BALLS.$"
 
 Route35NationalParkGate_Text_OfficerExplainRules:
-	.string "The person who gets the strongest\n"
-	.string "bug Pokémon is the winner.\p"
-	.string "If you run out of SPORT BALLS,\n"
-	.string "you're done.\p"
-	.string "You can catch up to 5 Pokémon. The\n"
-	.string "last one caught will be the only\l"
-	.string "one kept and placed in the contest.\p"
-	.string "Go out and catch the strongest bug\n"
-	.string "Pokémon you can find!$"
+	.string "Gana quien consiga el Pokémon\n"
+	.string "bicho más fuerte.\p"
+	.string "Si se te acaban las COMPETI BALLS,\n"
+	.string "has terminado.\p"
+	.string "Puedes atrapar hasta 5 Pokémon.\n"
+	.string "Solo te quedas con el último,\l"
+	.string "que será el que concurse.\p"
+	.string "¡Ve a atrapar el Pokémon bicho más\n"
+	.string "fuerte que encuentres!$"
 
 Route35NationalParkGate_Text_OfficerAskToUseFirstMon:
-	.string "If you have more than one Pokémon,\n"
-	.string "you'll have to use the\l"
-	.string "first Pokémon in your party.\p"
-	.string "Is that OK with you?$"
+	.string "Si llevas más de un Pokémon, tendrás\n"
+	.string "que usar el primero de tu equipo.\p"
+	.string "¿Te parece bien?$"
 
 Route35NationalParkGate_Text_OfficerHoldYourMon:
-	.string "Fine, we'll hold your other Pokémon\n"
-	.string "while you compete.$"
+	.string "Bien, cuidaremos de tus otros Pokémon\n"
+	.string "mientras participas.$"
 
 Route35NationalParkGate_Text_MonLeftWithHelper:
-	.string "{PLAYER}'s Pokémon were left with the\n"
-	.string "contest HELPER.$"
+	.string "{PLAYER} dejó a sus Pokémon con el\n"
+	.string "AYUDANTE del concurso.$"
 
 Route35NationalParkGate_Text_ChooseMonAndComeBack:
-	.string "Please choose the Pokémon to be used\n"
-	.string "in the Contest, then come see me.$"
+	.string "Elige el Pokémon que usarás en el\n"
+	.string "Concurso y vuelve a hablar conmigo.$"
 
 Route35NationalParkGate_Text_TakePartInFuture:
-	.string "OK. We hope you'll take part in the\n"
-	.string "future.$"
+	.string "De acuerdo. Esperamos que participes\n"
+	.string "otro día.$"
 
 Route35NationalParkGate_Text_FirstMonCantBattle:
-	.string "Uh-oh… The first Pokémon in your\n"
-	.string "party can't battle.\p"
-	.string "Please switch it with the Pokémon\n"
-	.string "you want to use, then come see me.$"
+	.string "Oh, oh… El primer Pokémon de tu equipo\n"
+	.string "no puede combatir.\p"
+	.string "Cámbialo por el que quieras usar y\n"
+	.string "vuelve a hablar conmigo.$"
 
 Route35NationalParkGate_Text_MakeRoom:
-	.string "Uh-oh… Both your party and your\n"
-	.string "PC BOX are full.\p"
-	.string "You have no room to put the bug\n"
-	.string "Pokémon you catch.\p"
-	.string "Please make room in your party or\n"
-	.string "your PC BOX, then come see me.$"
+	.string "Oh, oh… Tu equipo y tu CAJA del PC\n"
+	.string "están llenos.\p"
+	.string "No tienes sitio para el Pokémon\n"
+	.string "bicho que atrapes.\p"
+	.string "Haz sitio en el equipo o en la CAJA del\n"
+	.string "PC y vuelve a hablar conmigo.$"
 
 Route35NationalParkGate_Text_EggAsFirstMon:
-	.string "Uh-oh… You have an egg as the first\n"
-	.string "Pokémon in your party.\p"
-	.string "Please switch it with the Pokémon\n"
-	.string "you want to use, then come see me.$"
+	.string "Oh, oh… El primero de tu equipo\n"
+	.string "es un Huevo.\p"
+	.string "Cámbialo por el Pokémon que quieras\n"
+	.string "usar y vuelve a hablar conmigo.$"
 
 Route35NationalParkGate_Text_ContestIsOver:
-	.string "Today's Contest is over. We hope you\n"
-	.string "will participate in the future.$"
+	.string "El Concurso de hoy ha terminado.\n"
+	.string "Esperamos que participes otro día.$"
 
 Route35NationalParkGate_EventScript_Policeman::
 	lock
@@ -354,28 +352,27 @@ Route35NationalParkGate_EventScript_Beauty::
 	end
 
 Route35NationalParkGate_Text_Rocker:
-	.string "I love bird Pokémon! I found a\n"
-	.string "DARK-type bird in the park\l"
-	.string "last night!$"
+	.string "¡Me encantan los Pokémon ave!\n"
+	.string "¡Anoche encontré uno de tipo\l"
+	.string "SINIESTRO en el parque!$"
 
 Route35NationalParkGate_Text_BC2:
-	.string "I caught a whopping Scyther!$"
+	.string "¡He atrapado un Scyther enorme!$"
 
 Route35NationalParkGate_Text_Beauty:
-	.string "He always wins these contests!$"
+	.string "¡Siempre gana él estos concursos!$"
 
 Route35NationalParkGate_Text_WeHoldContests:
-	.string "We hold Contests regularly in the\n"
-	.string "PARK. You should give it a shot.$"
+	.string "Celebramos Concursos a menudo en el\n"
+	.string "PARQUE. Deberías probar.$"
 
 Route35NationalParkGate_Text_YoungsterWonders:
-	.string "When is the next Bug-Catching Contest\n"
-	.string "going to be?$"
+	.string "¿Cuándo será el próximo Concurso\n"
+	.string "de Cazabichos?$"
 
 Route35NationalParkGate_Text_ContestExplanation:
-	.string "The Bug-Catching Contest is held on\n"
-	.string "Tuesday, Thursday and Saturday.\p"
-	.string "Not only do you earn a prize just\n"
-	.string "for participating,\p"
-	.string "you also get to keep the bug Pokémon\n"
-	.string "you may have at the end of the contest.$"
+	.string "El Concurso de Cazabichos se celebra\n"
+	.string "los martes, jueves y sábados.\p"
+	.string "No solo te dan un premio por participar,\p"
+	.string "también te quedas con el Pokémon\n"
+	.string "bicho que tengas al final.$"

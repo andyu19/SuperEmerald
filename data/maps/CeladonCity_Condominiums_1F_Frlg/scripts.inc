@@ -62,36 +62,36 @@ CeladonCity_Condominiums_1F_EventScript_SuiteSign::
 	end
 
 CeladonCity_Condominiums_1F_Text_Meowth::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meowth:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Meow!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Meowth:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Miau!$"
 
 CeladonCity_Condominiums_1F_Text_TryThisDrinkInstead::
-	.string "You shouldn't spend all your money\n"
-	.string "on drinks.\p"
-	.string "Try this instead.$"
+	.string "No te gastes todo el dinero en bebidas.\p"
+	.string "Prueba mejor esto.$"
 
 CeladonCity_Condominiums_1F_Text_NothingBeatsThirstLikeTea::
-	.string "Nothing beats thirst like some hot\n"
-	.string "TEA.\p"
-	.string "It really is the best.$"
+	.string "Nada quita la sed como un buen\n"
+	.string "TÉ caliente.\p"
+	.string "Es lo mejor que hay.$"
 
 CeladonCity_Condominiums_1F_Text_MyDearMonsKeepMeCompany::
-	.string "My dear Pokémon keep me company.\n"
-	.string "Meowth even brings money home!$"
+	.string "Mis queridos Pokémon\n"
+	.string "me hacen compañía.\l"
+	.string "¡Meowth hasta trae dinero a casa!$"
 
 CeladonCity_Condominiums_1F_Text_DaisyComesToBuyTea::
-	.string "Oh, hello, dearie.\p"
-	.string "If you visit Pallet Town, tell\n"
-	.string "Daisy I've got a new blend.\p"
-	.string "She comes to the Celadon DEPT.\n"
-	.string "STORE to buy TEA for her family.$"
+	.string "Oh, hola, cielo.\p"
+	.string "Si vas a Pueblo Paleta, dile a Daisy\n"
+	.string "que tengo una mezcla nueva.\p"
+	.string "Viene al Centro Comercial de Azulona\n"
+	.string "a comprar TÉ para su familia.$"
 
 CeladonCity_Condominiums_1F_Text_Clefairy::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pi pippippi!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pi pippippi!$"
 
 CeladonCity_Condominiums_1F_Text_Nidoran::
-	.string "Nidoran♀: Kya kyaoo!$"
+	.string "Nidoran♀: ¡Kya kyaoo!$"
 
 CeladonCity_Condominiums_1F_Text_ManagersSuite::
-	.string "Celadon Mansion\n"
-	.string "Manager's Suite$"
+	.string "Mansión Azulona\n"
+	.string "Portería$"
 

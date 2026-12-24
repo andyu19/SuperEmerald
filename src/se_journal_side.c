@@ -35,13 +35,13 @@ struct TrialInfo
 // Burnet's list order (SE_ZQ_EventScript_ListTrials)
 static const struct TrialInfo sTrials[] =
 {
-    { FLAG_SE_ZQ_TRIAL_KIAWE,     COMPOUND_STRING("SEVII · ONE ISLAND"),   COMPOUND_STRING("Seven trials, in any order. Next on\nBurnet's list: Kiawe, on the summit\nof Mt. Ember.") },
-    { FLAG_SE_ZQ_TRIAL_SOPHOCLES, COMPOUND_STRING("SEVII · TWO ISLAND"),   COMPOUND_STRING("Seven trials, in any order. Next on\nBurnet's list: Sophocles, at Cape\nBrink.") },
-    { FLAG_SE_ZQ_TRIAL_MALLOW,    COMPOUND_STRING("SEVII · THREE ISLAND"), COMPOUND_STRING("Seven trials, in any order. Next on\nBurnet's list: Mallow, in Berry\nForest.") },
-    { FLAG_SE_ZQ_TRIAL_LANA,      COMPOUND_STRING("SEVII · FOUR ISLAND"),  COMPOUND_STRING("Seven trials, in any order. Next on\nBurnet's list: Lana, by Icefall Cave.") },
-    { FLAG_SE_ZQ_TRIAL_ILIMA,     COMPOUND_STRING("SEVII · FIVE ISLAND"),  COMPOUND_STRING("Seven trials, in any order. Next on\nBurnet's list: Ilima, in the town of\nFive Island.") },
-    { FLAG_SE_ZQ_TRIAL_OLIVIA,    COMPOUND_STRING("SEVII · SIX ISLAND"),   COMPOUND_STRING("Seven trials, in any order. Next on\nBurnet's list: Olivia, in Ruin\nValley.") },
-    { FLAG_SE_ZQ_TRIAL_MINA,      COMPOUND_STRING("SEVII · SEVEN ISLAND"), COMPOUND_STRING("Seven trials, in any order. Next on\nBurnet's list: Mina, on Seven Island.") },
+    { FLAG_SE_ZQ_TRIAL_KIAWE,     COMPOUND_STRING("ISLAS SETE · ISLA PRIMA"),   COMPOUND_STRING("Siete pruebas, en el orden que\nquieras. Siguiente de Pimpinela:\nKiawe, en la cima del Monte Ascuas.") },
+    { FLAG_SE_ZQ_TRIAL_SOPHOCLES, COMPOUND_STRING("ISLAS SETE · ISLA SECUNDA"),   COMPOUND_STRING("Siete pruebas, en el orden que\nquieras. Siguiente de Pimpinela:\nChrys, en Cabo Extremo.") },
+    { FLAG_SE_ZQ_TRIAL_MALLOW,    COMPOUND_STRING("ISLAS SETE · ISLA TERA"), COMPOUND_STRING("Siete pruebas, en el orden que\nquieras. Siguiente de Pimpinela:\nLulú, en el Bosque Baya.") },
+    { FLAG_SE_ZQ_TRIAL_LANA,      COMPOUND_STRING("ISLAS SETE · ISLA QUARTA"),  COMPOUND_STRING("Siete pruebas, en el orden que\nquieras. Siguiente de Pimpinela:\nNereida, junto a la Cueva Helada.") },
+    { FLAG_SE_ZQ_TRIAL_ILIMA,     COMPOUND_STRING("ISLAS SETE · ISLA QUINTA"),  COMPOUND_STRING("Siete pruebas, en el orden que\nquieras. Siguiente de Pimpinela:\nLiam, en el pueblo de Isla Quinta.") },
+    { FLAG_SE_ZQ_TRIAL_OLIVIA,    COMPOUND_STRING("ISLAS SETE · ISLA EXTA"),   COMPOUND_STRING("Siete pruebas, en el orden que\nquieras. Siguiente de Pimpinela:\nMayla, en el Valle Ruinas.") },
+    { FLAG_SE_ZQ_TRIAL_MINA,      COMPOUND_STRING("ISLAS SETE · ISLA SÉTIMA"), COMPOUND_STRING("Siete pruebas, en el orden que\nquieras. Siguiente de Pimpinela:\nRika, en Isla Sétima.") },
 };
 
 static void Side_Kukui(struct JournalBuilder *b)
@@ -54,7 +54,7 @@ static void Side_Kukui(struct JournalBuilder *b)
         return;
     for (i = 0; i < ARRAY_COUNT(sTrials); i++)
         trials += FlagGet(sTrials[i].flag);
-    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("Kukui's Expedition"));
+    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("La expedición de Kukui"));
     if (e == NULL)
         return;
     e->total = 7;
@@ -62,7 +62,7 @@ static void Side_Kukui(struct JournalBuilder *b)
 
     if (state == 1)
     {
-        SET(e, "SEVII · ONE ISLAND", "Meet Prof. Kukui at his house in One\nIsland Town, west of the Pokémon\nCenter.");
+        SET(e, "ISLAS SETE · ISLA PRIMA", "Reúnete con el Prof. Kukui en su casa de\nIsla Prima, al oeste del Centro Pokémon.");
         e->total = 0;
     }
     else if (trials < 7)
@@ -78,12 +78,12 @@ static void Side_Kukui(struct JournalBuilder *b)
         }
     }
     else if (state < 3 || !FlagGet(FLAG_SE_ZQ_SEVEN_THANKED))
-        SET(e, "SEVII · ONE ISLAND", "All seven trials are done. Report to\nBurnet at Kukui's house on One\nIsland.");
+        SET(e, "ISLAS SETE · ISLA PRIMA", "Has superado las siete pruebas.\nInforma a Pimpinela en casa de Kukui,\nen Isla Prima.");
     else if (!FlagGet(FLAG_SE_ZQ_KUKUI_BURNET_WON))
-        SET(e, "SEVII · ONE ISLAND", "Kukui wants a battle. Talk to him\nat his house on One Island.");
+        SET(e, "ISLAS SETE · ISLA PRIMA", "Kukui quiere un combate.\nHabla con él en su casa de Isla Prima.");
     else
     {
-        SET(e, "SEVII ISLANDS", "The expedition's report is filed.\nBurnet still has notes about the\nislands.");
+        SET(e, "ISLAS SETE", "El informe de la expedición está listo.\nPimpinela aún tiene notas sobre\nlas islas.");
         Done(e);
     }
 }
@@ -94,16 +94,16 @@ static void Side_Magnolia(struct JournalBuilder *b)
 
     if (!FlagGet(FLAG_SE_DMAX_GOT_BAND))
         return;
-    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("Magnolia's Research"));
+    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("La investigación de Magnolia"));
     if (!FlagGet(FLAG_SE_DMAX_HOP_WON))
-        SET(e, "SINNOH · BATTLE PARK", "Try Dynamax in a practice battle with\nHop, Magnolia's assistant, in the\nBattle Park of the Fight Area.");
+        SET(e, "SINNOH · PARQUE BATALLA", "Prueba el Dinamax contra Paul,\nayudante de Magnolia, en el Parque\nBatalla del Área de Lucha.");
     else if (!FlagGet(FLAG_SE_DMAX_LEON_WON))
-        SET(e, "SINNOH · BATTLE PARK", "Leon is waiting for an exhibition\nmatch in the Battle Park.");
+        SET(e, "SINNOH · PARQUE BATALLA", "Lionel te espera en el Parque Batalla\npara un combate de exhibición.");
     else if (!FlagGet(FLAG_SE_DMAX_LEON_REWARD))
-        SET(e, "SINNOH · BATTLE PARK", "Talk to Leon in the Battle Park.");
+        SET(e, "SINNOH · PARQUE BATALLA", "Habla con Lionel en el Parque Batalla.");
     else
     {
-        SET(e, "SINNOH · BATTLE PARK", "Hop and Leon are always up for\nanother Dynamax battle.");
+        SET(e, "SINNOH · PARQUE BATALLA", "Paul y Lionel siempre se apuntan a\notro combate con Dinamax.");
         Done(e);
     }
 }
@@ -115,18 +115,18 @@ static void Side_Wally(struct JournalBuilder *b)
 
     if (stage == 0 && !FlagGet(FLAG_SE_JOHTO_INITIALIZED))
         return;
-    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("Wally's Journey"));
+    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("El viaje de Blasco"));
     if (stage == 0)
-        SET(e, "JOHTO · ECRUTEAK CITY", "Wally left Victory Road to travel.\nLook for him in Ecruteak City.");
+        SET(e, "JOHTO · CIUDAD IRIS", "Blasco dejó la Calle Victoria para\nviajar. Búscalo en Ciudad Iris.");
     else if (stage == 1)
-        SET(e, "KANTO · CELADON CITY", "Wally headed east to Kanto. Look for\nhim in Celadon City.");
+        SET(e, "KANTO · CIUDAD AZULONA", "Blasco se fue al este, a Kanto.\nBúscalo en Ciudad Azulona.");
     else if (stage == 2 && !FlagGet(FLAG_SE_SINNOH_LEAGUE_CLEARED))
-        SET(e, "SINNOH · HEARTHOME CITY", "Wally is in Hearthome City. He wants\nto battle after you win the Sinnoh\nLeague.");
+        SET(e, "SINNOH · CIUDAD CORAZÓN", "Blasco está en Ciudad Corazón. Quiere\nluchar cuando ganes la Liga de Sinnoh.");
     else if (stage == 2)
-        SET(e, "SINNOH · HEARTHOME CITY", "Battle Wally in Hearthome City.");
+        SET(e, "SINNOH · CIUDAD CORAZÓN", "Lucha contra Blasco en Ciudad Corazón.");
     else
     {
-        SET(e, "HOENN · VERDANTURF TOWN", "Wally went home to Verdanturf Town.");
+        SET(e, "HOENN · PUEBLO VERDEGAL", "Blasco volvió a su casa,\nen Pueblo Verdegal.");
         Done(e);
     }
 }
@@ -138,16 +138,16 @@ static void Side_Steven(struct JournalBuilder *b)
 
     if (stage == 0)
         return;
-    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("Steven's Journey"));
+    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("El viaje de Máximo"));
     if (stage == 1)
-        SET(e, "KANTO · PEWTER CITY", "Steven went to study stones in\nKanto. Look for him in Pewter City.");
+        SET(e, "KANTO · CIUDAD PLATEADA", "Máximo fue a estudiar piedras a Kanto.\nBúscalo en Ciudad Plateada.");
     else if (stage == 2 && !FlagGet(FLAG_SE_SINNOH_LEAGUE_CLEARED))
-        SET(e, "SINNOH · OREBURGH CITY", "Steven is in Oreburgh City. He wants\nto battle after you win the Sinnoh\nLeague.");
+        SET(e, "SINNOH · CIUDAD PIRITA", "Máximo está en Ciudad Pirita. Quiere\nluchar cuando ganes la Liga de Sinnoh.");
     else if (stage == 2)
-        SET(e, "SINNOH · OREBURGH CITY", "Battle Steven in Oreburgh City.");
+        SET(e, "SINNOH · CIUDAD PIRITA", "Lucha contra Máximo en Ciudad Pirita.");
     else
     {
-        SET(e, "SINNOH · OREBURGH CITY", "You battled Steven, champion to\nchampion.");
+        SET(e, "SINNOH · CIUDAD PIRITA", "Luchaste con Máximo en un duelo\ndigno de la Liga.");
         Done(e);
     }
 }
@@ -158,12 +158,12 @@ static void Side_Geeta(struct JournalBuilder *b)
 
     if (!FlagGet(FLAG_SE_TERA_GEETA_MET) && !FlagGet(FLAG_SE_TERA_GEETA_LOST))
         return;
-    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("Terastallization"));
+    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("La teracristalización"));
     if (!FlagGet(FLAG_SE_TERA_GEETA_MET))
-        SET(e, "JOHTO · SAFARI ZONE GATE", "Geeta is waiting for another try at\nthe Johto Safari Zone gate.");
+        SET(e, "JOHTO · ENTRADA SAFARI", "Ságita espera otro intento en la\nentrada de la Zona Safari de Johto.");
     else
     {
-        SET(e, "JOHTO · SAFARI ZONE GATE", "Geeta showed you Terastallization.\nThe Tera Orb stays charged\nbetween battles.");
+        SET(e, "JOHTO · ENTRADA SAFARI", "Ságita te enseñó la teracristalización.\nEl Orbe Teracristal sigue cargado\nentre combates.");
         Done(e);
     }
 }
@@ -175,12 +175,12 @@ static void Side_MegaRing(struct JournalBuilder *b)
 
     if (state == 0)
         return;
-    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("Mega Evolution"));
+    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("La megaevolución"));
     if (state == 1)
-        SET(e, "HOENN · PETALBURG CITY", "Steven is waiting for you outside the\nPetalburg City Gym.");
+        SET(e, "HOENN · CIUDAD PETALIA", "Máximo te espera fuera del Gimnasio\nde Ciudad Petalia.");
     else
     {
-        SET(e, "HOENN", "Steven gave you the Mega Ring. Mega\nStones can be found all over Hoenn.");
+        SET(e, "HOENN", "Máximo te dio el Mega-Aro.\nHay megapiedras por todo Hoenn.");
         Done(e);
     }
 }
@@ -192,16 +192,16 @@ static void Side_GSBall(struct JournalBuilder *b)
 
     if (!placed && !CheckBagHasItem(ITEM_GS_BALL, 1))
         return;
-    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("The GS Ball"));
+    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("La GS Ball"));
     if (FlagGet(FLAG_SE_DONE_CELEBI))
     {
-        SET(e, "JOHTO · ILEX FOREST", "The shrine of Ilex Forest is quiet\nagain.");
+        SET(e, "JOHTO · ENCINAR", "El altar del Encinar vuelve a estar\nen calma.");
         Done(e);
     }
     else if (placed)
-        SET(e, "JOHTO · ILEX FOREST", "The GS Ball rests in the shrine of\nIlex Forest. Visit the shrine again.");
+        SET(e, "JOHTO · ENCINAR", "La GS Ball descansa en el altar del\nEncinar. Visítalo de nuevo.");
     else
-        SET(e, "JOHTO · ILEX FOREST", "You found a strange GS Ball in the\nRuins of Alph. Take it to the old\nshrine in Ilex Forest.");
+        SET(e, "JOHTO · ENCINAR", "Encontraste una extraña\nGS Ball en las Ruinas Alfa.\nLlévala al viejo altar del Encinar.");
 }
 
 static void Side_Zinnia(struct JournalBuilder *b)
@@ -210,20 +210,20 @@ static void Side_Zinnia(struct JournalBuilder *b)
 
     if (!FlagGet(FLAG_SYS_GAME_CLEAR))
         return;
-    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("The Falling Star"));
+    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("La estrella fugaz"));
     if (FlagGet(FLAG_SE_ZINNIA_EPILOGUE))
     {
-        SET(e, "HOENN · BIRTH ISLAND", "Rayquaza destroyed the meteoroid.\nSomething fell toward Birth Island.\nProf. Cozmo knows the way there.");
+        SET(e, "HOENN · ISLA ORIGEN", "Rayquaza destruyó el meteoroide.\nAlgo cayó hacia la Isla Origen. El Prof.\nCosmo sabe llegar.");
         Done(e);
     }
     else if (FlagGet(FLAG_SE_ZINNIA_SKY_PILLAR))
-        SET(e, "HOENN · MOSSDEEP CITY", "Rayquaza destroyed the meteoroid.\nThe Space Center in Mossdeep City\nmay have news.");
+        SET(e, "HOENN · CIUDAD ALGARIA", "Rayquaza destruyó el meteoroide.\nQuizá sepan algo en el Centro Espacial\nde Ciudad Algaria.");
     else if (FlagGet(FLAG_SE_ZINNIA_SPACE_CENTER))
-        SET(e, "HOENN · SKY PILLAR", "Zinnia will call Rayquaza from the\ntop of Sky Pillar. Meet her there.");
+        SET(e, "HOENN · PILAR CELESTE", "Tristana llamará a Rayquaza\ndesde lo alto del Pilar Celeste.\nReúnete allí con ella.");
     else if (FlagGet(FLAG_SE_ZINNIA_MET_FALLS))
-        SET(e, "HOENN · MOSSDEEP CITY", "Zinnia warned of a meteoroid heading\nfor Hoenn. Meet her at the Space\nCenter in Mossdeep City.");
+        SET(e, "HOENN · CIUDAD ALGARIA", "Tristana avisó de un meteoroide que\nse dirige a Hoenn. Reúnete con ella en\nel Centro Espacial de Algaria.");
     else
-        SET(e, "HOENN · METEOR FALLS", "Strange lights were seen over\nMeteor Falls. Someone is waiting\ninside.");
+        SET(e, "HOENN · CASCADA METEORO", "Se han visto luces extrañas\nen la Cascada Meteoro.\nAlguien espera dentro.");
 }
 
 static void Side_PrimalOrbs(struct JournalBuilder *b)
@@ -233,14 +233,14 @@ static void Side_PrimalOrbs(struct JournalBuilder *b)
 
     if (!groudon && !kyogre)
         return;
-    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("The Ancient Orbs"));
+    e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("Los orbes ancestrales"));
     if ((!groudon || FlagGet(FLAG_SE_RECEIVED_RED_ORB)) && (!kyogre || FlagGet(FLAG_SE_RECEIVED_BLUE_ORB)))
     {
-        SET(e, "HOENN · MT. PYRE", "The old woman of Mt. Pyre entrusted\nyou with an orb. Its Pokémon returns\nto its true form while holding it.");
+        SET(e, "HOENN · MONTE PÍRICO", "La anciana del Monte Pírico te confió\nun prisma. Su Pokémon recupera su\nverdadera forma al llevarlo.");
         Done(e);
     }
     else
-        SET(e, "HOENN · MT. PYRE", "You faced a super-ancient Pokémon.\nThe old woman at the summit of\nMt. Pyre may want to hear about it.");
+        SET(e, "HOENN · MONTE PÍRICO", "Te enfrentaste a un Pokémon\nsuperancestral. Quizá le interese a la\nanciana de la cima del Monte Pírico.");
 }
 
 static void Side_ParadoxResearch(struct JournalBuilder *b)
@@ -248,16 +248,16 @@ static void Side_ParadoxResearch(struct JournalBuilder *b)
     if (!FlagGet(FLAG_SE_TERA_GEETA_REMATCH))
         return;
 
-    struct JournalEntry *e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("Geeta's Paradox Research"));
+    struct JournalEntry *e = Add(b, JOURNAL_SECTION_SIDE, COMPOUND_STRING("Las paradojas de Ságita"));
     if (FlagGet(FLAG_SE_GEETA_PARADOX_IRON_TREADS))
     {
-        SET(e, "JOHTO · SAFARI ZONE GATE", "You helped Geeta compare Donphan\nwith two different Paradox Pokémon.");
+        SET(e, "JOHTO · ENTRADA SAFARI", "Ayudaste a Ságita a comparar a Donphan\ncon dos Pokémon Paradoja distintos.");
         Done(e);
     }
     else if (FlagGet(FLAG_SE_GEETA_PARADOX_GREAT_TUSK))
-        SET(e, "JOHTO · SAFARI ZONE GATE", "Show Geeta a Great Tusk in your\nparty for the next comparison.");
+        SET(e, "JOHTO · ENTRADA SAFARI", "Enséñale a Ságita un Colmilargo en tu\nequipo para la próxima comparación.");
     else
-        SET(e, "JOHTO · SAFARI ZONE GATE", "Show Geeta a Donphan in your party.\nShe's back at the Safari Zone gate.");
+        SET(e, "JOHTO · ENTRADA SAFARI", "Enséñale a Ságita un Donphan en\ntu equipo. Ha vuelto a la entrada\nde la Zona Safari.");
 }
 
 static void Side_SinnohRoamer(struct JournalBuilder *b, enum Species species, u8 *place, const u8 *title)
@@ -272,7 +272,7 @@ static void Side_SinnohRoamer(struct JournalBuilder *b, enum Species species, u8
 
     GetMapName(place, section, 0);
     e->place = place;
-    e->text = COMPOUND_STRING("Look for it in the grass on this\nroute. Check again if it moves.");
+    e->text = COMPOUND_STRING("Búscalo en la hierba de esta ruta.\nMira otra vez si se mueve.");
 }
 
 static EWRAM_DATA u8 sMespritPlace[32];
@@ -288,8 +288,8 @@ void SE_Journal_BuildSide(struct JournalBuilder *b)
     Side_Magnolia(b);
     Side_Geeta(b);
     Side_ParadoxResearch(b);
-    Side_SinnohRoamer(b, SPECIES_MESPRIT, sMespritPlace, COMPOUND_STRING("Mesprit on the Move"));
-    Side_SinnohRoamer(b, SPECIES_CRESSELIA, sCresseliaPlace, COMPOUND_STRING("Cresselia on the Move"));
+    Side_SinnohRoamer(b, SPECIES_MESPRIT, sMespritPlace, COMPOUND_STRING("Mesprit en marcha"));
+    Side_SinnohRoamer(b, SPECIES_CRESSELIA, sCresseliaPlace, COMPOUND_STRING("Cresselia en marcha"));
     Side_Wally(b);
     Side_Steven(b);
 }
@@ -304,14 +304,14 @@ static void Help_MrStone(struct JournalBuilder *b)
 
     if (!FlagGet(FLAG_SYS_POKENAV_GET))
         return;
-    e = Add(b, JOURNAL_SECTION_HELP, COMPOUND_STRING("Mr. Stone's Letter"));
+    e = Add(b, JOURNAL_SECTION_HELP, COMPOUND_STRING("La carta del Sr. Peñas"));
     if (!FlagGet(FLAG_DELIVERED_STEVEN_LETTER))
-        SET(e, "HOENN · RUSTBORO CITY", "Mr. Stone, Devon Corp. 3F: Deliver\nhis Letter to Steven in Granite Cave.\nThen report back to him.");
+        SET(e, "HOENN · CIUDAD FÉRRICA", "Sr. Peñas, Devon S.A., 3.er piso: Lleva\nsu Carta a Máximo, en la Cueva Granito,\ny vuelve a informarle.");
     else if (!FlagGet(FLAG_RECEIVED_EXP_SHARE))
-        SET(e, "HOENN · RUSTBORO CITY", "Report back to Mr. Stone on the third\nfloor of Devon Corp. in Rustboro City.");
+        SET(e, "HOENN · CIUDAD FÉRRICA", "Informa al Sr. Peñas en el tercer piso\nde Devon S.A., en Ciudad Férrica.");
     else
     {
-        SET(e, "HOENN · RUSTBORO CITY", "Mr. Stone thanked you for delivering\nthe Letter.");
+        SET(e, "HOENN · CIUDAD FÉRRICA", "El Sr. Peñas te agradeció que\nentregaras la Carta.");
         Done(e);
     }
 }
@@ -322,16 +322,16 @@ static void Help_Wattson(struct JournalBuilder *b)
 
     if (!FlagGet(FLAG_GOT_BASEMENT_KEY_FROM_WATTSON))
         return;
-    e = Add(b, JOURNAL_SECTION_HELP, COMPOUND_STRING("Wattson's Request"));
+    e = Add(b, JOURNAL_SECTION_HELP, COMPOUND_STRING("La petición de Erico"));
     if (FlagGet(FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON))
     {
-        SET(e, "HOENN · MAUVILLE CITY", "You shut down the generator in New\nMauville for Wattson.");
+        SET(e, "HOENN · CIUDAD MALVALONA", "Apagaste el generador de Nuevo\nMalvalona para Erico.");
         Done(e);
     }
     else if (VarGet(VAR_NEW_MAUVILLE_STATE) == 2)
-        SET(e, "HOENN · MAUVILLE CITY", "Report back to Wattson in Mauville\nCity.");
+        SET(e, "HOENN · CIUDAD MALVALONA", "Informa a Erico en Ciudad Malvalona.");
     else
-        SET(e, "HOENN · NEW MAUVILLE", "Shut down the generator in New\nMauville with the Basement Key. Then\nreport back to Wattson. Surf east\non Route 110 to get there.");
+        SET(e, "HOENN · NUEVO MALVALONA", "Apaga el generador de Nuevo Malvalona\ncon la Llave Sótano e informa a Erico.\nPara llegar, haz Surf al este en\nla Ruta 110.");
 }
 
 static void Help_Moomoo(struct JournalBuilder *b)
@@ -341,18 +341,18 @@ static void Help_Moomoo(struct JournalBuilder *b)
 
     if (!FlagGet(FLAG_SE_JOURNAL_MOOMOO) && fed == 0)
         return;
-    e = Add(b, JOURNAL_SECTION_HELP, COMPOUND_STRING("The Sick Miltank"));
+    e = Add(b, JOURNAL_SECTION_HELP, COMPOUND_STRING("La Miltank enferma"));
     if (fed < 7)
     {
-        SET(e, "JOHTO · ROUTE 39", "The farm's twins: Moomoo is sick.\nFeed Oran Berries to the Miltank in\nthe Moomoo Farm barn.");
+        SET(e, "JOHTO · RUTA 39", "Los gemelos de la granja:\nMu-mu está enferma. Dale Bayas Aranja\na la Miltank del establo.");
         e->total = 7;
         e->progress = fed;
     }
     else if (fed == 7 || fed == 9)
-        SET(e, "JOHTO · ROUTE 39", "Moomoo is healthy again. Talk to the\nfarmer's wife at Moomoo Farm.");
+        SET(e, "JOHTO · RUTA 39", "Mu-mu vuelve a estar sana. Habla con la\nmujer del granjero en la Granja Mu-mu.");
     else
     {
-        SET(e, "JOHTO · ROUTE 39", "Moomoo is healthy and the farm sells\nMoomoo Milk again.");
+        SET(e, "JOHTO · RUTA 39", "Mu-mu está sana y la granja vuelve\na vender Leche Mu-mu.");
         Done(e);
     }
 }
@@ -364,15 +364,15 @@ static void Help_MuseumThief(struct JournalBuilder *b)
 
     if (stage == 0)
         return;
-    e = Add(b, JOURNAL_SECTION_HELP, COMPOUND_STRING("The Stolen Moon Stone"));
+    e = Add(b, JOURNAL_SECTION_HELP, COMPOUND_STRING("La Piedra Lunar robada"));
     switch (stage)
     {
-    case 1: SET(e, "KANTO · MT. MOON", "The Pewter Museum's curator: Find\nthe thief in the striped shirt. He\nran toward Mt. Moon."); break;
-    case 2: SET(e, "KANTO · ROUTE 24", "The thief got away again, north past\nCerulean City."); break;
+    case 1: SET(e, "KANTO · MONTE MOON", "Conservador del Museo de Plateada:\nBusca al ladrón de la camiseta de rayas.\nHuyó hacia el Monte Moon."); break;
+    case 2: SET(e, "KANTO · RUTA 24", "El ladrón volvió a escapar,\nal norte de Ciudad Celeste."); break;
     case 3:
-    case 5: SET(e, "KANTO · PEWTER CITY", "You got the Moon Stone back. Return\nit to the curator of the Pewter\nMuseum."); break;
+    case 5: SET(e, "KANTO · CIUDAD PLATEADA", "Recuperaste la Piedra Lunar.\nDevuélvesela al conservador del\nMuseo de Plateada."); break;
     default:
-        SET(e, "KANTO · PEWTER CITY", "The Moon Stone is back in the Pewter\nMuseum.");
+        SET(e, "KANTO · CIUDAD PLATEADA", "La Piedra Lunar vuelve a estar en\nel Museo de Plateada.");
         Done(e);
         break;
     }
@@ -385,17 +385,17 @@ static void Help_Spirits(struct JournalBuilder *b)
 
     if (stage == 0)
         return;
-    e = Add(b, JOURNAL_SECTION_HELP, COMPOUND_STRING("Restless Spirits"));
+    e = Add(b, JOURNAL_SECTION_HELP, COMPOUND_STRING("Espíritus inquietos"));
     switch (stage)
     {
-    case 1: SET(e, "KANTO · LAVENDER TOWN", "The elder of the Volunteer House:\nHelp the possessed channelers in\nPokémon Tower. The first is on 3F."); break;
-    case 2: SET(e, "KANTO · LAVENDER TOWN", "Two channelers are still possessed,\nhigher up in Pokémon Tower."); break;
-    case 3: SET(e, "KANTO · LAVENDER TOWN", "One channeler is still possessed, on\nthe top floor of Pokémon Tower."); break;
+    case 1: SET(e, "KANTO · PUEBLO LAVANDA", "Casa de Voluntarios: Ayuda a las\nmédiums poseídas de la Torre Pokémon.\nLa primera está en el tercer piso."); break;
+    case 2: SET(e, "KANTO · PUEBLO LAVANDA", "Aún hay dos médiums poseídas,\nmás arriba en la Torre Pokémon."); break;
+    case 3: SET(e, "KANTO · PUEBLO LAVANDA", "Aún hay una médium poseída,\nen el último piso de la Torre Pokémon."); break;
     case 4:
     case 6:
-    case 7: SET(e, "KANTO · LAVENDER TOWN", "The tower is quiet. Tell the elder\nin Lavender's Volunteer Pokémon\nHouse."); break;
+    case 7: SET(e, "KANTO · PUEBLO LAVANDA", "La torre está en calma.\nCuéntalo en la Casa Pokémon de\nVoluntarios de Lavanda."); break;
     default:
-        SET(e, "KANTO · LAVENDER TOWN", "The spirits of Pokémon Tower are at\nrest.");
+        SET(e, "KANTO · PUEBLO LAVANDA", "Los espíritus de la Torre Pokémon\ndescansan en paz.");
         Done(e);
         break;
     }
@@ -421,14 +421,14 @@ static void Help_EeveeFan(struct JournalBuilder *b)
         shown += FlagGet(sEeveeFanFlags[i]);
     if (!FlagGet(FLAG_SE_JOURNAL_EEVEE_FAN) && shown == 0 && !FlagGet(FLAG_SE_EEVEE_FAN_DONE))
         return;
-    e = Add(b, JOURNAL_SECTION_HELP, COMPOUND_STRING("The Eevee Fan"));
+    e = Add(b, JOURNAL_SECTION_HELP, COMPOUND_STRING("Fan de Eevee"));
     if (FlagGet(FLAG_SE_EEVEE_FAN_DONE))
     {
-        SET(e, "KANTO · CELADON CITY", "You showed the Eevee fan all eight\nEeveelutions.");
+        SET(e, "KANTO · CIUDAD AZULONA", "Le enseñaste a la fan de Eevee sus\nocho evoluciones.");
         Done(e);
         return;
     }
-    SET(e, "KANTO · CELADON CITY", "A fan in the Celadon Condominiums\nwants to see every Eeveelution.\nBring them in your party.");
+    SET(e, "KANTO · CIUDAD AZULONA", "En los Apartamentos de Azulona\nhay una fan que quiere ver\ntodas las evoluciones de Eevee.\nLlévalas en tu equipo.");
     if (e != NULL)
     {
         e->total = 8;
@@ -442,14 +442,14 @@ static void Help_Rotom(struct JournalBuilder *b)
 
     if (!FlagGet(FLAG_SE_JOURNAL_ROTOM) && !FlagGet(FLAG_SE_RECEIVED_ROTOM_CATALOG))
         return;
-    e = Add(b, JOURNAL_SECTION_HELP, COMPOUND_STRING("The Old Chateau's TV"));
+    e = Add(b, JOURNAL_SECTION_HELP, COMPOUND_STRING("La tele de la Vieja Mansión"));
     if (FlagGet(FLAG_SE_RECEIVED_ROTOM_CATALOG))
     {
-        SET(e, "SINNOH · OLD CHATEAU", "The collector gave you his Rotom\nCatalog.");
+        SET(e, "SINNOH · VIEJA MANSIÓN", "El coleccionista te dio su Catálogo\nRotom.");
         Done(e);
     }
     else
-        SET(e, "SINNOH · OLD CHATEAU", "The collector at the entrance wants\nto see the ghost in the old TV.\nCatch it upstairs and show him.");
+        SET(e, "SINNOH · VIEJA MANSIÓN", "El coleccionista de la entrada quiere\nver al fantasma de la vieja tele.\nAtrápalo arriba y enséñaselo.");
 }
 
 struct RequestInfo
@@ -464,22 +464,22 @@ struct RequestInfo
 static const struct RequestInfo sRequests[] =
 {
     {
-        VAR_SE_REQUEST_JOHTO, FLAG_SE_JOURNAL_REQ_JOHTO, COMPOUND_STRING("Hoenn Pokémon"), COMPOUND_STRING("JOHTO · GOLDENROD CITY"),
-        { COMPOUND_STRING("The researcher in the Pokémon\nCenter wants to see a Wingull or a\nPelipper in your party."),
-          COMPOUND_STRING("The researcher in the Pokémon\nCenter wants to see a Spinda in your\nparty."),
-          COMPOUND_STRING("The researcher in the Pokémon\nCenter wants to see an Absol in your\nparty.") },
+        VAR_SE_REQUEST_JOHTO, FLAG_SE_JOURNAL_REQ_JOHTO, COMPOUND_STRING("Pokémon de Hoenn"), COMPOUND_STRING("JOHTO · CIUDAD TRIGAL"),
+        { COMPOUND_STRING("Quien investiga en el Centro Pokémon\nquiere ver en tu equipo un Wingull o\nun Pelipper."),
+          COMPOUND_STRING("Quien investiga en el Centro Pokémon\nquiere ver en tu equipo un Spinda."),
+          COMPOUND_STRING("Quien investiga en el Centro Pokémon\nquiere ver en tu equipo un Absol.") },
     },
     {
-        VAR_SE_REQUEST_KANTO, FLAG_SE_JOURNAL_REQ_KANTO, COMPOUND_STRING("Johto Pokémon"), COMPOUND_STRING("KANTO · CELADON CITY"),
-        { COMPOUND_STRING("The researcher in the Pokémon\nCenter wants to see a Girafarig or\na Farigiraf in your party."),
-          COMPOUND_STRING("The researcher in the Pokémon\nCenter wants to see a Sneasel or a\nWeavile in your party."),
-          COMPOUND_STRING("The researcher in the Pokémon\nCenter wants to see a Mantine or a\nMantyke in your party.") },
+        VAR_SE_REQUEST_KANTO, FLAG_SE_JOURNAL_REQ_KANTO, COMPOUND_STRING("Pokémon de Johto"), COMPOUND_STRING("KANTO · CIUDAD AZULONA"),
+        { COMPOUND_STRING("Quien investiga en el Centro Pokémon\nquiere ver en tu equipo un Girafarig\no un Farigiraf."),
+          COMPOUND_STRING("Quien investiga en el Centro Pokémon\nquiere ver en tu equipo un Sneasel o\nun Weavile."),
+          COMPOUND_STRING("Quien investiga en el Centro Pokémon\nquiere ver en tu equipo un Mantine o\nun Mantyke.") },
     },
     {
-        VAR_SE_REQUEST_SINNOH, FLAG_SE_JOURNAL_REQ_SINNOH, COMPOUND_STRING("Kanto Pokémon"), COMPOUND_STRING("SINNOH · HEARTHOME CITY"),
-        { COMPOUND_STRING("The researcher in the Pokémon\nCenter wants to see a Tauros in your\nparty."),
-          COMPOUND_STRING("The researcher in the Pokémon\nCenter wants to see a Kangaskhan in\nyour party."),
-          COMPOUND_STRING("The researcher in the Pokémon\nCenter wants to see a Chansey or a\nBlissey in your party.") },
+        VAR_SE_REQUEST_SINNOH, FLAG_SE_JOURNAL_REQ_SINNOH, COMPOUND_STRING("Pokémon de Kanto"), COMPOUND_STRING("SINNOH · CIUDAD CORAZÓN"),
+        { COMPOUND_STRING("Quien investiga en el Centro Pokémon\nquiere ver en tu equipo un Tauros."),
+          COMPOUND_STRING("Quien investiga en el Centro Pokémon\nquiere ver en tu equipo un\nKangaskhan."),
+          COMPOUND_STRING("Quien investiga en el Centro Pokémon\nquiere ver en tu equipo un Chansey o\nun Blissey.") },
     },
 };
 
@@ -500,7 +500,7 @@ static void Help_Requests(struct JournalBuilder *b)
         e->progress = stage > 3 ? 3 : stage;
         if (stage >= 3)
         {
-            e->text = COMPOUND_STRING("The researcher has seen all three\nPokémon.");
+            e->text = COMPOUND_STRING("Ya ha visto a los tres Pokémon.");
             e->status = JOURNAL_STATUS_DONE;
         }
         else
@@ -516,22 +516,22 @@ static void Help_Rydel(struct JournalBuilder *b)
 
     if (!(v & SE_RYDEL_ERRANDS_GIVEN))
         return;
-    e = Add(b, JOURNAL_SECTION_HELP, COMPOUND_STRING("Rydel's Errands"));
+    e = Add(b, JOURNAL_SECTION_HELP, COMPOUND_STRING("Los recados de Rydel"));
     if (e == NULL)
         return;
     e->total = 2;
     e->progress = mach + acro;
     if (v & SE_RYDEL_COMBINED_GIVEN)
     {
-        SET(e, "HOENN · MAUVILLE CITY", "Rydel gave you the Combined Bike.\nPress A while riding to switch\nbetween Mach and Acro.");
+        SET(e, "HOENN · CIUDAD MALVALONA", "Rydel te dio la Bici Combinada.\nPulsa A al montar para cambiar entre\nCarreras y Acrobática.");
         Done(e);
     }
     else if (mach && acro)
-        SET(e, "HOENN · MAUVILLE CITY", "Both errands are done. Report back\nto Rydel at Rydel's Cycles in\nMauville City.");
+        SET(e, "HOENN · CIUDAD MALVALONA", "Los dos recados están hechos.\nInforma a Rydel en Bicicletas Rydel,\nen Ciudad Malvalona.");
     else if (!mach)
-        SET(e, "HOENN · ROUTE 110", "Rydel, Mauville City: Ride the\nCycling Road on Route 110 in under\na minute on the Mach Bike.");
+        SET(e, "HOENN · RUTA 110", "Rydel, Ciudad Malvalona: Recorre el\nCamino Ciclista de la Ruta 110 en menos\nde un minuto con la Bici de Carreras.");
     else
-        SET(e, "HOENN · ROUTE 119", "Rydel, Mauville City: Ride 20 steps\nalong the white rails of Route 119\non the Acro Bike.");
+        SET(e, "HOENN · RUTA 119", "Rydel, Ciudad Malvalona: Avanza 20\npasos por los raíles blancos de la Ruta\n119 con la Bici Acrobática.");
 }
 
 void SE_Journal_BuildHelp(struct JournalBuilder *b)
@@ -555,11 +555,11 @@ static EWRAM_DATA u8 sWonderTradeText[160] = {0};
 
 static const u8 *const sWonderFanTowns[SE_WT_COUNT] =
 {
-    [SE_WT_SLATEPORT]  = COMPOUND_STRING("Slateport"),
-    [SE_WT_GOLDENROD]  = COMPOUND_STRING("Goldenrod"),
-    [SE_WT_VERMILION]  = COMPOUND_STRING("Vermilion"),
-    [SE_WT_ONE_ISLAND] = COMPOUND_STRING("One Island"),
-    [SE_WT_JUBILIFE]   = COMPOUND_STRING("Jubilife"),
+    [SE_WT_SLATEPORT]  = COMPOUND_STRING("Portual"),
+    [SE_WT_GOLDENROD]  = COMPOUND_STRING("Trigal"),
+    [SE_WT_VERMILION]  = COMPOUND_STRING("Carmín"),
+    [SE_WT_ONE_ISLAND] = COMPOUND_STRING("Isla Prima"),
+    [SE_WT_JUBILIFE]   = COMPOUND_STRING("Jubileo"),
 };
 
 static void Activity_WonderTrade(struct JournalBuilder *b)
@@ -570,11 +570,11 @@ static void Activity_WonderTrade(struct JournalBuilder *b)
 
     if (!FlagGet(FLAG_SE_JOURNAL_WONDER_TRADE) && (VarGet(VAR_SE_WT_FLAGS) & 0x1F) == 0)
         return;
-    e = Add(b, JOURNAL_SECTION_ACTIVITIES, COMPOUND_STRING("Wonder Trade"));
+    e = Add(b, JOURNAL_SECTION_ACTIVITIES, COMPOUND_STRING("Intercambio Prodigioso"));
     if (e == NULL)
         return;
-    e->place = COMPOUND_STRING("POKéMON CENTERS");
-    str = StringCopy(sWonderTradeText, COMPOUND_STRING("Wonder Pokéfans trade once a day.\nReady now: "));
+    e->place = COMPOUND_STRING("CENTROS POKéMON");
+    str = StringCopy(sWonderTradeText, COMPOUND_STRING("Los Pokéfans cambian una vez al día.\nAhora puedes en: "));
     for (i = 0; i < SE_WT_COUNT; i++)
     {
         u32 state = SE_WonderTradeFanState(i);
@@ -591,7 +591,7 @@ static void Activity_WonderTrade(struct JournalBuilder *b)
         ready++;
     }
     if (ready == 0)
-        StringCopy(str, COMPOUND_STRING("none. Come back\ntomorrow."));
+        StringCopy(str, COMPOUND_STRING("ningún sitio.\nVuelve mañana."));
     else
         StringCopy(str, COMPOUND_STRING("."));
     e->text = sWonderTradeText;
@@ -628,27 +628,27 @@ static void BuildTrickHouseActivity(struct JournalBuilder *b)
     if (!FlagGet(FLAG_VISITED_MAUVILLE_CITY) && !FlagGet(FLAG_LANDMARK_TRICK_HOUSE))
         return;
 
-    e = Add(b, JOURNAL_SECTION_ACTIVITIES, COMPOUND_STRING("Trick House"));
+    e = Add(b, JOURNAL_SECTION_ACTIVITIES, COMPOUND_STRING("Casa Trampa"));
     if (e == NULL)
         return;
 
-    e->place = COMPOUND_STRING("HOENN · ROUTE 110");
+    e->place = COMPOUND_STRING("HOENN · RUTA 110");
     if (prizePending)
     {
-        e->text = COMPOUND_STRING("You have a reward to collect at the\nTrick House on Route 110.");
+        e->text = COMPOUND_STRING("Tienes un premio por recoger en la\nCasa Trampa de la Ruta 110.");
     }
     else if (completed >= ARRAY_COUNT(sPuzzleUnlockFlags))
     {
-        e->text = COMPOUND_STRING("You solved all eight Trick House\npuzzles. Check the entrance for\nany unclaimed tent rewards.");
+        e->text = COMPOUND_STRING("Resolviste los ocho retos de la Casa\nTrampa. Mira en la entrada si te\nfalta recoger alguna tienda.");
         Done(e);
     }
     else if (completed == 0 || FlagGet(sPuzzleUnlockFlags[completed]))
     {
-        e->text = COMPOUND_STRING("A puzzle is ready at the Trick House\non Route 110.");
+        e->text = COMPOUND_STRING("Hay un reto listo en la Casa Trampa\nde la Ruta 110.");
     }
     else
     {
-        e->text = COMPOUND_STRING("More progress in Hoenn will unlock\nthe next Trick House puzzle.");
+        e->text = COMPOUND_STRING("Avanza más en Hoenn para desbloquear\nel próximo reto de la Casa Trampa.");
         e->status = JOURNAL_STATUS_DISCOVERED;
     }
 }
@@ -658,61 +658,61 @@ void SE_Journal_BuildActivities(struct JournalBuilder *b)
     bool32 frontierKnown = FlagGet(FLAG_SYS_GAME_CLEAR) || FlagGet(FLAG_LANDMARK_BATTLE_FRONTIER);
     bool32 frontierOpen = FlagGet(FLAG_RECEIVED_SS_TICKET) || FlagGet(FLAG_LANDMARK_BATTLE_FRONTIER);
 
-    Activity(b, COMPOUND_STRING("Contests"), COMPOUND_STRING("HOENN · LILYCOVE CITY"),
-             COMPOUND_STRING("Enter your Pokémon in Cool, Beauty,\nCute, Smart or Tough contests at the\nContest Hall."),
+    Activity(b, COMPOUND_STRING("Concursos"), COMPOUND_STRING("HOENN · CIUDAD CALAGUA"),
+             COMPOUND_STRING("Participa con tus Pokémon en la Sala\nde Concursos: Carisma, Belleza,\nDulzura, Ingenio y Dureza."),
              FlagGet(FLAG_VISITED_LILYCOVE_CITY), TRUE);
     BuildTrickHouseActivity(b);
-    Activity(b, COMPOUND_STRING("Battle Tents"), COMPOUND_STRING("HOENN"),
-             COMPOUND_STRING("Three battle challenges in Slateport,\nVerdanturf and Fallarbor, with\nrental or your own Pokémon."),
+    Activity(b, COMPOUND_STRING("Tiendas de Batalla"), COMPOUND_STRING("HOENN"),
+             COMPOUND_STRING("Tres desafíos en Portual, Verdegal y\nPardal, con Pokémon alquilados o con\nlos tuyos."),
              FlagGet(FLAG_VISITED_SLATEPORT_CITY) || FlagGet(FLAG_VISITED_VERDANTURF_TOWN) || FlagGet(FLAG_VISITED_FALLARBOR_TOWN), TRUE);
-    Activity(b, COMPOUND_STRING("Trainer Hill"), COMPOUND_STRING("HOENN · ROUTE 111"),
-             FlagGet(FLAG_SYS_GAME_CLEAR) ? COMPOUND_STRING("Climb the floors of Trainer Hill\nagainst the clock, north of Mauville\non Route 111.")
-                                          : COMPOUND_STRING("Trainer Hill opens after you become\nthe champion of Hoenn."),
+    Activity(b, COMPOUND_STRING("Colina Entrenador"), COMPOUND_STRING("HOENN · RUTA 111"),
+             FlagGet(FLAG_SYS_GAME_CLEAR) ? COMPOUND_STRING("Sube contrarreloj la Colina\nEntrenador, en la Ruta 111, al norte\nde Malvalona.")
+                                          : COMPOUND_STRING("La Colina Entrenador abre cuando\nganas la Liga de Hoenn."),
              FlagGet(FLAG_LANDMARK_TRAINER_HILL), FlagGet(FLAG_SYS_GAME_CLEAR));
-    Activity(b, COMPOUND_STRING("Game Corners"), COMPOUND_STRING("ALL REGIONS"),
-             COMPOUND_STRING("Win coins at the slots and trade them\nfor prizes. Each Game Corner has its\nown TMs, Veilstone's too."),
+    Activity(b, COMPOUND_STRING("Casinos"), COMPOUND_STRING("TODAS LAS REGIONES"),
+             COMPOUND_STRING("Gana fichas en las tragaperras y\ncámbialas por premios. Cada casino\ntiene sus MT, también Rocavelo."),
              FlagGet(FLAG_VISITED_MAUVILLE_CITY) || FlagGet(FLAG_SE_VISITED_GOLDENROD_CITY) || FlagGet(FLAG_WORLD_MAP_CELADON_CITY) || FlagGet(FLAG_SE_VISITED_VEILSTONE_CITY_SINNOH), TRUE);
-    Activity(b, COMPOUND_STRING("Fossil Revival"), COMPOUND_STRING("JOHTO · RUINS OF ALPH"),
-             VarGet(VAR_SE_ALPH_FOSSIL_STATE) != 0 ? COMPOUND_STRING("A fossil is being revived. Pick it up\nat the lab of the Ruins of Alph.")
-                                                   : COMPOUND_STRING("The scientists at the lab of the\nRuins of Alph revive fossils."),
+    Activity(b, COMPOUND_STRING("Revivir fósiles"), COMPOUND_STRING("JOHTO · RUINAS ALFA"),
+             VarGet(VAR_SE_ALPH_FOSSIL_STATE) != 0 ? COMPOUND_STRING("Están reviviendo un fósil. Recógelo\nen el laboratorio de las Ruinas\nAlfa.")
+                                                   : COMPOUND_STRING("En el laboratorio de las Ruinas Alfa\nreviven fósiles."),
              FlagGet(FLAG_SE_VISITED_VIOLET_CITY) || VarGet(VAR_SE_ALPH_FOSSIL_STATE) != 0, TRUE);
-    Activity(b, COMPOUND_STRING("Hoenn Safari Zone"), COMPOUND_STRING("HOENN · ROUTE 121"),
-             COMPOUND_STRING("Catch rare Pokémon with Safari\nBalls. The entrance is on Route 121,\nwest of Lilycove City."),
+    Activity(b, COMPOUND_STRING("Zona Safari de Hoenn"), COMPOUND_STRING("HOENN · RUTA 121"),
+             COMPOUND_STRING("Atrapa Pokémon raros con Safari\nBalls. Se entra por la Ruta 121, al\noeste de Ciudad Calagua."),
              FlagGet(FLAG_VISITED_LILYCOVE_CITY), TRUE);
-    Activity(b, COMPOUND_STRING("Battle Frontier"), COMPOUND_STRING("HOENN · BATTLE FRONTIER"),
-             frontierOpen ? COMPOUND_STRING("Seven facilities with their Frontier\nBrains. Sail there from Slateport\nor Lilycove.")
-                          : COMPOUND_STRING("You need the S.S. Ticket to sail to\nthe Battle Frontier. Your dad has it\nfor you at home in Littleroot Town."),
+    Activity(b, COMPOUND_STRING("Frente Batalla"), COMPOUND_STRING("HOENN · FRENTE BATALLA"),
+             frontierOpen ? COMPOUND_STRING("Siete instalaciones con sus ases. Ve\nen barco desde Portual o Calagua.")
+                          : COMPOUND_STRING("Necesitas el Ticket Barco para ir al\nFrente Batalla. Lo tiene tu padre en\ncasa, en Villa Raíz."),
              frontierKnown, frontierOpen);
-    Activity(b, COMPOUND_STRING("World Tournament"), COMPOUND_STRING("JOHTO · ROUTE 40"),
-             COMPOUND_STRING("Six-on-six cups at level 50 under\nStandard, Tactical or Free rules.\nThe Alola cup needs Burnet's report."),
+    Activity(b, COMPOUND_STRING("Torneo Mundial"), COMPOUND_STRING("JOHTO · RUTA 40"),
+             COMPOUND_STRING("Copas de seis contra seis al nivel\n50 con reglas Estándar, Táctico o\nLibre. Alola pide a Pimpinela."),
              FlagGet(FLAG_SE_VISITED_OLIVINE_CITY), TRUE);
-    Activity(b, COMPOUND_STRING("Johto Safari Zone"), COMPOUND_STRING("JOHTO · SAFARI ZONE GATE"),
-             COMPOUND_STRING("Catch Pokémon from faraway places\nwith Safari Balls. The gate is west\nof Cianwood City."),
+    Activity(b, COMPOUND_STRING("Zona Safari de Johto"), COMPOUND_STRING("JOHTO · ENTRADA SAFARI"),
+             COMPOUND_STRING("Atrapa Pokémon de lugares lejanos\ncon Safari Balls. La entrada está al\noeste de Ciudad Orquídea."),
              FlagGet(FLAG_SE_VISITED_SAFARI_ZONE_GATE), TRUE);
-    Activity(b, COMPOUND_STRING("Tera Types"), COMPOUND_STRING("JOHTO · SAFARI ZONE GATE"),
-             COMPOUND_STRING("A researcher at the gate changes a\nPokémon's Tera Type for 10 Tera\nShards of the new type."),
+    Activity(b, COMPOUND_STRING("Teratipos"), COMPOUND_STRING("JOHTO · ENTRADA SAFARI"),
+             COMPOUND_STRING("En la entrada cambian el teratipo de\nun Pokémon por 10 Teralitos del\nnuevo tipo."),
              CheckBagHasItem(ITEM_TERA_ORB, 1) || FlagGet(FLAG_SE_TERA_SHARDS_EXPLAINED), TRUE);
-    Activity(b, COMPOUND_STRING("Type Master"), COMPOUND_STRING("JOHTO · NATIONAL PARK"),
-             COMPOUND_STRING("Show the Type Master a Pokémon of\ntoday's type for a reward. The type\nchanges every day."),
+    Activity(b, COMPOUND_STRING("Maestro de Tipos"), COMPOUND_STRING("JOHTO · PARQUE NACIONAL"),
+             COMPOUND_STRING("Enséñale al Maestro de Tipos un\nPokémon del tipo de hoy y te\npremiará. Cambia cada día."),
              FlagGet(FLAG_SE_JOURNAL_TYPE_MASTER), TRUE);
-    Activity(b, COMPOUND_STRING("Kanto Safari Zone"), COMPOUND_STRING("KANTO · FUCHSIA CITY"),
-             COMPOUND_STRING("Catch Pokémon with Safari Balls in\nthe Safari Zone, at the north end of\nFuchsia City."),
+    Activity(b, COMPOUND_STRING("Zona Safari de Kanto"), COMPOUND_STRING("KANTO · CIUDAD FUCSIA"),
+             COMPOUND_STRING("Atrapa Pokémon con Safari Balls en\nla Zona Safari, al norte de Ciudad\nFucsia."),
              FlagGet(FLAG_WORLD_MAP_FUCHSIA_CITY), TRUE);
-    Activity(b, COMPOUND_STRING("Mansion Hotel"), COMPOUND_STRING("KANTO · CINNABAR ISLAND"),
-             COMPOUND_STRING("Battle the daily Trainers on the\nterraces of the Pokémon Mansion\nHotel. Agatha is on the top floor."),
+    Activity(b, COMPOUND_STRING("Hotel Mansión"), COMPOUND_STRING("KANTO · ISLA CANELA"),
+             COMPOUND_STRING("Combate a diario en las terrazas del\nHotel Mansión Pokémon. Agatha está\nen la última planta."),
              FlagGet(FLAG_WORLD_MAP_CINNABAR_ISLAND), TRUE);
-    Activity(b, COMPOUND_STRING("Super Contests"), COMPOUND_STRING("SINNOH · HEARTHOME CITY"),
-             COMPOUND_STRING("Enter your Pokémon in contests at\nthe Hearthome City Contest Hall."),
+    Activity(b, COMPOUND_STRING("Superconcursos"), COMPOUND_STRING("SINNOH · CIUDAD CORAZÓN"),
+             COMPOUND_STRING("Participa con tus Pokémon en la Sala\nde Concursos de Ciudad Corazón."),
              FlagGet(FLAG_SE_VISITED_HEARTHOME_CITY_SINNOH), TRUE);
-    Activity(b, COMPOUND_STRING("Great Marsh"), COMPOUND_STRING("SINNOH · PASTORIA CITY"),
-             COMPOUND_STRING("Sinnoh's Safari Zone. Look for rare\nPokémon in the mud with Safari\nBalls."),
+    Activity(b, COMPOUND_STRING("Gran Pantano"), COMPOUND_STRING("SINNOH · CIUDAD PRADERA"),
+             COMPOUND_STRING("La Zona Safari de Sinnoh. Busca\nPokémon raros en el lodo con Safari\nBalls."),
              FlagGet(FLAG_SE_VISITED_PASTORIA_CITY_SINNOH), TRUE);
-    Activity(b, COMPOUND_STRING("Battle Tower"), COMPOUND_STRING("SINNOH · FIGHT AREA"),
-             COMPOUND_STRING("Win streaks of battles, singles or\ndoubles, and a Dynamax Challenge\nwith its own record."),
+    Activity(b, COMPOUND_STRING("Torre Batalla"), COMPOUND_STRING("SINNOH · ÁREA DE LUCHA"),
+             COMPOUND_STRING("Rachas de combates individuales o\ndobles y un Desafío Dinamax con su\npropio récord."),
              FlagGet(FLAG_SE_VISITED_FIGHT_AREA_SINNOH), TRUE);
-    Activity(b, COMPOUND_STRING("Battle Park"), COMPOUND_STRING("SINNOH · FIGHT AREA"),
-             FlagGet(FLAG_SE_DMAX_GOT_BAND) ? COMPOUND_STRING("Dynamax battles with Hop and Leon,\nnext to the Battle Tower.")
-                                            : COMPOUND_STRING("The park next to the Battle Tower.\nSomething new may open here after\nthe Sinnoh League."),
+    Activity(b, COMPOUND_STRING("Parque Batalla"), COMPOUND_STRING("SINNOH · ÁREA DE LUCHA"),
+             FlagGet(FLAG_SE_DMAX_GOT_BAND) ? COMPOUND_STRING("Combates Dinamax contra Paul y\nLionel, junto a la Torre Batalla.")
+                                            : COMPOUND_STRING("El parque junto a la Torre Batalla.\nQuizá abran algo nuevo tras la Liga\nde Sinnoh."),
              FlagGet(FLAG_SE_VISITED_FIGHT_AREA_SINNOH), FlagGet(FLAG_SE_DMAX_GOT_BAND));
     Activity_WonderTrade(b);
 }

@@ -42,7 +42,7 @@ Route106_EventScript_Ned::
 	end
 
 Route106_Text_TrainerTips:
-	.string "TRAINER TIPS\p"
-	.string "Advice on catching POKéMON with a Rod:\n"
-	.string "Press the A Button if you get a bite.$"
+	.string "CONSEJOS DE ENTRENADOR\p"
+	.string "Para atrapar POKéMON con caña:\n"
+	.string "pulsa el Botón A si pican.$"
 

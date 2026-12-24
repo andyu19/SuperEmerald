@@ -91,57 +91,55 @@ PacifidlogTown_House2_EventScript_UnhappyAzurill::
 	end
 
 PacifidlogTown_House2_Text_ChairmansYoungerBrotherOnVacation:
-	.string "Er-hem!\p"
-	.string "I am the Pokémon Fan Club's most\n"
-	.string "important person, the CHAIRMAN's\l"
-	.string "younger brother.\p"
-	.string "I'm here enjoying my vacation with\n"
-	.string "Pokémon, yes, indeed.$"
+	.string "¡Ejem!\p"
+	.string "Soy la persona más importante\n"
+	.string "del Club de Fans de los Pokémon:\l"
+	.string "el hermano pequeño del PRESIDENTE.\p"
+	.string "Estoy aquí disfrutando de mis\n"
+	.string "vacaciones con los Pokémon, sí, señor.$"
 
 PacifidlogTown_House2_Text_AhYourPokemon:
-	.string "Ah!\n"
-	.string "Your Pokémon…$"
+	.string "¡Ah! Tu Pokémon…$"
 
 PacifidlogTown_House2_Text_AdoringPokemonTakeThis:
-	.string "It clearly likes you very much.\p"
-	.string "A Pokémon that adoring and adorable\n"
-	.string "deserves a TM like this, no?$"
+	.string "Está claro que te quiere mucho.\p"
+	.string "Un Pokémon tan cariñoso y adorable se\n"
+	.string "merece una MT como esta, ¿no?$"
 
 PacifidlogTown_House2_Text_PutInSomeMoreEffort:
-	.string "Hmm…\n"
-	.string "It's not bad, but it's also not good.\p"
-	.string "You, as the trainer, need to put in\n"
-	.string "some more effort.$"
+	.string "Mmm… No está mal, pero tampoco\n"
+	.string "está bien.\p"
+	.string "Como responsable de entrenarlo,\n"
+	.string "tienes que esforzarte un poco más.$"
 
 PacifidlogTown_House2_Text_ViciousPokemonTakeThis:
-	.string "It has a vicious look to it.\p"
-	.string "A frightening Pokémon like that\n"
-	.string "deserves a TM like this.$"
+	.string "Tiene una mirada feroz.\p"
+	.string "Un Pokémon tan temible se merece\n"
+	.string "una MT como esta.$"
 
 PacifidlogTown_House2_Text_ExplainReturnFrustration:
-	.string "If a Pokémon likes you a lot, RETURN's\n"
-	.string "power is enhanced.\p"
-	.string "If it doesn't like you, FRUSTRATION's\n"
-	.string "power goes up.$"
+	.string "Si un Pokémon te quiere mucho,\n"
+	.string "aumenta el poder de RETRIBUCIÓN.\p"
+	.string "Si no te quiere, aumenta el poder\n"
+	.string "de FRUSTRACIÓN.$"
 
 PacifidlogTown_House2_Text_GetGoodTMInXDays:
-	.string "Oh, yes. In about {STR_VAR_1} or so days,\n"
-	.string "I should be getting a good TM or two.\p"
-	.string "You should come see me then.\n"
-	.string "I'll give you a TM that's suitable for\l"
-	.string "your Pokémon.$"
+	.string "Ah, sí. Dentro de unos {STR_VAR_1} días,\n"
+	.string "debería recibir una o dos MT buenas.\p"
+	.string "Ven a verme entonces. Te daré una MT\n"
+	.string "adecuada para tu Pokémon.$"
 
 PacifidlogTown_House2_Text_Rurii:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Azurill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Rurii.$"
 
 PacifidlogTown_House2_Text_VeryFriendlyWithTrainer:
-	.string "It appears to be very friendly with the\n"
-	.string "trainer.$"
+	.string "Parece que le tiene mucho cariño\n"
+	.string "a quien lo entrena.$"
 
 PacifidlogTown_House2_Text_Rururi:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Azurill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Rururi!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Azurill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Rururi!$"
 
 PacifidlogTown_House2_Text_DoesntLikeTrainerVeryMuch:
-	.string "It doesn't appear to like the trainer\n"
-	.string "very much.$"
+	.string "No parece que le guste mucho quien\n"
+	.string "lo entrena.$"
 

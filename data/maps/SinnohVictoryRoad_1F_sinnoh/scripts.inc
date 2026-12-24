@@ -8,16 +8,16 @@ SinnohVictoryRoad_1F_EventScript_Bryce::
 	end
 
 SinnohVictoryRoad_1F_Text_BrycePost::
-	.string "I see it now!\p"
-	.string "You will battle the Elite Four of the\n"
-	.string "Pokémon League!$"
+	.string "¡Ahora lo veo!\p"
+	.string "¡Lucharás contra el Alto Mando de la\n"
+	.string "Liga Pokémon!$"
 
 SinnohVictoryRoad_1F_Text_BryceDefeat::
-	.string "So be it! I will now divulge what I know\n"
-	.string "of your future… Hmm!$"
+	.string "¡Que así sea! Ahora revelaré lo que\n"
+	.string "sé de tu futuro… ¡Mmm!$"
 
 SinnohVictoryRoad_1F_Text_BryceIntro::
-	.string "I am a PSYCHIC! I can see your future!$"
+	.string "¡Soy MÉDIUM! ¡Veo tu futuro!$"
 
 SinnohVictoryRoad_1F_EventScript_Miles::
 	trainerbattle_single TRAINER_CINDY_6_SINNOH, SinnohVictoryRoad_1F_Text_MilesIntro, SinnohVictoryRoad_1F_Text_MilesDefeat
@@ -25,15 +25,16 @@ SinnohVictoryRoad_1F_EventScript_Miles::
 	end
 
 SinnohVictoryRoad_1F_Text_MilesPost::
-	.string "I've made it this far in life using the\n"
-	.string "karate I learned on the Internet!$"
+	.string "¡He llegado hasta aquí con el kárate\n"
+	.string "que aprendí por internet!$"
 
 SinnohVictoryRoad_1F_Text_MilesDefeat::
-	.string "I've met my match in strength!$"
+	.string "¡He encontrado a alguien tan\n"
+	.string "fuerte como yo!$"
 
 SinnohVictoryRoad_1F_Text_MilesIntro::
-	.string "My Pokémon knows karate! I'm warning\n"
-	.string "you, it's a tough one!$"
+	.string "¡Mi Pokémon sabe kárate!\n"
+	.string "¡Te aviso, es de los duros!$"
 
 SinnohVictoryRoad_1F_EventScript_Hana::
 	trainerbattle_single TRAINER_JESSICA_1_SINNOH, SinnohVictoryRoad_1F_Text_HanaIntro, SinnohVictoryRoad_1F_Text_HanaDefeat
@@ -41,16 +42,16 @@ SinnohVictoryRoad_1F_EventScript_Hana::
 	end
 
 SinnohVictoryRoad_1F_Text_HanaPost::
-	.string "The wings of freedom…\p"
-	.string "I know I'll find them if I can win my way\n"
-	.string "through the Pokémon League…$"
+	.string "Las alas de la libertad…\p"
+	.string "Sé que las encontraré si logro ganar\n"
+	.string "en la Liga Pokémon…$"
 
 SinnohVictoryRoad_1F_Text_HanaDefeat::
-	.string "It seems I've been grounded…$"
+	.string "Parece que me he quedado en tierra…$"
 
 SinnohVictoryRoad_1F_Text_HanaIntro::
-	.string "I keep battling so I can soar ever\n"
-	.string "higher into the skies!$"
+	.string "¡Sigo luchando para volar cada vez\n"
+	.string "más alto en el cielo!$"
 
 SinnohVictoryRoad_1F_EventScript_Mariah::
 	trainerbattle_single TRAINER_JESSICA_2_SINNOH, SinnohVictoryRoad_1F_Text_MariahIntro, SinnohVictoryRoad_1F_Text_MariahDefeat
@@ -58,18 +59,18 @@ SinnohVictoryRoad_1F_EventScript_Mariah::
 	end
 
 SinnohVictoryRoad_1F_Text_MariahPost::
-	.string "Once you emerge from Victory Road, the\n"
-	.string "Pokémon League lies directly\p"
-	.string "ahead…\p"
-	.string "But many trainers fail to ever find\n"
-	.string "their way on Victory Road…$"
+	.string "Al salir de la Calle Victoria,\n"
+	.string "la Liga Pokémon está justo\p"
+	.string "delante…\p"
+	.string "Pero muchos Entrenadores nunca\n"
+	.string "encuentran el camino…$"
 
 SinnohVictoryRoad_1F_Text_MariahDefeat::
-	.string "So, that's how you battled…?$"
+	.string "¿Así es como luchaste…?$"
 
 SinnohVictoryRoad_1F_Text_MariahIntro::
-	.string "Show me how you've battled to get\n"
-	.string "here! Let's do this!$"
+	.string "¡Enséñame cómo has luchado para\n"
+	.string "llegar aquí! ¡Vamos!$"
 
 SinnohVictoryRoad_1F_EventScript_Edgar::
 	trainerbattle_single TRAINER_JESSICA_3_SINNOH, SinnohVictoryRoad_1F_Text_EdgarIntro, SinnohVictoryRoad_1F_Text_EdgarDefeat
@@ -77,19 +78,19 @@ SinnohVictoryRoad_1F_EventScript_Edgar::
 	end
 
 SinnohVictoryRoad_1F_Text_EdgarPost::
-	.string "Neither Pokémon nor people live\n"
-	.string "forever.\p"
-	.string "But it is the very frailty of life that\n"
-	.string "allows us to shine!$"
+	.string "Ni los Pokémon ni las personas\n"
+	.string "viven para siempre.\p"
+	.string "¡Pero es la fragilidad de la vida lo\n"
+	.string "que nos permite brillar!$"
 
 SinnohVictoryRoad_1F_Text_EdgarDefeat::
-	.string "Ah, I understand it now!$"
+	.string "¡Ah, ahora lo entiendo!$"
 
 SinnohVictoryRoad_1F_Text_EdgarIntro::
-	.string "I can sense that your Pokémon have a\n"
-	.string "lot of trust in you.\p"
-	.string "You and your Pokémon… You seem to be\n"
-	.string "aglow.$"
+	.string "Noto que tus Pokémon confían\n"
+	.string "mucho en ti.\p"
+	.string "Tú y tus Pokémon…\n"
+	.string "Parece que resplandecen.$"
 
 SinnohVictoryRoad_1F_EventScript_Clinton::
 	trainerbattle_single TRAINER_JESSICA_4_SINNOH, SinnohVictoryRoad_1F_Text_ClintonIntro, SinnohVictoryRoad_1F_Text_ClintonDefeat
@@ -97,25 +98,25 @@ SinnohVictoryRoad_1F_EventScript_Clinton::
 	end
 
 SinnohVictoryRoad_1F_Text_ClintonPost::
-	.string "When two roads diverge, you must\n"
-	.string "choose the path less traveled…$"
+	.string "Cuando el camino se bifurca,\n"
+	.string "hay que elegir el menos transitado…$"
 
 SinnohVictoryRoad_1F_Text_ClintonDefeat::
-	.string "That's why I like it here; I get to\n"
-	.string "battle tough characters like you.$"
+	.string "Por eso me gusta esto: puedo luchar\n"
+	.string "con gente tan dura como tú.$"
 
 SinnohVictoryRoad_1F_Text_ClintonIntro::
-	.string "This is a place where tough trainers\n"
-	.string "naturally congregate.\p"
-	.string "It's ideal for training!$"
+	.string "Los Entrenadores fuertes se reúnen\n"
+	.string "aquí de forma natural.\p"
+	.string "¡Es ideal para entrenar!$"
 
 SinnohVictoryRoad_1F_EventScript_PtNpc1::
 	msgbox SinnohVictoryRoad_1F_Text_PtNpc1, MSGBOX_NPC
 	end
 
 SinnohVictoryRoad_1F_Text_PtNpc1::
-	.string "Let me size you up…\p"
-	.string "You'll meet many, many Pokémon. That's\n"
-	.string "what you should be thinking.\p"
-	.string "Eventually, the world will appear\n"
-	.string "bigger to you!$"
+	.string "A ver cómo eres…\p"
+	.string "Conocerás a muchos, muchísimos\n"
+	.string "Pokémon. En eso deberías pensar.\p"
+	.string "¡Algún día el mundo te parecerá\n"
+	.string "más grande!$"

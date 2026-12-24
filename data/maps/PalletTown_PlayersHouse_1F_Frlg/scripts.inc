@@ -36,30 +36,30 @@ PalletTown_PlayersHouse_1F_EventScript_TVScreenFemale::
 	return
 
 PalletTown_PlayersHouse_1F_Text_YouShouldTakeQuickRest::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Woman:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, a visitor! You're the\n"
-	.string "trainer from Hoenn, aren't you?\p"
-	.string "My son Red left on his journey\n"
-	.string "years ago… He hardly ever visits.\p"
-	.string "You look tired. Why don't you and\n"
-	.string "your Pokémon take a quick rest?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mujer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh, una visita!\n"
+	.string "Tú eres de Hoenn, ¿verdad?\p"
+	.string "Mi hijo Rojo se fue de viaje hace años…\n"
+	.string "Casi nunca viene a verme.\p"
+	.string "Pareces necesitar un descanso.\n"
+	.string "¿Por qué no se quedan un rato tú\l"
+	.string "y tus Pokémon?$"
 
 PalletTown_PlayersHouse_1F_Text_LookingGreatTakeCare::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Woman:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There! You and your\n"
-	.string "Pokémon are looking great.\p"
-	.string "If you ever meet Red, tell him\n"
-	.string "to call his mother!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mujer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Listo! Tú y tus Pokémon tienen\n"
+	.string "un aspecto estupendo.\p"
+	.string "¡Si alguna vez ves a Rojo,\n"
+	.string "dile que llame a su madre!$"
 
 PalletTown_PlayersHouse_1F_Text_MovieOnTVFourBoysOnRailroad::
-	.string "There's a movie on TV.\n"
-	.string "Four boys are walking on railroad\l"
-	.string "tracks.\p"
-	.string "…I better go, too.$"
+	.string "Dan una película en la tele. Cuatro\n"
+	.string "chicos caminan por la vía del tren.\p"
+	.string "…Yo también debería irme.$"
 
 PalletTown_PlayersHouse_1F_Text_MovieOnTVGirlOnBrickRoad::
-	.string "There's a movie on TV.\n"
-	.string "A girl with her hair in pigtails is\l"
-	.string "walking up a brick road.\p"
-	.string "…I better go, too.$"
+	.string "Dan una película en la tele.\n"
+	.string "Una niña con coletas camina por un\l"
+	.string "camino de baldosas.\p"
+	.string "…Yo también debería irme.$"
 
 PalletTown_PlayersHouse_1F_Text_OopsWrongSide::
-	.string "Oops, wrong side…$"
+	.string "Vaya, es por el otro lado…$"

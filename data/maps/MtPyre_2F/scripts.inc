@@ -43,93 +43,91 @@ MtPyre_2F_EventScript_Zander::
 	end
 
 MtPyre_2F_Text_MemoriesOfSkitty:
-	.string "Memories of my darling Skitty…\n"
-	.string "My eyes overflow thinking about it.$"
+	.string "Los recuerdos de mi querido Skitty…\n"
+	.string "Se me llenan los ojos de lágrimas\l"
+	.string "al pensarlo.$"
 
 MtPyre_2F_Text_TumbledFromFloorAbove:
-	.string "Ooch, ouch… There are holes in the\n"
-	.string "ground here and there.\p"
-	.string "I didn't notice and took a tumble from\n"
-	.string "the floor above.$"
+	.string "Ay, ay… Hay agujeros en el suelo\n"
+	.string "aquí y allá.\p"
+	.string "No me di cuenta y me caí desde el\n"
+	.string "piso de arriba.$"
 
 MtPyre_2F_Text_MarkIntro:
-	.string "Hey! Are you searching for Pokémon?\n"
-	.string "You came along after me! You're rude!$"
+	.string "¡Eh! ¿Buscas Pokémon?\n"
+	.string "¡Has venido detrás de mí! ¡Qué descaro!$"
 
 MtPyre_2F_Text_MarkDefeat:
-	.string "Ayieeeeh!\n"
-	.string "I'm sorry, forgive me, please!$"
+	.string "¡Aaaaah! ¡Lo siento, perdóname,\n"
+	.string "por favor!$"
 
 MtPyre_2F_Text_MarkPostBattle:
-	.string "People don't come here often, so\n"
-	.string "I thought there'd be rare Pokémon.$"
+	.string "Aquí no viene mucha gente, así que\n"
+	.string "pensé que habría Pokémon raros.$"
 
 MtPyre_2F_Text_LukeIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We're here on a dare.\p"
-	.string "Heheh, if I show her how cool I am,\n"
-	.string "she'll fall for me. I know it!\p"
-	.string "I know! I'll cream you and show her\n"
-	.string "how cool I am!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hemos venido por una apuesta.\p"
+	.string "Jeje, si le demuestro lo genial que soy,\n"
+	.string "se enamorará de mí. ¡Lo sé!\p"
+	.string "¡Ya sé! ¡Te machacaré y le demostraré\n"
+	.string "lo genial que soy!$"
 
 MtPyre_2F_Text_LukeDefeat:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Whoopsie!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Uy!$"
 
 MtPyre_2F_Text_LukePostBattle:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, we lost but that's okay!\n"
-	.string "I'm right here by your side.\l"
-	.string "We'll make it through this dare!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bueno, hemos perdido, ¡pero\n"
+	.string "no pasa nada! Estoy aquí a tu lado.\l"
+	.string "¡Superaremos esta apuesta!$"
 
 MtPyre_2F_Text_LukeNotEnoughMons:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Luke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you want to take me on,\n"
-	.string "bring some more Pokémon.\p"
-	.string "If you don't, I won't be able to show\n"
-	.string "off to my girl how cool I am!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si quieres enfrentarte a mí,\n"
+	.string "trae más Pokémon.\p"
+	.string "¡Si no, no podré presumir delante de\n"
+	.string "mi chica de lo genial que soy!$"
 
 MtPyre_2F_Text_DezIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dez:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I came here on a dare with my\n"
-	.string "boyfriend.\p"
-	.string "It's really scary, but I'm with my\n"
-	.string "boyfriend. It's okay.\p"
-	.string "I know! I'll get my boyfriend to look\n"
-	.string "cool by beating you!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Desi:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} He venido aquí por una apuesta\n"
+	.string "con mi novio.\p"
+	.string "Da mucho miedo, pero estoy con mi novio.\n"
+	.string "No pasa nada.\p"
+	.string "¡Ya sé! ¡Haré que mi novio quede\n"
+	.string "genial venciéndote!$"
 
 MtPyre_2F_Text_DezDefeat:
-	.string "Dez: Waaaah! I'm scared!$"
+	.string "Desi: ¡Buaaaah! ¡Tengo miedo!$"
 
 MtPyre_2F_Text_DezPostBattle:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dez:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We're lovey-dovey, so we don't\n"
-	.string "care if we lose!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Desi:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Estamos muy enamorados,\n"
+	.string "así que nos da igual perder!$"
 
 MtPyre_2F_Text_DezNotEnoughMons:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dez:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you want to challenge us, you\n"
-	.string "should bring at least two Pokémon.\p"
-	.string "My boyfriend's strong.\n"
-	.string "Just one Pokémon won't do at all.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Desi:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si quieres desafiarnos,\n"
+	.string "deberías traer al menos dos Pokémon.\p"
+	.string "Mi novio es fuerte.\n"
+	.string "Con un solo Pokémon no basta.$"
 
 MtPyre_2F_Text_LeahIntro:
-	.string "You are an unfamiliar sight…\n"
-	.string "Depart before anything befalls you!$"
+	.string "No te había visto nunca por aquí…\n"
+	.string "¡Márchate antes de que te ocurra algo!$"
 
 MtPyre_2F_Text_LeahDefeat:
-	.string "Hmm…\n"
-	.string "You're durable.$"
+	.string "Mmm… Tienes aguante.$"
 
 MtPyre_2F_Text_LeahPostBattle:
-	.string "Our family has been trainers here\n"
-	.string "since my great-grandmother's time…\p"
-	.string "It is my duty to protect this\n"
-	.string "mountain…$"
+	.string "Mi familia entrena Pokémon aquí desde\n"
+	.string "los tiempos de mi bisabuela…\p"
+	.string "Mi deber es proteger esta montaña…$"
 
 MtPyre_2F_Text_ZanderIntro:
-	.string "Kiyaaaaah!\n"
-	.string "I'm terrified!$"
+	.string "¡Kiyaaaaah! ¡Estoy aterrado!$"
 
 MtPyre_2F_Text_ZanderDefeat:
-	.string "Nooooooo!\n"
-	.string "I lost my wits!$"
+	.string "¡Noooooo! ¡He perdido la cabeza!$"
 
 MtPyre_2F_Text_ZanderPostBattle:
-	.string "I get freaked out every time I see\n"
-	.string "anything move…\p"
-	.string "I shouldn't have come here to train…$"
+	.string "Me asusto cada vez que veo\n"
+	.string "moverse algo…\p"
+	.string "No debería haber venido aquí a\n"
+	.string "entrenar…$"
 

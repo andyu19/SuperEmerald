@@ -19,16 +19,15 @@ SootopolisCity_House2_EventScript_DontKnowAboutOrbs::
 	return
 
 SootopolisCity_House2_Text_DidYouKnowAboutMtPyreOrbs:
-	.string "Mt. Pyre…\p"
-	.string "At its peak are two orbs placed side\n"
-	.string "by side. Did you know?$"
+	.string "El Monte Pírico…\p"
+	.string "En su cima hay dos prismas colocados\n"
+	.string "uno junto al otro. ¿Lo sabías?$"
 
 SootopolisCity_House2_Text_YesTwoOrbsSideBySide:
-	.string "Yes, two orbs side by side…\p"
-	.string "The sight of them together…\n"
-	.string "It is somehow soothing…$"
+	.string "Sí, dos prismas uno junto al otro…\p"
+	.string "Verlos juntos…\n"
+	.string "De algún modo, tranquiliza…$"
 
 SootopolisCity_House2_Text_OughtToVisitAndSee:
-	.string "Is that so?\n"
-	.string "Perhaps you ought to visit and see…$"
+	.string "¿Ah, sí? Quizá deberías ir a verlos…$"
 

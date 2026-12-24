@@ -11,7 +11,8 @@ Route38_EventScript_Officer::
 	end
 
 Route38_Text_EcruteakGateOfficer::
-	.string "The champion of Hoenn, here on my\n"
-	.string "shift! Welcome to Ecruteak.\p"
-	.string "If you're heading west, Route 38\n"
-	.string "takes you toward Moomoo FARM.$"
+	.string "¡Quien ganó la Liga de Hoenn,\n"
+	.string "aquí y en mi turno!\l"
+	.string "Bienvenida sea tu visita a Iris.\p"
+	.string "Si vas al oeste, la Ruta 38 lleva a\n"
+	.string "la GRANJA Mu-mu.$"

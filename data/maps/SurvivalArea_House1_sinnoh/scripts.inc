@@ -59,14 +59,13 @@ SurvivalArea_House1_EventScript_SNShardTutor::
 	goto SurvivalArea_House1_EventScript_SNShardTutor_Menu
 
 SurvivalArea_House1_EventScript_SNShardTutor_ByeT::
-	.string "Come back whenever you have Shards to\n"
-	.string "share!$"
+	.string "¡Vuelve cuando tengas Partes\n"
+	.string "que darme!$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_Hello::
-	.string "If you'd share your colored Shards\n"
-	.string "with me, I can teach your Pokémon some\l"
-	.string "moves. Would you like me to teach a\l"
-	.string "move?$"
+	.string "Si me das tus Partes de colores, puedo\n"
+	.string "enseñar algunos movimientos a tus\l"
+	.string "Pokémon. ¿Quieres que enseñe alguno?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M16::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C16, MSGBOX_YESNO
@@ -89,23 +88,23 @@ SurvivalArea_House1_EventScript_SNShardTutor_M16::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_Done::
-	.string "There! Your Pokémon learned the move.\n"
-	.string "Thank you for the Shards!$"
+	.string "¡Ya está! Tu Pokémon ha aprendido\n"
+	.string "el movimiento. ¡Gracias por las Partes!$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_WhichMon::
-	.string "Which Pokémon should learn it?$"
+	.string "¿Qué Pokémon lo aprenderá?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_Poor::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_PoorT, MSGBOX_DEFAULT
 	goto SurvivalArea_House1_EventScript_SNShardTutor_Menu
 
 SurvivalArea_House1_EventScript_SNShardTutor_PoorT::
-	.string "You don't have enough Shards for that\n"
-	.string "move.$"
+	.string "No tienes Partes suficientes para\n"
+	.string "ese movimiento.$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_C16::
-	.string "HEAT WAVE costs 4 Red, 2 Blue, 2 Green\n"
-	.string "Shards. Is that all right?$"
+	.string "ONDA ÍGNEA cuesta 4 Partes Rojas, 2\n"
+	.string "Azules y 2 Verdes. ¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M15::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C15, MSGBOX_YESNO
@@ -128,8 +127,8 @@ SurvivalArea_House1_EventScript_SNShardTutor_M15::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_C15::
-	.string "BOUNCE costs 4 Red, 2 Yellow, 2 Green\n"
-	.string "Shards. Is that all right?$"
+	.string "BOTE cuesta 4 Partes Rojas, 2 Amarillas\n"
+	.string "y 2 Verdes. ¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M14::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C14, MSGBOX_YESNO
@@ -152,8 +151,8 @@ SurvivalArea_House1_EventScript_SNShardTutor_M14::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_C14::
-	.string "IRON DEFENSE costs 4 Red, 2 Blue, 2\n"
-	.string "Yellow Shards. Is that all right?$"
+	.string "DEFENSA FÉRREA cuesta 4 Partes Rojas,\n"
+	.string "2 Azules y 2 Amarillas. ¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M13::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C13, MSGBOX_YESNO
@@ -173,8 +172,8 @@ SurvivalArea_House1_EventScript_SNShardTutor_M13::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_C13::
-	.string "SEED BOMB costs 4 Red, 4 Green Shards.\n"
-	.string "Is that all right?$"
+	.string "BOMBA GERMEN cuesta 4 Partes Rojas y\n"
+	.string "4 Verdes. ¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M12::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C12, MSGBOX_YESNO
@@ -194,8 +193,8 @@ SurvivalArea_House1_EventScript_SNShardTutor_M12::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_C12::
-	.string "TWISTER costs 6 Red, 2 Green Shards.\n"
-	.string "Is that all right?$"
+	.string "CICLÓN cuesta 6 Partes Rojas y 2\n"
+	.string "Verdes. ¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M11::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C11, MSGBOX_YESNO
@@ -218,8 +217,8 @@ SurvivalArea_House1_EventScript_SNShardTutor_M11::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_C11::
-	.string "GUNK SHOT costs 4 Red, 2 Blue, 2 Green\n"
-	.string "Shards. Is that all right?$"
+	.string "LANZAMUGRE cuesta 4 Partes Rojas, 2\n"
+	.string "Azules y 2 Verdes. ¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M10::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C10, MSGBOX_YESNO
@@ -239,8 +238,8 @@ SurvivalArea_House1_EventScript_SNShardTutor_M10::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_C10::
-	.string "EARTH POWER costs 6 Red, 2 Green\n"
-	.string "Shards. Is that all right?$"
+	.string "TIERRA VIVA cuesta 6 Partes Rojas y 2\n"
+	.string "Verdes. ¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M9::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C9, MSGBOX_YESNO
@@ -266,9 +265,9 @@ SurvivalArea_House1_EventScript_SNShardTutor_M9::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_C9::
-	.string "SIGNAL BEAM costs 2 Red, 2 Blue, 2\n"
-	.string "Yellow, 2 Green Shards. Is that all\l"
-	.string "right?$"
+	.string "RAYO SEÑAL cuesta 2 Partes Rojas,\n"
+	.string "2 Azules, 2 Amarillas y 2 Verdes.\l"
+	.string "¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M8::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C8, MSGBOX_YESNO
@@ -288,8 +287,8 @@ SurvivalArea_House1_EventScript_SNShardTutor_M8::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_C8::
-	.string "ANCIENT POWER costs 6 Red, 2 Green\n"
-	.string "Shards. Is that all right?$"
+	.string "PODER PASADO cuesta 6 Partes Rojas y 2\n"
+	.string "Verdes. ¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M7::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C7, MSGBOX_YESNO
@@ -309,8 +308,8 @@ SurvivalArea_House1_EventScript_SNShardTutor_M7::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_C7::
-	.string "OUTRAGE costs 6 Red, 2 Yellow Shards.\n"
-	.string "Is that all right?$"
+	.string "ENFADO cuesta 6 Partes Rojas y 2\n"
+	.string "Amarillas. ¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M6::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C6, MSGBOX_YESNO
@@ -330,8 +329,8 @@ SurvivalArea_House1_EventScript_SNShardTutor_M6::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_C6::
-	.string "ENDEAVOR costs 4 Red, 4 Yellow Shards.\n"
-	.string "Is that all right?$"
+	.string "ESFUERZO cuesta 4 Partes Rojas y 4\n"
+	.string "Amarillas. ¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M5::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C5, MSGBOX_YESNO
@@ -354,8 +353,8 @@ SurvivalArea_House1_EventScript_SNShardTutor_M5::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_C5::
-	.string "GASTRO ACID costs 4 Red, 2 Yellow, 2\n"
-	.string "Green Shards. Is that all right?$"
+	.string "BILIS cuesta 4 Partes Rojas,\n"
+	.string "2 Amarillas y 2 Verdes. ¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M4::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C4, MSGBOX_YESNO
@@ -375,8 +374,8 @@ SurvivalArea_House1_EventScript_SNShardTutor_M4::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_C4::
-	.string "AQUA TAIL costs 6 Red, 2 Green Shards.\n"
-	.string "Is that all right?$"
+	.string "ACUA COLA cuesta 6 Partes Rojas y 2\n"
+	.string "Verdes. ¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M3::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C3, MSGBOX_YESNO
@@ -396,8 +395,8 @@ SurvivalArea_House1_EventScript_SNShardTutor_M3::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_C3::
-	.string "IRON HEAD costs 6 Red, 2 Yellow Shards.\n"
-	.string "Is that all right?$"
+	.string "CABEZA DE HIERRO cuesta 6 Partes Rojas\n"
+	.string "y 2 Amarillas. ¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M2::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C2, MSGBOX_YESNO
@@ -414,8 +413,8 @@ SurvivalArea_House1_EventScript_SNShardTutor_M2::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_C2::
-	.string "SUPERPOWER costs 8 Red Shards. Is\n"
-	.string "that all right?$"
+	.string "FUERZA BRUTA cuesta 8 Partes Rojas.\n"
+	.string "¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M1::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C1, MSGBOX_YESNO
@@ -438,8 +437,8 @@ SurvivalArea_House1_EventScript_SNShardTutor_M1::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_C1::
-	.string "ROLLOUT costs 4 Red, 2 Blue, 2 Green\n"
-	.string "Shards. Is that all right?$"
+	.string "RODAR cuesta 4 Partes Rojas, 2 Azules\n"
+	.string "y 2 Verdes. ¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_M0::
 	msgbox SurvivalArea_House1_EventScript_SNShardTutor_C0, MSGBOX_YESNO
@@ -459,65 +458,65 @@ SurvivalArea_House1_EventScript_SNShardTutor_M0::
 	end
 
 SurvivalArea_House1_EventScript_SNShardTutor_C0::
-	.string "MUD SLAP costs 4 Red, 4 Blue Shards. Is\n"
-	.string "that all right?$"
+	.string "BOFETÓN LODO cuesta 4 Partes Rojas\n"
+	.string "y 4 Azules. ¿Te parece bien?$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_Cancel::
-	.string "CANCEL$"
+	.string "SALIR$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N16::
-	.string "HEAT WAVE$"
+	.string "ONDA ÍGNEA$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N15::
-	.string "BOUNCE$"
+	.string "BOTE$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N14::
-	.string "IRON DEFENSE$"
+	.string "DEFENSA FÉRREA$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N13::
-	.string "SEED BOMB$"
+	.string "BOMBA GERMEN$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N12::
-	.string "TWISTER$"
+	.string "CICLÓN$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N11::
-	.string "GUNK SHOT$"
+	.string "LANZAMUGRE$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N10::
-	.string "EARTH POWER$"
+	.string "TIERRA VIVA$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N9::
-	.string "SIGNAL BEAM$"
+	.string "RAYO SEÑAL$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N8::
-	.string "ANCIENT POWER$"
+	.string "PODER PASADO$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N7::
-	.string "OUTRAGE$"
+	.string "ENFADO$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N6::
-	.string "ENDEAVOR$"
+	.string "ESFUERZO$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N5::
-	.string "GASTRO ACID$"
+	.string "BILIS$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N4::
-	.string "AQUA TAIL$"
+	.string "ACUA COLA$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N3::
-	.string "IRON HEAD$"
+	.string "CABEZA DE HIERRO$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N2::
-	.string "SUPERPOWER$"
+	.string "FUERZA BRUTA$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N1::
-	.string "ROLLOUT$"
+	.string "RODAR$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_N0::
-	.string "MUD SLAP$"
+	.string "BOFETÓN LODO$"
 
 SurvivalArea_House1_EventScript_SNShardTutor_Which::
-	.string "Which move should I teach?$"
+	.string "¿Qué movimiento le enseño?$"
 
 SurvivalArea_House1_EventScript_PtNpc2::
 	lock
@@ -527,12 +526,10 @@ SurvivalArea_House1_EventScript_PtNpc2::
 	end
 
 SurvivalArea_House1_Text_PtNpc2_0::
-	.string "I started living here where no one\n"
-	.string "could reach me without using Rock\l"
-	.string "Climb.\p"
-	.string "I came because I got sick and tired of\n"
-	.string "seeing people.\p"
-	.string "But when I stopped seeing people, I\n"
-	.string "began looking forward to visitors.\p"
-	.string "Where one lives can change people and\n"
-	.string "Pokémon, that's what I'm saying.$"
+	.string "Me vine a vivir aquí, donde nadie puede\n"
+	.string "llegar sin Treparrocas.\p"
+	.string "Vine porque estaba harto de ver gente.\p"
+	.string "Pero, al dejar de verla, empecé a\n"
+	.string "desear que me visitaran.\p"
+	.string "El lugar donde uno vive puede cambiar\n"
+	.string "a personas y Pokémon, eso te digo.$"

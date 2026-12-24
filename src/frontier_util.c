@@ -106,12 +106,12 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         .objEventGfx = OBJ_EVENT_GFX_ANABEL,
         .isFemale = TRUE,
         .lostTexts = {
-            COMPOUND_STRING("Okay, I understand…"), //Silver
-            COMPOUND_STRING("Thank you…")           //Gold
+            COMPOUND_STRING("De acuerdo, entendido…"), //Silver
+            COMPOUND_STRING("Gracias…")           //Gold
         },
         .wonTexts = {
-            COMPOUND_STRING("It's very disappointing…"), //Silver
-            COMPOUND_STRING("I'm terribly sorry…")       //Gold
+            COMPOUND_STRING("Es muy decepcionante…"), //Silver
+            COMPOUND_STRING("Lo siento muchísimo…")       //Gold
         },
         .battledBit = {1 << 0, 1 << 1},
         .streakAppearances = {35, 70, 35, 1},
@@ -126,16 +126,16 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         .lostTexts = {
             COMPOUND_STRING(
                 "Grr…\n"
-                "What the…"),        //Silver
+                "Pero qué…"),        //Silver
             COMPOUND_STRING(
-                "Ahahaha!\n"
-                "You're inspiring!") //Gold
+                "¡Jajaja!\n"
+                "¡Me inspiras!") //Gold
         },
         .wonTexts = {
             COMPOUND_STRING(
-                "Ahahaha! Aren't you embarrassed?\n"
-                "Everyone's watching!"),                              //Silver
-            COMPOUND_STRING("My DOME ACE title isn't just for show!") //Gold
+                "¡Jajaja! ¿No te da vergüenza?\n"
+                "¡Te está mirando todo el mundo!"),                              //Silver
+            COMPOUND_STRING("¡Mi título de AS DE LA CÚPULA no es de\nadorno!") //Gold
         },
         .battledBit = {1 << 2, 1 << 3},
         .streakAppearances = {4, 9, 5, 0},
@@ -150,18 +150,18 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         .lostTexts = {
             COMPOUND_STRING(
                 "Ah…\n"
-                "Now this is something else…"), //Silver
+                "Esto sí que es distinto…"), //Silver
             COMPOUND_STRING(
-                "Gwah!\n"
-                "Hahahaha!")                    //Gold
+                "¡Buah!\n"
+                "¡Jajajaja!")                    //Gold
         },
         .wonTexts = {
             COMPOUND_STRING(
-                "Your POKéMON are wimpy because\n"
-                "you're wimpy as a TRAINER!"),           //Silver
+                "¡Tus POKéMON son debiluchos porque\n"
+                "no los sabes entrenar!"),           //Silver
             COMPOUND_STRING(
-                "Gwahahaha!\n"
-                "My brethren, we have nothing to fear!") //Gold
+                "¡Buajajaja!\n"
+                "¡Hermanos, no hay nada que temer!") //Gold
         },
         .battledBit = {1 << 4, 1 << 5},
         .streakAppearances = {21, 42, 21, 1},
@@ -175,19 +175,19 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         .isFemale = TRUE,
         .lostTexts = {
             COMPOUND_STRING(
-                "No way!\n"
-                "Good job!"),        //Silver
+                "¡No puede ser!\n"
+                "¡Buen trabajo!"),        //Silver
             COMPOUND_STRING(
-                "Huh?\n"
-                "Are you serious?!") //Gold
+                "¿Eh?\n"
+                "¡¿Lo dices en serio?!") //Gold
         },
         .wonTexts = {
             COMPOUND_STRING(
-                "Oh, come on!\n"
-                "You have to try harder than that!"), //Silver
+                "¡Venga ya!\n"
+                "¡Tienes que esforzarte más!"), //Silver
             COMPOUND_STRING(
-                "Heheh!\n"
-                "What did you expect?")               //Gold
+                "¡Jejé!\n"
+                "¿Qué esperabas?")               //Gold
         },
         .battledBit = {1 << 6, 1 << 7},
         .streakAppearances = {28, 56, 28, 1},
@@ -201,17 +201,17 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         .isFemale = FALSE,
         .lostTexts = {
             COMPOUND_STRING(
-                "Good job!\n"
-                "You know what you're doing!"),    //Silver
-            COMPOUND_STRING("What happened here?") //Gold
+                "¡Buen trabajo!\n"
+                "¡Sabes lo que haces!"),    //Silver
+            COMPOUND_STRING("¿Qué ha pasado aquí?") //Gold
         },
         .wonTexts = {
             COMPOUND_STRING(
-                "Way to work!\n"
-                "That was a good lesson, eh?"), //Silver
+                "¡Así se hace!\n"
+                "Ha sido una buena lección, ¿eh?"), //Silver
             COMPOUND_STRING(
-                "Hey, hey, hey!\n"
-                "You're finished already?")     //Gold
+                "¡Eh, eh, eh!\n"
+                "¿Ya te rindes?")     //Gold
         },
         .battledBit = {1 << 8, 1 << 9},
         .streakAppearances = {21, 42, 21, 1},
@@ -224,12 +224,12 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         .objEventGfx = OBJ_EVENT_GFX_LUCY,
         .isFemale = TRUE,
         .lostTexts = {
-            COMPOUND_STRING("Urk…"), //Silver
-            COMPOUND_STRING("Darn!") //Gold
+            COMPOUND_STRING("Urgh…"), //Silver
+            COMPOUND_STRING("¡Maldita sea!") //Gold
         },
         .wonTexts = {
-            COMPOUND_STRING("Humph…"), //Silver
-            COMPOUND_STRING("Hah!")    //Gold
+            COMPOUND_STRING("Mmpf…"), //Silver
+            COMPOUND_STRING("¡Ja!")    //Gold
         },
         .battledBit = {1 << 10, 1 << 11},
         .streakAppearances = {28, 140, 56, 1},
@@ -243,19 +243,19 @@ const struct FrontierBrain gFrontierBrainInfo[NUM_FRONTIER_FACILITIES] =
         .isFemale = FALSE,
         .lostTexts = {
             COMPOUND_STRING(
-                "That's it! You've done great!\n"
-                "You've worked hard for this!"), //Silver
+                "¡Eso es! ¡Lo has hecho genial!\n"
+                "¡Te lo has currado!"), //Silver
             COMPOUND_STRING(
-                "That's it! You've done it!\n"
-                "You kept working for this!")    //Gold
+                "¡Eso es! ¡Lo has conseguido!\n"
+                "¡No has dejado de esforzarte!")    //Gold
         },
         .wonTexts = {
             COMPOUND_STRING(
-                "Hey! What's wrong with you!\n"
-                "Let's see some effort! Get up!"),       //Silver
+                "¡Eh! ¡¿Qué te pasa?!\n"
+                "¡Un poco de esfuerzo! ¡Arriba!"),       //Silver
             COMPOUND_STRING(
-                "Hey! Don't you give up now!\n"
-                "Get up! Don't lose faith in yourself!") //Gold
+                "¡Eh! ¡Ahora no te rindas!\n"
+                "¡Arriba! ¡Confía en ti!") //Gold
         },
         .battledBit = {1 << 12, 1 << 13},
         .streakAppearances = {21, 70, 35, 0},
@@ -3491,12 +3491,12 @@ static const struct FrontierBrain sSEPalmerInfo =
     .objEventGfx = OBJ_EVENT_GFX_SINNOH_PALMER,
     .isFemale = FALSE,
     .lostTexts = {
-        COMPOUND_STRING("Ha! What a fantastic battle!"), //Silver
-        COMPOUND_STRING("Bravo! You're the real deal!")  //Gold
+        COMPOUND_STRING("¡Ja! ¡Qué combate tan fantástico!"), //Silver
+        COMPOUND_STRING("¡Bravo! ¡Lo tuyo va en serio!")  //Gold
     },
     .wonTexts = {
-        COMPOUND_STRING("A good fight! Come back again!"), //Silver
-        COMPOUND_STRING("That was a real thrill!")         //Gold
+        COMPOUND_STRING("¡Buen combate! ¡Vuelve cuando quieras!"), //Silver
+        COMPOUND_STRING("¡Qué emocionante!")         //Gold
     },
     .battledBit = {1 << 0, 1 << 1},
     .streakAppearances = {21, 49, 28, 1},

@@ -3,11 +3,11 @@ LakeOfRage_House1_hns_MapScripts::
 
 
 HiddenPowerGuy_Text_Intro::
-    .string "…You have strayed far…\p"
-    .string "Here I have meditated. Inside me,\n"
-    .string "a new power has been awakened.\p"
-    .string "Let me share my power with your\n"
-    .string "Pokémon. Take this, child.$"
+    .string "…Te has alejado mucho…\p"
+    .string "He meditado aquí. En mi interior ha\n"
+    .string "despertado un nuevo poder.\p"
+    .string "Deja que lo comparta con tus Pokémon.\n"
+    .string "Toma esto.$"
 
 SE_J_LakeOfRage_House1_hns_LakeOfRage_House1_EventScript_HiddenPowerGuy::
 	lock
@@ -23,7 +23,7 @@ LakeOfRage_House1_EventScript_HiddenPowerGuyAfter::
 	end
 
 HiddenPowerGuy_Text_After::
-	.string "HIDDEN POWER changes with each\n"
-	.string "Pokémon that learns it.\p"
-	.string "Seek the power hidden within\n"
-	.string "your Pokémon.$"
+	.string "PODER OCULTO cambia con cada\n"
+	.string "Pokémon que lo aprende.\p"
+	.string "Busca el poder escondido en tus\n"
+	.string "Pokémon.$"

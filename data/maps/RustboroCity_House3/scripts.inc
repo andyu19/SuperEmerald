@@ -21,17 +21,17 @@ RustboroCity_House3_EventScript_Pekachu::
 	end
 
 RustboroCity_House3_Text_IGivePerfectlySuitedNicknames:
-	.string "For my own Pokémon, I give them\n"
-	.string "perfectly suited nicknames!\p"
-	.string "It's my expression of, uh…\n"
-	.string "originality, yes, that's it!$"
+	.string "¡A mis Pokémon les pongo motes que\n"
+	.string "les van como anillo al dedo!\p"
+	.string "Es mi forma de expresar mi, eh…\n"
+	.string "originalidad, ¡sí, eso es!$"
 
 RustboroCity_House3_Text_NamingPikachuPekachu:
-	.string "But giving the name Pekachu to\n"
-	.string "a Pikachu? It seems pointless.\p"
-	.string "I suppose it is good to use a name\n"
-	.string "that's easy to understand, but…$"
+	.string "Pero ¿llamar Pekachu a un Pikachu?\n"
+	.string "Parece que no tiene mucho sentido.\p"
+	.string "Supongo que está bien usar un nombre\n"
+	.string "fácil de entender, pero…$"
 
 RustboroCity_House3_Text_Pekachu:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pekachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Peka!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pekachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Peka!$"
 

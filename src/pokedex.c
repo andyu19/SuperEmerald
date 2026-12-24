@@ -683,27 +683,27 @@ const u8 sCaughtBall_Gfx[] = INCGFX_U8("graphics/pokedex/caught_ball.png", ".4bp
 static const u8 sText_TenDashes[] = _("----------");
 
 static const u8 sText_UnkHeight[] = _("{CLEAR_TO 12}??'??”");
-static const u8 sText_UnkHeightMetric[] = _("???.? m");
-static const u8 sText_UnkWeight[] = _("????.? lbs.");
-static const u8 sText_UnkWeightMetric[] = _("???.? kg.");
-static const u8 sText_PokedexRegistration[] = _("POKéDEX registration completed.");
-static const u8 sText_HTHeight[] = _("HT");
-static const u8 sText_WTWeight[] = _("WT");
-static const u8 sText_SearchingPleaseWait[] = _("Searching…\nPlease wait.");
-static const u8 sText_SearchCompleted[] = _("Search completed.");
-static const u8 sText_NoMatchingPkmnWereFound[] = _("No matching POKéMON were found.");
-static const u8 sText_SearchForPkmnBasedOnParameters[] = _("Search for POKéMON based on\nselected parameters.");
-static const u8 sText_SwitchPokedexListings[] = _("Switch POKéDEX listings.");
-static const u8 sText_ReturnToPokedex[] = _("Return to the POKéDEX.");
-static const u8 sText_SelectPokedexMode[] = _("Select the POKéDEX mode.");
-static const u8 sText_SelectPokedexListingMode[] = _("Select the POKéDEX listing mode.");
-static const u8 sText_ListByFirstLetter[] = _("List by the first letter in the name.\nSpotted POKéMON only.");
-static const u8 sText_ListByBodyColor[] = _("List by body color.\nSpotted POKéMON only.");
-static const u8 sText_ListByType[] = _("List by type.\nOwned POKéMON only.");
-static const u8 sText_ExecuteSearchSwitch[] = _("Execute search/switch.");
+static const u8 sText_UnkHeightMetric[] = _("???,? m");
+static const u8 sText_UnkWeight[] = _("????,? lb");
+static const u8 sText_UnkWeightMetric[] = _("???,? kg");
+static const u8 sText_PokedexRegistration[] = _("Registrado en la POKéDEX.");
+static const u8 sText_HTHeight[] = _("ALT");
+static const u8 sText_WTWeight[] = _("PES");
+static const u8 sText_SearchingPleaseWait[] = _("Buscando…\nEspera, por favor.");
+static const u8 sText_SearchCompleted[] = _("Búsqueda completada.");
+static const u8 sText_NoMatchingPkmnWereFound[] = _("No se ha encontrado ningún POKéMON.");
+static const u8 sText_SearchForPkmnBasedOnParameters[] = _("Busca POKéMON según los parámetros\nelegidos.");
+static const u8 sText_SwitchPokedexListings[] = _("Cambia el orden de la POKéDEX.");
+static const u8 sText_ReturnToPokedex[] = _("Vuelve a la POKéDEX.");
+static const u8 sText_SelectPokedexMode[] = _("Elige el modo de la POKéDEX.");
+static const u8 sText_SelectPokedexListingMode[] = _("Elige el orden de la POKéDEX.");
+static const u8 sText_ListByFirstLetter[] = _("Ordena por la inicial del nombre.\nSolo POKéMON vistos.");
+static const u8 sText_ListByBodyColor[] = _("Ordena por el color del cuerpo.\nSolo POKéMON vistos.");
+static const u8 sText_ListByType[] = _("Ordena por tipo.\nSolo POKéMON atrapados.");
+static const u8 sText_ExecuteSearchSwitch[] = _("Ejecuta la búsqueda o el cambio.");
 static const u8 sText_DexEmptyString[] = _("");
-static const u8 sText_DexSearchDontSpecify[] = _("DON'T SPECIFY.");
-static const u8 sText_DexSearchTypeNone[] = _("NONE");
+static const u8 sText_DexSearchDontSpecify[] = _("SIN ESPECIFICAR");
+static const u8 sText_DexSearchTypeNone[] = _("NINGUNO");
 
 ALIGNED(4) static const u8 sExpandedPlaceholder_PokedexDescription[] = _("");
 
@@ -1181,19 +1181,19 @@ static const u8 sSearchMovementMap_ShiftHoennDex[SEARCH_COUNT][4] =
 
 static const struct SearchOptionText sDexModeOptions[] =
 {
-    [DEX_MODE_HOENN]    = {COMPOUND_STRING("HOENN region's POKéDEX"),   COMPOUND_STRING("HOENN DEX")},
-    [DEX_MODE_NATIONAL] = {COMPOUND_STRING("National edition POKéDEX"), COMPOUND_STRING("NATIONAL DEX")},
+    [DEX_MODE_HOENN]    = {COMPOUND_STRING("POKéDEX de la región de HOENN"),   COMPOUND_STRING("DEX DE HOENN")},
+    [DEX_MODE_NATIONAL] = {COMPOUND_STRING("POKéDEX de edición nacional"), COMPOUND_STRING("DEX NACIONAL")},
     {},
 };
 
 static const struct SearchOptionText sDexOrderOptions[] =
 {
-    [ORDER_NUMERICAL]    = {COMPOUND_STRING("POKéMON are listed according to their\nnumber."),               COMPOUND_STRING("NUMERICAL MODE")},
-    [ORDER_ALPHABETICAL] = {COMPOUND_STRING("Spotted and owned POKéMON are listed\nalphabetically."),        COMPOUND_STRING("A TO Z MODE")},
-    [ORDER_HEAVIEST]     = {COMPOUND_STRING("Owned POKéMON are listed from the\nheaviest to the lightest."), COMPOUND_STRING("HEAVIEST MODE")},
-    [ORDER_LIGHTEST]     = {COMPOUND_STRING("Owned POKéMON are listed from the\nlightest to the heaviest."), COMPOUND_STRING("LIGHTEST MODE")},
-    [ORDER_TALLEST]      = {COMPOUND_STRING("Owned POKéMON are listed from the\ntallest to the smallest."),  COMPOUND_STRING("TALLEST MODE")},
-    [ORDER_SMALLEST]     = {COMPOUND_STRING("Owned POKéMON are listed from the\nsmallest to the tallest."),  COMPOUND_STRING("SMALLEST MODE")},
+    [ORDER_NUMERICAL]    = {COMPOUND_STRING("Ordena los POKéMON según su\nnúmero."),               COMPOUND_STRING("MODO NUMÉRICO")},
+    [ORDER_ALPHABETICAL] = {COMPOUND_STRING("Ordena alfabéticamente los POKéMON\nvistos y atrapados."),        COMPOUND_STRING("MODO A-Z")},
+    [ORDER_HEAVIEST]     = {COMPOUND_STRING("Ordena los POKéMON atrapados del más\npesado al más ligero."), COMPOUND_STRING("MODO MÁS PESADO")},
+    [ORDER_LIGHTEST]     = {COMPOUND_STRING("Ordena los POKéMON atrapados del más\nligero al más pesado."), COMPOUND_STRING("MODO MÁS LIGERO")},
+    [ORDER_TALLEST]      = {COMPOUND_STRING("Ordena los POKéMON atrapados del más\nalto al más bajo."),  COMPOUND_STRING("MODO MÁS ALTO")},
+    [ORDER_SMALLEST]     = {COMPOUND_STRING("Ordena los POKéMON atrapados del más\nbajo al más alto."),  COMPOUND_STRING("MODO MÁS BAJO")},
     {},
 };
 
@@ -1215,16 +1215,16 @@ static const struct SearchOptionText sDexSearchNameOptions[] =
 static const struct SearchOptionText sDexSearchColorOptions[] =
 {
     {sText_DexEmptyString, sText_DexSearchDontSpecify},
-    [BODY_COLOR_RED + 1]    = {sText_DexEmptyString, COMPOUND_STRING("RED")},
-    [BODY_COLOR_BLUE + 1]   = {sText_DexEmptyString, COMPOUND_STRING("BLUE")},
-    [BODY_COLOR_YELLOW + 1] = {sText_DexEmptyString, COMPOUND_STRING("YELLOW")},
-    [BODY_COLOR_GREEN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("GREEN")},
-    [BODY_COLOR_BLACK + 1]  = {sText_DexEmptyString, COMPOUND_STRING("BLACK")},
-    [BODY_COLOR_BROWN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("BROWN")},
-    [BODY_COLOR_PURPLE + 1] = {sText_DexEmptyString, COMPOUND_STRING("PURPLE")},
-    [BODY_COLOR_GRAY + 1]   = {sText_DexEmptyString, COMPOUND_STRING("GRAY")},
-    [BODY_COLOR_WHITE + 1]  = {sText_DexEmptyString, COMPOUND_STRING("WHITE")},
-    [BODY_COLOR_PINK + 1]   = {sText_DexEmptyString, COMPOUND_STRING("PINK")},
+    [BODY_COLOR_RED + 1]    = {sText_DexEmptyString, COMPOUND_STRING("ROJO")},
+    [BODY_COLOR_BLUE + 1]   = {sText_DexEmptyString, COMPOUND_STRING("AZUL")},
+    [BODY_COLOR_YELLOW + 1] = {sText_DexEmptyString, COMPOUND_STRING("AMARILLO")},
+    [BODY_COLOR_GREEN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("VERDE")},
+    [BODY_COLOR_BLACK + 1]  = {sText_DexEmptyString, COMPOUND_STRING("NEGRO")},
+    [BODY_COLOR_BROWN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("MARRÓN")},
+    [BODY_COLOR_PURPLE + 1] = {sText_DexEmptyString, COMPOUND_STRING("MORADO")},
+    [BODY_COLOR_GRAY + 1]   = {sText_DexEmptyString, COMPOUND_STRING("GRIS")},
+    [BODY_COLOR_WHITE + 1]  = {sText_DexEmptyString, COMPOUND_STRING("BLANCO")},
+    [BODY_COLOR_PINK + 1]   = {sText_DexEmptyString, COMPOUND_STRING("ROSA")},
     {},
 };
 

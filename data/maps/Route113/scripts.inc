@@ -133,33 +133,33 @@ Route113_EventScript_Wyatt::
 	end
 
 Route113_Text_AshCanBeFashionedIntoGlass:
-	.string "Wahahaha! Today's technology is a\n"
-	.string "wondrous thing!\p"
-	.string "Take this volcanic ash here.\n"
-	.string "It can be fashioned into glass.$"
+	.string "¡Uajajaja! ¡La tecnología de hoy en\n"
+	.string "día es una maravilla!\p"
+	.string "Mira esta ceniza volcánica.\n"
+	.string "Con ella se puede hacer vidrio.$"
 
 Route113_Text_FunWalkingThroughAsh:
-	.string "It's fun walking through the volcano's\n"
-	.string "ashes on the ground and grass.\p"
-	.string "You can see where you walked--it's\n"
-	.string "really neat!$"
+	.string "Es divertido caminar por la ceniza del\n"
+	.string "volcán que cubre el suelo y la hierba.\p"
+	.string "Se ve por dónde has pasado.\n"
+	.string "¡Mola mucho!$"
 
 Route113_Text_RouteSign111:
-	.string "Route 113\n"
-	.string "{RIGHT_ARROW} Route 111$"
+	.string "Ruta 113\n"
+	.string "{RIGHT_ARROW} Ruta 111$"
 
 Route113_Text_RouteSignFallarbor:
-	.string "Route 113\n"
-	.string "{LEFT_ARROW} Fallarbor Town$"
+	.string "Ruta 113\n"
+	.string "{LEFT_ARROW} Pueblo Pardal$"
 
 Route113_Text_TrainerTipsRegisterKeyItems:
-	.string "TRAINER TIPS\p"
-	.string "You may register one of the KEY ITEMS\n"
-	.string "in your BAG as SELECT.\p"
-	.string "Simply press SELECT to use\n"
-	.string "the registered item conveniently.$"
+	.string "CONSEJOS DE ENTRENADOR\p"
+	.string "Puedes registrar uno de los OBJETOS\n"
+	.string "CLAVE de la MOCHILA en SELECT.\p"
+	.string "Solo tienes que pulsar SELECT para usar\n"
+	.string "cómodamente el objeto registrado.$"
 
 Route113_Text_GlassWorkshopSign:
-	.string "GLASS WORKSHOP\n"
-	.string "“Turning Volcanic Ash into Glass Items”$"
+	.string "TALLER DE VIDRIO\n"
+	.string "“Vidrio hecho de ceniza volcánica.”$"
 

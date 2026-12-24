@@ -10,12 +10,11 @@ Route2_ViridianForest_SouthEntrance_EventScript_Woman2::
 	end
 
 Route2_ViridianForest_SouthEntrance_Text_ForestIsMaze::
-	.string "Are you going to Viridian Forest?\n"
-	.string "It's a natural maze in there.\l"
-	.string "Be careful you don't get lost.$"
+	.string "¿Vas al Bosque Verde? Es un laberinto\n"
+	.string "natural. Cuidado, no te pierdas.$"
 
 Route2_ViridianForest_SouthEntrance_Text_RattataHasWickedBite::
-	.string "Rattata may be small, but don't\n"
-	.string "underestimate its wicked bite.\p"
-	.string "Have you caught one already?$"
+	.string "Rattata será pequeño, pero no\n"
+	.string "subestimes su mordisco.\p"
+	.string "¿Ya has atrapado alguno?$"
 

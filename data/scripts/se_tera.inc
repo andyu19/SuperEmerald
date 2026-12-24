@@ -231,193 +231,197 @@ SE_TERA_EventScript_BPShards::
 
 @ --- Texts --------------------------------------------------------------------------------------
 SE_TERA_Text_GeetaIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, a Trainer exploring Johto.\n"
-	.string "I'm Geeta, the Top Champion of\l"
-	.string "the Paldea region.\p"
-	.string "Our Academy donated Pokémon from\n"
-	.string "Paldea to this Safari Zone.\p"
-	.string "I came to see how they're doing\n"
-	.string "in their new home.\p"
-	.string "In Paldea, our Pokémon can\n"
-	.string "Terastallize. They shine like gems,\l"
-	.string "and their type becomes their\l"
-	.string "Tera Type.\p"
-	.string "A move of the Tera Type gets much\n"
-	.string "stronger, and the change can turn\l"
-	.string "a battle around.\p"
-	.string "You seem promising. Take this.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, alguien que explora Johto.\n"
+	.string "Soy Ságita, la Campeona Suprema de\l"
+	.string "la región de Paldea.\p"
+	.string "Nuestra Academia donó Pokémon de\n"
+	.string "Paldea a esta Zona Safari.\p"
+	.string "He venido a ver qué tal les va en\n"
+	.string "su nuevo hogar.\p"
+	.string "En Paldea, nuestros Pokémon pueden\n"
+	.string "teracristalizar. Brillan como gemas y\l"
+	.string "su tipo pasa a ser su teratipo.\p"
+	.string "Los movimientos del teratipo se vuelven\n"
+	.string "mucho más fuertes, y el cambio puede\l"
+	.string "dar la vuelta al combate.\p"
+	.string "Tienes madera. Toma esto.$"
 
 SE_TERA_Text_GeetaOrbExplain:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The Tera Orb lets one Pokémon\n"
-	.string "Terastallize once per battle.\p"
-	.string "It stays charged between battles.\p"
-	.string "Each Pokémon has its own Tera Type.\n"
-	.string "Look for the crystal type icon on\l"
-	.string "the first page of its summary.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El Orbe Teracristal permite\n"
+	.string "que un Pokémon teracristalice una\l"
+	.string "vez por combate.\p"
+	.string "Se mantiene cargado entre combates.\p"
+	.string "Cada Pokémon tiene su propio teratipo.\n"
+	.string "Busca el icono del cristal en la primera\l"
+	.string "página de sus datos.$"
 
 SE_TERA_Text_TeraBlastTM:
-	.string "This TM teaches Tera Blast.\p"
-	.string "When a Pokémon Terastallizes, the\n"
-	.string "move changes to its Tera Type.$"
+	.string "Esta MT enseña Teraexplosión.\p"
+	.string "Cuando un Pokémon teracristaliza,\n"
+	.string "el movimiento cambia a su teratipo.$"
 
 SE_TERA_Text_GeetaAskBattle:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Why not try it right away? A short\n"
-	.string "battle with me, as a test.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Por qué no lo pruebas ahora\n"
+	.string "mismo? Un combate corto conmigo,\l"
+	.string "como examen.$"
 
 SE_TERA_Text_GeetaGo:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Choose the right moment. When\n"
-	.string "you pick a move, press START to\l"
-	.string "Terastallize!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Elige bien el momento.\n"
+	.string "Al escoger un movimiento, ¡pulsa START\l"
+	.string "para teracristalizar!$"
 
 SE_TERA_Text_GeetaDefeat:
-	.string "Splendid. A clear use of\n"
-	.string "Terastallization.$"
+	.string "Espléndido. Un uso impecable de la\n"
+	.string "teracristalización.$"
 
 SE_TERA_Text_GeetaWon:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You understood it at once.\n"
-	.string "Paldea's Trainers would be pleased.\p"
-	.string "I'll stay in Johto for a while.\n"
-	.string "No doubt we'll meet again.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Lo has entendido a la primera.\n"
+	.string "En Paldea les encantaría.\p"
+	.string "Me quedaré un tiempo en Johto.\n"
+	.string "Seguro que volveremos a vernos.$"
 
 SE_TERA_Text_GeetaLost:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A test is for learning. Rest a\n"
-	.string "little, and try again when you're\l"
-	.string "ready.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Los exámenes sirven para\n"
+	.string "aprender. Descansa un poco y vuelve\l"
+	.string "a intentarlo cuando quieras.$"
 
 SE_TERA_Text_GeetaAgain:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ready for another try?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Lo intentas de nuevo?$"
 
 SE_TERA_Text_GeetaLater:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll be here. Take your time.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Estaré aquí. Tómate tu tiempo.$"
 
 SE_TERA_Text_GeetaNoRoom:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Bag is too full for the Tera\n"
-	.string "Orb. Come back once you've made room.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El Orbe Teracristal\n"
+	.string "no te cabe en la Mochila.\l"
+	.string "Vuelve cuando hayas hecho sitio.$"
 
 SE_TERA_Text_GeetaBlackthorn:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We meet again. I heard the dragon\n"
-	.string "masters of this city train in the\l"
-	.string "den behind me.\p"
-	.string "A Dragon Pokémon with another Tera\n"
-	.string "Type can surprise even them.\p"
-	.string "Once you have all eight badges of\n"
-	.string "Johto, come and find me near the\l"
-	.string "road to the Pokémon League.\p"
-	.string "I'd like to see how far you've come.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Volvemos a vernos.\n"
+	.string "Dicen que los maestros de dragones\l"
+	.string "de esta ciudad entrenan en la guarida\l"
+	.string "que tengo detrás.\p"
+	.string "Un Pokémon Dragón con otro teratipo\n"
+	.string "puede sorprenderlos incluso a ellos.\p"
+	.string "Cuando tengas las ocho medallas\n"
+	.string "de Johto, búscame cerca del camino\l"
+	.string "a la Liga Pokémon.\p"
+	.string "Me gustaría ver cuánto has avanzado.$"
 
 SE_TERA_Text_GeetaRoute26:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There you are. The road to the\n"
-	.string "League starts here.\p"
-	.string "This time I'll battle with my full\n"
-	.string "team. Are you ready?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Aquí estás.\n"
+	.string "El camino a la Liga empieza aquí.\p"
+	.string "Esta vez combatiré con mi equipo\n"
+	.string "completo. ¿Aceptas?$"
 
 SE_TERA_Text_GeetaRoute26Go:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Show me everything you've learned.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Muéstrame todo lo que has\n"
+	.string "aprendido.$"
 
 SE_TERA_Text_GeetaRoute26Defeat:
-	.string "Remarkable. Truly remarkable.$"
+	.string "Extraordinario.\n"
+	.string "Realmente extraordinario.$"
 
 SE_TERA_Text_GeetaRoute26Won:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You'd make a fine Champion in\n"
-	.string "Paldea too.\p"
-	.string "I'll be at the Pokémon World\n"
-	.string "Tournament. Let's battle there!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} En Paldea también llegarías\n"
+	.string "a lo más alto.\p"
+	.string "Estaré en el Torneo Mundial Pokémon.\n"
+	.string "¡Combatamos allí!$"
 
 SE_TERA_Text_GeetaRoute26Later:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Geeta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Prepare yourself. I'll wait here.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ságita:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Prepárate bien. Te espero aquí.$"
 
 SE_TERA_Text_ResearcherIntro:
-	.string "I study Terastallization. That Tera\n"
-	.string "Orb… Did Geeta give it to you?\p"
-	.string "With 10 Tera Shards of a type, I\n"
-	.string "can change a Pokémon's Tera Type\l"
-	.string "to that type.\p"
-	.string "The Battle Point exchange at the\n"
-	.string "Pokémon World Tournament has them.$"
+	.string "Estudio la teracristalización. Ese Orbe\n"
+	.string "Teracristal… ¿Te lo dio Ságita?\p"
+	.string "Con 10 Teralitos de un tipo,\n"
+	.string "puedo cambiar el teratipo de un\l"
+	.string "Pokémon a ese tipo.\p"
+	.string "Los consigues en el canje de Puntos de\n"
+	.string "Batalla del Torneo Mundial Pokémon.$"
 
 SE_TERA_Text_ResearcherGift:
-	.string "To start you off, I'll give you\n"
-	.string "10 shards of one type.$"
+	.string "Para empezar, te daré 10 Teralitos\n"
+	.string "de un tipo.$"
 
 SE_TERA_Text_ResearcherGiftNoRoom:
-	.string "Oh, your Bag is full. Come back\n"
-	.string "for your shards later.$"
+	.string "Oh, tienes la Mochila llena.\n"
+	.string "Vuelve luego a por tus Teralitos.$"
 
 SE_TERA_Text_ResearcherAsk:
-	.string "Shall I change a Pokémon's Tera\n"
-	.string "Type? It costs 10 Tera Shards.$"
+	.string "¿Cambio el teratipo de un Pokémon?\n"
+	.string "Cuesta 10 Teralitos.$"
 
 SE_TERA_Text_ResearcherWhichMon:
-	.string "Which Pokémon?$"
+	.string "¿Qué Pokémon?$"
 
 SE_TERA_Text_ResearcherCurrent:
-	.string "{STR_VAR_1}'s Tera Type is\n"
+	.string "El teratipo de {STR_VAR_1} es\n"
 	.string "{STR_VAR_2}.$"
 
 SE_TERA_Text_WhichType:
-	.string "Which Tera Type?$"
+	.string "¿Qué teratipo?$"
 
 SE_TERA_Text_ResearcherSame:
-	.string "That's already its Tera Type.$"
+	.string "Ese ya es su teratipo.$"
 
 SE_TERA_Text_ResearcherCannot:
-	.string "I'm afraid I can't change the Tera\n"
-	.string "Type of that one.$"
+	.string "Me temo que no puedo cambiar el\n"
+	.string "teratipo de ese.$"
 
 SE_TERA_Text_ResearcherNoShards:
-	.string "You need 10 {STR_VAR_2} Tera\n"
-	.string "Shards for that.$"
+	.string "Para eso necesitas 10 Teralitos\n"
+	.string "{STR_VAR_2}.$"
 
 SE_TERA_Text_ResearcherConfirm:
-	.string "Use 10 {STR_VAR_2} Tera Shards to\n"
-	.string "change its Tera Type?$"
+	.string "¿Usar 10 Teralitos {STR_VAR_2} para\n"
+	.string "cambiar su teratipo?$"
 
 SE_TERA_Text_ResearcherDone:
-	.string "Done! {STR_VAR_1}'s Tera Type is\n"
-	.string "now {STR_VAR_2}.$"
+	.string "¡Listo! El teratipo de {STR_VAR_1}\n"
+	.string "ahora es {STR_VAR_2}.$"
 
 SE_TERA_Text_ResearcherBye:
-	.string "Come back anytime.$"
+	.string "Vuelve cuando quieras.$"
 
 SE_TERA_Text_BPShardsConfirm:
-	.string "5 {STR_VAR_2} Tera Shards for\n"
-	.string "12 BP?$"
+	.string "¿5 Teralitos {STR_VAR_2} por 12 PB?$"
 
 SE_TERA_Text_TypeNormal:
 	.string "Normal$"
 SE_TERA_Text_TypeFire:
-	.string "Fire$"
+	.string "Fuego$"
 SE_TERA_Text_TypeWater:
-	.string "Water$"
+	.string "Agua$"
 SE_TERA_Text_TypeGrass:
-	.string "Grass$"
+	.string "Planta$"
 SE_TERA_Text_TypeElectric:
-	.string "Electric$"
+	.string "Eléctrico$"
 SE_TERA_Text_TypeIce:
-	.string "Ice$"
+	.string "Hielo$"
 SE_TERA_Text_TypeFighting:
-	.string "Fighting$"
+	.string "Lucha$"
 SE_TERA_Text_TypePoison:
-	.string "Poison$"
+	.string "Veneno$"
 SE_TERA_Text_TypeGround:
-	.string "Ground$"
+	.string "Tierra$"
 SE_TERA_Text_TypeFlying:
-	.string "Flying$"
+	.string "Volador$"
 SE_TERA_Text_TypePsychic:
-	.string "Psychic$"
+	.string "Psíquico$"
 SE_TERA_Text_TypeBug:
-	.string "Bug$"
+	.string "Bicho$"
 SE_TERA_Text_TypeRock:
-	.string "Rock$"
+	.string "Roca$"
 SE_TERA_Text_TypeGhost:
-	.string "Ghost$"
+	.string "Fantasma$"
 SE_TERA_Text_TypeDragon:
-	.string "Dragon$"
+	.string "Dragón$"
 SE_TERA_Text_TypeDark:
-	.string "Dark$"
+	.string "Siniestro$"
 SE_TERA_Text_TypeSteel:
-	.string "Steel$"
+	.string "Acero$"
 SE_TERA_Text_TypeFairy:
-	.string "Fairy$"
+	.string "Hada$"
 
 .include "data/scripts/se_paradox_research.inc"

@@ -61,28 +61,28 @@ EverGrandeCity_PhoebesRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_PhoebesRoom_Text_IntroSpeech:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Phoebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahahaha!\p"
-	.string "I'm Phoebe of the Elite Four.\n"
-	.string "I did my training on Mt. Pyre.\p"
-	.string "While I trained, I gained the ability\n"
-	.string "to commune with GHOST-type Pokémon.\p"
-	.string "Yes, the bond I developed with Pokémon\n"
-	.string "is extremely tight.\p"
-	.string "So, come on, just try and see if you can\n"
-	.string "even inflict damage on my Pokémon!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fátima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ajajaja!\p"
+	.string "Soy Fátima, del Alto Mando.\n"
+	.string "Entrené en el Monte Pírico.\p"
+	.string "Mientras entrenaba, adquirí la\n"
+	.string "capacidad de comunicarme con los\l"
+	.string "Pokémon de tipo FANTASMA.\p"
+	.string "Sí, el vínculo que he creado con los\n"
+	.string "Pokémon es muy estrecho.\p"
+	.string "Así que, venga, ¡intenta al menos\n"
+	.string "hacerles daño a mis Pokémon!$"
 
 EverGrandeCity_PhoebesRoom_Text_Defeat:
-	.string "Oh, darn.\n"
-	.string "I've gone and lost.$"
+	.string "Oh, vaya. He perdido.$"
 
 EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Phoebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There's a definite bond between you\n"
-	.string "and your Pokémon, too.\p"
-	.string "I didn't recognize it, so it's only\n"
-	.string "natural that I lost.\p"
-	.string "Yup, I'd like to see how far your bond\n"
-	.string "will carry you.\p"
-	.string "Go ahead, move on to the next room.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fátima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Entre tus Pokémon y tú también\n"
+	.string "hay un vínculo indudable.\p"
+	.string "No me di cuenta, así que es normal\n"
+	.string "que perdiera.\p"
+	.string "Sí, me gustaría ver hasta dónde te\n"
+	.string "lleva ese vínculo.\p"
+	.string "Adelante, pasa a la siguiente sala.$"
 
 
 EverGrandeCity_PhoebesRoom_EventScript_RematchBattle::

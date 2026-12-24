@@ -25,14 +25,15 @@ FiveIsland_EventScript_BugCatcherBeforeQuest::
 	end
 
 FiveIsland_Text_EmptyWarehouseInMeadow::
-	.string "There's a big empty warehouse in the\n"
-	.string "MEADOW. Nobody's used it in years.\p"
-	.string "It's kind of spooky, but I still go\n"
-	.string "and play there.$"
+	.string "Hay un almacén enorme y vacío en el\n"
+	.string "PRADO. Hace años que nadie lo usa.\p"
+	.string "Da un poco de miedo, pero voy a\n"
+	.string "jugar igual.$"
 
 FiveIsland_Text_MeadowIsQuietAgain::
-	.string "Those creepy guys left the MEADOW!\n"
-	.string "I can play there again. Yay!$"
+	.string "¡Esos tipos tan raros se han ido del\n"
+	.string "PRADO! ¡Ya puedo volver a jugar allí!\l"
+	.string "¡Yupi!$"
 
 FiveIsland_EventScript_Fisher::
 	lock
@@ -63,41 +64,38 @@ FiveIsland_EventScript_FisherCoveFound::
 	end
 
 FiveIsland_Text_FisherCoveHint::
-	.string "Say, can your Pokémon SURF?\p"
-	.string "Cross Five Isle Meadow, then surf\n"
-	.string "over to the Memorial Pillar.\p"
-	.string "Look for a narrow gap in the rocks\n"
-	.string "just south of the pillar.\l"
-	.string "Follow it as far as you can.\p"
-	.string "The tide washes things in there.\n"
-	.string "Last time I rowed past, I saw\l"
-	.string "something glinting in the rocks.$"
+	.string "Oye, ¿tus Pokémon saben SURF?\p"
+	.string "Cruza el Prado de Quinta y navega\n"
+	.string "hasta el Pilar Conmemorativo.\p"
+	.string "Busca un paso estrecho entre\n"
+	.string "las rocas, justo al sur del pilar.\l"
+	.string "Síguelo hasta el final.\p"
+	.string "La marea arrastra cosas hasta allí.\n"
+	.string "La última vez que pasé remando vi\l"
+	.string "brillar algo entre las rocas.$"
 
 FiveIsland_Text_FisherCoveFound::
-	.string "Found something by the pillar, eh?\n"
-	.string "I thought it was worth a look!$"
+	.string "Has encontrado algo junto al pilar, ¿eh?\n"
+	.string "¡Ya sabía yo que valía la pena!$"
 
 FiveIsland_Text_QuietDayForFishing::
-	.string "It's nice and quiet out here.\n"
-	.string "Perfect weather for fishing!$"
+	.string "Qué tranquilo se está aquí.\n"
+	.string "¡Un tiempo perfecto para pescar!$"
 
 FiveIsland_Text_FishAreBack::
-	.string "Things have calmed down around here\n"
-	.string "lately. The fish are biting again!$"
+	.string "Todo está más calmado últimamente.\n"
+	.string "¡Los peces vuelven a picar!$"
 
 FiveIsland_Text_IslandSign::
-	.string "Five Island\n"
-	.string "Chrono Island: Where Time Goes$"
+	.string "Isla Quinta\n"
+	.string "Isla Crono: donde va el tiempo$"
 
 FiveIsland_Text_WeirdBuildingInMeadow::
-	.string "Oh, this stinks. I wanted to play in\n"
-	.string "the MEADOW.\p"
-	.string "But they put up a weird building\n"
-	.string "on it, so I can't play there.$"
+	.string "¡Qué asco! Quería jugar en el PRADO.\p"
+	.string "Pero han puesto un edificio muy\n"
+	.string "raro y no puedo.$"
 
 FiveIsland_Text_BeenGettingBusierAroundHere::
-	.string "It's been getting busier around\n"
-	.string "these parts lately.\p"
-	.string "I haven't been catching many good\n"
-	.string "fish lately, either.$"
+	.string "Últimamente hay más jaleo por aquí.\p"
+	.string "Y tampoco pesco muchos peces buenos.$"
 

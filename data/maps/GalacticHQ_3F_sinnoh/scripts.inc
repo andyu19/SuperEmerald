@@ -9,20 +9,19 @@ GalacticHQ_3F_EventScript_PtNpc1::
 	end
 
 GalacticHQ_3F_Text_PtNpc1_0::
-	.string "The locked doors only open with a\n"
-	.string "special key.\p"
-	.string "…Not that there's anything left\n"
-	.string "behind them now.$"
+	.string "Las puertas cerradas solo se abren\n"
+	.string "con una llave especial.\p"
+	.string "…Aunque ya no queda nada detrás.$"
 
 GalacticHQ_3F_EventScript_PtSign1::
 	msgbox GalacticHQ_3F_Text_PtSign1, MSGBOX_SIGN
 	end
 
 GalacticHQ_3F_Text_PtSign1::
-	.string "The Team Galactic credo! Everything\n"
-	.string "belongs to Team Galactic!\p"
-	.string "Look beyond the world--space will\n"
-	.string "become Team Galactic's!$"
+	.string "¡El lema del Equipo Galaxia!\n"
+	.string "¡Todo pertenece al Equipo Galaxia!\p"
+	.string "¡Miremos más allá del mundo:\n"
+	.string "el espacio será del Equipo Galaxia!$"
 
 @ Super Emerald: these stairs are plain floor tiles in the Sinnoh tilesets, so their warps never
 @ fired (the upper floors could not be reached or left by them). A trigger on the stairs warps instead.

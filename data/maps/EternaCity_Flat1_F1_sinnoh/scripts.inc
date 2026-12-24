@@ -12,7 +12,7 @@ EternaCity_Flat1_F1_EventScript_SNTradeCharap::
 	end
 
 EternaCity_Flat1_F1_EventScript_SNTradeCharap_Thanks::
-	.string "Thank you! Please take good care of my\n"
+	.string "¡Gracias! ¡Cuida bien de mi\n"
 	.string "POKéMON!$"
 
 EternaCity_Flat1_F1_EventScript_SNTradeCharap_Wrong::
@@ -22,7 +22,7 @@ EternaCity_Flat1_F1_EventScript_SNTradeCharap_Wrong::
 	end
 
 EternaCity_Flat1_F1_EventScript_SNTradeCharap_WrongT::
-	.string "That's not a {STR_VAR_1}…$"
+	.string "Ese no es un {STR_VAR_1}…$"
 
 EternaCity_Flat1_F1_EventScript_SNTradeCharap_No::
 	msgbox EternaCity_Flat1_F1_EventScript_SNTradeCharap_NoT, MSGBOX_DEFAULT
@@ -30,11 +30,11 @@ EternaCity_Flat1_F1_EventScript_SNTradeCharap_No::
 	end
 
 EternaCity_Flat1_F1_EventScript_SNTradeCharap_NoT::
-	.string "Oh… That's too bad.$"
+	.string "Oh… Qué lástima.$"
 
 EternaCity_Flat1_F1_EventScript_SNTradeCharap_Ask::
-	.string "Do you have a {STR_VAR_1}? Would you\n"
-	.string "trade it for my {STR_VAR_2}?$"
+	.string "¿Tienes un {STR_VAR_1}?\n"
+	.string "¿Me lo cambias por mi {STR_VAR_2}?$"
 
 EternaCity_Flat1_F1_EventScript_SNTradeCharap_Done::
 	msgbox EternaCity_Flat1_F1_EventScript_SNTradeCharap_DoneT, MSGBOX_DEFAULT
@@ -42,14 +42,13 @@ EternaCity_Flat1_F1_EventScript_SNTradeCharap_Done::
 	end
 
 EternaCity_Flat1_F1_EventScript_SNTradeCharap_DoneT::
-	.string "Our Pokémon are getting along great\n"
-	.string "with their new trainers, don't you\l"
-	.string "think?$"
+	.string "Nuestros Pokémon se llevan genial con\n"
+	.string "sus nuevos Entrenadores, ¿no crees?$"
 
 EternaCity_Flat1_F1_EventScript_PtNpc2::
 	msgbox EternaCity_Flat1_F1_Text_PtNpc2, MSGBOX_NPC
 	end
 
 EternaCity_Flat1_F1_Text_PtNpc2::
-	.string "Hi! I'm the building superintendent. I\n"
-	.string "maintain a vigilant 24-hour watch!$"
+	.string "¡Hola! Me encargo del edificio.\n"
+	.string "¡Vigilo las 24 horas del día!$"

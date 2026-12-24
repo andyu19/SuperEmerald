@@ -14,19 +14,19 @@ CeladonCity_DepartmentStore_1F_EventScript_FloorSign::
 	end
 
 CeladonCity_DepartmentStore_1F_Text_WelcomeToDeptStore::
-	.string "Hello!\n"
-	.string "Welcome to Celadon Dept. Store.\p"
-	.string "The board on the right describes\n"
-	.string "the store layout.$"
+	.string "¡Hola! Te damos la bienvenida al Centro\n"
+	.string "Comercial de Azulona.\p"
+	.string "El tablón de la derecha muestra la\n"
+	.string "distribución de la tienda.$"
 
 CeladonCity_DepartmentStore_1F_Text_FloorDescriptions::
-	.string "1F: SERVICE COUNTER\p"
-	.string "2F: TRAINER'S MARKET\p"
-	.string "3F: TV GAME SHOP\p"
-	.string "4F: WISE MAN GIFTS\p"
-	.string "5F: DRUGSTORE\p"
-	.string "ROOFTOP SQUARE: VENDING MACHINES$"
+	.string "1P: ATENCIÓN AL CLIENTE\p"
+	.string "2P: MERCADO DEL ENTRENADOR\p"
+	.string "3P: VIDEOJUEGOS\p"
+	.string "4P: REGALOS DEL SABIO\p"
+	.string "5P: DROGUERÍA\p"
+	.string "AZOTEA: MÁQUINAS EXPENDEDORAS$"
 
 CeladonCity_DepartmentStore_1F_Text_ServiceCounter::
-	.string "1F: SERVICE COUNTER$"
+	.string "1P: ATENCIÓN AL CLIENTE$"
 

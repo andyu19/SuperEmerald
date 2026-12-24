@@ -42,53 +42,48 @@ OneIsland_KindleRoad_EmberSpa_EventScript_SpaHeal::
 	end
 
 OneIsland_KindleRoad_EmberSpa_Text_WaterWarmsMeToCore::
-	.string "Hm!\n"
-	.string "Haaaaaaaaaaah!\p"
-	.string "Aaaah! This is heavenly!\n"
-	.string "The water warms me to my core!\p"
-	.string "You should jump in, too.\p"
-	.string "Go to the middle, relax, and get\n"
-	.string "good and warm!$"
+	.string "¡Mmm! ¡Aaaaaaaaaaah!\p"
+	.string "¡Aaaah! ¡Esto es la gloria!\n"
+	.string "¡El agua me calienta hasta los huesos!\p"
+	.string "Métete tú también.\p"
+	.string "¡Ve al centro, relájate y entra en calor!$"
 
 OneIsland_KindleRoad_EmberSpa_Text_EnjoyBowlOfChowder::
-	.string "My favorite part of bathing comes\n"
-	.string "up right after this.\p"
-	.string "I enjoy a bowl of chowder to\n"
-	.string "warm me from the inside, too!$"
+	.string "Mi parte favorita del baño viene\n"
+	.string "justo después.\p"
+	.string "¡Un buen tazón de sopa para calentarme\n"
+	.string "también por dentro!$"
 
 OneIsland_KindleRoad_EmberSpa_Text_WaterExquisiteFullyRefreshed::
-	.string "The water is perfectly warm.\n"
-	.string "It feels exquisite…\p"
-	.string "{PLAYER} and the Pokémon were\n"
-	.string "fully refreshed!$"
+	.string "El agua está en su punto.\n"
+	.string "Es una delicia…\p"
+	.string "¡{PLAYER} y sus Pokémon se han\n"
+	.string "recuperado del todo!$"
 
 OneIsland_KindleRoad_EmberSpa_Text_HotSpringIsTherapeutic::
-	.string "Soaking in a hot spring pool is\n"
-	.string "therapeutic, people say.$"
+	.string "Dicen que bañarse en aguas termales\n"
+	.string "es curativo.$"
 
 OneIsland_KindleRoad_EmberSpa_Text_SeeHowSmoothMySkinIs::
-	.string "Have a look at my face.\n"
-	.string "See how smooth my skin is?\p"
-	.string "The hot spring's water keeps my\n"
-	.string "skin younger than my age.$"
+	.string "Mira mi cara. ¿Ves qué piel tan suave?\p"
+	.string "El agua termal la mantiene más joven\n"
+	.string "de lo que toca.$"
 
 OneIsland_KindleRoad_EmberSpa_Text_BrunoVisitsSpaOnOccasion::
-	.string "After an honest day of training,\n"
-	.string "nothing beats a relaxing soak in\l"
-	.string "the hot spring pool.\p"
-	.string "Bruno, who's a senior ahead of me,\n"
-	.string "visits the SPA on occasion.\p"
-	.string "He comes to rehab injuries, both\n"
-	.string "his own and his Pokémon's.$"
+	.string "Tras un buen día de entrenamiento\n"
+	.string "no hay nada como relajarse en las\l"
+	.string "aguas termales.\p"
+	.string "Bruno, que es mi superior, viene a las\n"
+	.string "TERMAS de vez en cuando.\p"
+	.string "Viene a recuperarse de las lesiones,\n"
+	.string "suyas y de sus Pokémon.$"
 
 OneIsland_KindleRoad_EmberSpa_Text_UsedThisToMakeEmberSpa::
-	.string "Hot springs go hand-in-hand with\n"
-	.string "volcanoes.\p"
-	.string "The Ember Spa here, well,\n"
-	.string "I made it years ago.\p"
-	.string "My Pokémon and I hewed the pool\n"
-	.string "out of a gigantic boulder with\l"
-	.string "ROCK SMASH.\p"
-	.string "That move shatters boulders as if\n"
-	.string "they were made of crackers!$"
+	.string "Donde hay volcanes, hay aguas termales.\p"
+	.string "Las Termas Ascuas las hice yo\n"
+	.string "hace años.\p"
+	.string "Mis Pokémon y yo tallamos la piscina en\n"
+	.string "una roca gigante con GOLPE ROCA.\p"
+	.string "¡Ese movimiento parte las rocas como\n"
+	.string "si fueran galletas!$"
 

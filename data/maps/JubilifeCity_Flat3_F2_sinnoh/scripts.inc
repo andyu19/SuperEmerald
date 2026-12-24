@@ -7,23 +7,22 @@ JubilifeCity_Flat3_F2_EventScript_PtNpc1::
 	end
 
 JubilifeCity_Flat3_F2_Text_PtNpc1::
-	.string "I like how Pokémon can use attacks.\n"
-	.string "That makes things fun and different.\p"
-	.string "Sometimes, when they get stronger,\n"
-	.string "Pokémon learn new moves.\p"
-	.string "That keeps things fresh and fun when\n"
-	.string "using moves.$"
+	.string "Me gusta que los Pokémon usen ataques.\n"
+	.string "Hace las cosas divertidas y distintas.\p"
+	.string "A veces, al hacerse más fuertes,\n"
+	.string "aprenden movimientos nuevos.\p"
+	.string "Así nunca es aburrido usarlos.$"
 
 JubilifeCity_Flat3_F2_EventScript_PtNpc2::
 	msgbox JubilifeCity_Flat3_F2_Text_PtNpc2, MSGBOX_NPC
 	end
 
 JubilifeCity_Flat3_F2_Text_PtNpc2::
-	.string "Did you buy some Heal Balls at the\n"
-	.string "POKÉ MART?\p"
-	.string "A HEAL BALL completely heals the\n"
-	.string "Pokémon it captures on the spot.\p"
-	.string "That means you can catch a Pokémon\n"
-	.string "and have it battle-ready right away.\p"
-	.string "Of course, if your team has six\n"
-	.string "Pokémon in it, it won't do any good.$"
+	.string "¿Has comprado Sana Balls en la\n"
+	.string "TIENDA POKé?\p"
+	.string "La SANA BALL cura del todo al Pokémon\n"
+	.string "en cuanto lo atrapa.\p"
+	.string "Así, lo atrapas y ya está listo\n"
+	.string "para luchar.\p"
+	.string "Claro que, si ya llevas seis Pokémon,\n"
+	.string "no te servirá de nada.$"

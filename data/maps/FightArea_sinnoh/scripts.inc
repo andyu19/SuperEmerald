@@ -13,60 +13,61 @@ FightArea_EventScript_PtNpc1::
 	end
 
 FightArea_Text_PtNpc1::
-	.string "Whenever I go to a new place, I get\n"
-	.string "excited over what I might discover.\p"
-	.string "But places I've visited before…\p"
-	.string "Even those places thrill me with new\n"
-	.string "discoveries!$"
+	.string "Siempre que voy a un sitio nuevo, me\n"
+	.string "emociona pensar en lo que descubriré.\p"
+	.string "Pero los sitios que ya conozco…\p"
+	.string "¡Hasta esos me emocionan con nuevos\n"
+	.string "descubrimientos!$"
 
 FightArea_EventScript_PtNpc2::
 	msgbox FightArea_Text_PtNpc2, MSGBOX_NPC
 	end
 
 FightArea_Text_PtNpc2::
-	.string "Because of the volcano, the land\n"
-	.string "around here is craggy.\p"
-	.string "The rough terrain and all the ups and\n"
-	.string "downs make it hard to hike.$"
+	.string "Por culpa del volcán, este terreno\n"
+	.string "es escarpado.\p"
+	.string "El suelo irregular y tantas subidas\n"
+	.string "y bajadas cansan mucho.$"
 
 FightArea_EventScript_PtNpc3::
 	msgbox FightArea_Text_PtNpc3, MSGBOX_NPC
 	end
 
 FightArea_Text_PtNpc3::
-	.string "The way the Battle Tower looms…\p"
-	.string "It really is a wall that stands before\n"
-	.string "every trainer.$"
+	.string "La forma en que se alza la Torre\n"
+	.string "Batalla…\p"
+	.string "Es de verdad un muro ante cualquier\n"
+	.string "Entrenador.$"
 
 FightArea_EventScript_PtNpc4::
 	msgbox FightArea_Text_PtNpc4, MSGBOX_NPC
 	end
 
 FightArea_Text_PtNpc4::
-	.string "I've battled many trainers over the\n"
-	.string "years.\p"
-	.string "I've gained some confidence in my\n"
-	.string "skill levels, too.\p"
-	.string "But the world is still a huge place.\n"
-	.string "It's not easy to win in life!$"
+	.string "A lo largo de los años he luchado\n"
+	.string "contra muchos Entrenadores.\p"
+	.string "También he ganado confianza en\n"
+	.string "mi habilidad.\p"
+	.string "Pero el mundo es enorme.\n"
+	.string "¡En la vida no es fácil ganar!$"
 
 FightArea_EventScript_PtNpc5::
 	msgbox FightArea_Text_PtNpc5, MSGBOX_NPC
 	end
 
 FightArea_Text_PtNpc5::
-	.string "The Pokémon League's Elite Four come\n"
-	.string "here sometimes!$"
+	.string "¡El Alto Mando de la Liga Pokémon\n"
+	.string "viene a veces por aquí!$"
 
 FightArea_EventScript_PtNpc6::
 	msgbox FightArea_Text_PtNpc6, MSGBOX_NPC
 	end
 
 FightArea_Text_PtNpc6::
-	.string "I like watching trainers step off\n"
-	.string "the ferry with their Pokémon.\p"
-	.string "Yesterday I saw a species I'd only\n"
-	.string "ever seen in a book!$"
+	.string "Me gusta ver a los Entrenadores bajar\n"
+	.string "del ferry con sus Pokémon.\p"
+	.string "¡Ayer vi una especie que solo\n"
+	.string "conocía de un libro!$"
 
 FightArea_EventScript_PtNpc7::
 	lock
@@ -81,7 +82,7 @@ FightArea_EventScript_PtNpc7::
 	end
 
 FightArea_Text_PtNpc7_Yes::
-	.string "Aye, right! It's anchors aweigh, then!$"
+	.string "¡Muy bien! ¡Pues levamos anclas!$"
 
 FightArea_EventScript_PtNpc7_No::
 	msgbox FightArea_Text_PtNpc7_No, MSGBOX_DEFAULT
@@ -89,21 +90,21 @@ FightArea_EventScript_PtNpc7_No::
 	end
 
 FightArea_Text_PtNpc7_No::
-	.string "Oh, right. You'd rather just fly\n"
-	.string "everywhere in some big hurry.$"
+	.string "Oh, claro. Prefieres ir volando a todas\n"
+	.string "partes, con tanta prisa.$"
 
 FightArea_Text_PtNpc7::
-	.string "What's up? Do you want to sail to\n"
-	.string "Snowpoint City?$"
+	.string "¿Qué hay? ¿Quieres navegar hasta\n"
+	.string "Ciudad Puntaneva?$"
 
 FightArea_EventScript_PtNpc8::
 	msgbox FightArea_Text_PtNpc8, MSGBOX_NPC
 	end
 
 FightArea_Text_PtNpc8::
-	.string "There's no end to becoming tough!\p"
-	.string "I just made that up, but it sounds\n"
-	.string "kind of cool, huh?$"
+	.string "¡Hacerse fuerte no tiene fin!\p"
+	.string "Me lo acabo de inventar,\n"
+	.string "pero suena bien, ¿eh?$"
 
 FightArea_EventScript_SNFisher_Done::
 	msgbox FightArea_EventScript_SNFisher_After, MSGBOX_DEFAULT
@@ -124,11 +125,11 @@ FightArea_EventScript_SNFisher::
 	goto FightArea_EventScript_SNFisher_Done
 
 FightArea_EventScript_SNFisher_Ask::
-	.string "Hmm! A SUPER ROD is really good!\p"
-	.string "Wouldn't you agree?$"
+	.string "¡Mmm! ¡Una SUPERCAÑA es de lo mejor!\p"
+	.string "¿No te parece?$"
 
 FightArea_EventScript_SNFisher_After::
-	.string "What's that? Any advice for fishing?\p"
-	.string "Well, I'll tell you. It's all about the\n"
-	.string "rod and technique!$"
+	.string "¿Cómo? ¿Algún consejo para pescar?\p"
+	.string "Pues te lo diré.\n"
+	.string "¡Todo está en la caña y en la técnica!$"
 

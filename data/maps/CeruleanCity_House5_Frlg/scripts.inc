@@ -173,72 +173,68 @@ CeruleanCity_House5_EventScript_BerryCrushRankings::
 	end
 
 CeruleanCity_House1_Text_AnyInterestInBerries::
-	.string "I concoct a variety of medicine\n"
-	.string "from berry POWDER.\p"
-	.string "Using good berry POWDER, I can\n"
-	.string "make any kind of medicine.\p"
-	.string "Now tell me, have you any interest\n"
-	.string "in berries?$"
+	.string "Preparo toda clase de medicinas\n"
+	.string "con POLVO de bayas.\p"
+	.string "Con buen POLVO puedo hacer\n"
+	.string "cualquier medicina.\p"
+	.string "Dime, ¿te interesan las bayas?$"
 
 CeruleanCity_House1_Text_HaveJustTheThing::
-	.string "Ah, good! For you, then, I have\n"
-	.string "just the thing.$"
+	.string "¡Ah, bien! Entonces tengo algo\n"
+	.string "perfecto para ti.$"
 
 CeruleanCity_House1_Text_GoCrushBerriesAtDirectCorner::
-	.string "There's something new on the second\n"
-	.string "floor of Pokémon CENTERS, at the\l"
-	.string "DIRECT CORNER.\p"
-	.string "They installed a Wireless Adapter\n"
-	.string "machine for crushing berries.\p"
-	.string "This is where you come in.\p"
-	.string "I have a favor to ask, one that\n"
-	.string "I can entrust only to you.\p"
-	.string "Could you make berry POWDER for\n"
-	.string "me using that machine?\p"
-	.string "Don't forget, the machine is at the\n"
-	.string "DIRECT CORNER of Pokémon CENTERS.\p"
-	.string "I'll concoct medicine for you if\n"
-	.string "you bring me some berry POWDER.\p"
-	.string "Don't forget, crush berries into\n"
-	.string "berry POWDER and bring it to me.$"
+	.string "Hay algo nuevo arriba en los CENTROS\n"
+	.string "Pokémon, en el RINCÓN DIRECTO.\p"
+	.string "Han puesto una máquina inalámbrica\n"
+	.string "para triturar bayas.\p"
+	.string "Ahí entras tú.\p"
+	.string "Tengo que pedirte un favor que solo\n"
+	.string "puedo confiarte a ti.\p"
+	.string "¿Me harías POLVO de bayas con\n"
+	.string "esa máquina?\p"
+	.string "No lo olvides: está en el RINCÓN DIRECTO\n"
+	.string "de los CENTROS Pokémon.\p"
+	.string "Si me traes POLVO de bayas,\n"
+	.string "te prepararé medicinas.\p"
+	.string "Recuerda: tritura bayas y tráeme\n"
+	.string "el POLVO.$"
 
 CeruleanCity_House1_Text_WhyMustYouLieNoBerries::
-	.string "Why must you lie to me?\p"
-	.string "How many berries do you have?\n"
-	.string "Not a one!$"
+	.string "¿Por qué me mientes?\p"
+	.string "¿Cuántas bayas tienes?\n"
+	.string "¡Ni una sola!$"
 
 CeruleanCity_House1_Text_TakeInterestInAllSortsOfThings::
-	.string "You have no interest in berries?\p"
-	.string "Young one, it's important to take an\n"
-	.string "interest in all sorts of things.$"
+	.string "¿No te interesan las bayas?\p"
+	.string "A tu edad es importante interesarse\n"
+	.string "por todo.$"
 
 CeruleanCity_House1_Text_HaveYouBroughtBerryPowder::
-	.string "Er-hem! Have you brought me some\n"
-	.string "berry POWDER?$"
+	.string "¡Ejem! ¿Me has traído POLVO de bayas?$"
 
 CeruleanCity_House5_Text_ExchangeWithWhat::
-	.string "With what would you like to \n"
-	.string "exchange it?$"
+	.string "¿Por qué quieres cambiarlo?$"
 
 CeruleanCity_House1_Text_YoullExchangeBerryPowderForItem::
-	.string "Fine, you'll exchange your berry\n"
-	.string "POWDER for one {STR_VAR_1}?$"
+	.string "Bien, ¿cambias tu POLVO de bayas\n"
+	.string "por {STR_VAR_1}?$"
 
 CeruleanCity_House1_Text_DontHaveEnoughBerryPowder::
-	.string "Hm? You don't have enough\n"
-	.string "berry POWDER.$"
+	.string "¿Mmm? No tienes suficiente POLVO\n"
+	.string "de bayas.$"
 
 CeruleanCity_House1_Text_TradeMoreBerryPowder::
-	.string "This is fine berry POWDER indeed.\n"
-	.string "It will make excellent medicine.\p"
-	.string "Would you like to trade more berry\n"
-	.string "POWDER for something else?$"
+	.string "Qué buen POLVO de bayas.\n"
+	.string "Dará una medicina excelente.\p"
+	.string "¿Quieres cambiar más POLVO por\n"
+	.string "otra cosa?$"
 
 CeruleanCity_House1_Text_HopeToSeeYouAgain::
-	.string "That's fine, then.\n"
-	.string "I'll hope to see you back again.$"
+	.string "Muy bien.\n"
+	.string "Espero volver a verte por aquí.$"
 
 CeruleanCity_House1_Text_SeeMeIfYoudLikeToTradePowder::
-	.string "Come see me if you'd like to trade\n"
-	.string "your berry POWDER.$"
+	.string "Ven a verme si quieres cambiar tu\n"
+	.string "POLVO de bayas.$"
 

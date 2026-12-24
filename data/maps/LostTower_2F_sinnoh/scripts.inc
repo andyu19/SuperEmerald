@@ -8,17 +8,17 @@ LostTower_2F_EventScript_Oliver::
 	end
 
 LostTower_2F_Text_OliverPost::
-	.string "I had to come to the Lost Tower on a\n"
-	.string "dare…\p"
-	.string "I have to go to the top and use DEFOG\n"
-	.string "there…$"
+	.string "Tuve que venir a la Torre Perdida\n"
+	.string "por una apuesta…\p"
+	.string "Tengo que subir hasta arriba y\n"
+	.string "usar DESPEJAR…$"
 
 LostTower_2F_Text_OliverDefeat::
-	.string "Hey… You're no ghost…$"
+	.string "Eh… Tú no eres un fantasma…$"
 
 LostTower_2F_Text_OliverIntro::
-	.string "Waah! Ghost! Get away! Eek! Help me,\n"
-	.string "team!$"
+	.string "¡Uaah! ¡Un fantasma! ¡Fuera! ¡Ay!\n"
+	.string "¡Ayúdame, equipo!$"
 
 @ Super Emerald: these stairs are plain cave floor in the Sinnoh tileset, so their warps never
 @ fired (the upper floors could not be reached by them). A trigger on the stairs warps instead.

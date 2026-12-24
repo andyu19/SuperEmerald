@@ -137,33 +137,32 @@ SkyPillar_Outside_EventScript_ClosedDoor::
 	end
 
 SkyPillar_Outside_Text_DoorIsClosed:
-	.string "The door is closed.$"
+	.string "La puerta está cerrada.$"
 
 SkyPillar_Outside_Text_OpenedDoorToSkyPillar:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, my, I'm terribly sorry!\p"
-	.string "In my haste, I didn't notice that\n"
-	.string "I'd left you behind!\p"
-	.string "I've opened the locked door of\n"
-	.string "the Sky Pillar.\p"
-	.string "{PLAYER}{KUN}, let's be on our way!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Plubio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh, vaya, lo siento muchísimo!\p"
+	.string "¡Con las prisas, no me di cuenta de\n"
+	.string "que te había dejado atrás!\p"
+	.string "He abierto la puerta cerrada del\n"
+	.string "Pilar Celeste.\p"
+	.string "{PLAYER}, ¡pongámonos en marcha!$"
 
 SkyPillar_Outside_Text_EarthquakeNotMomentToWaste:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It's an earthquake!\p"
-	.string "There's not a moment to waste!\n"
-	.string "We've got to hurry!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Plubio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Es un terremoto!\p"
+	.string "¡No hay tiempo que perder!\n"
+	.string "¡Tenemos que darnos prisa!$"
 
 SkyPillar_Outside_Text_SituationGettingWorse:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hmm…\n"
-	.string "The situation is getting worse…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Plubio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mmm…\n"
+	.string "La situación está empeorando…$"
 
 SkyPillar_Outside_Text_GotToGoBackForSootopolis:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This isn't good…\p"
-	.string "The weather distortion is spreading\n"
-	.string "even here…\p"
-	.string "{PLAYER}{KUN}.\p"
-	.string "Rayquaza should be farther up\n"
-	.string "from here.\p"
-	.string "I'm worried about Sootopolis.\n"
-	.string "I've got to go back.\p"
-	.string "Everything is in your hands now.\n"
-	.string "Don't fail us!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Plubio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Esto no pinta bien…\p"
+	.string "La alteración del tiempo se está\n"
+	.string "extendiendo incluso hasta aquí…\p"
+	.string "{PLAYER}.\p"
+	.string "Rayquaza debería estar más arriba.\p"
+	.string "Me preocupa Arrecípolis.\n"
+	.string "Tengo que volver.\p"
+	.string "Ahora todo está en tus manos.\n"
+	.string "¡No nos falles!$"

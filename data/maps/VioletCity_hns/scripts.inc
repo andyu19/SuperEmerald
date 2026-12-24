@@ -11,12 +11,11 @@ VioletCity_EventScript_Lass::
 	end
 
 VioletCity_Text_Lass::
-	.string "Ghosts are rumored to appear\n"
-	.string "in Sprout Tower.\p"
-	.string "They say that GHOST-type\n"
-	.string "moves can bypass the defenses\p"
-	.string "of tough Pokémon like Onix\n"
-	.string "and Geodude.$"
+	.string "Se rumorea que en la Torre Bellsprout\n"
+	.string "hay fantasmas.\p"
+	.string "Dicen que los movimientos de tipo\n"
+	.string "FANTASMA atraviesan las defensas\p"
+	.string "de Pokémon duros como Onix y Geodude.$"
 
 VioletCity_EventScript_Boy::
 	lock
@@ -27,9 +26,9 @@ VioletCity_EventScript_Boy::
 	end
 
 VioletCity_Text_Boy::
-	.string "Hey, you're a Pokémon trainer?\p"
-	.string "If you head to the ACADEMY,\n"
-	.string "you might learn something new!$"
+	.string "Eh, ¿entrenas Pokémon?\p"
+	.string "¡Si vas a la ACADEMIA, quizá aprendas\n"
+	.string "algo nuevo!$"
 
 VioletCity_EventScript_Gramps::
 	lock
@@ -40,17 +39,14 @@ VioletCity_EventScript_Gramps::
 	end
 
 VioletCity_Text_Gramps::
-	.string "Falkner, from the Violet\n"
-	.string "Pokémon gym, is a fine trainer!\p"
-	.string "He inherited his father's gym\n"
-	.string "and has done a great job with\l"
-	.string "it.$"
+	.string "¡Pegaso, el del Gimnasio Pokémon de\n"
+	.string "Malva, es un gran Entrenador!\p"
+	.string "Heredó el Gimnasio de su padre y lo\n"
+	.string "lleva de maravilla.$"
 
 VioletCity_Text_EarlAsksIfYouBeatFalkner::
-	.string "Hello!\n"
-	.string "You are trainer?\p"
-	.string "Battle gym leader,\n"
-	.string "win you did?$"
+	.string "¡Hola! ¿Tú entrenar Pokémon?\p"
+	.string "Luchar Líder Gimnasio, ¿ganar tú?$"
 
 SE_J_VioletCity_hns_VioletCity_EventScript_Earl::
 	msgbox VioletCity_Text_EarlAsksIfYouBeatFalkner, MSGBOX_NPC
@@ -65,10 +61,10 @@ VioletCity_EventScript_Youngster::
 	end
 
 VioletCity_Text_Youngster::
-	.string "There used to be a wiggly tree on\n"
-	.string "Route 36.\p"
-	.string "When someone watered it, it jumped\n"
-	.string "up! It was a Pokémon all along!$"
+	.string "En la Ruta 36 había un árbol que\n"
+	.string "se meneaba.\p"
+	.string "Cuando lo regaron, ¡dio un salto!\n"
+	.string "¡Era un Pokémon!$"
 
 VioletCity_EventScript_ItemPechaBerry::
 	finditem ITEM_PECHA_BERRY
@@ -102,7 +98,7 @@ VioletCity_EventScript_Pichu::
 	end
 
 VioletCity_Text_Pichu::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pichu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Chuuuu!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pichu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Chuuuu!$"
 
 VioletCity_EventScript_Rattata::
 	lock
@@ -115,7 +111,7 @@ VioletCity_EventScript_Rattata::
 	end
 
 VioletCity_Text_Rattata::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Rattata:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} RATTATARATTA!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Rattata:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡RATTATARATTA!$"
 
 VioletCity_EventScript_ItemRareCandy::
 	finditem ITEM_RARE_CANDY
@@ -126,17 +122,16 @@ VioletCity_EventScript_GymSign::
 	end
 
 VioletCity_Text_GymSign::
-	.string "Violet City POKéMON GYM\p"
-	.string "Leader: Falkner, The Elegant\n"
-	.string "Master of Flying POKéMON$"
+	.string "GIMNASIO POKéMON de Ciudad Malva\p"
+	.string "Líder: Pegaso, el elegante maestro\n"
+	.string "de los POKéMON voladores$"
 
 VioletCity_EventScript_LiquidJustice::
 	msgbox VioletCity_Text_LiquidJustice, MSGBOX_NPC
 	end
 
 VioletCity_Text_LiquidJustice::
-	.string "Look around!\p"
-	.string "It's easy to see what Pokémon\n"
-	.string "you can catch in an area without\l"
-	.string "having to run around in tall\l"
-	.string "grass all day!$"
+	.string "¡Mira a tu alrededor!\p"
+	.string "¡Es fácil ver qué Pokémon hay en una\n"
+	.string "zona sin pasarte el día corriendo\l"
+	.string "por la hierba alta!$"

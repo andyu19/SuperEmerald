@@ -16,11 +16,11 @@ ThreeIsland_BerryForest_EventScript_BewareSign::
 	end
 
 ThreeIsland_BerryForest_Text_WelcomeToBerryForest::
-	.string "Welcome to the Berry Forest\p"
-	.string "Be friendly and share BERRIES with\n"
-	.string "others and POKéMON.$"
+	.string "Bosque Baya\p"
+	.string "Comparte las BAYAS con los demás\n"
+	.string "y con los POKéMON.$"
 
 ThreeIsland_BerryForest_Text_BewareWildBerryLovingMons::
-	.string "Beware of wild, BERRY-loving\n"
-	.string "POKéMON!$"
+	.string "¡Cuidado con los POKéMON salvajes\n"
+	.string "aficionados a las BAYAS!$"
 

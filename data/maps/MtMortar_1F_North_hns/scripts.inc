@@ -36,19 +36,16 @@ MtMortar_1F_North_EventScript_Markus::
 	end
 
 MountMortar2_Text_SupernerdMarkusAfter::
-	.string "I came to explore Mt. Mortar,\n"
-	.string "but I got separated from my\l"
-	.string "partner…\p"
-	.string "Did you run into a trainer\n"
-	.string "who uses a Seadra that knows\l"
-	.string "WATERFALL?$"
+	.string "Vine a explorar el Monte Mortero,\n"
+	.string "pero me separé de mi compañero…\p"
+	.string "¿Has visto a alguien con un Seadra\n"
+	.string "que sabe CASCADA?$"
 
 MountMortar2_Text_SupernerdMarkusBeaten::
-	.string "I mistook you for someone\n"
-	.string "else…$"
+	.string "Te he confundido con otra persona…$"
 
 MountMortar2_Text_SupernerdMarkusSeen::
-	.string "Hey! Hugh!$"
+	.string "¡Eh! ¡Hugh!$"
 
 MtMortar_1F_North_EventScript_Miller::
 	trainerbattle_single TRAINER_MILLER_HNS, MountMortar2_Text_PokemaniacMillerSeen, MountMortar2_Text_PokemaniacMillerBeaten
@@ -56,16 +53,13 @@ MtMortar_1F_North_EventScript_Miller::
 	end
 
 MountMortar2_Text_PokemaniacMillerAfter::
-	.string "A while back, this karate dude\n"
-	.string "wanted to battle.\p"
-	.string "He was ridiculously good.\n"
-	.string "He just thrashed us silly.\p"
-	.string "He went in deeper saying it\n"
-	.string "was for his training.\p"
-	.string "I wonder how he is?$"
+	.string "Hace tiempo, un karateka quiso luchar.\p"
+	.string "Era buenísimo. Nos dio una paliza.\p"
+	.string "Se fue más adentro, dijo que a entrenar.\p"
+	.string "¿Qué será de él?$"
 
 MountMortar2_Text_PokemaniacMillerBeaten::
-	.string "I lost to some kid…?$"
+	.string "¿He perdido contra una criatura…?$"
 
 MountMortar2_Text_PokemaniacMillerSeen::
-	.string "I'm not losing this time!$"
+	.string "¡Esta vez no pienso perder!$"

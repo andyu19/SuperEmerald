@@ -12,7 +12,7 @@ OreburghCity_Flat2_F1_EventScript_SNTradeKazza::
 	end
 
 OreburghCity_Flat2_F1_EventScript_SNTradeKazza_Thanks::
-	.string "Thank you! Please take good care of my\n"
+	.string "¡Gracias! ¡Cuida bien de mi\n"
 	.string "POKéMON!$"
 
 OreburghCity_Flat2_F1_EventScript_SNTradeKazza_Wrong::
@@ -22,7 +22,7 @@ OreburghCity_Flat2_F1_EventScript_SNTradeKazza_Wrong::
 	end
 
 OreburghCity_Flat2_F1_EventScript_SNTradeKazza_WrongT::
-	.string "That's not a {STR_VAR_1}…$"
+	.string "Ese no es un {STR_VAR_1}…$"
 
 OreburghCity_Flat2_F1_EventScript_SNTradeKazza_No::
 	msgbox OreburghCity_Flat2_F1_EventScript_SNTradeKazza_NoT, MSGBOX_DEFAULT
@@ -30,11 +30,11 @@ OreburghCity_Flat2_F1_EventScript_SNTradeKazza_No::
 	end
 
 OreburghCity_Flat2_F1_EventScript_SNTradeKazza_NoT::
-	.string "Oh… That's too bad.$"
+	.string "Oh… Qué lástima.$"
 
 OreburghCity_Flat2_F1_EventScript_SNTradeKazza_Ask::
-	.string "Do you have a {STR_VAR_1}? Would you\n"
-	.string "trade it for my {STR_VAR_2}?$"
+	.string "¿Tienes un {STR_VAR_1}?\n"
+	.string "¿Me lo cambias por mi {STR_VAR_2}?$"
 
 OreburghCity_Flat2_F1_EventScript_SNTradeKazza_Done::
 	msgbox OreburghCity_Flat2_F1_EventScript_SNTradeKazza_DoneT, MSGBOX_DEFAULT
@@ -42,9 +42,8 @@ OreburghCity_Flat2_F1_EventScript_SNTradeKazza_Done::
 	end
 
 OreburghCity_Flat2_F1_EventScript_SNTradeKazza_DoneT::
-	.string "Our Pokémon are getting along great\n"
-	.string "with their new trainers, don't you\l"
-	.string "think?$"
+	.string "Nuestros Pokémon se llevan genial con\n"
+	.string "sus nuevos Entrenadores, ¿no crees?$"
 
 OreburghCity_Flat2_F1_EventScript_PtNpc2::
 	lock
@@ -56,10 +55,11 @@ OreburghCity_Flat2_F1_EventScript_PtNpc2::
 	end
 
 OreburghCity_Flat2_F1_Text_PtNpc2_Yes::
-	.string "Really?! …Wait.\p"
-	.string "My Abra just teleported behind me.\n"
-	.string "I don't think it wants to go…\p"
-	.string "Sorry, never mind! Forget I asked!$"
+	.string "¿¡De verdad!? …Espera.\p"
+	.string "Mi Abra se acaba de teletransportar\n"
+	.string "detrás de mí. Creo que no quiere irse…\p"
+	.string "¡Perdona, déjalo!\n"
+	.string "¡Olvida lo que te he dicho!$"
 
 OreburghCity_Flat2_F1_EventScript_PtNpc2_No::
 	msgbox OreburghCity_Flat2_F1_Text_PtNpc2_No, MSGBOX_DEFAULT
@@ -67,25 +67,23 @@ OreburghCity_Flat2_F1_EventScript_PtNpc2_No::
 	end
 
 OreburghCity_Flat2_F1_Text_PtNpc2_No::
-	.string "Oh, OK… Well, I can't make you trade\n"
-	.string "me.\p"
-	.string "But if you change your mind, I'll be\n"
-	.string "right here waiting!$"
+	.string "Oh, vale… Bueno, no puedo obligarte\n"
+	.string "a intercambiar.\p"
+	.string "Pero si cambias de idea,\n"
+	.string "¡aquí te espero!$"
 
 OreburghCity_Flat2_F1_Text_PtNpc2::
-	.string "Listen, listen. Do you have a Pokémon\n"
-	.string "called Machop?\p"
-	.string "Would you be willing to trade your\n"
-	.string "Machop for my Abra?$"
+	.string "Oye, oye. ¿Tienes un Pokémon\n"
+	.string "llamado Machop?\p"
+	.string "¿Me cambiarías tu Machop por mi Abra?$"
 
 OreburghCity_Flat2_F1_EventScript_PtNpc3::
 	msgbox OreburghCity_Flat2_F1_Text_PtNpc3, MSGBOX_NPC
 	end
 
 OreburghCity_Flat2_F1_Text_PtNpc3::
-	.string "When you trade a Pokémon, the item\n"
-	.string "it's holding is traded as well.\p"
-	.string "That's pretty cool, huh?\p"
-	.string "It means you can send an item as a\n"
-	.string "gift along with your Pokémon in a\l"
-	.string "trade!$"
+	.string "Al intercambiar un Pokémon, el objeto\n"
+	.string "que lleva también se intercambia.\p"
+	.string "Mola, ¿eh?\p"
+	.string "¡Así puedes mandar un objeto de regalo\n"
+	.string "junto con tu Pokémon!$"

@@ -59,20 +59,24 @@ MirageTower_4F_EventScript_CollapseMirageTower::
 	end
 
 MirageTower_4F_Text_TakeRootFossil:
-	.string "You found the ROOT FOSSIL.\p"
-	.string "If this FOSSIL is taken, the ground\n"
-	.string "around it will likely crumble away…\p"
-	.string "Take the ROOT FOSSIL anyway?$"
+	.string "Has encontrado el FÓSIL RAÍZ.\p"
+	.string "Si te llevas este FÓSIL, es probable que\n"
+	.string "el suelo de alrededor se derrumbe…\p"
+	.string "¿Llevarte el FÓSIL RAÍZ de todos\n"
+	.string "modos?$"
 
 MirageTower_4F_Text_LeftRootFossilAlone:
-	.string "{PLAYER} left the ROOT FOSSIL alone.$"
+	.string "{PLAYER} ha dejado el FÓSIL RAÍZ\n"
+	.string "donde estaba.$"
 
 MirageTower_4F_Text_TakeClawFossil:
-	.string "You found the CLAW FOSSIL.\p"
-	.string "If this FOSSIL is taken, the ground\n"
-	.string "around it will likely crumble away…\p"
-	.string "Take the CLAW FOSSIL anyway?$"
+	.string "Has encontrado el FÓSIL GARRA.\p"
+	.string "Si te llevas este FÓSIL, es probable que\n"
+	.string "el suelo de alrededor se derrumbe…\p"
+	.string "¿Llevarte el FÓSIL GARRA de\n"
+	.string "todos modos?$"
 
 MirageTower_4F_Text_LeaveClawFossilAlone:
-	.string "{PLAYER} left the CLAW FOSSIL alone.$"
+	.string "{PLAYER} ha dejado el FÓSIL GARRA\n"
+	.string "donde estaba.$"
 

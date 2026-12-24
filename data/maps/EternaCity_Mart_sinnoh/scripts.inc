@@ -7,27 +7,26 @@ EternaCity_Mart_EventScript_PtNpc1::
 	end
 
 EternaCity_Mart_Text_PtNpc1::
-	.string "The more gym badges you have, the\n"
-	.string "better they treat you at POKé MARTs.\p"
-	.string "You get to buy a better selection of\n"
-	.string "merchandise, you see.\p"
-	.string "But I don't have a single gym badge.\n"
-	.string "It's because Gardenia's too much!\p"
-	.string "Argh! I don't want to see another\n"
-	.string "grass Pokémon ever again!\p"
-	.string "If only I had Flying-type Pokémon…\n"
-	.string "Then my losing streak would end!$"
+	.string "Cuantas más Medallas tienes,\n"
+	.string "mejor te tratan en las TIENDAS POKé.\p"
+	.string "Puedes comprar más cosas, ¿sabes?\p"
+	.string "Pero yo no tengo ni una sola Medalla.\n"
+	.string "¡Es que Gardenia es demasiado!\p"
+	.string "¡Argh! ¡No quiero volver a ver un\n"
+	.string "Pokémon de planta en mi vida!\p"
+	.string "Si tuviera Pokémon Voladores…\n"
+	.string "¡se acabaría mi mala racha!$"
 
 EternaCity_Mart_EventScript_PtNpc2::
 	msgbox EternaCity_Mart_Text_PtNpc2, MSGBOX_NPC
 	end
 
 EternaCity_Mart_Text_PtNpc2::
-	.string "An ESCAPE ROPE is indispensable!\p"
-	.string "I wish I'd had one when I got into a\n"
-	.string "tough spot in the Eterna Forest.\p"
-	.string "I would've been able to warp to the\n"
-	.string "entrance instantly!$"
+	.string "¡La CUERDA HUIDA es indispensable!\p"
+	.string "Ojalá hubiera llevado una cuando lo\n"
+	.string "pasé mal en el Bosque Vetusto.\p"
+	.string "¡Habría vuelto a la entrada en\n"
+	.string "un instante!$"
 
 EternaCity_Mart_EventScript_Clerk::
 	lock

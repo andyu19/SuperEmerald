@@ -22,25 +22,26 @@ SE_EventScript_BirchCanalaveTicketBagFull::
 	end
 
 SE_Text_BirchCanalaveTicket:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Birch:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! You're the\n"
-	.string "champion of Johto now, too?\l"
-	.string "That's incredible!\p"
-	.string "Listen, I have a friend who is a\n"
-	.string "Pokémon professor in Sinnoh.\l"
-	.string "His name is Prof. Rowan.\p"
-	.string "I told him all about you, and he\n"
-	.string "said he'd love to meet you.\p"
-	.string "So I got you this. Here!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Abedul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}! ¿Ahora\n"
+	.string "también has ganado la Liga de Johto?\l"
+	.string "¡Es increíble!\p"
+	.string "Oye, tengo un amigo que es profesor\n"
+	.string "Pokémon en Sinnoh. Se llama Prof.\l"
+	.string "Serbal.\p"
+	.string "Le he hablado mucho de ti y dice que\n"
+	.string "le encantaría conocerte.\p"
+	.string "Así que te he conseguido esto. ¡Toma!$"
 
 SE_Text_BirchCanalaveTicketExplain:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Birch:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That Canalave Ticket\n"
-	.string "gets you to Sinnoh. You can sail\l"
-	.string "from Slateport, Olivine or Vermilion.\p"
-	.string "Prof. Rowan's lab is in Sandgem Town.\n"
-	.string "He looks stern, but he's a\l"
-	.string "great researcher. Say hi for me!\p"
-	.string "And don't worry about Kanto. It'll\n"
-	.string "still be there when you get back.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Abedul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Con ese Ticket Canal irás\n"
+	.string "a Sinnoh. Puedes zarpar desde Portual,\l"
+	.string "Olivo o Carmín.\p"
+	.string "El laboratorio del Prof.\n"
+	.string "Serbal está en Pueblo Arena. Parece\l"
+	.string "severo, pero es un gran investigador.\l"
+	.string "¡Salúdalo de mi parte!\p"
+	.string "Y no te preocupes por Kanto.\n"
+	.string "Seguirá ahí cuando vuelvas.$"
 
 SE_EventScript_SlateportOfferJohtoSinnoh::
 	message SE_Text_SlateportWhere
@@ -65,10 +66,10 @@ SE_EventScript_SlateportToCanalaveGo::
 	end
 
 SE_Text_SlateportWhere:
-	.string "Where would you like to sail?$"
+	.string "¿Adónde quieres zarpar?$"
 
 SE_Text_ChoiceCanalave:
-	.string "Canalave$"
+	.string "Canal$"
 
 @ ---------------------------------------------------------------------------
 @ Canalave City: ships to other regions leave from the north port, where Dawn
@@ -96,16 +97,15 @@ SE_EventScript_CanalaveDawnScene::
 	end
 
 SE_Text_DawnWelcome:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dawn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! You must be {PLAYER}!\p"
-	.string "I'm DAWN. I help Prof. Rowan with\n"
-	.string "his research.\p"
-	.string "Welcome to Sinnoh! The professor\n"
-	.string "asked me to meet you at the port.\p"
-	.string "His lab is in Sandgem Town, far to\n"
-	.string "the south. He has a Pokémon he'd\l"
-	.string "like to give you.\p"
-	.string "Sinnoh has eight gyms and its own\n"
-	.string "Pokémon League, too. Have fun!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola! ¡Tú debes de ser {PLAYER}!\p"
+	.string "Soy MAYA. Ayudo al Prof.\n"
+	.string "Serbal con su investigación.\p"
+	.string "¡Esto es Sinnoh! El profesor me pidió\n"
+	.string "que te recibiera en el puerto.\p"
+	.string "Su laboratorio está en Pueblo Arena,\n"
+	.string "muy al sur. Quiere darte un Pokémon.\p"
+	.string "Sinnoh tiene ocho Gimnasios y su propia\n"
+	.string "Liga Pokémon. ¡Que te diviertas!$"
 
 SE_EventScript_CanalaveSailor::
 	lock
@@ -212,17 +212,17 @@ SE_EventScript_RowanAssistant::
 	end
 
 SE_Text_RowanIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rowan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you are Norman's child.\n"
-	.string "I am Prof. Rowan.\p"
-	.string "The champion of Hoenn and Johto…\n"
-	.string "Your Pokémon trust you deeply.\p"
-	.string "Sinnoh's Pokémon should meet a\n"
-	.string "trainer like you.\p"
-	.string "Choose one of these three. They are\n"
-	.string "strong, and each holds an EVERSTONE.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Serbal:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Así que Norman es tu padre.\n"
+	.string "Soy el Prof. Serbal.\p"
+	.string "Has ganado las Ligas de Hoenn y Johto…\n"
+	.string "Tus Pokémon confían mucho en ti.\p"
+	.string "Los Pokémon de Sinnoh deberían\n"
+	.string "conocer a alguien como tú.\p"
+	.string "Elige uno de estos tres. Son fuertes y\n"
+	.string "cada uno lleva una PIEDRA ETERNA.$"
 
 SE_Text_RowanWhich:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Rowan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Which Pokémon will you take?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Serbal:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué Pokémon te llevarás?$"
 
 SE_Text_ChoiceTurtwig:
 	.string "Turtwig$"
@@ -234,24 +234,24 @@ SE_Text_ChoicePiplup:
 	.string "Piplup$"
 
 SE_Text_ReceivedSinnohStarter:
-	.string "{PLAYER} received {STR_VAR_1}!$"
+	.string "¡{PLAYER} recibió {STR_VAR_1}!$"
 
 SE_Text_RowanAfterGift:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rowan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Take good care of it.\p"
-	.string "Sinnoh's gym leaders and its\n"
-	.string "Pokémon League will test you well.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Serbal:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cuídalo bien.\p"
+	.string "Los Líderes de Sinnoh y su Liga\n"
+	.string "Pokémon te pondrán a prueba.$"
 
 SE_Text_RowanNoRoom:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rowan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You have no room for another\n"
-	.string "Pokémon. Make some room first.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Serbal:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No tienes sitio para otro\n"
+	.string "Pokémon. Haz sitio primero.$"
 
 SE_Text_RowanAfter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rowan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pokémon and people grow\n"
-	.string "together. Remember that.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Serbal:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Los Pokémon y las personas\n"
+	.string "crecen juntos. Recuérdalo.$"
 
 SE_Text_RowanAssistant:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Dawn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The professor looks stern,\n"
-	.string "but he's really kind!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Maya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡El profesor parece severo,\n"
+	.string "pero es muy bueno!$"
 
 @ ---------------------------------------------------------------------------
 @ Lucas, the Sinnoh rival (he takes the starter strong against the player's)
@@ -364,60 +364,66 @@ SE_EventScript_LucasVictoryRoadWon::
 	end
 
 SE_Text_LucasSandgemIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, you're {PLAYER}, right?\p"
-	.string "I'm Lucas. I help Prof. Rowan\n"
-	.string "with his Pokédex.\p"
-	.string "The professor gave you a Pokémon?\n"
-	.string "Then I got the one that beats it!\p"
-	.string "Let's see how a champion battles!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}León:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Eh, tú eres {PLAYER}, ¿verdad?\p"
+	.string "Soy León. Ayudo al Prof.\n"
+	.string "Serbal con su Pokédex.\p"
+	.string "¿El profesor te ha dado un Pokémon?\n"
+	.string "¡Pues yo tengo el que le gana!\p"
+	.string "¡A ver cómo lucha quien ha ganado\n"
+	.string "la Liga!$"
 
 SE_Text_LucasSandgemDefeat:
-	.string "Wow… That's a champion for you.$"
+	.string "Vaya… Se nota que has ganado la Liga.$"
 
 SE_Text_LucasSandgemAfter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Prof. Rowan gave me a field study:\n"
-	.string "How Pokémon change between the\l"
-	.string "coast, the cities and the mountains.\p"
-	.string "It's just lab homework for now, but\n"
-	.string "I'll fill in the Pokédex on the way.\p"
-	.string "Next time, I'll be stronger!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}León:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El Prof.\n"
+	.string "Serbal me encargó un estudio de campo:\l"
+	.string "cómo cambian los Pokémon entre la\l"
+	.string "costa, las ciudades y las montañas.\p"
+	.string "De momento solo son deberes del\n"
+	.string "laboratorio, pero iré completando la\l"
+	.string "Pokédex por el camino.\p"
+	.string "¡La próxima vez seré más fuerte!$"
 
 SE_Text_LucasHearthomeIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! Here in Hearthome?\p"
-	.string "My field study is going great. The\n"
-	.string "same species act differently in the\l"
-	.string "snow, by the sea, in the city…\p"
-	.string "I built my team around what I saw.\n"
-	.string "Let's battle again!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}León:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}! ¿Tú por Corazón?\p"
+	.string "Mi estudio va genial.\n"
+	.string "Una misma especie actúa distinto en la\l"
+	.string "nieve, junto al mar, en la ciudad…\p"
+	.string "He formado mi equipo con lo que he\n"
+	.string "visto. ¡Luchemos otra vez!$"
 
 SE_Text_LucasHearthomeDefeat:
-	.string "Still not enough…$"
+	.string "Aún no es suficiente…$"
 
 SE_Text_LucasHearthomeAfter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You and your Pokémon really are\n"
-	.string "something else.\p"
-	.string "I'll see you near the Pokémon\n"
-	.string "LEAGUE. Don't lose before then!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}León:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tú y tus Pokémon son algo\n"
+	.string "fuera de lo común.\p"
+	.string "Nos veremos cerca de la LIGA Pokémon.\n"
+	.string "¡No pierdas antes!$"
 
 SE_Text_LucasVictoryRoadIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There you are, {PLAYER}.\p"
-	.string "I finished my study. My conclusion:\n"
-	.string "Pokémon grow to fit where they live,\l"
-	.string "and trainers do too.\p"
-	.string "You've trained in four regions, so\n"
-	.string "you're the perfect test.\p"
-	.string "The Pokémon League is right behind\n"
-	.string "me. One last battle before you go!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}León:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Aquí estás, {PLAYER}.\p"
+	.string "He terminado mi estudio. Conclusión:\n"
+	.string "los Pokémon se adaptan al lugar donde\l"
+	.string "viven, y los Entrenadores también.\p"
+	.string "Has entrenado en cuatro regiones,\n"
+	.string "así que eres la prueba perfecta.\p"
+	.string "La Liga Pokémon está\n"
+	.string "justo detrás de mí.\l"
+	.string "¡Un último combate antes de que vayas!$"
 
 SE_Text_LucasVictoryRoadDefeat:
-	.string "…Okay. You win, fair and square.$"
+	.string "…Vale. Has ganado limpiamente.$"
 
 SE_Text_LucasVictoryRoadAfter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Looks like my conclusion holds. I'll\n"
-	.string "send it to Prof. Rowan today.\p"
-	.string "Go show the Elite Four and Cynthia\n"
-	.string "what you can do.\p"
-	.string "Prof. Rowan will be proud of us both!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}León:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Parece que mi conclusión se\n"
+	.string "cumple. Hoy mismo se la mandaré al Prof.\l"
+	.string "Serbal.\p"
+	.string "Ve y enseña al Alto Mando y a Cintia\n"
+	.string "de lo que eres capaz.\p"
+	.string "¡El Prof. Serbal estará orgulloso\n"
+	.string "de los dos!$"
 
 SE_EventScript_SinnohLeader_Roark::
 	trainerbattle_single TRAINER_SE_LEADER_ROARK, SE_Text_RoarkIntro, SE_Text_RoarkDefeat, SE_EventScript_RoarkDefeated, NO_MUSIC
@@ -443,16 +449,23 @@ SE_EventScript_RoarkGiveTM::
 	end
 
 SE_Text_RoarkIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roark:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome! I'm Roark, the\nOREBURGH gym leader.\pI heard a champion was coming.\nMy rock Pokémon are ready!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola!\n"
+	.string "Soy Roco, el Líder de PIRITA.\p"
+	.string "Me dijeron que venía una leyenda de la\n"
+	.string "Liga. ¡Mis Pokémon de roca están listos!$"
 
 SE_Text_RoarkDefeat:
-	.string "Whoa… You're the real deal.\nHere's the Coal Badge!$"
+	.string "Vaya… Lo tuyo va en serio.\n"
+	.string "¡Toma la Medalla Lignito!$"
 
 SE_Text_RoarkPost:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roark:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Rock Pokémon are as tough as the\nOREBURGH MINE. Visit anytime!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Los Pokémon de roca son\n"
+	.string "tan duros como la MINA PIRITA.\l"
+	.string "¡Vuelve cuando quieras!$"
 
 SE_Text_ReceivedRoarkBadge:
-	.string "{PLAYER} received the Coal Badge\nfrom Roark.$"
+	.string "¡{PLAYER} recibió la Medalla Lignito\n"
+	.string "de Roco!$"
 
 SE_EventScript_SinnohLeader_Gardenia::
 	trainerbattle_single TRAINER_SE_LEADER_GARDENIA, SE_Text_GardeniaIntro, SE_Text_GardeniaDefeat, SE_EventScript_GardeniaDefeated, NO_MUSIC
@@ -478,16 +491,22 @@ SE_EventScript_GardeniaGiveTM::
 	end
 
 SE_Text_GardeniaIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm Gardenia, the Eterna Gym leader!\pMy grass Pokémon have grown strong\njust like the Eterna Forest!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Soy Gardenia,\n"
+	.string "la Líder de Vetusta!\p"
+	.string "¡Mis Pokémon de planta se han hecho tan\n"
+	.string "fuertes como el Bosque Vetusto!$"
 
 SE_Text_GardeniaDefeat:
-	.string "Amazing! You deserve the Forest\nBadge!$"
+	.string "¡Increíble! ¡Te mereces la\n"
+	.string "Medalla Bosque!$"
 
 SE_Text_GardeniaPost:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The Eterna Forest is my favorite\nplace. You should visit it!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El Bosque Vetusto es mi lugar\n"
+	.string "favorito. ¡Deberías visitarlo!$"
 
 SE_Text_ReceivedGardeniaBadge:
-	.string "{PLAYER} received the Forest Badge\nfrom Gardenia.$"
+	.string "¡{PLAYER} recibió la Medalla Bosque\n"
+	.string "de Gardenia!$"
 
 SE_EventScript_SinnohLeader_Maylene::
 	trainerbattle_single TRAINER_SE_LEADER_MAYLENE, SE_Text_MayleneIntro, SE_Text_MayleneDefeat, SE_EventScript_MayleneDefeated, NO_MUSIC
@@ -513,16 +532,21 @@ SE_EventScript_MayleneGiveTM::
 	end
 
 SE_Text_MayleneIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm Maylene, Veilstone's gym leader.\pI train my body and spirit with my\nfighting Pokémon. Let's go!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brega:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Soy Brega, la Líder de Rocavelo.\p"
+	.string "Entreno cuerpo y espíritu con mis\n"
+	.string "Pokémon de lucha. ¡Vamos!$"
 
 SE_Text_MayleneDefeat:
-	.string "I lost… Please take the Cobble\nBadge.$"
+	.string "He perdido… Toma la Medalla\n"
+	.string "Adoquín, por favor.$"
 
 SE_Text_MaylenePost:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I still have a lot to learn.\nThank you for the battle.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brega:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Aún me queda mucho por aprender.\n"
+	.string "Gracias por el combate.$"
 
 SE_Text_ReceivedMayleneBadge:
-	.string "{PLAYER} received the Cobble Badge\nfrom Maylene.$"
+	.string "¡{PLAYER} recibió la Medalla Adoquín\n"
+	.string "de Brega!$"
 
 SE_EventScript_SinnohLeader_Wake::
 	trainerbattle_single TRAINER_SE_LEADER_WAKE, SE_Text_WakeIntro, SE_Text_WakeDefeat, SE_EventScript_WakeDefeated, NO_MUSIC
@@ -548,16 +572,22 @@ SE_EventScript_WakeGiveTM::
 	end
 
 SE_Text_WakeIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Crasher Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} WAHAHAHA! I'm Crasher Wake!\pMy water Pokémon will wash you\naway! Here comes the wave!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gran Mananti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡JUAJAJAJÁ!\n"
+	.string "¡Soy el Gran Mananti!\p"
+	.string "¡Mis Pokémon de agua te van a barrer!\n"
+	.string "¡Aquí llega la ola!$"
 
 SE_Text_WakeDefeat:
-	.string "You crashed right through me!\nThe Fen Badge is yours!$"
+	.string "¡Me has pasado por encima!\n"
+	.string "¡La Medalla Ciénaga es tuya!$"
 
 SE_Text_WakePost:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Crasher Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} WAHAHA! What a splash of a battle!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Gran Mananti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡JUAJAJÁ!\n"
+	.string "¡Qué combate tan refrescante!$"
 
 SE_Text_ReceivedWakeBadge:
-	.string "{PLAYER} received the Fen Badge\nfrom Wake.$"
+	.string "¡{PLAYER} recibió la Medalla Ciénaga\n"
+	.string "de Mananti!$"
 
 SE_EventScript_SinnohLeader_Fantina::
 	trainerbattle_single TRAINER_SE_LEADER_FANTINA, SE_Text_FantinaIntro, SE_Text_FantinaDefeat, SE_EventScript_FantinaDefeated, NO_MUSIC
@@ -583,16 +613,21 @@ SE_EventScript_FantinaGiveTM::
 	end
 
 SE_Text_FantinaIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I am Fantina, Hearthome's gym\nleader.\pMy ghost Pokémon will dance you\ninto defeat!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Soy Fantina, la Líder\n"
+	.string "de Corazón.\p"
+	.string "¡Mis Pokémon fantasma bailarán\n"
+	.string "hasta derrotarte!$"
 
 SE_Text_FantinaDefeat:
-	.string "Magnifique! Take the Relic Badge.$"
+	.string "Magnifique! Toma la Medalla Reliquia.$"
 
 SE_Text_FantinaPost:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Pokémon dance beautifully!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Tus Pokémon bailan de\n"
+	.string "maravilla!$"
 
 SE_Text_ReceivedFantinaBadge:
-	.string "{PLAYER} received the Relic Badge\nfrom Fantina.$"
+	.string "¡{PLAYER} recibió la Medalla Reliquia\n"
+	.string "de Fantina!$"
 
 SE_EventScript_SinnohLeader_Byron::
 	trainerbattle_single TRAINER_SE_LEADER_BYRON, SE_Text_ByronIntro, SE_Text_ByronDefeat, SE_EventScript_ByronDefeated, NO_MUSIC
@@ -618,16 +653,21 @@ SE_EventScript_ByronGiveTM::
 	end
 
 SE_Text_ByronIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm Byron, Canalave's gym leader\nand Roark's father!\pMy steel Pokémon are unbreakable!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Acerón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Soy Acerón, el Líder de\n"
+	.string "Canal y el padre de Roco!\p"
+	.string "¡Mis Pokémon de acero son irrompibles!$"
 
 SE_Text_ByronDefeat:
-	.string "Gwahaha! Splendid! The Mine\nBadge is yours!$"
+	.string "¡Juajajá! ¡Espléndido!\n"
+	.string "¡La Medalla Mina es tuya!$"
 
 SE_Text_ByronPost:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tell Roark his father lost to\na great trainer!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Acerón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Dile a Roco que su padre perdió\n"
+	.string "contra una fuerza enorme!$"
 
 SE_Text_ReceivedByronBadge:
-	.string "{PLAYER} received the Mine Badge\nfrom Byron.$"
+	.string "¡{PLAYER} recibió la Medalla Mina\n"
+	.string "de Acerón!$"
 
 SE_EventScript_SinnohLeader_Candice::
 	trainerbattle_single TRAINER_SE_LEADER_CANDICE, SE_Text_CandiceIntro, SE_Text_CandiceDefeat, SE_EventScript_CandiceDefeated, NO_MUSIC
@@ -653,16 +693,22 @@ SE_EventScript_CandiceGiveTM::
 	end
 
 SE_Text_CandiceIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candice:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm Candice, Snowpoint's gym leader!\pFocus! My ice Pokémon are all\nfired up!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Inverna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Soy Inverna, la Líder\n"
+	.string "de Puntaneva!\p"
+	.string "¡Concentración!\n"
+	.string "¡Mis Pokémon de hielo están que arden!$"
 
 SE_Text_CandiceDefeat:
-	.string "Wow, you're great! Here's the\nICICLE badge!$"
+	.string "¡Vaya, qué bien luchas! ¡Toma\n"
+	.string "la Medalla CARÁMBANO!$"
 
 SE_Text_CandicePost:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candice:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll keep focusing hard!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Inverna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Seguiré concentrándome\n"
+	.string "a tope!$"
 
 SE_Text_ReceivedCandiceBadge:
-	.string "{PLAYER} received the Icicle Badge\nfrom Candice.$"
+	.string "¡{PLAYER} recibió la Medalla Carámbano\n"
+	.string "de Inverna!$"
 
 SE_EventScript_SinnohLeader_Volkner::
 	trainerbattle_single TRAINER_SE_LEADER_VOLKNER, SE_Text_VolknerIntro, SE_Text_VolknerDefeat, SE_EventScript_VolknerDefeated, NO_MUSIC
@@ -688,16 +734,21 @@ SE_EventScript_VolknerGiveTM::
 	end
 
 SE_Text_VolknerIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Volkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm Volkner, Sunyshore's gym leader.\pI was bored of battles… Show me\nsomething that sparks!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lectro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Soy Lectro, el Líder de Marina.\p"
+	.string "Los combates me aburrían…\n"
+	.string "¡Enséñame algo que haga saltar chispas!$"
 
 SE_Text_VolknerDefeat:
-	.string "…That was fun. You earned the\nBEACON badge.$"
+	.string "…Qué divertido. Te has ganado\n"
+	.string "la Medalla FARO.$"
 
 SE_Text_VolknerPost:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Volkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Go on to the Pokémon League.\nCynthia is waiting.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lectro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ve a la Liga Pokémon.\n"
+	.string "Cintia te espera.$"
 
 SE_Text_ReceivedVolknerBadge:
-	.string "{PLAYER} received the Beacon Badge\nfrom Volkner.$"
+	.string "¡{PLAYER} recibió la Medalla Faro\n"
+	.string "de Lectro!$"
 
 @ ---------------------------------------------------------------------------
 @ Pokémon League
@@ -817,40 +868,39 @@ SE_SinnohChampion_Movement_CynthiaExit:
 	step_end
 
 SE_Text_CynthiaIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm Cynthia, the champion of the\n"
-	.string "Sinnoh Pokémon League.\p"
-	.string "I heard about you, {PLAYER}. The\n"
-	.string "champion of Hoenn and Johto…\p"
-	.string "There's something about you that\n"
-	.string "makes me want to battle with all\l"
-	.string "my strength.\p"
-	.string "As the champion, I accept your\n"
-	.string "challenge!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Soy Cintia, la Campeona de la\n"
+	.string "Liga Pokémon de Sinnoh.\p"
+	.string "Me han hablado de ti, {PLAYER}.\n"
+	.string "Ganaste las Ligas de Hoenn y Johto…\p"
+	.string "Hay algo en ti que me hace querer\n"
+	.string "luchar con todas mis fuerzas.\p"
+	.string "Como Campeona, ¡acepto tu desafío!$"
 
 SE_Text_CynthiaRematchIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, welcome back.\p"
-	.string "I haven't forgotten our last battle.\n"
-	.string "I've been training ever since.\p"
-	.string "This time, I won't hold back\n"
-	.string "anything. Let's begin!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, has vuelto.\p"
+	.string "No he olvidado nuestro último combate.\n"
+	.string "No he dejado de entrenar desde\l"
+	.string "entonces.\p"
+	.string "Esta vez no me guardaré nada.\n"
+	.string "¡Empecemos!$"
 
 SE_Text_CynthiaRematchDefeat:
-	.string "You won again…\p"
-	.string "You're still the most powerful\n"
-	.string "trainer I know.$"
+	.string "Has vuelto a ganar…\p"
+	.string "Nadie que yo conozca tiene tanto\n"
+	.string "poder como tú.$"
 
 SE_Text_CynthiaDefeat:
-	.string "Just a moment ago, you were the\n"
-	.string "most powerful challenger.\p"
-	.string "And just now, you became the most\n"
-	.string "powerful of all trainers!$"
+	.string "Hace un momento, nadie me había\n"
+	.string "desafiado con tanto poder.\p"
+	.string "¡Y ahora ya no hay nadie en el mundo\n"
+	.string "que entrene mejor que tú!$"
 
 SE_Text_CynthiaPost:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That was wonderful.\p"
-	.string "You and your Pokémon have a bond\n"
-	.string "that I can feel from here.\p"
-	.string "Come. Let's record your name in the\n"
-	.string "Hall of Fame.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ha sido maravilloso.\p"
+	.string "El vínculo que tienes con tus Pokémon\n"
+	.string "se siente desde aquí.\p"
+	.string "Ven. Registremos tu nombre en el\n"
+	.string "Salón de la Fama.$"
 
 PokemonLeague_HallOfFameRoom_sinnoh_MapScripts::
 	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, SE_SinnohLeague_OnWarp
@@ -901,11 +951,11 @@ SE_SinnohHallOfFame_Movement_Walk:
 	step_end
 
 SE_Text_CynthiaHallOfFame:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This is where the names of\n"
-	.string "the champions and their Pokémon\l"
-	.string "are recorded forever.\p"
-	.string "Hoenn, Johto and now Sinnoh…\n"
-	.string "Your journey is truly legendary.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Aquí se registran para siempre\n"
+	.string "los nombres de quienes ganan la\l"
+	.string "Liga y de sus Pokémon.\p"
+	.string "Hoenn, Johto y ahora Sinnoh…\n"
+	.string "Tu viaje es realmente legendario.$"
 
 @ ---------------------------------------------------------------------------
 @ Canalave City map scripts (Dawn's welcome)
@@ -972,23 +1022,24 @@ SE_EventScript_RileyEggNoRoom::
 	end
 
 SE_Text_RileyEgg:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Riley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you're the champion from\n"
-	.string "Hoenn challenging Sinnoh. I'm Riley.\p"
-	.string "I have a Pokémon egg here.\n"
-	.string "Would you take it with you?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Quinoa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Así que ganaste la Liga de\n"
+	.string "Hoenn y ahora desafías a Sinnoh.\l"
+	.string "Soy Quinoa.\p"
+	.string "Tengo aquí un huevo Pokémon.\n"
+	.string "¿Te lo quieres llevar?$"
 
 SE_Text_RileyGotEgg:
-	.string "{PLAYER} received an egg from Riley!$"
+	.string "¡{PLAYER} recibió un huevo de Quinoa!$"
 
 SE_Text_RileyEggBye:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Riley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Show the Pokémon inside the\n"
-	.string "egg all sorts of new places.\p"
-	.string "I'll be training at the Battleground.\n"
-	.string "Let's meet again!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Quinoa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Enséñale al Pokémon del huevo\n"
+	.string "muchos lugares nuevos.\p"
+	.string "Estaré entrenando en el Campo de\n"
+	.string "Batalla. ¡Hasta la vista!$"
 
 SE_Text_RileyEggNoRoom:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Riley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your party is full.\n"
-	.string "Come back when you have room.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Quinoa:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tu equipo está completo.\n"
+	.string "Vuelve cuando tengas sitio.$"
 
 @ Super Emerald: NPCs that had nothing to say
 SE_EventScript_RowanAideA::
@@ -996,18 +1047,18 @@ SE_EventScript_RowanAideA::
 	end
 
 SE_EventScript_RowanAideA_Text:
-	.string "Prof. Rowan studies how Pokémon\n"
-	.string "evolve.\p"
-	.string "He says evolution is a mystery\n"
-	.string "we've barely begun to solve.$"
+	.string "El Prof. Serbal estudia cómo\n"
+	.string "evolucionan los Pokémon.\p"
+	.string "Dice que la evolución es un misterio que\n"
+	.string "apenas hemos empezado a resolver.$"
 
 SE_EventScript_RowanAideB::
 	msgbox SE_EventScript_RowanAideB_Text, MSGBOX_NPC
 	end
 
 SE_EventScript_RowanAideB_Text:
-	.string "Prof. Rowan looks scary, but he\n"
-	.string "really cares about Pokémon!$"
+	.string "El Prof. Serbal da miedo, ¡pero los\n"
+	.string "Pokémon le importan de verdad!$"
 
 
 @ ---------------------------------------------------------------
@@ -1043,10 +1094,11 @@ SE_Coronet_ReadPillar:
 	return
 
 SE_Coronet_Text_PillarNote:
-	.string "Two powers keep the world in balance.\p"
-	.string "Where their lines meet, a third\n"
-	.string "mark has been worn away.\p"
-	.string "{PLAYER} copied the inscription.$"
+	.string "Dos poderes mantienen el mundo\n"
+	.string "en equilibrio.\p"
+	.string "Donde sus líneas se cruzan,\n"
+	.string "se ha borrado una tercera marca.\p"
+	.string "{PLAYER} copió la inscripción.$"
 
 SE_EventScript_SpearPillarAltarSealed::
 	msgbox SE_Text_SpearPillarAltarSealed, MSGBOX_DEFAULT
@@ -1087,30 +1139,28 @@ SE_EventScript_RuinsEntranceEnd::
 	end
 
 SE_Text_SpearPillarAltarSealed:
-	.string "An ancient altar stands here.\n"
-	.string "It feels like it's waiting for\l"
-	.string "someone worthy…$"
+	.string "Aquí se alza un antiguo altar.\n"
+	.string "Parece esperar a alguien digno…$"
 
 SE_Text_SpearPillarAltarStairs:
-	.string "The altar is shining softly…\p"
-	.string "A stairway of light seems to lead\n"
-	.string "up into the sky.\p"
-	.string "Climb the stairway?$"
+	.string "El altar brilla con suavidad…\p"
+	.string "Una escalera de luz parece subir\n"
+	.string "hacia el cielo.\p"
+	.string "¿Subes por la escalera?$"
 
 SE_Text_SpearPillarAltarQuiet:
-	.string "The altar is silent now.$"
+	.string "El altar está ahora en silencio.$"
 
 SE_Text_RockPeakRuinsEntrance:
-	.string "There's a hollow in the sand…\n"
-	.string "An old doorway is hidden inside.\p"
-	.string "Go down into the ruins?$"
+	.string "Hay un hueco en la arena…\n"
+	.string "Dentro se esconde una antigua puerta.\p"
+	.string "¿Bajas a las ruinas?$"
 
 SE_Text_IcebergRuinsEntrance:
-	.string "A freezing wind blows out of a\n"
-	.string "crack in the wall…\p"
-	.string "Go into the crack?$"
+	.string "Un viento helado sopla por una\n"
+	.string "grieta de la pared…\p"
+	.string "¿Entras en la grieta?$"
 
 SE_Text_RuinsEntranceSealed:
-	.string "There are strange markings here.\n"
-	.string "The way is sealed by an unknown\l"
-	.string "power…$"
+	.string "Aquí hay unas marcas extrañas.\n"
+	.string "Un poder desconocido sella el paso…$"

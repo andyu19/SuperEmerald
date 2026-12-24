@@ -8,11 +8,10 @@ MtSilver_PokemonCenter_hns_OnTransition:
 
 
 MtSilver_PokemonCenter_Text_Meara1::
-	.string "I'm a researcher from the Pewter\n"
-	.string "MUSEUM.\p"
-	.string "An unusual number of artifacts have\n"
-	.string "been found around Mt. Silver.\p"
-	.string "So I've come here to investigate.$"
+	.string "Soy investigador del MUSEO de Plateada.\p"
+	.string "Se han encontrado muchísimos objetos\n"
+	.string "antiguos cerca del Monte Plateado.\p"
+	.string "Por eso he venido a investigar.$"
 
 SE_J_MtSilver_PokemonCenter_hns_MtSilver_PokemonCenter_EventScript_Meara::
 	msgbox MtSilver_PokemonCenter_Text_Meara1, MSGBOX_NPC

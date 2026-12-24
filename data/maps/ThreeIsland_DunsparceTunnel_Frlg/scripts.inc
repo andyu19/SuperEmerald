@@ -51,29 +51,26 @@ ThreeIsland_DunsparceTunnel_EventScript_ProspectorAlreadyGaveNugget::
 	end
 
 ThreeIsland_DunsparceTunnel_Text_ProspectingForGold::
-	.string "Hey, there!\n"
-	.string "How's it going?\p"
-	.string "What am I doing here, you ask?\n"
-	.string "Why, I'm prospecting for gold!\p"
-	.string "When I strike it rich, I'm buying\n"
-	.string "a house in Kanto.$"
+	.string "¡Hola! ¿Qué tal?\p"
+	.string "¿Que qué hago aquí? ¡Pues buscar oro!\p"
+	.string "Cuando me haga rico, me compraré\n"
+	.string "una casa en Kanto.$"
 
 ThreeIsland_DunsparceTunnel_Text_StruckGoldThisIsForYou::
-	.string "Hey, there! How's it going?\n"
-	.string "Did you hear? I've struck gold!\p"
-	.string "I spent ages digging this tunnel.\n"
-	.string "It finally paid off!\p"
-	.string "You can't begin to imagine just\n"
-	.string "how happy I am.\p"
-	.string "So, I'll show you!\n"
-	.string "This is for you!$"
+	.string "¡Hola! ¿Qué tal? ¿Te has enterado?\n"
+	.string "¡He encontrado oro!\p"
+	.string "Tardé siglos en cavar este túnel.\n"
+	.string "¡Por fin ha valido la pena!\p"
+	.string "No te imaginas lo feliz que soy.\p"
+	.string "¡Y te lo voy a demostrar!\n"
+	.string "¡Esto es para ti!$"
 
 ThreeIsland_DunsparceTunnel_Text_ThatsANugget::
-	.string "That's a NUGGET!\p"
-	.string "I can't give you any nuggets of\n"
-	.string "wisdom, so that'll have to do!$"
+	.string "¡Es una PEPITA!\p"
+	.string "¡No puedo darte pepitas de sabiduría,\n"
+	.string "así que tendrá que valer!$"
 
 ThreeIsland_DunsparceTunnel_Text_WhoopsBagCrammedFull::
-	.string "Whoops, your Bag is crammed full!\n"
-	.string "I'll give this to you later.$"
+	.string "¡Vaya, tu Mochila está a reventar!\n"
+	.string "Te lo daré más tarde.$"
 

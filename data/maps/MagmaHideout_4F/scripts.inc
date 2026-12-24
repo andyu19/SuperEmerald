@@ -125,99 +125,91 @@ MagmaHideout_4F_EventScript_Tabitha::
 	end
 
 MagmaHideout_4F_Text_Grunt11Intro:
-	.string "I want to see Groudon, too, but they\n"
-	.string "won't let me see even its tail…\p"
-	.string "It's got me feeling really frustrated.\p"
-	.string "Oh, no!\n"
-	.string "I blabbed about Groudon!$"
+	.string "Yo también quiero ver a Groudon,\n"
+	.string "pero no me dejan ver ni su cola…\p"
+	.string "Me tiene muy frustrado.\p"
+	.string "¡Oh, no! ¡He hablado de Groudon!$"
 
 MagmaHideout_4F_Text_Grunt11Defeat:
-	.string "I guess it's impossible to win if one\n"
-	.string "doesn't have a calm mind…$"
+	.string "Supongo que es imposible ganar sin\n"
+	.string "tener la mente tranquila…$"
 
 MagmaHideout_4F_Text_Grunt11PostBattle:
-	.string "I wonder if Groudon even has a tail?$"
+	.string "¿Tendrá cola Groudon?$"
 
 MagmaHideout_4F_Text_Grunt12Intro:
-	.string "Fuhahaha!\n"
-	.string "Soon! Very soon!\l"
-	.string "Our grand objective will be achieved!$"
+	.string "¡Fujajaja! ¡Pronto! ¡Muy pronto!\n"
+	.string "¡Cumpliremos nuestro gran objetivo!$"
 
 MagmaHideout_4F_Text_Grunt12Defeat:
-	.string "Grrr…\n"
-	.string "I've come so far, but now this?$"
+	.string "Grrr… He llegado tan lejos,\n"
+	.string "¿y ahora esto?$"
 
 MagmaHideout_4F_Text_Grunt12PostBattle:
-	.string "Maxie, sir!\n"
-	.string "An intruder is headed your way!$"
+	.string "¡Señor Magno! ¡Alguien se ha colado\n"
+	.string "y va hacia usted!$"
 
 MagmaHideout_4F_Text_Grunt13Intro:
-	.string "You're not finished yet!\n"
-	.string "You're not getting by me easily!$"
+	.string "¡Todavía no has terminado!\n"
+	.string "¡No pasarás tan fácilmente!$"
 
 MagmaHideout_4F_Text_Grunt13Defeat:
-	.string "Was I that easy to knock down?$"
+	.string "¿Tan fácil era derribarme?$"
 
 MagmaHideout_4F_Text_Grunt13PostBattle:
-	.string "C-come on, one more match…$"
+	.string "V-venga, otro combate…$"
 
 MagmaHideout_4F_Text_TabithaIntro:
-	.string "Hehehe!\n"
-	.string "You made it this far, so I'll tell you!\p"
-	.string "That's right!\n"
-	.string "Up ahead, Groudon is sleeping!\p"
-	.string "Maxie went to Groudon just seconds\n"
-	.string "ago!\p"
-	.string "It's going to awaken real soon!\n"
-	.string "Hehe! Hehehe!$"
+	.string "¡Jejeje! Ya que has llegado hasta aquí,\n"
+	.string "¡te lo contaré!\p"
+	.string "¡Así es! ¡Ahí delante duerme Groudon!\p"
+	.string "¡Magno ha ido hacia Groudon hace\n"
+	.string "unos segundos!\p"
+	.string "¡Va a despertar muy pronto! ¡Jeje!\n"
+	.string "¡Jejeje!$"
 
 MagmaHideout_4F_Text_TabithaDefeat:
-	.string "Taken down again…\n"
-	.string "Hehe…$"
+	.string "Derrotado otra vez… Jeje…$"
 
 MagmaHideout_4F_Text_TabithaPostBattle:
-	.string "…And while you wasted time with me,\n"
-	.string "Maxie should have awakened Groudon…$"
+	.string "… Y mientras perdías el tiempo conmigo,\n"
+	.string "Magno ya debe de haber despertado\l"
+	.string "a Groudon…$"
 
 MagmaHideout_4F_Text_MaxieAwakenGroudon:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Maxie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Groudon…\p"
-	.string "Nothing could awaken you from your\n"
-	.string "sleep bathed in magma…\p"
-	.string "This BLUE ORB is what you sought.\n"
-	.string "Wasn't it?\p"
-	.string "I have brought you the BLUE ORB.\n"
-	.string "Let its shine awaken you!\p"
-	.string "And show me…\n"
-	.string "Show me the full extent of your power!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Groudon…\p"
+	.string "Nada podía despertarte de tu sueño\n"
+	.string "bañado en magma…\p"
+	.string "Este PRISMA AZUL es lo que buscabas.\n"
+	.string "¿No es así?\p"
+	.string "Te he traído el PRISMA AZUL.\n"
+	.string "¡Que su brillo te despierte!\p"
+	.string "Y muéstrame… ¡Muéstrame todo tu poder!$"
 
 MagmaHideout_4F_Text_MaxieGroudonWhatsWrong:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Maxie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Groudon!\n"
-	.string "What's wrong?\p"
-	.string "Wasn't the BLUE ORB the key?\p"
-	.string "Groudon!\n"
-	.string "Where have you gone…$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Groudon! ¿Qué ocurre?\p"
+	.string "¿No era el PRISMA AZUL la clave?\p"
+	.string "¡Groudon! ¿Adónde has ido…?$"
 
 MagmaHideout_4F_Text_MaxieOhItWasYou:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Maxie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, so it was you?\p"
-	.string "I've seen you poking around uninvited\n"
-	.string "here and there…\p"
-	.string "I get it now!\n"
-	.string "You must have pulled a cheap stunt!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, ¿así que eras tú?\p"
+	.string "Te he visto husmeando sin invitación\n"
+	.string "por todas partes…\p"
+	.string "¡Ya lo entiendo! ¡Seguro que has\n"
+	.string "hecho alguna jugarreta!$"
 
 MagmaHideout_4F_Text_MaxieDefeat:
-	.string "What makes you so adept at handling\n"
-	.string "Pokémon?$"
+	.string "¿Qué te hace tan hábil con los Pokémon?$"
 
 MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Maxie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There has to be some reason\n"
-	.string "why Groudon fled…\p"
-	.string "That's what you're trying to say,\n"
-	.string "aren't you?\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tiene que haber alguna razón\n"
+	.string "por la que Groudon huyó…\p"
+	.string "Eso es lo que intentas decirme,\n"
+	.string "¿verdad?\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
-	.string "Humph…\n"
-	.string "You think I didn't know that?\p"
-	.string "With Groudon gone, there is no longer\n"
-	.string "any need for this blasted volcano.\p"
-	.string "I am going after Groudon, so this\n"
-	.string "is where we part!$"
+	.string "Hmpf… ¿Crees que no lo sabía?\p"
+	.string "Sin Groudon, este maldito volcán ya\n"
+	.string "no sirve para nada.\p"
+	.string "Voy a perseguir a Groudon,\n"
+	.string "así que aquí nos separamos.$"

@@ -19,8 +19,8 @@ SolaceonTown_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 SolaceonTown_PokemonCenter_1F_Text_PtNpc1_0::
-	.string "The Day-Care Man was saying Pokémon\n"
-	.string "grow at different rates.$"
+	.string "El señor de la Guardería decía que los\n"
+	.string "Pokémon crecen a distinto ritmo.$"
 
 SolaceonTown_PokemonCenter_1F_EventScript_PtNpc2::
 	lock
@@ -30,10 +30,10 @@ SolaceonTown_PokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 SolaceonTown_PokemonCenter_1F_Text_PtNpc2_0::
-	.string "It's quite far from Solaceon Town to\n"
-	.string "Veilstone City.\p"
-	.string "There's a café along the way where you\n"
-	.string "can get some rest, though.$"
+	.string "De Pueblo Sosiego a Ciudad Rocavelo\n"
+	.string "hay un buen trecho.\p"
+	.string "Pero por el camino hay un café donde\n"
+	.string "puedes descansar.$"
 
 SolaceonTown_PokemonCenter_1F_EventScript_PtNpc3::
 	lock
@@ -43,12 +43,10 @@ SolaceonTown_PokemonCenter_1F_EventScript_PtNpc3::
 	end
 
 SolaceonTown_PokemonCenter_1F_Text_PtNpc3_0::
-	.string "The Hidden Machine DEFOG can be found\n"
-	.string "in the Solaceon Ruins.\p"
-	.string "But my Pokémon can't learn the hidden\n"
-	.string "move.\p"
-	.string "I'm going to give the ruins a miss, this\n"
-	.string "time.$"
+	.string "La Máquina Oculta DESPEJAR está en\n"
+	.string "las Ruinas Sosiego.\p"
+	.string "Pero mis Pokémon no pueden aprenderla.\p"
+	.string "Esta vez pasaré de las ruinas.$"
 
 SE_SolaceonTown_PC_OnTransition::
 	setrespawn HEAL_LOCATION_SOLACEON_TOWN_SINNOH

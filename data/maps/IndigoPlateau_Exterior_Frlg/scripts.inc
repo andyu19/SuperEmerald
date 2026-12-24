@@ -13,15 +13,15 @@ SE_KH_IndigoPlateau_Exterior_Frlg_RuinsOfAlph_PuzzleAndRewardChambers_MapScript_
 	end
 
 SE_KH_IndigoPlateau_Exterior_Frlg_RuinsOfAlph_PuzzleAndRewardChambers_MapScript_StatueDescription_Text:
-	.string "It's a replica of an ancient\n"
-	.string "POKéMON.$"
+	.string "Es una réplica de un POKéMON\n"
+	.string "antiguo.$"
 
 SE_KH_IndigoPlateau_Exterior_Frlg_IndigoPlateau_Sign::
 	msgbox SE_KH_IndigoPlateau_Exterior_Frlg_IndigoPlateau_Sign_Text, MSGBOX_SIGN
 	end
 
 SE_KH_IndigoPlateau_Exterior_Frlg_IndigoPlateau_Sign_Text:
-	.string "Indigo Plateau\p"
-	.string "The Ultimate Goal for TRAINERS!\p"
-	.string "Pokémon League HQ$"
+	.string "Meseta Añil\p"
+	.string "¡La meta final de los ENTRENADORES!\p"
+	.string "Sede de la Liga Pokémon$"
 

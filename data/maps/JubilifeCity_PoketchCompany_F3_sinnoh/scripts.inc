@@ -7,27 +7,27 @@ JubilifeCity_PoketchCompany_F3_EventScript_PtNpc1::
 	end
 
 JubilifeCity_PoketchCompany_F3_Text_PtNpc1::
-	.string "That PokéNav is from Hoenn!\p"
-	.string "Which do you open first, the map\n"
-	.string "or your list of trainers?$"
+	.string "¡Ese PokéNav es de Hoenn!\p"
+	.string "¿Qué abres primero, el mapa o la lista\n"
+	.string "de Entrenadores?$"
 
 JubilifeCity_PoketchCompany_F3_EventScript_PtNpc2::
 	msgbox JubilifeCity_PoketchCompany_F3_Text_PtNpc2, MSGBOX_NPC
 	end
 
 JubilifeCity_PoketchCompany_F3_Text_PtNpc2::
-	.string "My husband's the president.\p"
-	.string "We started out in a small workshop\n"
-	.string "where he made what he liked.\p"
-	.string "Now we're making something that makes\n"
-	.string "the world happy. Imagine that!$"
+	.string "Mi marido es el presidente.\p"
+	.string "Empezamos en un pequeño taller donde\n"
+	.string "él hacía lo que le gustaba.\p"
+	.string "Y ahora hacemos algo que alegra al\n"
+	.string "mundo. ¡Quién lo iba a decir!$"
 
 JubilifeCity_PoketchCompany_F3_EventScript_PtNpc3::
 	msgbox JubilifeCity_PoketchCompany_F3_Text_PtNpc3, MSGBOX_NPC
 	end
 
 JubilifeCity_PoketchCompany_F3_Text_PtNpc3::
-	.string "When someone brings us an idea for\n"
-	.string "the PokéNav, I sketch it on paper.\p"
-	.string "Even the longest town name has to\n"
-	.string "fit on that little screen!$"
+	.string "Cuando alguien nos trae una idea para\n"
+	.string "el PokéNav, la dibujo en papel.\p"
+	.string "¡Hasta el nombre de ciudad más largo\n"
+	.string "tiene que caber en esa pantallita!$"

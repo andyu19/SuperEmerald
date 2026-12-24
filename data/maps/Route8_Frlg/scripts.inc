@@ -6,162 +6,162 @@ Route8_EventScript_UndergroundPathSign::
 	end
 
 Route8_Text_AidanIntro::
-	.string "You look good at Pokémon, but how\n"
-	.string "is your chemistry grade?$"
+	.string "Se te dan bien los Pokémon,\n"
+	.string "¿pero qué nota sacas en química?$"
 
 Route8_Text_AidanDefeat::
-	.string "Ow!\n"
-	.string "Meltdown!$"
+	.string "¡Ay!\n"
+	.string "¡Fusión total!$"
 
 Route8_Text_AidanPostBattle::
-	.string "I am better at school than this!$"
+	.string "¡En clase me va mejor que en esto!$"
 
 Route8_Text_StanIntro::
-	.string "All right!\n"
-	.string "Let's play a game!$"
+	.string "¡Muy bien!\n"
+	.string "¡Juguemos!$"
 
 Route8_Text_StanDefeat::
-	.string "Drat!\n"
-	.string "Came up short!$"
+	.string "¡Porras!\n"
+	.string "¡Por poco!$"
 
 Route8_Text_StanPostBattle::
-	.string "Things didn't work today.$"
+	.string "Hoy no me sale nada.$"
 
 Route8_Text_GlennIntro::
-	.string "You should be informed.\n"
-	.string "You need strategy to win at this!$"
+	.string "Hay que estar bien informado.\n"
+	.string "¡Para ganar hace falta estrategia!$"
 
 Route8_Text_GlennDefeat::
-	.string "It's not logical!$"
+	.string "¡No es lógico!$"
 
 Route8_Text_GlennPostBattle::
-	.string "Go with Grimer first…and…\n"
-	.string "…and…then…$"
+	.string "Primero Grimer… y…\n"
+	.string "…y… luego…$"
 
 Route8_Text_PaigeIntro::
-	.string "I like NIDORAN, so I collect them!$"
+	.string "¡Me gustan los NIDORAN,\n"
+	.string "así que los colecciono!$"
 
 Route8_Text_PaigeDefeat::
-	.string "Why?\n"
-	.string "Why??$"
+	.string "¿Por qué?\n"
+	.string "¿¿Por qué??$"
 
 Route8_Text_PaigePostBattle::
-	.string "When Pokémon grow up, they get\n"
-	.string "ugly! They shouldn't evolve.$"
+	.string "¡Los Pokémon se vuelven feos al crecer!\n"
+	.string "No deberían evolucionar.$"
 
 Route8_Text_LeslieIntro::
-	.string "School is fun, but so are Pokémon.$"
+	.string "La escuela es divertida,\n"
+	.string "pero los Pokémon también.$"
 
 Route8_Text_LeslieDefeat::
-	.string "You made it clear to me that\n"
-	.string "I should stick with school.$"
+	.string "Me has dejado claro que debo\n"
+	.string "seguir estudiando.$"
 
 Route8_Text_LesliePostBattle::
-	.string "I was planning on getting some fresh\n"
-	.string "air for a change, but…\p"
-	.string "I keep getting lost in Saffron's\n"
-	.string "busy streets.$"
+	.string "Pensaba salir a tomar el aire para\n"
+	.string "variar, pero…\p"
+	.string "Me pierdo todo el rato en las calles\n"
+	.string "de Azafrán.$"
 
 Route8_Text_AndreaIntro::
-	.string "Meowth is so cute, meow, meow,\n"
-	.string "meow!$"
+	.string "¡Meowth es tan lindo, miau, miau, miau!$"
 
 Route8_Text_AndreaDefeat::
-	.string "Meeeeyow!$"
+	.string "¡Miaaaau!$"
 
 Route8_Text_AndreaPostBattle::
-	.string "I think Pidgey and Rattata are\n"
-	.string "cute, too!$"
+	.string "¡Creo que Pidgey y Rattata también\n"
+	.string "son lindos!$"
 
 Route8_Text_MeganIntro::
-	.string "We must look silly standing here\n"
-	.string "like this.$"
+	.string "Debemos de parecer tontas aquí\n"
+	.string "plantadas.$"
 
 Route8_Text_MeganDefeat::
-	.string "Look what you did to my poor, cute\n"
+	.string "¡Mira lo que le has hecho a mi pobre\n"
 	.string "Pokémon!$"
 
 Route8_Text_MeganPostBattle::
-	.string "Saffron's gatekeepers used to be so\n"
-	.string "strict. Now they just say hello!$"
+	.string "Los guardias de Azafrán eran muy\n"
+	.string "estrictos. ¡Ahora solo saludan!$"
 
 Route8_Text_RichIntro::
-	.string "I'm a rambling, gaming dude!$"
+	.string "¡Soy un jugador errante!$"
 
 Route8_Text_RichDefeat::
-	.string "Missed the big chance!$"
+	.string "¡He perdido la gran ocasión!$"
 
 Route8_Text_RichPostBattle::
-	.string "Playing games and Pokémon are like\n"
-	.string "eating peanuts! I just can't stop!$"
+	.string "¡Los juegos y los Pokémon son como los\n"
+	.string "cacahuetes! ¡No puedo parar!$"
 
 Route8_Text_JuliaIntro::
-	.string "What's a cute, round, and fluffy\n"
-	.string "Pokémon?$"
+	.string "¿Qué Pokémon es lindo, redondo y\n"
+	.string "esponjoso?$"
 
 Route8_Text_JuliaDefeat::
-	.string "Stop!\p"
-	.string "Don't be so mean to my Clefairy!$"
+	.string "¡Para!\p"
+	.string "¡No seas así con mi Clefairy!$"
 
 Route8_Text_JuliaPostBattle::
-	.string "I read that Clefairy evolves when\n"
-	.string "it's exposed to a MOON STONE.\p"
-	.string "I read that in a Pokémon JOURNAL.\n"
-	.string "I wonder if it's true?$"
+	.string "He leído que Clefairy evoluciona\n"
+	.string "con una PIEDRA LUNAR.\p"
+	.string "Lo ponía en una REVISTA Pokémon.\n"
+	.string "¿Será verdad?$"
 
 Route8_Text_UndergroundPathSign::
-	.string "Underground Path\n"
-	.string "Celadon City - Lavender Town$"
+	.string "Vía Subterránea\n"
+	.string "Ciudad Azulona - Pueblo Lavanda$"
 
 Route8_Text_EliIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eli:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Twin power is fantastic.\n"
-	.string "Did you know?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eli:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El poder de las gemelas es\n"
+	.string "fantástico. ¿Lo sabías?$"
 
 Route8_Text_EliDefeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eli:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} But…\n"
-	.string "We used our twin power…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eli:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pero…\n"
+	.string "Si usamos nuestro poder…$"
 
 Route8_Text_EliPostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eli:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I caught my Pokémon with\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eli:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Atrapé a mi Pokémon con\n"
 	.string "Anne!$"
 
 Route8_Text_EliNotEnoughMons::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eli:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We can't battle if you don't\n"
-	.string "have two Pokémon.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eli:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si no tienes dos Pokémon,\n"
+	.string "no podemos luchar.$"
 
 Route8_Text_AnneIntro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We'll shock you with our twin\n"
-	.string "power!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Alucinarás con nuestro\n"
+	.string "poder de gemelas!$"
 
 Route8_Text_AnneDefeat::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Our twin power…$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Nuestro poder de gemelas…$"
 
 Route8_Text_AnnePostBattle::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm raising Pokémon with\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Crío Pokémon con\n"
 	.string "Eli.$"
 
 Route8_Text_AnneNotEnoughMons::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi, hi! Let's battle!\n"
-	.string "But bring two Pokémon.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Anne:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, hola! ¡Luchemos!\n"
+	.string "Pero trae dos Pokémon.$"
 
 Route8_Text_RicardoIntro::
-	.string "My bike's acting up, man.$"
+	.string "Mi moto está haciendo el tonto, tío.$"
 
 Route8_Text_RicardoDefeat::
-	.string "Aww, man.\n"
-	.string "I'm not into this.$"
+	.string "Jo, tío.\n"
+	.string "Esto no me va.$"
 
 Route8_Text_RicardoPostBattle::
-	.string "I got grass caught up in my\n"
-	.string "spokes, man.$"
+	.string "Se me ha enredado hierba en los radios,\n"
+	.string "tío.$"
 
 Route8_Text_JarenIntro::
-	.string "Clear the way, or I'll run you\n"
-	.string "down!$"
+	.string "¡Quita de en medio o te atropello!$"
 
 Route8_Text_JarenDefeat::
-	.string "You for real, kid?$"
+	.string "¿Vas en serio?$"
 
 Route8_Text_JarenPostBattle::
-	.string "Don't think you're all special and\n"
-	.string "all just because of this.$"
+	.string "No te creas alguien especial solo\n"
+	.string "por esto.$"

@@ -7,33 +7,33 @@ SolaceonRuins_Room1_EventScript_PtSign1::
 	end
 
 SolaceonRuins_Room1_Text_PtSign1::
-	.string "TOP RIGHT\p"
-	.string "LOWER LEFT\p"
-	.string "TOP RIGHT\p"
-	.string "TOP LEFT\p"
-	.string "TOP LEFT\p"
-	.string "LOWER LEFT$"
+	.string "ARRIBA DERECHA\p"
+	.string "ABAJO IZQUIERDA\p"
+	.string "ARRIBA DERECHA\p"
+	.string "ARRIBA IZQUIERDA\p"
+	.string "ARRIBA IZQUIERDA\p"
+	.string "ABAJO IZQUIERDA$"
 
 SolaceonRuins_Room1_EventScript_PtSign2::
 	msgbox SolaceonRuins_Room1_Text_PtSign2, MSGBOX_SIGN
 	end
 
 SolaceonRuins_Room1_Text_PtSign2::
-	.string "TOP RIGHT\p"
-	.string "LOWER LEFT\p"
-	.string "TOP RIGHT\p"
-	.string "TOP LEFT\p"
-	.string "TOP LEFT\p"
-	.string "LOWER LEFT$"
+	.string "ARRIBA DERECHA\p"
+	.string "ABAJO IZQUIERDA\p"
+	.string "ARRIBA DERECHA\p"
+	.string "ARRIBA IZQUIERDA\p"
+	.string "ARRIBA IZQUIERDA\p"
+	.string "ABAJO IZQUIERDA$"
 
 SolaceonRuins_Room1_EventScript_PtSign3::
 	msgbox SolaceonRuins_Room1_Text_PtSign3, MSGBOX_SIGN
 	end
 
 SolaceonRuins_Room1_Text_PtSign3::
-	.string "TOP RIGHT\p"
-	.string "LOWER LEFT\p"
-	.string "TOP RIGHT\p"
-	.string "TOP LEFT\p"
-	.string "TOP LEFT\p"
-	.string "LOWER LEFT$"
+	.string "ARRIBA DERECHA\p"
+	.string "ABAJO IZQUIERDA\p"
+	.string "ARRIBA DERECHA\p"
+	.string "ARRIBA IZQUIERDA\p"
+	.string "ARRIBA IZQUIERDA\p"
+	.string "ABAJO IZQUIERDA$"

@@ -8,16 +8,16 @@ Route219_EventScript_Trenton::
 	end
 
 Route219_Text_TrentonPost::
-	.string "I wish professor Rowan would give me\n"
-	.string "a Pokédex.\p"
-	.string "But that old guy looks kind of scary.$"
+	.string "Ojalá el profesor Serbal me diera\n"
+	.string "una Pokédex.\p"
+	.string "Pero ese señor da un poco de miedo.$"
 
 Route219_Text_TrentonDefeat::
-	.string "I'm drifting away…$"
+	.string "Me lleva la corriente…$"
 
 Route219_Text_TrentonIntro::
-	.string "I love my inflatable tube. So I admire\n"
-	.string "jellyfish Pokémon!$"
+	.string "Me encanta mi flotador.\n"
+	.string "¡Por eso admiro a los Pokémon medusa!$"
 
 Route219_EventScript_Mariel::
 	trainerbattle_single TRAINER_BEVERLY_SINNOH, Route219_Text_MarielIntro, Route219_Text_MarielDefeat
@@ -25,19 +25,19 @@ Route219_EventScript_Mariel::
 	end
 
 Route219_Text_MarielPost::
-	.string "My mommy said that professor Rowan is\n"
-	.string "really kindhearted.$"
+	.string "Mi mamá dice que el profesor Serbal\n"
+	.string "es muy bueno.$"
 
 Route219_Text_MarielDefeat::
-	.string "They weren't tough, my Pokémon…$"
+	.string "Mis Pokémon no eran fuertes…$"
 
 Route219_Text_MarielIntro::
-	.string "I can't swim without my inflatable\n"
-	.string "tube. But my Pokémon might be strong!$"
+	.string "No sé nadar sin mi flotador.\n"
+	.string "¡Pero mis Pokémon quizá sean fuertes!$"
 
 Route219_EventScript_PtSign1::
 	msgbox Route219_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route219_Text_PtSign1::
-	.string "Rt. 219 Sandgem Beach$"
+	.string "Rt. 219 Playa Arena$"

@@ -3,13 +3,13 @@ MtMortar_B1F_hns_MapScripts::
 
 
 MountMortar4_Text_KiyoIntro::
-	.string "Hey!\p"
-	.string "I am the KARATE KING! I train alone\n"
-	.string "here in the dark!\p"
-	.string "You're the champion, aren't you?\n"
-	.string "I'm not ready to face you yet.\p"
-	.string "Come back when my training is\n"
-	.string "finished. Hwaaarggh!$"
+	.string "¡Eh!\p"
+	.string "¡Soy el REY DEL KÁRATE!\n"
+	.string "¡Entreno a solas en la oscuridad!\p"
+	.string "Tú ganaste la Liga, ¿verdad? Aún no\n"
+	.string "estoy listo para enfrentarme a ti.\p"
+	.string "Vuelve cuando acabe mi entrenamiento.\n"
+	.string "¡Huaaarggh!$"
 
 SE_J_MtMortar_B1F_hns_MountMortar4_EventScript_Kiyo::
 	msgbox MountMortar4_Text_KiyoIntro, MSGBOX_NPC

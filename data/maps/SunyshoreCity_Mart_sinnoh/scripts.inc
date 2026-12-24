@@ -10,12 +10,12 @@ SunyshoreCity_Mart_EventScript_PtNpc1::
 	end
 
 SunyshoreCity_Mart_Text_PtNpc1_0::
-	.string "I've heard about Victory Road, which\n"
-	.string "leads to the Pokémon League.\p"
-	.string "The word is the road is harsh and\n"
-	.string "harrowing.\p"
-	.string "I'd better load up on as many items and\n"
-	.string "as much medicine as I can carry…$"
+	.string "Me han hablado de la Calle Victoria,\n"
+	.string "que lleva a la Liga Pokémon.\p"
+	.string "Dicen que el camino es duro y\n"
+	.string "angustioso.\p"
+	.string "Más vale que lleve todos los objetos\n"
+	.string "y medicinas que pueda…$"
 
 SunyshoreCity_Mart_EventScript_PtNpc2::
 	lock
@@ -25,7 +25,7 @@ SunyshoreCity_Mart_EventScript_PtNpc2::
 	end
 
 SunyshoreCity_Mart_Text_PtNpc2_0::
-	.string "I shall buy Seals for decorating Poké\n"
-	.string "Balls at the Sunyshore Market.\p"
-	.string "Using those Seals in a cool way will be\n"
-	.string "sure to impress my Pokémon!$"
+	.string "Compraré Sellos en el Mercado Marina\n"
+	.string "para decorar mis Poké Balls.\p"
+	.string "¡Si los uso con estilo, seguro que\n"
+	.string "impresiono a mis Pokémon!$"

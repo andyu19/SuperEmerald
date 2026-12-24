@@ -27,21 +27,22 @@ CeruleanCity_House2_EventScript_WallHole::
 	end
 
 CeruleanCity_House2_Text_RocketsStoleTMForDig::
-	.string "Years ago, Team Rocket broke into\n"
-	.string "my house and stole a TM for DIG!\p"
-	.string "The POLICE got it back for me,\n"
-	.string "but I don't need it anymore.\p"
-	.string "You look like a strong trainer.\n"
-	.string "Here, you can have it!$"
+	.string "¡Hace años el Team Rocket entró en mi\n"
+	.string "casa y robó la MT EXCAVAR!\p"
+	.string "La POLICÍA la recuperó,\n"
+	.string "pero ya no me hace falta.\p"
+	.string "Pareces buen Entrenador.\n"
+	.string "¡Toma, quédatela!$"
 
 CeruleanCity_House2_Text_TeachDiglettDigWithoutTM::
-	.string "My Diglett learned how to DIG\n"
-	.string "without a TM. It works just fine!$"
+	.string "¡Mi Diglett aprendió EXCAVAR sin MT!\n"
+	.string "¡Y le sale muy bien!$"
 
 CeruleanCity_House2_Text_TeamRocketTryingToDigIntoNoGood::
-	.string "Team Rocket dug right through our\n"
-	.string "wall back then. We never fixed it.$"
+	.string "El Team Rocket excavó en nuestra\n"
+	.string "pared. Nunca la arreglamos.$"
 
 CeruleanCity_House2_Text_TeamRocketLeftWayOut::
-	.string "A hole Team Rocket dug long ago.$"
+	.string "Un agujero que el Team Rocket\n"
+	.string "cavó hace mucho.$"
 

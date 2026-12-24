@@ -7,38 +7,40 @@ JubilifeCity_JubilifeTV_F3_EventScript_PtNpc1::
 	end
 
 JubilifeCity_JubilifeTV_F3_Text_PtNpc1::
-	.string "The room closest to the stairs is the\n"
-	.string "Group Ranking Room.\p"
-	.string "The room on the opposite side is the\n"
-	.string "Global Ranking Room.$"
+	.string "La sala más cercana a la escalera es la\n"
+	.string "de la Clasificación de Grupos.\p"
+	.string "La del otro lado es la de la\n"
+	.string "Clasificación Mundial.$"
 
 JubilifeCity_JubilifeTV_F3_EventScript_PtNpc2::
 	msgbox JubilifeCity_JubilifeTV_F3_Text_PtNpc2, MSGBOX_NPC
 	end
 
 JubilifeCity_JubilifeTV_F3_Text_PtNpc2::
-	.string "I just realized something awesome! I\n"
-	.string "should be trading Pokémon more!\p"
-	.string "The more trades I make, the better my\n"
-	.string "odds of winning the Pokémon Lottery!\p"
-	.string "Why? Because the ID No. of a Pokémon\n"
-	.string "is different from trainer to trainer!$"
+	.string "¡Acabo de darme cuenta de algo genial!\n"
+	.string "¡Debería intercambiar más Pokémon!\p"
+	.string "¡Cuantos más intercambios,\n"
+	.string "más posibilidades de ganar la\l"
+	.string "Lotería Pokémon!\p"
+	.string "¿Por qué? ¡Porque el n.º de ID de un\n"
+	.string "Pokémon depende de su Entrenador\l"
+	.string "original!$"
 
 JubilifeCity_JubilifeTV_F3_EventScript_PtNpc3::
 	msgbox JubilifeCity_JubilifeTV_F3_Text_PtNpc3, MSGBOX_NPC
 	end
 
 JubilifeCity_JubilifeTV_F3_Text_PtNpc3::
-	.string "Quiet on the set, please! We're\n"
-	.string "about to start recording.$"
+	.string "¡Silencio en el plató, por favor!\n"
+	.string "Vamos a empezar a grabar.$"
 
 JubilifeCity_JubilifeTV_F3_EventScript_PtNpc4::
 	msgbox JubilifeCity_JubilifeTV_F3_Text_PtNpc4, MSGBOX_NPC
 	end
 
 JubilifeCity_JubilifeTV_F3_Text_PtNpc4::
-	.string "I edit the footage. It takes hours\n"
-	.string "to make a short program!$"
+	.string "Yo monto las imágenes.\n"
+	.string "¡Un programa corto lleva horas!$"
 
 JubilifeCity_JubilifeTV_F3_EventScript_PtNpc5::
 	lock
@@ -48,10 +50,11 @@ JubilifeCity_JubilifeTV_F3_EventScript_PtNpc5::
 	end
 
 JubilifeCity_JubilifeTV_F3_Text_PtNpc5_0::
-	.string "Records are fine things. They tell you\n"
-	.string "the history of stuff.\p"
-	.string "You can really sense the dramatic\n"
-	.string "stories behind all those numbers!$"
+	.string "Los récords son algo estupendo.\n"
+	.string "Te cuentan la historia de las cosas.\p"
+	.string "¡Se notan las historias tan\n"
+	.string "emocionantes que hay detrás de\l"
+	.string "los números!$"
 
 JubilifeCity_JubilifeTV_F3_EventScript_PtNpc6::
 	lock
@@ -61,10 +64,10 @@ JubilifeCity_JubilifeTV_F3_EventScript_PtNpc6::
 	end
 
 JubilifeCity_JubilifeTV_F3_Text_PtNpc6_0::
-	.string "You can see the rankings of people in\n"
-	.string "your group here.\p"
-	.string "It makes me try even harder 'cause I\n"
-	.string "can't stand losing to my friends!$"
+	.string "Aquí ves la clasificación de la\n"
+	.string "gente de tu grupo.\p"
+	.string "¡Eso me anima más, porque no soporto\n"
+	.string "perder contra mis amigos!$"
 
 JubilifeCity_JubilifeTV_F3_EventScript_PtNpc7::
 	lock
@@ -74,9 +77,9 @@ JubilifeCity_JubilifeTV_F3_EventScript_PtNpc7::
 	end
 
 JubilifeCity_JubilifeTV_F3_Text_PtNpc7_0::
-	.string "These rankings are nifty!\p"
-	.string "I'm going to make a group and compete\n"
-	.string "with all my best friends!$"
+	.string "¡Estas clasificaciones molan!\p"
+	.string "¡Voy a hacer un grupo para competir\n"
+	.string "con mis mejores amigos!$"
 
 JubilifeCity_JubilifeTV_F3_EventScript_PtNpc8::
 	lock
@@ -86,10 +89,10 @@ JubilifeCity_JubilifeTV_F3_EventScript_PtNpc8::
 	end
 
 JubilifeCity_JubilifeTV_F3_Text_PtNpc8_0::
-	.string "I really don't win many battles… But it\n"
-	.string "doesn't get me down.\p"
-	.string "I'm trying for the world record at\n"
-	.string "Pokémon fishing!$"
+	.string "La verdad es que no gano muchos\n"
+	.string "combates… Pero no me desanimo.\p"
+	.string "¡Voy a por el récord mundial de\n"
+	.string "pesca Pokémon!$"
 
 JubilifeCity_JubilifeTV_F3_EventScript_PtNpc9::
 	lock
@@ -99,17 +102,17 @@ JubilifeCity_JubilifeTV_F3_EventScript_PtNpc9::
 	end
 
 JubilifeCity_JubilifeTV_F3_Text_PtNpc9_0::
-	.string "Someone broke my Pokémon-catching\n"
-	.string "record!\p"
-	.string "I'll reclaim my record and regain my\n"
-	.string "place in the standings!$"
+	.string "¡Alguien ha batido mi récord de\n"
+	.string "Pokémon atrapados!\p"
+	.string "¡Lo recuperaré y volveré a mi puesto\n"
+	.string "en la clasificación!$"
 
 JubilifeCity_JubilifeTV_F3_EventScript_SNPtCOLLECTOR::
 	msgbox JubilifeCity_JubilifeTV_F3_EventScript_SNPtCOLLECTOR_Text, MSGBOX_NPC
 	end
 
 JubilifeCity_JubilifeTV_F3_EventScript_SNPtCOLLECTOR_Text::
-	.string "I bet it'd feel great if I could be\n"
-	.string "number one here!\p"
-	.string "Maybe I'll enter some contests with my\n"
-	.string "partner.$"
+	.string "¡Seguro que ser el número uno aquí\n"
+	.string "sienta genial!\p"
+	.string "Quizá me apunte a algún concurso\n"
+	.string "con mi compañero.$"

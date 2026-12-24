@@ -100,42 +100,44 @@ Route110_TrickHousePuzzle2_EventScript_Georgia::
 	end
 
 Route110_TrickHousePuzzle2_Text_WroteSecretCodeLockOpened:
-	.string "{PLAYER} wrote down the secret code\n"
-	.string "on the door.\p"
-	.string "“Trick Master is smart.”\n"
+	.string "{PLAYER} ha escrito el código secreto\n"
+	.string "en la puerta.\p"
+	.string "“El MAESTRO TRAMPA es listo.”\n"
 	.string "… … … … … … … …\p"
-	.string "The lock clicked open!$"
+	.string "¡La cerradura se ha abierto con un clic!$"
 
 Route110_TrickHousePuzzle2_Text_TedIntro:
-	.string "Which switch closes which hole?$"
+	.string "¿Qué interruptor cierra qué agujero?$"
 
 Route110_TrickHousePuzzle2_Text_TedDefeat:
-	.string "After that battle, I'm even more\n"
-	.string "confused!$"
+	.string "¡Después de este combate estoy\n"
+	.string "aún más confuso!$"
 
 Route110_TrickHousePuzzle2_Text_TedPostBattle:
-	.string "Can I get you to push all the buttons\n"
-	.string "for me?$"
+	.string "¿Podrías pulsar todos los botones\n"
+	.string "por mí?$"
 
 Route110_TrickHousePuzzle2_Text_PaulIntro:
-	.string "Oh! You're on your second Trick House\n"
-	.string "challenge!$"
+	.string "¡Oh! ¡Vas por el segundo desafío\n"
+	.string "de la Casa Trampa!$"
 
 Route110_TrickHousePuzzle2_Text_PaulDefeat:
-	.string "You're good at battling too?$"
+	.string "¿También se te dan bien los combates?$"
 
 Route110_TrickHousePuzzle2_Text_PaulPostBattle:
-	.string "The Trick Master rigged all the tricks\n"
-	.string "in this house all by himself.$"
+	.string "El MAESTRO TRAMPA preparó él solo\n"
+	.string "todas las trampas de esta casa.$"
 
 Route110_TrickHousePuzzle2_Text_GeorgiaIntro:
-	.string "I want to make my own gym one day.\n"
-	.string "So, I'm studying how to set traps.$"
+	.string "Algún día quiero tener\n"
+	.string "mi propio Gimnasio.\l"
+	.string "Por eso estudio cómo poner trampas.$"
 
 Route110_TrickHousePuzzle2_Text_GeorgiaDefeat:
-	.string "I didn't study battling enough!$"
+	.string "¡No he estudiado lo suficiente\n"
+	.string "los combates!$"
 
 Route110_TrickHousePuzzle2_Text_GeorgiaPostBattle:
-	.string "You're strong, aren't you?\n"
-	.string "Maybe even enough to be a gym leader!$"
+	.string "Tienes fuerza, ¿verdad?\n"
+	.string "¡Quizá incluso para dirigir un Gimnasio!$"
 

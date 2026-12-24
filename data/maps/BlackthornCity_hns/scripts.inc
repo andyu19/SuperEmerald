@@ -7,23 +7,23 @@ BlackthornCity_EventScript_Youngster::
 	end
 
 BlackthornYoungsterText::
-	.string "Dragon masters all come from the city\n"
-	.string "of Blackthorn.$"
+	.string "Todos los maestros dragón vienen\n"
+	.string "de Ciudad Endrino.$"
 
 BlackthornCity_EventScript_ClairNotBeaten::
 	msgbox BlackthornCity_Text_ClairUnbeaten, MSGBOX_NPC
 	end
 
 BlackthornCity_Text_ClairUnbeaten::
-	.string "Clair is the gym leader here.\p"
-	.string "I've never heard of her losing to\n"
-	.string "anyone other than Lance.$"
+	.string "Débora es la Líder del Gimnasio.\p"
+	.string "Que yo sepa, solo ha perdido\n"
+	.string "contra Lance.$"
 
 BlackthornCity_Text_ClairIsBeaten::
-	.string "You defeated Clair?\p"
-	.string "That's amazing!\p"
-	.string "I've never heard of her losing to\n"
-	.string "anyone other than Lance.$"
+	.string "¿Has vencido a Débora?\p"
+	.string "¡Es increíble!\p"
+	.string "Que yo sepa, solo había perdido\n"
+	.string "contra Lance.$"
 
 SE_J_BlackthornCity_hns_BlackthornCity_EventScript_GymBoy::
 	goto_if_unset FLAG_JOHTO_BADGE8_GET, BlackthornCity_EventScript_ClairNotBeaten
@@ -32,8 +32,9 @@ SE_J_BlackthornCity_hns_BlackthornCity_EventScript_GymBoy::
 
 BlackthornCity_MeetSantosText::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Santos:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …\p"
-	.string "I'm Santos of the weekday family.\p"
-	.string "Take a guess.$"
+	.string "Soy Santos, de la familia de los\n"
+	.string "días de la semana.\p"
+	.string "Adivina cuál soy.$"
 
 SE_J_BlackthornCity_hns_BlackthornCity_EventScript_Santos::
 	msgbox BlackthornCity_MeetSantosText, MSGBOX_NPC
@@ -44,29 +45,29 @@ BlackthornCity_EventScript_CoolTrainerF2::
 	end
 
 BlackthornCooltrainerF2Text::
-	.string "Wow, you came through the Ice Path?\p"
-	.string "You must be a real hotshot trainer!$"
+	.string "Vaya, ¿has venido por la Ruta Helada?\p"
+	.string "¡Debes de tener un talento tremendo!$"
 
 BlackthornCity_EventScript_CoolTrainerF::
 	msgbox BlackthornCooltrainerF1Text, MSGBOX_NPC
 	end
 
 BlackthornCooltrainerF1Text::
-	.string "Are you going to make your Pokémon\n"
-	.string "remember some moves?$"
+	.string "¿Vas a hacer que tus Pokémon\n"
+	.string "recuerden movimientos?$"
 
 BlackthornCity_EventScript_BlackBelt::
 	msgbox BlackBeltText_VoicesInMyHead, MSGBOX_NPC
 	end
 
 BlackBeltText_VoicesInMyHead::
-	.string "Arooo! Voices in my head!\p"
-	.string "Huh? I'm listening to my radio!$"
+	.string "¡Auuuu! ¡Oigo voces en la cabeza!\p"
+	.string "¿Eh? ¡Si estoy escuchando la radio!$"
 
 BlackthornGrampsGrantsEntryText::
-	.string "If Clair allows it, her grand-\n"
-	.string "father--our MASTER--will also.\p"
-	.string "You may enter.$"
+	.string "Si Débora lo permite, su abuelo,\n"
+	.string "nuestro MAESTRO, también.\p"
+	.string "Puedes entrar.$"
 
 SE_J_BlackthornCity_hns_BlackThornCity_EventScript_Sage::
 	msgbox BlackthornGrampsGrantsEntryText, MSGBOX_NPC
@@ -77,28 +78,28 @@ BlackthornCity_EventScript_DragonsDenSign::
 	end
 
 BlackthornCity_Text_DragonDenSign::
-	.string "Dragon's Den AHEAD$"
+	.string "Guarida Dragón MÁS ADELANTE$"
 
 BlackthornCity_EventScript_GymSign::
 	msgbox BlackthornGymSignText, MSGBOX_SIGN
 	end
 
 BlackthornGymSignText::
-	.string "Blackthorn City POKéMON GYM\n"
-	.string "Leader: Clair\p"
-	.string "The Blessed User of Dragon POKéMON$"
+	.string "GIMNASIO POKéMON de Ciudad Endrino\n"
+	.string "Líder: Débora\p"
+	.string "La elegida de los POKéMON dragón$"
 
 BlackthornCity_EventScript_MoveHouseSign::
 	msgbox BlackthornCity_Text_MoveDeletersHouseSign, MSGBOX_SIGN
 	end
 
 BlackthornCity_Text_MoveDeletersHouseSign::
-	.string "MOVE BROS' HOUSE$"
+	.string "CASA de los HERMANOS MOVIMIENTO$"
 
 BlackthornCity_EventScript_CitySign::
 	msgbox BlackthornCitySignText, MSGBOX_SIGN
 	end
 
 BlackthornCitySignText::
-	.string "Blackthorn City\p"
-	.string "A Quiet Mountain Retreat$"
+	.string "Ciudad Endrino\p"
+	.string "Un tranquilo refugio en las montañas$"

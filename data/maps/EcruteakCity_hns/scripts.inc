@@ -10,8 +10,8 @@ EcruteakCity_EventScript_Lass::
 	end
 
 EcruteakCity_Text_Lass1::
-	.string "I'm going to practice at the DANCE\n"
-	.string "THEATER. Care to join me?$"
+	.string "Voy a ensayar al TEATRO DE DANZA.\n"
+	.string "¿Me acompañas?$"
 
 EcruteakCity_EventScript_SageRight::
 	lock
@@ -22,9 +22,9 @@ EcruteakCity_EventScript_SageRight::
 	end
 
 EcruteakCity_Text_Gramps2::
-	.string "Have you seen the Kimono Girls dance?\p"
-	.string "Watch their feet when the music slows.\n"
-	.string "All five turn as one!$"
+	.string "¿Has visto bailar a las Chicas Kimono?\p"
+	.string "Fíjate en sus pies cuando la música va\n"
+	.string "más lenta. ¡Las cinco giran a la vez!$"
 
 EcruteakCity_EventScript_Gramps::
 	lock
@@ -35,8 +35,8 @@ EcruteakCity_EventScript_Gramps::
 	end
 
 EcruteakCity_Text_Gramps1::
-	.string "Ecruteak used to have two towers:\n"
-	.string "One each in the east and west.$"
+	.string "En Iris había dos torres:\n"
+	.string "una al este y otra al oeste.$"
 
 EcruteakCity_EventScript_SageTower::
 	lock
@@ -47,16 +47,16 @@ EcruteakCity_EventScript_SageTower::
 	end
 
 EcruteakCity_Text_Gramps3::
-	.string "In the distant past…\p"
-	.string "This tower burned in a fire. Three\n"
-	.string "nameless Pokémon perished in it.\p"
-	.string "A rainbow-colored Pokémon descended\n"
-	.string "from the sky and resurrected them…\p"
-	.string "It's a legend that has been passed\n"
-	.string "down by Ecruteak Gym leaders.\p"
-	.string "Me?\p"
-	.string "I was a trainer way back when.\n"
-	.string "Hohoho!$"
+	.string "En un pasado lejano…\p"
+	.string "esta torre ardió en un incendio.\n"
+	.string "Tres Pokémon sin nombre murieron en él.\p"
+	.string "Un Pokémon de los colores del arcoíris\n"
+	.string "bajó del cielo y los resucitó…\p"
+	.string "Es una leyenda que se transmiten los\n"
+	.string "Líderes del Gimnasio de Iris.\p"
+	.string "¿Yo?\p"
+	.string "Yo entrenaba Pokémon hace mucho,\n"
+	.string "mucho tiempo. ¡Jo, jo, jo!$"
 
 EcruteakCity_EventScrip_Man::
 	lock
@@ -68,11 +68,9 @@ EcruteakCity_EventScrip_Man::
 	end
 
 EcruteakCity_Text_Fisher::
-	.string "I heard a rumor about Olivine\n"
-	.string "LIGHTHOUSE.\p"
-	.string "The Pokémon that serves as the\n"
-	.string "beacon fell ill. Sounds like they\l"
-	.string "are in trouble.$"
+	.string "He oído un rumor sobre el FARO de Olivo.\p"
+	.string "El Pokémon que da la luz se puso\n"
+	.string "enfermo. Parece que están en apuros.$"
 
 EcruteakCity_EventScrip_Man2::
 	msgbox EcruteakCity_Text_Fisher_JasmineReturned, MSGBOX_DEFAULT
@@ -81,10 +79,10 @@ EcruteakCity_EventScrip_Man2::
 	end
 
 EcruteakCity_Text_Fisher_JasmineReturned::
-	.string "The Pokémon at Olivine Lighthouse\n"
-	.string "has been cured.\p"
-	.string "Boats can safely sail out to sea at\n"
-	.string "night again.$"
+	.string "El Pokémon del Faro de Olivo se\n"
+	.string "ha curado.\p"
+	.string "Los barcos ya pueden salir de\n"
+	.string "noche sin peligro.$"
 
 EcruteakCity_EventScript_Girl::
 	lock
@@ -96,10 +94,10 @@ EcruteakCity_EventScript_Girl::
 	end
 
 EcruteakCity_Text_Lass2::
-	.string "The tower that used to be here…\p"
-	.string "My grandma told me it used to be\n"
-	.string "much taller.\p"
-	.string "I hear there are ghosts in it now.$"
+	.string "La torre que había aquí…\p"
+	.string "Mi abuela me contó que antes era\n"
+	.string "mucho más alta.\p"
+	.string "Dicen que ahora hay fantasmas.$"
 
 EcruteakCity_EventScript_Girl2::
 	msgbox EcruteakCity_Text_Lass2_ReleasedBeasts, MSGBOX_DEFAULT
@@ -108,8 +106,9 @@ EcruteakCity_EventScript_Girl2::
 	end
 
 EcruteakCity_Text_Lass2_ReleasedBeasts::
-	.string "Three big Pokémon ran off in different\n"
-	.string "directions. What were they?$"
+	.string "Tres Pokémon grandes salieron\n"
+	.string "corriendo cada uno por un lado.\l"
+	.string "¿Qué eran?$"
 
 EcruteakCity_EventScript_Item_RareCandy::
 	finditem ITEM_RARE_CANDY
@@ -126,7 +125,7 @@ EcruteakCity_EventScript_Vulpix::
 	end
 
 EcruteakCity_Text_Vulpix::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vulpix:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vullll Pix!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vulpix:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vullll Pix!$"
 
 EcruteakCity_EventScript_Eevee::
 	lock
@@ -139,7 +138,7 @@ EcruteakCity_EventScript_Eevee::
 	end
 
 EcruteakCity_Text_Eevee::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Eevee:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Veee!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Eevee:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Viii!$"
 
 EcruteakCity_EventScript_Youngster::
 	lock
@@ -150,8 +149,8 @@ EcruteakCity_EventScript_Youngster::
 	end
 
 EcruteakCity_Text_Youngster::
-	.string "My grandpa saw a red Gyarados at the\n"
-	.string "Lake of Rage. Imagine seeing that!$"
+	.string "Mi abuelo vio un Gyarados rojo en el\n"
+	.string "Lago de la Furia. ¡Quién lo viera!$"
 
 EcruteakCity_EventScript_GymSign::
 	lock
@@ -161,9 +160,9 @@ EcruteakCity_EventScript_GymSign::
 	end
 
 EcruteakCity_Text_GymSign::
-	.string "Ecruteak City POKéMON GYM\n"
-	.string "Leader: Morty\p"
-	.string "The Mystic Seer of the Future$"
+	.string "GIMNASIO POKéMON de Ciudad Iris Líder:\n"
+	.string "Morti\p"
+	.string "El místico vidente del futuro$"
 
 EcruteakCity_EventScript_TheaterSign::
 	lock
@@ -173,7 +172,7 @@ EcruteakCity_EventScript_TheaterSign::
 	end	
 
 EcruteakCity_Text_DanceTheaterSign::
-	.string "Ecruteak DANCE THEATER$"
+	.string "TEATRO DE DANZA de Iris$"
 
 EcruteakCity_EventScript_OfficeSign::
 	lock
@@ -183,8 +182,8 @@ EcruteakCity_EventScript_OfficeSign::
 	end	
 
 EcruteakCity_Text_OfficeSign::
-	.string "Barrier Station to Tin Tower\p"
-	.string "No Trespassing by the Unworthy.$"
+	.string "Puesto de control de la Torre Hojalata\p"
+	.string "Prohibido el paso a quien no sea digno.$"
 
 EcruteakCity_EventScript_BurnedSign::
 	lock
@@ -194,10 +193,9 @@ EcruteakCity_EventScript_BurnedSign::
 	end	
 
 EcruteakCity_Text_BurnedTowerSign::
-	.string "Burned Tower\p"
-	.string "It was destroyed by a mysterious\n"
-	.string "fire.\p"
-	.string "Please stay away, as it is unsafe.$"
+	.string "Torre Quemada\p"
+	.string "La destruyó un misterioso incendio.\p"
+	.string "No se acerquen, es peligrosa.$"
 
 EcruteakCity_EventScript_CitySign::
 	lock
@@ -207,6 +205,6 @@ EcruteakCity_EventScript_CitySign::
 	end	
 
 EcruteakCity_Text_Sign::
-	.string "Ecruteak City\n"
-	.string "A Historical City\p"
-	.string "Where the Past Meets the PRESENT$"
+	.string "Ciudad Iris\n"
+	.string "Una ciudad histórica\p"
+	.string "Donde el pasado se une al PRESENTE$"

@@ -2,12 +2,12 @@ GoldenrodCity_BillsHouse_hns_MapScripts::
 	.byte 0
 
 BillHouse_Text_MomBeforeEcruteak::
-	.string "Oh, you collect Pokémon? My son\n"
-	.string "Bill is an expert.\p"
-	.string "He's working at his SEA COTTAGE\n"
-	.string "in Kanto these days.\p"
-	.string "My husband went off to the GAME\n"
-	.string "CORNER without being called…$"
+	.string "Oh, ¿coleccionas Pokémon?\n"
+	.string "Mi hijo Bill es todo un experto.\p"
+	.string "Ahora trabaja en su CASITA DEL MAR,\n"
+	.string "en Kanto.\p"
+	.string "Mi marido se ha ido al CASINO sin\n"
+	.string "que nadie lo llamara…$"
 
 SE_J_GoldenrodCity_BillsHouse_hns_GoldenrodCity_BillsHouse_EventScript_Mom::
 	msgbox BillHouse_Text_MomBeforeEcruteak, MSGBOX_NPC
@@ -22,5 +22,5 @@ GoldenrodCity_BillsHouse_EventScript_Sister::
 	end
 
 BillHouse_Text_SisterStorageSystem::
-    .string "My big brother Bill made the PC\n"
-    .string "Pokémon storage system.$"
+    .string "Mi hermano mayor, Bill, creó el sistema\n"
+    .string "de almacenamiento de Pokémon del PC.$"

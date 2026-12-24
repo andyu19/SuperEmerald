@@ -47,42 +47,43 @@ LavenderTown_EventScript_PokemonTowerSign::
 	end
 
 LavenderTown_Text_DoYouBelieveInGhosts::
-	.string "Do you believe in ghosts?$"
+	.string "¿Crees en los fantasmas?$"
 
 LavenderTown_Text_SoThereAreBelievers::
-	.string "Really?\n"
-	.string "So there are believers…$"
+	.string "¿De verdad?\n"
+	.string "Así que hay gente que cree…$"
 
 LavenderTown_Text_JustImaginingWhiteHand::
-	.string "Hahaha, I guess not.\p"
-	.string "That white hand on your shoulder…\n"
-	.string "I'm just imagining it.$"
+	.string "Ja, ja, ja, ya me lo parecía.\p"
+	.string "Esa mano blanca en tu hombro…\n"
+	.string "Serán imaginaciones mías.$"
 
 LavenderTown_Text_TownKnownAsMonGraveSite::
-	.string "This town is known as the grave\n"
-	.string "site of Pokémon.\p"
-	.string "Memorial services are held in\n"
-	.string "Pokémon Tower.$"
+	.string "Este pueblo es conocido por ser el\n"
+	.string "cementerio de los Pokémon.\p"
+	.string "En la Torre Pokémon se celebran\n"
+	.string "ceremonias en su memoria.$"
 
 LavenderTown_Text_GhostsAppearedInTower::
-	.string "Ghosts appeared in Pokémon Tower.\p"
-	.string "I think they're the spirits of\n"
-	.string "Pokémon that the ROCKETS killed.$"
+	.string "En la Torre Pokémon aparecieron\n"
+	.string "fantasmas.\p"
+	.string "Creo que son los espíritus de los\n"
+	.string "Pokémon que mataron los ROCKET.$"
 
 LavenderTown_Text_TownSign::
-	.string "Lavender Town\n"
-	.string "The Noble Purple Town$"
+	.string "Pueblo Lavanda\n"
+	.string "El noble pueblo morado$"
 
 LavenderTown_Text_SilphScopeNotice::
-	.string "New SILPH SCOPE!\n"
-	.string "Make the Invisible Plain to See!\p"
-	.string "Silph Co.$"
+	.string "¡Nuevo VISOR SILPH!\n"
+	.string "¡Haz visible lo invisible!\p"
+	.string "Silph S.A.$"
 
 LavenderTown_Text_VolunteerPokemonHouse::
-	.string "Lavender VOLUNTEER\n"
-	.string "POKéMON HOUSE$"
+	.string "VOLUNTARIOS de Lavanda\n"
+	.string "CASA POKéMON$"
 
 LavenderTown_Text_PokemonTowerSign::
-	.string "Pokémon Tower\n"
-	.string "Becalm the Spirits of POKéMON$"
+	.string "Torre Pokémon\n"
+	.string "Calma los espíritus de los POKéMON$"
 

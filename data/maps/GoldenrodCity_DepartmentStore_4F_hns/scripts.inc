@@ -12,8 +12,8 @@ GoldenrodDeptStore4_EventScript_BugCatcher::
 	end
 
 GoldenrodDeptStore_Text_4FBugCatcher::
-    .string "Iron adds to your Pokémon's\n"
-    .string "DEFENSE.$"
+    .string "El Hierro aumenta la DEFENSA de\n"
+    .string "tu Pokémon.$"
 
 GoldenrodDeptStore4_EventScript_Cooltrainer::
 	lock
@@ -24,9 +24,9 @@ GoldenrodDeptStore4_EventScript_Cooltrainer::
 	end
 
 GoldenrodDeptStore_Text_4FCooltrainerM::
-    .string "Hey. I love strong Pokémon.\p"
-    .string "I feed them PROTEIN to crank up\n"
-    .string "their ATTACK.$"
+    .string "Eh. Me encantan los Pokémon fuertes.\p"
+    .string "Les doy PROTEÍNA para subirles\n"
+    .string "el ATAQUE.$"
 
 GoldenrodDeptStore4_EventScript_GBAKid::
 	lock
@@ -37,18 +37,15 @@ GoldenrodDeptStore4_EventScript_GBAKid::
 	end
 
 GoldenrodDeptStore_Text_4FGameboyKid::
-    .string "There were rumours that some\n"
-    .string "Pokémon evolve only by\l"
-    .string "being traded via a Game Link\l"
-    .string "cable.\p"
-    .string "Pfft…\p"
-    .string "Such misinformation.\p"
-    .string "I know some of the rumoured\n"
-    .string "Pokémon:\l"
-    .string "Machoke, Kadabra, Haunter and,\l"
-    .string "um, Graveler,\l"
-    .string "but they all evolve through\l"
-    .string "level up.$"
+    .string "Había rumores de que algunos Pokémon\n"
+    .string "solo evolucionan al intercambiarlos\l"
+    .string "con un cable Game Link.\p"
+    .string "Bah…\p"
+    .string "Qué desinformación.\p"
+    .string "Conozco algunos de los nombrados:\n"
+    .string "Machoke, Kadabra, Haunter y, esto,\l"
+    .string "Graveler, pero todos evolucionan\l"
+    .string "subiendo de nivel.$"
 
 GoldenrodDeptStore4_EventScript_Clerk::
 	lock
@@ -80,8 +77,8 @@ GoldenrodDeptStore4_EventScript_Sign::
 	end
 
 GoldenrodDeptStore_Text_4FDirectory::
-    .string "Let Us Pump Up Your POKéMON!\p"
-    .string "4F MEDICINE BOX$"
+    .string "¡Reforzamos a tus POKéMON!\p"
+    .string "4P BOTIQUÍN$"
 
 SE_J_GoldenrodCity_DepartmentStore_4F_hns_GoldenrodDeptStore_EventScript_VendingMachine::
 	goto LilycoveCity_DepartmentStoreRooftop_EventScript_VendingMachine

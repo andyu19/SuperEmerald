@@ -15,11 +15,11 @@ NewBarkTown_EventScript_Aide1::
 	end
 
 NewBarkTown_Lab_Text_AideAlwaysBusy::
-	.string "There are only three of us, so\n"
-	.string "we're always busy.$"
+	.string "Solo somos tres, así que siempre\n"
+	.string "andamos a tope.$"
 
 NewBarkTown_Lab_Text_ShowTogepi1::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, you look great!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}, qué buen aspecto tienes!$"
 
 SE_J_NewBarkTown_Lab_hns_NewBarkTown_Lab_EventScript_Elm::
 	lock
@@ -46,16 +46,16 @@ NewBarkTown_Lab_EventScript_ElmRocket::
 	return
 
 NewBarkTown_Lab_Text_ElmRocket:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} An officer in Goldenrod\n"
-	.string "is looking into trouble near Azalea.\p"
-	.string "If you want to help, ask him what\n"
-	.string "he knows about Slowpoke Well.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Un agente de Trigal investiga unos\n"
+	.string "problemas cerca de Azalea.\p"
+	.string "Si quieres ayudar, pregúntale qué\n"
+	.string "sabe del Pozo Slowpoke.$"
 
 NewBarkTown_Lab_Text_ElmBirch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Prof. Birch called from Hoenn.\n"
-	.string "He has something for you, champion.\p"
-	.string "Drop by his lab in Littleroot Town\n"
-	.string "when you're back in Hoenn!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El Prof. Abedul llamó desde Hoenn.\n"
+	.string "Tiene algo para ti.\p"
+	.string "¡Pásate por su laboratorio de Villa\n"
+	.string "Raíz cuando vuelvas a Hoenn!$"
 
 NewBarkTown_Lab_EventScript_ElmTalk::
 	msgbox NewBarkTown_Lab_Text_ShowTogepi1, MSGBOX_DEFAULT
@@ -63,33 +63,31 @@ NewBarkTown_Lab_EventScript_ElmTalk::
 	end
 
 NewBarkTown_Lab_Text_ElmPass:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! You beat the Johto\n"
-	.string "LEAGUE? Congratulations!\p"
-	.string "Here, this is a little present.\n"
-	.string "It's a PASS for the Magnet Train.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}! ¿Has ganado la LIGA\n"
+	.string "de Johto? ¡Enhorabuena!\p"
+	.string "Toma, un regalito.\n"
+	.string "Es un MAGNETOPASE para el Magnetotrén.$"
 
 NewBarkTown_Lab_Text_ElmPassAfter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The Magnet Train leaves from\n"
-	.string "Goldenrod City and goes all the way\l"
-	.string "to Saffron City in Kanto.\p"
-	.string "Go and see what Pokémon live there!\p"
-	.string "Oh, and Prof. Birch called from\n"
-	.string "Hoenn. He has something for you.\p"
-	.string "Drop by his lab in Littleroot Town\n"
-	.string "when you're back in Hoenn!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El Magnetotrén sale de Ciudad\n"
+	.string "Trigal y llega hasta Ciudad Azafrán,\l"
+	.string "en Kanto.\p"
+	.string "¡Ve a ver qué Pokémon viven allí!\p"
+	.string "Ah, y el Prof. Abedul llamó desde Hoenn.\n"
+	.string "Tiene algo para ti.\p"
+	.string "¡Pásate por su laboratorio de Villa\n"
+	.string "Raíz cuando vuelvas a Hoenn!$"
 
 NewBarkTown_Lab_Text_AideSave::
-	.string "Don't forget to save your game\n"
-	.string "regularly!\p"
-	.string "Press the START button, then\n"
-	.string "SAVE the game!$"
+	.string "¡No olvides guardar la partida a menudo!\p"
+	.string "¡Pulsa el botón START y elige GUARDAR!$"
 
 SE_J_NewBarkTown_Lab_hns_NewBarkTown_EventScript_Aide2::
 	msgbox NewBarkTown_Lab_Text_AideSave, MSGBOX_NPC
 	end
 
 NewBarkTown_Lab_Text_ShouldntTouch::
-	.string "Probably shouldn't touch!$"
+	.string "¡Mejor no tocar!$"
 
 NewBarkTown_Lab_EventScript_HealingMachine1::
 	lock

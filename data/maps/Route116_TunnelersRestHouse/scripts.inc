@@ -28,35 +28,33 @@ Route116_TunnelersRestHouse_EventScript_TunnelOpened::
 	end
 
 Route116_TunnelersRestHouse_Text_WeHadToStopBoring:
-	.string "That Rusturf Tunnel there…\p"
-	.string "At first, we had a huge work crew boring\n"
-	.string "through rock with the latest machinery.\l"
-	.string "But, we had to stop.\p"
-	.string "It turns out that we would have had\n"
-	.string "a negative effect on wild Pokémon in\l"
-	.string "the area.\p"
-	.string "So, we've got nothing to do but loll\n"
-	.string "around here doing nothing.$"
+	.string "Ese Túnel Fervergal…\p"
+	.string "Al principio teníamos un equipo enorme\n"
+	.string "perforando la roca con la maquinaria\l"
+	.string "más moderna. Pero tuvimos que parar.\p"
+	.string "Resulta que íbamos a perjudicar a los\n"
+	.string "Pokémon salvajes de la zona.\p"
+	.string "Así que no tenemos nada que hacer\n"
+	.string "más que holgazanear aquí.$"
 
 Route116_TunnelersRestHouse_Text_ManDiggingHisWayToVerdanturf:
-	.string "There's a man digging his way to\n"
-	.string "Verdanturf all by his lonesome.\l"
-	.string "He's desperate to get through.\p"
-	.string "He says that if he digs little by little\n"
-	.string "without using machines, he won't\l"
-	.string "disturb Pokémon, and he'll avoid\l"
-	.string "harming the natural environment.\p"
-	.string "I wonder if he made it through yet.$"
+	.string "Hay un hombre que está cavando él\n"
+	.string "solo hacia Verdegal. Está desesperado\l"
+	.string "por llegar al otro lado.\p"
+	.string "Dice que si cava poco a poco y sin\n"
+	.string "máquinas, no molestará a los Pokémon\l"
+	.string "ni dañará la naturaleza.\p"
+	.string "¿Habrá conseguido ya atravesarlo?$"
 
 Route116_TunnelersRestHouse_Text_GetToVerdanturfWithoutTunnel:
-	.string "To get to Verdanturf without using\n"
-	.string "this TUNNEL, you'd have to cross the\l"
-	.string "sea to Dewford, sail on to Slateport,\l"
-	.string "then travel through Mauville.$"
+	.string "Para llegar a Verdegal sin usar este\n"
+	.string "TÚNEL, tendrías que cruzar el mar\l"
+	.string "hasta Azuliza, navegar hasta Portual\l"
+	.string "y luego pasar por Malvalona.$"
 
 Route116_TunnelersRestHouse_Text_TunnelHasGoneThrough:
-	.string "Did you hear? The TUNNEL to Verdanturf\n"
-	.string "has gone through!\p"
-	.string "Sometimes, if you hope strongly enough,\n"
-	.string "dreams do come true.$"
+	.string "¿Te has enterado?\n"
+	.string "¡Ya está terminado el TÚNEL a Verdegal!\p"
+	.string "A veces, si lo deseas con muchas ganas,\n"
+	.string "los sueños se cumplen.$"
 

@@ -11,12 +11,11 @@ EcruteakCity_House1_EventScript_Gramps::
 	end
 
 EcruteakLugiaSpeechHouse_Text_Gramps::
-	.string "This happened when I was young.\p"
-	.string "The sky suddenly turned black. A\n"
-	.string "giant flying Pokémon was blocking\l"
-	.string "out the sun.\p"
-	.string "I wonder what that Pokémon was?\p"
-	.string "It was like a bird and a dragon.$"
+	.string "Esto pasó cuando yo era joven.\p"
+	.string "De repente el cielo se volvió negro. Un\n"
+	.string "Pokémon volador gigante tapaba el sol.\p"
+	.string "¿Qué Pokémon sería?\p"
+	.string "Era como un ave y como un dragón.$"
 
 EcruteakCity_House1_EventScript_Youngster::
 	lock
@@ -27,5 +26,6 @@ EcruteakCity_House1_EventScript_Youngster::
 	end
 
 EcruteakLugiaSpeechHouse_Text_Youngster::
-	.string "Is there really a Pokémon that big?\p"
-	.string "If it exists, it must be powerful.$"
+	.string "¿De verdad existe un Pokémon\n"
+	.string "tan grande?\p"
+	.string "Si existe, tiene que ser poderoso.$"

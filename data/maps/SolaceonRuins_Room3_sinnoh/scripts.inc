@@ -8,18 +8,17 @@ SolaceonRuins_Room3_EventScript_Karl::
 	end
 
 SolaceonRuins_Room3_Text_KarlPost::
-	.string "The significance of the ancient\n"
-	.string "ruins…\p"
-	.string "Only Pokémon that look like the\n"
-	.string "letters of some strange language…\p"
-	.string "Can they be trying to convey a message\n"
-	.string "to us?$"
+	.string "El significado de las antiguas ruinas…\p"
+	.string "Solo hay Pokémon que parecen letras\n"
+	.string "de una lengua extraña…\p"
+	.string "¿Será que intentan transmitirnos\n"
+	.string "un mensaje?$"
 
 SolaceonRuins_Room3_Text_KarlDefeat::
-	.string "The search must continue!$"
+	.string "¡La búsqueda debe continuar!$"
 
 SolaceonRuins_Room3_Text_KarlIntro::
-	.string "Ancient ruins rife with the Unown…\n"
-	.string "There has to be a meaning!\p"
-	.string "But its significance eludes me, and\n"
-	.string "that's gotten me cranky!$"
+	.string "Unas ruinas antiguas plagadas de\n"
+	.string "Unown… ¡Tiene que significar algo!\p"
+	.string "Pero se me escapa, ¡y eso me pone\n"
+	.string "de mal humor!$"

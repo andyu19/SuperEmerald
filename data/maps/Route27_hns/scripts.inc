@@ -7,8 +7,9 @@ Route27_EventScript_Fatman::
     end
 
 Route27_Text_FisherMessage::
-    .string "The falls mark the border. Cross them\n"
-    .string "from Johto and you're in Kanto!$"
+    .string "Las cataratas marcan la frontera.\n"
+    .string "¡Si las cruzas desde Johto,\l"
+    .string "ya estás en Kanto!$"
 
 Route27_EventScript_Megan::
 	trainerbattle_single TRAINER_MEGAN_HNS, Route27_Text_CooltrainerfMeganSeen, Route27_Text_CooltrainerfMeganBeaten
@@ -16,19 +17,19 @@ Route27_EventScript_Megan::
 	end
 
 Route27_Text_CooltrainerfMeganAfter::
-    .string "I'm checking out pre- and post-\n"
-    .string "evolution Pokémon.\p"
-    .string "Evolution really does make\n"
-    .string "Pokémon stronger.\p"
-    .string "But evolved forms also learn\n"
-    .string "moves later on.$"
+    .string "Comparo a los Pokémon antes y\n"
+    .string "después de evolucionar.\p"
+    .string "La evolución los hace más fuertes,\n"
+    .string "es cierto.\p"
+    .string "Pero también aprenden los movimientos\n"
+    .string "más tarde.$"
 
 Route27_Text_CooltrainerfMeganBeaten::
-    .string "Oh! You're really strong!$"
+    .string "¡Oh! ¡Eres muy fuerte!$"
 
 Route27_Text_CooltrainerfMeganSeen::
-    .string "It's rare to see anyone come here.\p"
-    .string "Are you training on your own?$"
+    .string "Es raro ver a alguien por aquí.\p"
+    .string "¿Has venido a entrenar a solas?$"
 
 Route27_EventScript_Brian::
 	trainerbattle_single TRAINER_BRIAN_HNS, Route27_Text_CooltrainermBrianSeen, Route27_Text_CooltrainermBrianBeaten
@@ -36,24 +37,24 @@ Route27_EventScript_Brian::
 	end
 
 Route27_Text_CooltrainermBrianAfter::
-    .string "A good trainer can recognize other\n"
-    .string "good trainers.$"
+    .string "Un buen Entrenador reconoce a otro.$"
 
 Route27_Text_CooltrainermBrianBeaten::
-    .string "Just as I thought!$"
+    .string "¡Justo lo que pensaba!$"
 
 Route27_Text_CooltrainermBrianSeen::
-    .string "Hm? You're good, aren't you?$"
+    .string "¿Mmm? Se te da bien esto, ¿verdad?$"
 
 Route27_Text_BirdKeeperJoseSeen::
-    .string "Tweet! Tweet! Tetweet!$"
+    .string "¡Pío! ¡Pío! ¡Pipío!$"
 
 Route27_Text_BirdKeeperJoseBeaten::
-    .string "Tweet!$"
+    .string "¡Pío!$"
 
 Route27_Text_BirdKeeperJoseAfter::
-    .string "BIRD KEEPERS like me mimic bird\n"
-    .string "whistles to command Pokémon.$"
+    .string "Los ORNITÓLOGOS como yo imitamos el\n"
+    .string "canto de las aves para dar órdenes\l"
+    .string "a los Pokémon.$"
 
 SE_J_Route27_hns_Route27_EventScript_Jose::
 	trainerbattle_single TRAINER_JOSE_HNS, Route27_Text_BirdKeeperJoseSeen, Route27_Text_BirdKeeperJoseBeaten
@@ -66,17 +67,17 @@ Route27_EventScript_Blake::
 	end
 
 Route27_Text_CooltrainermBlakeAfter::
-    .string "If you prevail on this harsh trek,\n"
-    .string "the truth will be revealed!\p"
-    .string "Heh, sorry, I just wanted to say\n"
-    .string "something cool.$"
+    .string "¡Si superas esta dura travesía,\n"
+    .string "se te revelará la verdad!\p"
+    .string "Je, perdona, solo quería decir algo\n"
+    .string "que quedara bien.$"
 
 Route27_Text_CooltrainermBlakeBeaten::
-    .string "Yow!$"
+    .string "¡Ay!$"
 
 Route27_Text_CooltrainermBlakeSeen::
-    .string "You look pretty strong.\n"
-    .string "Let me battle you!$"
+    .string "Pareces fuerte.\n"
+    .string "¡Luchemos!$"
 
 Route27_EventScript_Item_RareCandy::
     finditem ITEM_RARE_CANDY
@@ -92,19 +93,18 @@ Route27_EventScript_Gilbert::
 	end
 
 Route27_Text_PsychicGilbertAfter::
-    .string "With your skills, you'll do well at\n"
-    .string "the LEAGUE.\p"
-    .string "That's what my premonition says.$"
+    .string "Con tu habilidad, te irá bien en la LIGA.\p"
+    .string "Eso dice mi premonición.$"
 
 Route27_Text_PsychicGilbertBeaten::
-    .string "You're too much!$"
+    .string "¡Eres demasiado!$"
 
 Route27_Text_PsychicGilbertSeen::
-    .string "Don't say a thing!\p"
-    .string "Let me guess what you're thinking.\p"
+    .string "¡No digas nada!\p"
+    .string "Deja que adivine lo que piensas.\p"
     .string "Mmmmmmm…\p"
-    .string "I got it! You're on the Pokémon\n"
-    .string "LEAGUE challenge!$"
+    .string "¡Ya lo tengo!\n"
+    .string "¡Vas a desafiar a la LIGA Pokémon!$"
 
 Route27_EventScript_Reena::
 	trainerbattle_single TRAINER_REENA_HNS, Route27_Text_CooltrainerfReenaSeen, Route27_Text_CooltrainerfReenaBeaten, Route27_EventScript_RegisterReena
@@ -114,8 +114,8 @@ Route27_EventScript_Reena::
 	end
 
 Route27_Text_CooltrainerfReenaAfter::
-    .string "You're just a kid, but you're not\n"
-    .string "to be underestimated either.$"
+    .string "Aunque seas joven, no hay que\n"
+    .string "subestimarte.$"
 
 Route27_EventScript_RematchReena::
 	trainerbattle_rematch TRAINER_REENA_HNS, Route27_Text_ReenaRematchIntro, Route27_Text_ReenaRematchDefeat
@@ -123,15 +123,15 @@ Route27_EventScript_RematchReena::
 	end
 
 Route27_Text_ReenaPostRematch::
-    .string "You're just a kid, but you're not\n"
-    .string "to be underestimated either.$"
+    .string "Aunque seas joven, no hay que\n"
+    .string "subestimarte.$"
 
 Route27_Text_ReenaRematchDefeat::
-    .string "Oh! You're much too strong!$"
+    .string "¡Oh! ¡Tienes demasiada fuerza!$"
 
 Route27_Text_ReenaRematchIntro::
-    .string "You shouldn't underestimate the\n"
-    .string "wild Pokémon in these parts.$"
+    .string "No deberías subestimar a los Pokémon\n"
+    .string "salvajes de esta zona.$"
 
 Route27_EventScript_RegisterReena::
 	special PlayerFaceTrainerAfterBattle
@@ -142,15 +142,15 @@ Route27_EventScript_RegisterReena::
 	end
 
 Route27_Text_ReenaRegister::
-    .string "You're just a kid, but you're not\n"
-    .string "to be underestimated either.$"
+    .string "Aunque seas joven, no hay que\n"
+    .string "subestimarte.$"
 
 Route27_Text_CooltrainerfReenaBeaten::
-    .string "Oh! You're much too strong!$"
+    .string "¡Oh! ¡Tienes demasiada fuerza!$"
 
 Route27_Text_CooltrainerfReenaSeen::
-    .string "You shouldn't underestimate the\n"
-    .string "wild Pokémon in these parts.$"
+    .string "No deberías subestimar a los Pokémon\n"
+    .string "salvajes de esta zona.$"
 
 Route27_EventScript_Scott::
 	trainerbattle_single TRAINER_SCOTT_HNS, Route27_Text_FisherScottSeen, Route27_Text_FisherScottBeaten
@@ -158,16 +158,16 @@ Route27_EventScript_Scott::
 	end
 
 Route27_Text_FisherScottAfter::
-    .string "Just like in fishing, it's all over\n"
-    .string "in Pokémon if you give up.$"
+    .string "Es como en la pesca: con los Pokémon,\n"
+    .string "si te rindes, se acabó.$"
 
 Route27_Text_FisherScottBeaten::
-    .string "No! Not in this battle!$"
+    .string "¡No! ¡En este combate no!$"
 
 Route27_Text_FisherScottSeen::
-    .string "I'm feeling great today!\p"
-    .string "I feel like I could boot even the\n"
-    .string "LEAGUE CHAMP!$"
+    .string "¡Hoy me siento genial!\p"
+    .string "¡Creo que podría echar hasta al\n"
+    .string "CAMPEÓN de la LIGA!$"
 
 Route27_EventScript_Item_DragonClaw::
     finditem ITEM_TM_DRAGON_CLAW
@@ -182,5 +182,5 @@ Route27_EventScript_TohjoFallsSign::
     end
 
 TohjoFalls_Text_Sign::
-    .string "Tohjo Falls\p"
-    .string "THE LINK BETWEEN Kanto AND Johto$"
+    .string "Cataratas Tohjo\p"
+    .string "EL NEXO ENTRE Kanto Y Johto$"

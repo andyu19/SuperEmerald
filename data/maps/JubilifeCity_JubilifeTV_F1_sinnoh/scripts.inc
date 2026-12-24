@@ -7,50 +7,49 @@ JubilifeCity_JubilifeTV_F1_EventScript_PtNpc1::
 	end
 
 JubilifeCity_JubilifeTV_F1_Text_PtNpc1::
-	.string "They keep track of official records\n"
-	.string "here.\p"
-	.string "Things like winning streaks, or how\n"
-	.string "many Pokémon you've caught.\p"
-	.string "You can check everyone's records up\n"
-	.string "on the third floor.$"
+	.string "Aquí guardan los récords oficiales.\p"
+	.string "Cosas como las rachas de victorias o\n"
+	.string "cuántos Pokémon has atrapado.\p"
+	.string "Puedes ver los récords de todos\n"
+	.string "en el tercer piso.$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_PtNpc2::
 	msgbox JubilifeCity_JubilifeTV_F1_Text_PtNpc2, MSGBOX_NPC
 	end
 
 JubilifeCity_JubilifeTV_F1_Text_PtNpc2::
-	.string "I'm here to see how TV shows are\n"
-	.string "made!$"
+	.string "¡He venido a ver cómo se hacen los\n"
+	.string "programas de la tele!$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_PtNpc3::
 	msgbox JubilifeCity_JubilifeTV_F1_Text_PtNpc3, MSGBOX_NPC
 	end
 
 JubilifeCity_JubilifeTV_F1_Text_PtNpc3::
-	.string "The TV station interviews all sorts of\n"
-	.string "trainers for its shows.\p"
-	.string "After all, people want to know about\n"
-	.string "good trainers and what they say.\p"
-	.string "Personally, I'd like to learn more\n"
-	.string "about gym leaders.\p"
-	.string "I'd also like to hear about the tough\n"
-	.string "Elite Four of the Pokémon League.$"
+	.string "La tele entrevista a todo tipo de\n"
+	.string "Entrenadores para sus programas.\p"
+	.string "Al fin y al cabo, la gente quiere conocer\n"
+	.string "a los buenos y lo que cuentan.\p"
+	.string "A mí me gustaría saber más de los\n"
+	.string "Líderes de Gimnasio.\p"
+	.string "Y también del duro Alto Mando de\n"
+	.string "la Liga Pokémon.$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_PtNpc4::
 	msgbox JubilifeCity_JubilifeTV_F1_Text_PtNpc4, MSGBOX_NPC
 	end
 
 JubilifeCity_JubilifeTV_F1_Text_PtNpc4::
-	.string "It's cold outside, but the studios\n"
-	.string "here are nice and warm.$"
+	.string "Fuera hace frío, pero en los estudios\n"
+	.string "se está calentito.$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_PtNpc5::
 	msgbox JubilifeCity_JubilifeTV_F1_Text_PtNpc5, MSGBOX_NPC
 	end
 
 JubilifeCity_JubilifeTV_F1_Text_PtNpc5::
-	.string "I heard a famous trainer is being\n"
-	.string "interviewed today!$"
+	.string "¡He oído que hoy entrevistan a\n"
+	.string "alguien famoso!$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_PtNpc6::
 	lock
@@ -60,10 +59,10 @@ JubilifeCity_JubilifeTV_F1_EventScript_PtNpc6::
 	end
 
 JubilifeCity_JubilifeTV_F1_Text_PtNpc6_0::
-	.string "We have a Fitting Room on the second\n"
-	.string "floor for dressing up Pokémon.\p"
-	.string "It's being redecorated right now,\n"
-	.string "though. Sorry about that!$"
+	.string "En el segundo piso hay un Probador\n"
+	.string "para vestir a los Pokémon.\p"
+	.string "Pero ahora mismo lo están reformando.\n"
+	.string "¡Lo siento!$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_SNLottery::
 	lock
@@ -100,8 +99,8 @@ JubilifeCity_JubilifeTV_F1_EventScript_SNLottery::
 	end
 
 JubilifeCity_JubilifeTV_F1_Text_SNLotBye::
-	.string "Please do visit again! Good-bye from\n"
-	.string "FELICITY, your attendant!$"
+	.string "¡Vuelve a visitarnos! ¡Se despide\n"
+	.string "FELICITY, tu azafata!$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_SNLotNoRoom::
 	copyvar VAR_POKELOT_PRIZE_PLACE, VAR_0x8004
@@ -111,66 +110,65 @@ JubilifeCity_JubilifeTV_F1_EventScript_SNLotNoRoom::
 	end
 
 JubilifeCity_JubilifeTV_F1_Text_SNLotNoRoomT::
-	.string "…Oh? You seem to have no room for\n"
-	.string "this.\p"
-	.string "Please make room in your Bag and then\n"
-	.string "let me know.$"
+	.string "…¿Oh? Parece que no tienes sitio\n"
+	.string "para esto.\p"
+	.string "Haz sitio en la Mochila y luego avísame,\n"
+	.string "por favor.$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_SNLot5::
 	msgbox JubilifeCity_JubilifeTV_F1_Text_SNLot5, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_JubilifeTV_F1_Text_SNLot5::
-	.string "Oh, my goodness, all five digits\n"
-	.string "matched!\p"
-	.string "You've won the jackpot prize! This is\n"
-	.string "just so incredible!\p"
-	.string "…Oh, I'm sorry! Your prize! I got\n"
-	.string "carried away there.\p"
-	.string "Here you go!$"
+	.string "¡Oh, madre mía, coinciden las\n"
+	.string "cinco cifras!\p"
+	.string "¡Has ganado el premio gordo!\n"
+	.string "¡Es increíble!\p"
+	.string "…¡Oh, perdona! ¡Tu premio!\n"
+	.string "Me he dejado llevar.\p"
+	.string "¡Aquí tienes!$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_SNLot4::
 	msgbox JubilifeCity_JubilifeTV_F1_Text_SNLot4, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_JubilifeTV_F1_Text_SNLot4::
-	.string "The last four digits matched, so you\n"
-	.string "win the first prize!$"
+	.string "Coinciden las últimas cuatro cifras,\n"
+	.string "¡así que ganas el primer premio!$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_SNLot3::
 	msgbox JubilifeCity_JubilifeTV_F1_Text_SNLot3, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_JubilifeTV_F1_Text_SNLot3::
-	.string "The last three digits matched, so you\n"
-	.string "win the second prize!$"
+	.string "Coinciden las últimas tres cifras,\n"
+	.string "¡así que ganas el segundo premio!$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_SNLot2::
 	msgbox JubilifeCity_JubilifeTV_F1_Text_SNLot2, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_JubilifeTV_F1_Text_SNLot2::
-	.string "The last two digits matched, so you win\n"
-	.string "the third prize!$"
+	.string "Coinciden las últimas dos cifras,\n"
+	.string "¡así que ganas el tercer premio!$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_SNLotBox::
 	msgbox JubilifeCity_JubilifeTV_F1_Text_SNLotBox, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_JubilifeTV_F1_Text_SNLotBox::
-	.string "Congratulations!\p"
-	.string "The ID No. of your PC-boxed\n"
-	.string "{STR_VAR_1} matches your Loto\l"
-	.string "Ticket number!$"
+	.string "¡Enhorabuena!\p"
+	.string "¡El n.º de ID de {STR_VAR_1}, que está en\n"
+	.string "tu PC, coincide con el de tu Boleto!$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_SNLotParty::
 	msgbox JubilifeCity_JubilifeTV_F1_Text_SNLotParty, MSGBOX_DEFAULT
 	return
 
 JubilifeCity_JubilifeTV_F1_Text_SNLotParty::
-	.string "Congratulations!\p"
-	.string "The ID No. of your team's {STR_VAR_1}\n"
-	.string "matches your Loto Ticket number!$"
+	.string "¡Enhorabuena!\p"
+	.string "¡El n.º de ID de {STR_VAR_1}, de tu\n"
+	.string "equipo, coincide con el de tu Boleto!$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_SNLotMiss::
 	msgbox JubilifeCity_JubilifeTV_F1_Text_SNLotMiss, MSGBOX_DEFAULT
@@ -179,16 +177,16 @@ JubilifeCity_JubilifeTV_F1_EventScript_SNLotMiss::
 	end
 
 JubilifeCity_JubilifeTV_F1_Text_SNLotMiss::
-	.string "I'm sorry. You didn't get a match…$"
+	.string "Lo siento. No coincide ninguno…$"
 
 JubilifeCity_JubilifeTV_F1_Text_SNLotNumber::
-	.string "Your Loto Ticket number is {STR_VAR_1}.\p"
-	.string "Now, let's see if it matches the ID No.\n"
-	.string "of any of your Pokémon.$"
+	.string "El número de tu Boleto es {STR_VAR_1}.\p"
+	.string "Veamos si coincide con el n.º de ID\n"
+	.string "de alguno de tus Pokémon.$"
 
 JubilifeCity_JubilifeTV_F1_Text_SNLotLookUp::
-	.string "First, I'll look up today's Pokémon\n"
-	.string "Lottery Corner lucky number.\p"
+	.string "Primero miraré el número de la suerte\n"
+	.string "de hoy de la Lotería Pokémon.\p"
 	.string "…$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_SNLotNo::
@@ -197,16 +195,17 @@ JubilifeCity_JubilifeTV_F1_EventScript_SNLotNo::
 	end
 
 JubilifeCity_JubilifeTV_F1_Text_SNLotNoT::
-	.string "Oh. I see. Please do visit us again.$"
+	.string "Oh. Ya veo. Vuelve a visitarnos.$"
 
 JubilifeCity_JubilifeTV_F1_Text_SNLotIntro::
-	.string "This is the Pokémon Lottery Corner. I'm\n"
-	.string "FELICITY, your attendant today.\p"
-	.string "If your drawn number matches the ID\n"
-	.string "No. of any of your Pokémon,\p"
-	.string "you could win fabulous gifts.\p"
-	.string "Would you like to check today's lucky\n"
-	.string "number?$"
+	.string "Este es el Rincón de\n"
+	.string "la Lotería Pokémon.\l"
+	.string "Soy FELICITY, tu azafata de hoy.\p"
+	.string "Si el número que saques coincide con el\n"
+	.string "n.º de ID de alguno de tus Pokémon,\p"
+	.string "puedes ganar fabulosos regalos.\p"
+	.string "¿Quieres mirar el número de la\n"
+	.string "suerte de hoy?$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_SNLotDone::
 	msgbox JubilifeCity_JubilifeTV_F1_Text_SNLotDoneT, MSGBOX_DEFAULT
@@ -214,8 +213,8 @@ JubilifeCity_JubilifeTV_F1_EventScript_SNLotDone::
 	end
 
 JubilifeCity_JubilifeTV_F1_Text_SNLotDoneT::
-	.string "You've already drawn a Loto Ticket\n"
-	.string "today. Please come back tomorrow.$"
+	.string "Hoy ya has sacado un Boleto.\n"
+	.string "Vuelve mañana, por favor.$"
 
 JubilifeCity_JubilifeTV_F1_EventScript_SNLotHeld::
 	msgbox JubilifeCity_JubilifeTV_F1_Text_SNLotHeldT, MSGBOX_DEFAULT
@@ -235,6 +234,6 @@ JubilifeCity_JubilifeTV_F1_EventScript_SNLotNoRoomAgain::
 	end
 
 JubilifeCity_JubilifeTV_F1_Text_SNLotHeldT::
-	.string "{PLAYER}? Yes, I've been expecting you.\p"
-	.string "This is the prize we've been holding for\n"
-	.string "you. Here you go!$"
+	.string "¿{PLAYER}? Sí, te esperaba.\p"
+	.string "Este es el premio que te teníamos\n"
+	.string "guardado. ¡Aquí tienes!$"

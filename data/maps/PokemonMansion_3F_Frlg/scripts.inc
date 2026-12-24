@@ -72,112 +72,116 @@ PokemonMansion_3F_EventScript_Maid::
 	end
 
 PokemonMansion_3F_Text_Portrait::
-	.string "A portrait of the mansion's first\n"
-	.string "owner, smiling at the new hotel.$"
+	.string "Un retrato del primer dueño de la\n"
+	.string "mansión, que sonríe al nuevo hotel.$"
 
 PokemonMansion_3F_Text_Book1::
-	.string "“The Rebirth of the Mansion”\p"
-	.string "When the volcano erupted, the old\n"
-	.string "Pokémon Mansion was left in ruins\l"
-	.string "and Cinnabar lost its homes.\p"
-	.string "A woman came to the island: Agatha,\n"
-	.string "who had just left the Elite Four.$"
+	.string "“El renacer de la Mansión”\p"
+	.string "Cuando el volcán entró en erupción,\n"
+	.string "la vieja Mansión Pokémon quedó en\l"
+	.string "ruinas y Canela perdió sus casas.\p"
+	.string "Una mujer llegó a la isla: Agatha,\n"
+	.string "que acababa de dejar el Alto Mando.$"
 
 PokemonMansion_3F_Text_Book2::
-	.string "She walked through the ruins and\n"
-	.string "met the mansion's old owner.\p"
-	.string "He told her of the house's happy\n"
-	.string "years, before the dark ones.\p"
-	.string "Agatha bought the ruin and said,\n"
-	.string "“A house with ghosts needs life.”\p"
-	.string "The rebuilding of Cinnabar began\n"
-	.string "here, with this house.$"
+	.string "Recorrió las ruinas y conoció al viejo\n"
+	.string "dueño de la mansión.\p"
+	.string "Él le habló de los años felices de la\n"
+	.string "casa, antes de los oscuros.\p"
+	.string "Agatha compró la ruina y dijo: “Una casa\n"
+	.string "con fantasmas necesita vida”.\p"
+	.string "Así empezó la reconstrucción de Canela,\n"
+	.string "con esta casa.$"
 
 PokemonMansion_3F_Text_Book3::
-	.string "The islanders, the old owner and\n"
-	.string "Agatha's ghost Pokémon worked side\l"
-	.string "by side for many seasons.\p"
-	.string "The Pokémon Mansion Hotel opened\n"
-	.string "on a sunny spring morning.\p"
-	.string "Since then, visitors from all over\n"
-	.string "the world come to Cinnabar.\p"
-	.string "And the island is more alive than\n"
-	.string "it has ever been.$"
+	.string "Los isleños, el viejo dueño y\n"
+	.string "los Pokémon fantasma de Agatha\l"
+	.string "trabajaron codo con codo durante\l"
+	.string "muchas estaciones.\p"
+	.string "El Hotel Mansión Pokémon abrió una\n"
+	.string "soleada mañana de primavera.\p"
+	.string "Desde entonces vienen a Canela\n"
+	.string "visitantes de todo el mundo.\p"
+	.string "Y la isla está más viva que nunca.$"
 
 PokemonMansion_3F_Text_AgathaStory::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hmm? A visitor in my room?\p"
-	.string "I'm Agatha, the manager of this\n"
-	.string "hotel. I left the Elite Four.\p"
-	.string "When I came to Cinnabar after the\n"
-	.string "eruption, I saw this mansion in\l"
-	.string "ruins.\p"
-	.string "I spoke with its old owner, and I\n"
-	.string "decided to help rebuild the island,\l"
-	.string "starting with this house.\p"
-	.string "A ghost lady running a hotel full\n"
-	.string "of life. Funny, isn't it?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Mmm?\n"
+	.string "¿Una visita en mi habitación?\p"
+	.string "Soy Agatha, la directora de este hotel.\n"
+	.string "Dejé el Alto Mando.\p"
+	.string "Cuando llegué a Canela tras la erupción,\n"
+	.string "vi esta mansión en ruinas.\p"
+	.string "Hablé con su viejo dueño y decidí\n"
+	.string "ayudar a reconstruir la isla,\l"
+	.string "empezando por esta casa.\p"
+	.string "Una señora de los fantasmas con un\n"
+	.string "hotel lleno de vida. Tiene gracia, ¿no?$"
 
 PokemonMansion_3F_Text_AgathaAsk::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My ghosts still need some exercise.\n"
-	.string "Will you battle this old lady?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mis fantasmas aún necesitan\n"
+	.string "ejercicio. ¿Combates con esta vieja?$"
 
 PokemonMansion_3F_Text_AgathaIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hah! I may be retired, but I'm no\n"
-	.string "soft old grandma!\p"
-	.string "Let me show you what my ghosts do\n"
-	.string "when the guests are asleep!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ja! ¡Estaré jubilada, pero no\n"
+	.string "soy ninguna abuelita blandengue!\p"
+	.string "¡Te enseñaré lo que hacen mis\n"
+	.string "fantasmas cuando los huéspedes\l"
+	.string "duermen!$"
 
 PokemonMansion_3F_Text_AgathaDecline::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Scared of ghosts? Come back when\n"
-	.string "you've grown a spine.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Te dan miedo los fantasmas?\n"
+	.string "Vuelve cuando tengas agallas.$"
 
 PokemonMansion_3F_Text_AgathaDefeat::
-	.string "Hohoho! You're a special one!$"
+	.string "¡Jo, jo, jo! ¡Eres especial!$"
 
 PokemonMansion_3F_Text_AgathaPostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That was the most fun I've had\n"
-	.string "since we laid the last brick.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No me divertía tanto desde\n"
+	.string "que pusimos el último ladrillo.$"
 
 PokemonMansion_3F_Text_AgathaVictiniHint::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} By the way, a little guest lives in\n"
-	.string "our cellar, and nobody checked it in.\p"
-	.string "It appeared while we rebuilt. Since\n"
-	.string "then, everything has gone well.\p"
-	.string "They say it's a Pokémon that brings\n"
-	.string "victory. Go and say hello.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Por cierto, en nuestro\n"
+	.string "sótano vive un pequeño huésped\l"
+	.string "que nadie registró.\p"
+	.string "Apareció durante la reconstrucción.\n"
+	.string "Desde entonces todo ha ido bien.\p"
+	.string "Dicen que es un Pokémon que trae la\n"
+	.string "victoria. Ve a saludarlo.$"
 
 PokemonMansion_3F_Text_AgathaAfter::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The guests love you, you\n"
-	.string "know. Stay as long as you like.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Los huéspedes te adoran,\n"
+	.string "¿sabes? Quédate cuanto quieras.$"
 
 PokemonMansion_3F_Text_AgathaVictiniCaught::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Take good care of our little guest.\n"
-	.string "You're both welcome here anytime.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agatha:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cuida bien de\n"
+	.string "nuestro pequeño huésped.\l"
+	.string "Los dos pueden venir cuando quieran.$"
 
 PokemonMansion_3F_Text_AgathaMaid::
-	.string "Madam Agatha's room is just here.\p"
-	.string "She looks scary, but she bakes the\n"
-	.string "staff a cake every Sunday.$"
+	.string "Ahí está la habitación de la\n"
+	.string "señora Agatha.\p"
+	.string "Parece temible, pero cada domingo nos\n"
+	.string "hace un pastel a los empleados.$"
 
 PokemonMansion_3F_Text_Reader::
-	.string "This book tells how the hotel was\n"
-	.string "built. Read it, it's on the table.$"
+	.string "Este libro cuenta cómo se construyó\n"
+	.string "el hotel. Léelo, está en la mesa.$"
 
 PokemonMansion_3F_Text_Reader2::
-	.string "The great hall is my favorite room.\n"
-	.string "It's so quiet up here.$"
+	.string "El gran salón es mi sala favorita.\n"
+	.string "Aquí arriba hay mucho silencio.$"
 
 PokemonMansion_3F_Text_Painter::
-	.string "I'm painting the sea from this\n"
-	.string "window. The light is perfect.$"
+	.string "Pinto el mar desde esta ventana.\n"
+	.string "La luz es perfecta.$"
 
 PokemonMansion_3F_Text_GalleryOldMan::
-	.string "I was the owner of this mansion.\p"
-	.string "When Agatha came, I gave her the\n"
-	.string "keys and a box of old memories.\p"
-	.string "I still live here. Best room in\n"
-	.string "the house, free of charge!$"
+	.string "Yo era el dueño de esta mansión.\p"
+	.string "Cuando vino Agatha, le di las llaves y\n"
+	.string "una caja con viejos recuerdos.\p"
+	.string "Todavía vivo aquí. ¡La mejor habitación\n"
+	.string "de la casa, y gratis!$"
 
 PokemonMansion_3F_Text_Maid::
-	.string "The gallery windows face the sea.\n"
-	.string "Guests come up here at sunset.$"
+	.string "Las ventanas de la galería dan al mar.\n"
+	.string "Los huéspedes suben al atardecer.$"

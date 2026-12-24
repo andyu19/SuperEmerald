@@ -6,10 +6,9 @@ FiveIsland_House1_EventScript_Woman::
 	end
 
 FiveIsland_House1_Text_HusbandWentOffFishing::
-	.string "Don't worry about buying anything\n"
-	.string "for dinner tonight!\p"
-	.string "…That's what my husband said when\n"
-	.string "he went off fishing today.\p"
-	.string "I'm not sure if I can count on him\n"
-	.string "to live up to that promise.$"
+	.string "¡No compres nada para la cena de hoy!\p"
+	.string "…Eso me dijo mi marido cuando se\n"
+	.string "fue a pescar.\p"
+	.string "No sé yo si puedo fiarme de que\n"
+	.string "lo cumpla.$"
 

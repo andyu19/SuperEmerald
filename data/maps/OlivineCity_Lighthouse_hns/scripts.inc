@@ -10,10 +10,10 @@ OlivineLighthouse_EventScript_1FPokefanF::
 	end
 
 OlivineLighthouse_Text_1FPokefanF::
-	.string "In the past, Pokémon used to light\n"
-	.string "the sea around Olivine at night.\p"
-	.string "The LIGHTHOUSE was built in honor\n"
-	.string "of those noble Pokémon.$"
+	.string "Antiguamente, los Pokémon iluminaban\n"
+	.string "de noche el mar de Olivo.\p"
+	.string "El FARO se construyó en honor a\n"
+	.string "esos nobles Pokémon.$"
 
 @2nd floor==============================================================================================================================
 
@@ -26,9 +26,9 @@ OlivineLighthouse_EventScript_1FSailor::
 	end
 
 OlivineLighthouse_Text_1FSailor::
-	.string "People train at this LIGHTHOUSE.\p"
-	.string "It's not easy to climb with all\n"
-	.string "the trainers waiting inside.$"
+	.string "En este FARO la gente entrena.\p"
+	.string "No es fácil subir con todos los que\n"
+	.string "esperan dentro.$"
 
 OlivineLighthouse_EventScript_Huey::
 	trainerbattle_single TRAINER_HUEY_HNS, OlivineLighthouse_Text_SailorHueySeen, OlivineLighthouse_Text_SailorHueyBeaten, OlivineLighthouse_EventScript_RegisterHuey
@@ -38,8 +38,8 @@ OlivineLighthouse_EventScript_Huey::
 	end
 
 OlivineLighthouse_Text_SailorHueyAfter::
-	.string "What power! How would you like\n"
-	.string "to sail the seas with me?$"
+	.string "¡Qué fuerza! ¿Te gustaría surcar\n"
+	.string "los mares conmigo?$"
 
 OlivineLighthouse_EventScript_RematchHuey::
 	trainerbattle_rematch TRAINER_HUEY_HNS, OlivineLighthouse_Text_HueyRematchIntro, OlivineLighthouse_Text_HueyRematchDefeat
@@ -47,16 +47,16 @@ OlivineLighthouse_EventScript_RematchHuey::
 	end
 
 OlivineLighthouse_Text_HueyPostRematch::
-	.string "What power! How would you like\n"
-	.string "to sail the seas with me?$"
+	.string "¡Qué fuerza! ¿Te gustaría surcar\n"
+	.string "los mares conmigo?$"
 
 OlivineLighthouse_Text_HueyRematchDefeat::
-	.string "Urf!\n"
-	.string "I lose!$"
+	.string "¡Urf!\n"
+	.string "¡Pierdo!$"
 
 OlivineLighthouse_Text_HueyRematchIntro::
-	.string "Men of the sea are always\n"
-	.string "spoiling for a good fight!$"
+	.string "¡Los hombres de mar siempre tenemos\n"
+	.string "ganas de una buena pelea!$"
 
 OlivineLighthouse_EventScript_RegisterHuey::
 	special PlayerFaceTrainerAfterBattle
@@ -67,16 +67,16 @@ OlivineLighthouse_EventScript_RegisterHuey::
 	end
 
 OlivineLighthouse_Text_HueyRegister::
-	.string "What power! How would you like\n"
-	.string "to sail the seas with me?$"
+	.string "¡Qué fuerza! ¿Te gustaría surcar\n"
+	.string "los mares conmigo?$"
 
 OlivineLighthouse_Text_SailorHueyBeaten::
-	.string "Urf!\n"
-	.string "I lose!$"
+	.string "¡Urf!\n"
+	.string "¡Pierdo!$"
 
 OlivineLighthouse_Text_SailorHueySeen::
-	.string "Men of the sea are always\n"
-	.string "spoiling for a good fight!$"
+	.string "¡Los hombres de mar siempre tenemos\n"
+	.string "ganas de una buena pelea!$"
 
 OlivineLighthouse_EventScript_GentlemanAlfred::
     trainerbattle_single TRAINER_ALFRED_HNS, OlivineLighthouse_Text_GentlemanAlfredSeen, OlivineLighthouse_Text_GentlemanAlfredBeaten
@@ -84,18 +84,16 @@ OlivineLighthouse_EventScript_GentlemanAlfred::
     end
 
 OlivineLighthouse_Text_GentlemanAlfredAfter::
-	.string "Amphy is back on duty upstairs.\p"
-	.string "The ships can see the light again.$"
+	.string "Amphy vuelve a estar de servicio arriba.\p"
+	.string "Los barcos ya ven otra vez la luz.$"
 
 @3rd floor==============================================================================================================================
 
 OlivineLighthouse_Text_GentlemanAlfredBeaten::
-	.string "Ah! I can see that you're\n"
-	.string "serious.$"
+	.string "¡Ah! Ya veo que vas en serio.$"
 
 OlivineLighthouse_Text_GentlemanAlfredSeen::
-	.string "Hm? This is no place\n"
-	.string "for playing.$"
+	.string "¿Mmm? Este no es sitio para jugar.$"
 
 OlivineLighthouse_EventScript_SailorTerrell::
     trainerbattle_single TRAINER_TERRELL_HNS, OlivineLighthouse_Text_SailorTerrellSeen, OlivineLighthouse_Text_SailorTerrellBeaten
@@ -103,17 +101,17 @@ OlivineLighthouse_EventScript_SailorTerrell::
     end
 
 OlivineLighthouse_Text_SailorTerrellAfter::
-	.string "Every time I return to Olivine,\n"
-	.string "I visit the gym.\p"
-	.string "The gym LEADER's Pokémon type\n"
-	.string "changed without me noticing.$"
+	.string "Siempre que vuelvo a Olivo me paso\n"
+	.string "por el Gimnasio.\p"
+	.string "La LÍDER cambió de tipo de Pokémon\n"
+	.string "sin que me diera cuenta.$"
 
 OlivineLighthouse_Text_SailorTerrellBeaten::
-	.string "You are both kind and strong…$"
+	.string "Eres fuerte y tienes buen corazón…$"
 
 OlivineLighthouse_Text_SailorTerrellSeen::
-	.string "Sailors are both kind and strong.\n"
-	.string "How about you?$"
+	.string "Los marineros somos fuertes y de\n"
+	.string "buen corazón. ¿Y tú?$"
 
 OlivineLighthouse_EventScript_BirdKeeperTheo::
     trainerbattle_single TRAINER_THEO_HNS, OlivineLighthouse_Text_BirdKeeperTheoSeen, OlivineLighthouse_Text_BirdKeeperTheoBeaten
@@ -121,16 +119,16 @@ OlivineLighthouse_EventScript_BirdKeeperTheo::
     end
 
 OlivineLighthouse_Text_BirdKeeperTheoAfter::
-	.string "I came to see Amphy's light.\p"
-	.string "Now I'm trying to find my way\n"
-	.string "up to the lantern room.$"
+	.string "Vine a ver la luz de Amphy.\p"
+	.string "Ahora intento encontrar el camino\n"
+	.string "a la sala de la linterna.$"
 
 OlivineLighthouse_Text_BirdKeeperTheoBeaten::
-	.string "I'll let you get back to the climb…$"
+	.string "Te dejo seguir subiendo…$"
 
 OlivineLighthouse_Text_BirdKeeperTheoSeen::
-	.string "Why are you here? Are you just\n"
-	.string "going to gawk? I suggest you leave!$"
+	.string "¿Qué haces aquí? ¿Vas a quedarte\n"
+	.string "mirando como un pasmarote? ¡Vete, anda!$"
 
 OlivineLighthouse_EventScript_GentlemanPreston::
     trainerbattle_single TRAINER_PRESTON_HNS, OlivineLighthouse_Text_GentlemanPrestonSeen, OlivineLighthouse_Text_GentlemanPrestonBeaten
@@ -138,17 +136,17 @@ OlivineLighthouse_EventScript_GentlemanPreston::
     end
 
 OlivineLighthouse_Text_GentlemanPrestonAfter::
-	.string "Jasmine used to use ROCK-type\n"
-	.string "Pokémon like Onix.$"
+	.string "Yasmina antes usaba Pokémon de tipo\n"
+	.string "ROCA, como Onix.$"
 
 @4th floor==============================================================================================================================
 
 OlivineLighthouse_Text_GentlemanPrestonBeaten::
-	.string "…sigh… I must train some more…$"
+	.string "…ay… Debo entrenar más…$"
 
 OlivineLighthouse_Text_GentlemanPrestonSeen::
-	.string "I travel the world to train my\n"
-	.string "Pokémon. I wish to battle you.$"
+	.string "Viajo por el mundo para entrenar a mis\n"
+	.string "Pokémon. Deseo luchar contigo.$"
 
 OlivineLighthouse_EventScript_SailorKent::
     trainerbattle_single TRAINER_KENT_HNS, OlivineLighthouse_Text_SailorKentSeen, OlivineLighthouse_Text_SailorKentBeaten
@@ -156,16 +154,16 @@ OlivineLighthouse_EventScript_SailorKent::
     end
 
 OlivineLighthouse_Text_SailorKentAfter::
-	.string "The pharmacy in Cianwood helped\n"
-	.string "Amphy get back on its feet.$"
+	.string "La farmacia de Orquídea ayudó a que\n"
+	.string "Amphy se recuperara.$"
 
 OlivineLighthouse_Text_SailorKentBeaten::
-	.string "I can't manage a smile either…$"
+	.string "Ni siquiera me sale una sonrisa…$"
 
 OlivineLighthouse_Text_SailorKentSeen::
-	.string "Jasmine used to spend whole nights\n"
-	.string "here looking after Amphy.\p"
-	.string "I'd do the same for my Pokémon!$"
+	.string "Yasmina pasaba noches enteras aquí\n"
+	.string "cuidando de Amphy.\p"
+	.string "¡Yo haría lo mismo por mis Pokémon!$"
 
 OlivineLighthouse_EventScript_LassConnie::
     trainerbattle_single TRAINER_CONNIE_HNS, OlivineLighthouse_Text_LassConnieSeen, OlivineLighthouse_Text_LassConnieBeaten
@@ -173,18 +171,18 @@ OlivineLighthouse_EventScript_LassConnie::
     end
 
 OlivineLighthouse_Text_LassConnieAfter::
-	.string "I'm glad Amphy is well enough to\n"
-	.string "light the sea again.\p"
-	.string "Jasmine can get back to her gym.$"
+	.string "Me alegro de que Amphy pueda volver\n"
+	.string "a iluminar el mar.\p"
+	.string "Yasmina ya puede volver a su Gimnasio.$"
 
 @5th floor==============================================================================================================================
 
 OlivineLighthouse_Text_LassConnieBeaten::
-	.string "Aaack! My Pokémon!$"
+	.string "¡Aaah! ¡Mis Pokémon!$"
 
 OlivineLighthouse_Text_LassConnieSeen::
-	.string "I'm heading upstairs to see Amphy.\p"
-	.string "How about a battle on the way?$"
+	.string "Subo a ver a Amphy.\p"
+	.string "¿Qué tal un combate por el camino?$"
 
 OlivineLighthouse_EventScript_BirdKeeperDenis::
     trainerbattle_single TRAINER_DENIS_HNS, OlivineLighthouse_Text_BirdKeeperDenisSeen, OlivineLighthouse_Text_BirdKeeperDenisBeaten
@@ -192,19 +190,19 @@ OlivineLighthouse_EventScript_BirdKeeperDenis::
     end
 
 OlivineLighthouse_Text_BirdKeeperDenisAfter::
-	.string "My Pokémon learned how to use FLY in\n"
-	.string "Cianwood.\p"
-	.string "Well, since I'm a loser, I'll FLY\n"
-	.string "across the sea…$"
+	.string "Mi Pokémon aprendió a usar VUELO\n"
+	.string "en Orquídea.\p"
+	.string "Bueno, como he perdido, usaré VUELO\n"
+	.string "para cruzar el mar…$"
 
 @6th floor==============================================================================================================================
 
 OlivineLighthouse_Text_BirdKeeperDenisBeaten::
-	.string "Oops… They crashed…$"
+	.string "Uy… Se han estrellado…$"
 
 OlivineLighthouse_Text_BirdKeeperDenisSeen::
-	.string "We're pretty high up here. My bird\n"
-	.string "Pokémon are in prime form.$"
+	.string "Estamos muy arriba. Mis Pokémon\n"
+	.string "ave están en plena forma.$"
 
 OlivineLighthouse_EventScript_SailorErnest::
     trainerbattle_single TRAINER_ERNEST_HNS, OlivineLighthouse_Text_SailorErnestSeen, OlivineLighthouse_Text_SailorErnestBeaten
@@ -212,21 +210,20 @@ OlivineLighthouse_EventScript_SailorErnest::
     end
 
 OlivineLighthouse_Text_SailorErnestAfter::
-	.string "A gym leader isn't just about being\n"
-	.string "strong.\p"
-	.string "A leader also needs to be\n"
-	.string "compassionate.$"
+	.string "Ser Líder de Gimnasio no es solo\n"
+	.string "ser fuerte.\p"
+	.string "También hace falta compasión.$"
 
 OlivineLighthouse_Text_SailorErnestBeaten::
-	.string "Whoa, whoa. You're overwhelming!$"
+	.string "¡Hala, hala! ¡Es abrumador!$"
 
 OlivineLighthouse_Text_SailorErnestSeen::
-	.string "I was going to challenge Jasmine\n"
-	.string "at the gym after my shift.\p"
-	.string "Care to help me warm up?$"
+	.string "Pensaba desafiar a Yasmina al\n"
+	.string "acabar mi turno.\p"
+	.string "¿Me ayudas a calentar?$"
 
 OlivineLighthouse_Text_AmphyPaluPalulu::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Palu! Palulu!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Amphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Palu! ¡Palulu!$"
 
 SE_J_OlivineCity_Lighthouse_hns_OlivineLighthouse_EventScript_Ampharos::
 	msgbox OlivineLighthouse_Text_AmphyPaluPalulu, MSGBOX_NPC

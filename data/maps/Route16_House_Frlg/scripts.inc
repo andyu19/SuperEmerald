@@ -35,19 +35,20 @@ Route16_House_EventScript_Fearow::
 	end
 
 Route16_House_Text_FoundMySecretRetreat::
-	.string "Oh, dear.\n"
-	.string "You've found my secret retreat.\p"
-	.string "Please don't tell anyone I'm here.\n"
-	.string "I'll make it up to you with this!$"
+	.string "Ay, madre. Has encontrado mi\n"
+	.string "refugio secreto.\p"
+	.string "No le digas a nadie que estoy aquí.\n"
+	.string "¡Te lo compensaré con esto!$"
 
 Route16_House_Text_ExplainHM02::
-	.string "My Fearow dropped that feather.\n"
-	.string "It sharpens Flying-type moves.\p"
-	.string "Please, put it to good use.$"
+	.string "A mi Fearow se le cayó esa pluma.\n"
+	.string "Potencia los movimientos de tipo\l"
+	.string "Volador.\p"
+	.string "Dale buen uso, por favor.$"
 
 Route16_House_Text_DontHaveAnyRoomForThis::
-	.string "You don't have any room for this.$"
+	.string "No tienes sitio para esto.$"
 
 Route16_House_Text_Fearow::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fearow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kyueen!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fearow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Kiuiin!$"
 

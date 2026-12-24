@@ -38,15 +38,15 @@ PokemonMansion_Office_EventScript_SNBacklot::
 	goto PokemonMansion_Office_EventScript_SNBCute
 
 PokemonMansion_Office_Text_SNRightAway::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yes, Master! Right away, sir!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mayordomo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sí, señor!\n"
+	.string "¡Enseguida, señor!$"
 
 PokemonMansion_Office_Text_SNWhatAreYouSaying::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Backlot:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wha…\p"
-	.string "Erm…\p"
-	.string "Wh-what are you saying? I'm no\n"
-	.string "blowhard!\p"
-	.string "Listen… Mutter, mutter… Whisper,\n"
-	.string "whisper…$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Fortuny:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Q-qué…?\p"
+	.string "Esto…\p"
+	.string "¿Q-qué dices?\n"
+	.string "¡Yo no soy ningún fanfarrón!\p"
+	.string "Escucha… Bisbis… Bisbisbis…$"
 
 PokemonMansion_Office_Movement_SNBacklotNotice::
 	emote_exclamation_mark
@@ -54,9 +54,9 @@ PokemonMansion_Office_Movement_SNBacklotNotice::
 	step_end
 
 PokemonMansion_Office_Text_SNDoesntExist::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} M-Master! Th-that Pokémon you\n"
-	.string "mentioned…\p"
-	.string "It doesn't exist in the garden…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mayordomo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡S-señor!\n"
+	.string "E-ese Pokémon del que habla…\p"
+	.string "No existe en el jardín…$"
 
 PokemonMansion_Office_Movement_SNButlerNotice::
 	emote_exclamation_mark
@@ -64,16 +64,18 @@ PokemonMansion_Office_Movement_SNButlerNotice::
 	step_end
 
 PokemonMansion_Office_EventScript_SNBacklot_T2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Backlot:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Muhohoho… I bet you are! I\n"
-	.string "knew you would be!\p"
-	.string "But I don't mind! I enjoy sharing my\n"
-	.string "stories with you!\p"
-	.string "So! This is what happened this morning\n"
-	.string "when I went into my trophy garden.\p"
-	.string "I noticed a cute-eyed {STR_VAR_1},\n"
-	.string "which joyously ran over to me.\p"
-	.string "The {STR_VAR_1} ran up and gave me a\n"
-	.string "smooch on my cheek…$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Fortuny:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mujojojo… ¡Seguro que sí!\n"
+	.string "¡Lo sabía!\p"
+	.string "¡Pero no me importa! ¡Me gusta compartir\n"
+	.string "contigo mis historias!\p"
+	.string "¡Pues bien!\n"
+	.string "Esto es lo que ha pasado esta mañana\l"
+	.string "en mi jardín de los trofeos.\p"
+	.string "Vi un {STR_VAR_1} de ojos preciosos\n"
+	.string "que venía corriendo hacia mí,\l"
+	.string "lleno de alegría.\p"
+	.string "El {STR_VAR_1} se me acercó y me dio\n"
+	.string "un beso en la mejilla…$"
 
 PokemonMansion_Office_EventScript_SNBIKnow::
 	msgbox PokemonMansion_Office_Text_SNIKnow, MSGBOX_DEFAULT
@@ -81,33 +83,32 @@ PokemonMansion_Office_EventScript_SNBIKnow::
 	end
 
 PokemonMansion_Office_Text_SNIKnow::
-	.string "I know you're really envious… You're\n"
-	.string "not fooling anyone…$"
+	.string "Sé que te mueres de envidia…\n"
+	.string "A mí no me engañas…$"
 
 PokemonMansion_Office_Text_SNEnvious2::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Backlot:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Muhohoho… I bet you are! I\n"
-	.string "knew you would be!\p"
-	.string "But I don't mind! I enjoy sharing my\n"
-	.string "stories with you!\p"
-	.string "So! When I go out into my prized trophy\n"
-	.string "garden, Pokémon come running to me.\p"
-	.string "They sidle up, as happy as they can be\n"
-	.string "to see me!\p"
-	.string "Well? Doesn't that make you envious?\n"
-	.string "You are envious, yes?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Fortuny:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mujojojo… ¡Seguro que sí!\n"
+	.string "¡Lo sabía!\p"
+	.string "¡Pero no me importa! ¡Me gusta compartir\n"
+	.string "contigo mis historias!\p"
+	.string "¡Pues bien! Cuando salgo a mi\n"
+	.string "preciado jardín de los trofeos,\l"
+	.string "los Pokémon vienen corriendo.\p"
+	.string "¡Se me arriman contentísimos de verme!\p"
+	.string "¿Qué? ¿A que te da envidia?\n"
+	.string "Te da envidia, ¿verdad?$"
 
 PokemonMansion_Office_Text_SNEnvious::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Backlot:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Er-hem!\p"
-	.string "There's a lot for me to be proud of\n"
-	.string "inside, and outside, of this home…\p"
-	.string "But what makes me the most proud is my\n"
-	.string "trophy garden in the back!\p"
-	.string "Why bother traveling afar when\n"
-	.string "Pokémon are attracted by my garden?\p"
-	.string "They come to me in hopes of seeing the\n"
-	.string "garden!\p"
-	.string "Well, doesn't that make you envious?\n"
-	.string "You are envious, yes?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Fortuny:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ejem!\p"
+	.string "Hay mucho de lo que presumir dentro\n"
+	.string "y fuera de esta casa…\p"
+	.string "¡Pero lo que más me enorgullece es el\n"
+	.string "jardín de los trofeos de atrás!\p"
+	.string "¿Para qué viajar lejos si mi jardín\n"
+	.string "atrae a los Pokémon?\p"
+	.string "¡Vienen a mí con la esperanza de verlo!\p"
+	.string "¿Qué, a que te da envidia?\n"
+	.string "Te da envidia, ¿verdad?$"
 
 PokemonMansion_Office_EventScript_SNBWelcome::
 	msgbox PokemonMansion_Office_EventScript_SNBacklot_T1, MSGBOX_DEFAULT
@@ -115,24 +116,23 @@ PokemonMansion_Office_EventScript_SNBWelcome::
 	end
 
 PokemonMansion_Office_EventScript_SNBacklot_T1::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Backlot:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello, hello! Welcome to my\n"
-	.string "opulent mansion!\p"
-	.string "There's a lot for me to be proud of\n"
-	.string "inside, and outside, of this home…\p"
-	.string "But what makes me the most proud is my\n"
-	.string "trophy garden in the back!\p"
-	.string "Why bother traveling afar when\n"
-	.string "Pokémon are attracted by my garden?\p"
-	.string "They come to me in hopes of seeing the\n"
-	.string "garden!\p"
-	.string "You're welcome to join them and marvel\n"
-	.string "at my garden!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Fortuny:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, hola!\n"
+	.string "¡Estás en mi opulenta mansión!\p"
+	.string "Hay mucho de lo que presumir dentro\n"
+	.string "y fuera de esta casa…\p"
+	.string "¡Pero lo que más me enorgullece es el\n"
+	.string "jardín de los trofeos de atrás!\p"
+	.string "¿Para qué viajar lejos si mi jardín\n"
+	.string "atrae a los Pokémon?\p"
+	.string "¡Vienen a mí con la esperanza de verlo!\p"
+	.string "¡Puedes unirte a ellos y maravillarte\n"
+	.string "con mi jardín!$"
 
 PokemonMansion_Office_Text_SNThereAreCute::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Backlot:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …It's true, I tell you! No lies\n"
-	.string "ever leave these lips!\p"
-	.string "There really are cute {STR_VAR_1} in my\n"
-	.string "trophy garden! Honest truth!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Fortuny:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …¡Es verdad, te lo digo yo!\n"
+	.string "¡De estos labios no sale una mentira!\p"
+	.string "¡En mi jardín hay {STR_VAR_1}\n"
+	.string "lindísimos! ¡Palabra!$"
 
 PokemonMansion_Office_EventScript_PtNpc2::
 	lock
@@ -146,11 +146,11 @@ PokemonMansion_Office_EventScript_PtNpc2::
 	end
 
 PokemonMansion_Office_Text_SNWonderful::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Master is a truly wonderful and\n"
-	.string "generous person!\p"
-	.string "It's on his orders that the garden, his\n"
-	.string "pride and joy, is open to all,\p"
-	.string "even trainers.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mayordomo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡El señor es una persona\n"
+	.string "maravillosa y generosa!\p"
+	.string "Por orden suya, el jardín, su mayor\n"
+	.string "orgullo, está abierto a todos,\p"
+	.string "incluso a los Entrenadores.$"
 
 PokemonMansion_Office_EventScript_SNButlerEnjoys::
 	msgbox PokemonMansion_Office_Text_SNEnjoys, MSGBOX_DEFAULT
@@ -158,9 +158,10 @@ PokemonMansion_Office_EventScript_SNButlerEnjoys::
 	end
 
 PokemonMansion_Office_Text_SNEnjoys::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Master actually quite enjoys\n"
-	.string "showing his prized garden to strong\p"
-	.string "trainers.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mayordomo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} En realidad,\n"
+	.string "al señor le encanta enseñar su\l"
+	.string "preciado jardín a los\p"
+	.string "Entrenadores fuertes.$"
 
 PokemonMansion_Office_EventScript_SNButlerHow::
 	msgbox PokemonMansion_Office_Text_SNHowGarden, MSGBOX_DEFAULT
@@ -168,12 +169,12 @@ PokemonMansion_Office_EventScript_SNButlerHow::
 	end
 
 PokemonMansion_Office_Text_SNHowGarden::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} How do you find it? Master's\n"
-	.string "upgraded trophy garden, I mean.\p"
-	.string "You did notice the influx of quite rare\n"
-	.string "Pokémon, yes?\p"
-	.string "But that's only to be expected. It's\n"
-	.string "Master's trophy garden.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mayordomo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué te parece?\n"
+	.string "El jardín mejorado del señor, digo.\p"
+	.string "Habrás notado la llegada de Pokémon\n"
+	.string "muy raros, ¿verdad?\p"
+	.string "Pero es lo natural.\n"
+	.string "Es el jardín de los trofeos del señor.$"
 
 PokemonMansion_Office_EventScript_SNButlerSaw::
 	msgbox PokemonMansion_Office_Text_PtNpc2, MSGBOX_DEFAULT
@@ -181,34 +182,34 @@ PokemonMansion_Office_EventScript_SNButlerSaw::
 	end
 
 PokemonMansion_Office_Text_PtNpc2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Did you see them? There were\n"
-	.string "some Pokémon, weren't there?\p"
-	.string "But that's only to be expected. It's\n"
-	.string "Master's trophy garden.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mayordomo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Los has visto?\n"
+	.string "Había algunos Pokémon, ¿verdad?\p"
+	.string "Pero es lo natural.\n"
+	.string "Es el jardín de los trofeos del señor.$"
 
 PokemonMansion_Office_EventScript_PtNpc3::
 	msgbox PokemonMansion_Office_Text_PtNpc3, MSGBOX_NPC
 	end
 
 PokemonMansion_Office_Text_PtNpc3::
-	.string "You may look, but please refrain from\n"
-	.string "touching this Pokémon statue.$"
+	.string "Puedes mirar, pero no toques esta\n"
+	.string "estatua Pokémon, por favor.$"
 
 PokemonMansion_Office_EventScript_PtSign1::
 	msgbox PokemonMansion_Office_Text_PtSign1, MSGBOX_SIGN
 	end
 
 PokemonMansion_Office_Text_PtSign1::
-	.string "It's a very expensive-looking POKéMON\n"
-	.string "statue…\p"
-	.string "…! You got fingerprints on it…$"
+	.string "Es una estatua POKéMON que parece\n"
+	.string "carísima…\p"
+	.string "…¡! Le has dejado las huellas…$"
 
 PokemonMansion_Office_EventScript_PtSign2::
 	msgbox PokemonMansion_Office_Text_PtSign2, MSGBOX_SIGN
 	end
 
 PokemonMansion_Office_Text_PtSign2::
-	.string "It's a very expensive-looking book on\n"
-	.string "POKéMON.\p"
-	.string "…The pages are stuck together. It's\n"
-	.string "only for show!$"
+	.string "Es un libro sobre POKéMON que\n"
+	.string "parece carísimo.\p"
+	.string "…Las páginas están pegadas.\n"
+	.string "¡Es solo decorativo!$"

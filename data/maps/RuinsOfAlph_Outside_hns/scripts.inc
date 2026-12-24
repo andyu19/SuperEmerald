@@ -8,13 +8,13 @@ RuinsOfAlph_Outside_EventScript_Nathan::
 	end
 
 RuinsOfAlph_Outside_Text_PsychicNathan_After::
-	.string "I like thinking here.$"
+	.string "Me gusta venir aquí a pensar.$"
 
 RuinsOfAlph_Outside_Text_PsychicNathan_Beaten::
 	.string "…$"
 
 RuinsOfAlph_Outside_Text_PsychicNathan_Seen::
-	.string "Hmmm… This is a strange place.$"
+	.string "Mmm… Qué lugar tan extraño.$"
 
 RuinsOfAlph_Outside_EventScript_Stan::
 	trainerbattle_single TRAINER_STAN_HNS, RuinsOfAlph_Outside_Text_SuperNerdStan_Seen, RuinsOfAlph_Outside_Text_SuperNerdStan_Beaten
@@ -22,21 +22,20 @@ RuinsOfAlph_Outside_EventScript_Stan::
 	end
 
 RuinsOfAlph_Outside_Text_SuperNerdStan_After::
-	.string "The RUINS are from about 1500\n"
-	.string "years ago.\p"
-	.string "Nobody knows who built them.\p"
-	.string "It's also not known if the Pokémon\n"
-	.string "statues have any meaning.\p"
-	.string "It's all one big mystery…$"
+	.string "Las RUINAS son de hace unos 1500 años.\p"
+	.string "Nadie sabe quién las construyó.\p"
+	.string "Tampoco se sabe si las estatuas de\n"
+	.string "Pokémon significan algo.\p"
+	.string "Todo es un gran misterio…$"
 
 RuinsOfAlph_Outside_Text_SuperNerdStan_Beaten::
-	.string "Sorry…\n"
-	.string "I'm frustrated by our lack of\p"
-	.string "real understanding…$"
+	.string "Perdona…\n"
+	.string "Me frustra lo poco que\p"
+	.string "entendemos en realidad…$"
 
 RuinsOfAlph_Outside_Text_SuperNerdStan_Seen::
-	.string "What do you want? I'm studying--\n"
-	.string "don't disturb me!$"
+	.string "¿Qué quieres? Estoy estudiando.\n"
+	.string "¡No me molestes!$"
 
 RuinsOfAlph_Outside_EventScript_Quagsire::
 	lock
@@ -49,7 +48,7 @@ RuinsOfAlph_Outside_EventScript_Quagsire::
 	end
 
 RuinsOfAlph_Outside_Text_Quagsire::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Quagsire:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Quag Quag$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Quagsire:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cuag, cuag.$"
 
 RuinsOfAlph_Outside_EventScript_Youngster1::
 	lock
@@ -60,8 +59,8 @@ RuinsOfAlph_Outside_EventScript_Youngster1::
 	end
 
 RuinsOfAlph_Outside_Text_Youngster1::
-	.string "There are many kinds of Unown, so\n"
-	.string "we use them for our secret codes.$"
+	.string "Hay muchos tipos de Unown, así que los\n"
+	.string "usamos para nuestros códigos secretos.$"
 
 RuinsOfAlph_Outside_EventScript_Fisher1::
 	lock
@@ -72,10 +71,11 @@ RuinsOfAlph_Outside_EventScript_Fisher1::
 	end
 
 RuinsOfAlph_Outside_Text_Fisher1::
-	.string "While exploring the RUINS, we\n"
-	.string "suddenly noticed an odd presence.\p"
-	.string "We all got scared and ran away.\n"
-	.string "You should be careful too.$"
+	.string "Mientras explorábamos las RUINAS,\n"
+	.string "notamos de pronto una extraña\l"
+	.string "presencia.\p"
+	.string "Nos asustamos y salimos corriendo.\n"
+	.string "Ten cuidado tú también.$"
 
 RuinsOfAlph_Outside_EventScript_Fisher2::
 	lock
@@ -86,8 +86,8 @@ RuinsOfAlph_Outside_EventScript_Fisher2::
 	end
 
 RuinsOfAlph_Outside_Text_Fisher2::
-	.string "The RUINS hide a huge secret!\p"
-	.string "…I think…$"
+	.string "¡Las RUINAS esconden un gran secreto!\p"
+	.string "…Creo…$"
 
 RuinsOfAlph_Outside_EventScript_Youngster2::
 	lock
@@ -98,9 +98,9 @@ RuinsOfAlph_Outside_EventScript_Youngster2::
 	end
 
 RuinsOfAlph_Outside_Text_Youngster2::
-	.string "A… H… E… A… D… Hmm…\p"
-	.string "What?\p"
-	.string "I'm decoding this message!$"
+	.string "S… I… G… U… E… Mmm…\p"
+	.string "¿Qué?\p"
+	.string "¡Estoy descifrando este mensaje!$"
 
 RuinsOfAlph_Outside_EventScript_Sign1::
 	lock
@@ -110,8 +110,8 @@ RuinsOfAlph_Outside_EventScript_Sign1::
 	end
 
 RuinsOfAlph_Outside_Text_MainSign::
-	.string "Ruins of Alph\n"
-	.string "VISITORS WELCOME$"
+	.string "Ruinas Alfa\n"
+	.string "ABIERTAS A LAS VISITAS$"
 
 RuinsOfAlph_Outside_EventScript_Sign2::
 	lock
@@ -121,9 +121,10 @@ RuinsOfAlph_Outside_EventScript_Sign2::
 	end
 
 RuinsOfAlph_Outside_Text_ResearchSign::
-	.string "Ruins of Alph RESEARCH CENTER\p"
-	.string "THE AUTHORITY ON THE\n"
-	.string "Ruins of Alph$"
+	.string "CENTRO DE INVESTIGACIÓN de las\n"
+	.string "Ruinas Alfa\p"
+	.string "LA MÁXIMA AUTORIDAD EN\n"
+	.string "las Ruinas Alfa$"
 
 RuinsOfAlph_Outside_EventScript_Sign3::
 	lock
@@ -133,4 +134,4 @@ RuinsOfAlph_Outside_EventScript_Sign3::
 	end
 
 RuinsOfAlph_Outside_Text_MysteryChamberSign::
-	.string "MYSTERY STONE PANEL CHAMBER$"
+	.string "CÁMARA DEL MISTERIOSO PANEL DE PIEDRA$"

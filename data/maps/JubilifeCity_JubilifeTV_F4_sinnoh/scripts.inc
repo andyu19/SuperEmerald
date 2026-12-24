@@ -7,33 +7,31 @@ JubilifeCity_JubilifeTV_F4_EventScript_PtNpc1::
 	end
 
 JubilifeCity_JubilifeTV_F4_Text_PtNpc1::
-	.string "From up here, you can see the\n"
-	.string "whole of Jubilife. Isn't it\l"
-	.string "wonderful?$"
+	.string "Desde aquí arriba se ve todo Jubileo.\n"
+	.string "¿A que es maravilloso?$"
 
 JubilifeCity_JubilifeTV_F4_EventScript_PtNpc2::
 	msgbox JubilifeCity_JubilifeTV_F4_Text_PtNpc2, MSGBOX_NPC
 	end
 
 JubilifeCity_JubilifeTV_F4_Text_PtNpc2::
-	.string "This is the director's floor.\n"
-	.string "Please don't touch the equipment!$"
+	.string "Esta es la planta del director.\n"
+	.string "¡No toques los aparatos, por favor!$"
 
 JubilifeCity_JubilifeTV_F4_EventScript_PtNpc3::
 	msgbox JubilifeCity_JubilifeTV_F4_Text_PtNpc3, MSGBOX_NPC
 	end
 
 JubilifeCity_JubilifeTV_F4_Text_PtNpc3::
-	.string "We're promoting the theme “Smiles are\n"
-	.string "dreamy.” In keeping with that theme,\l"
-	.string "we added variety programs to our\l"
-	.string "scheduling.\p"
-	.string "Please do tune in!$"
+	.string "Promovemos el lema “Sonrisas de\n"
+	.string "ensueño”. Siguiendo ese tema,\l"
+	.string "hemos añadido programas de variedades.\p"
+	.string "¡No te los pierdas!$"
 
 JubilifeCity_JubilifeTV_F4_EventScript_SNPtRECEPTIONIST::
 	msgbox JubilifeCity_JubilifeTV_F4_EventScript_SNPtRECEPTIONIST_Text, MSGBOX_NPC
 	end
 
 JubilifeCity_JubilifeTV_F4_EventScript_SNPtRECEPTIONIST_Text::
-	.string "“Participation for all” is our TV\n"
-	.string "network's motto.$"
+	.string "“Participación para todos” es el lema\n"
+	.string "de nuestra cadena.$"

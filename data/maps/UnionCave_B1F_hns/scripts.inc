@@ -8,17 +8,17 @@ UnionCave_B1F_EventScript_HikerPhillip::
 	end
 
 UnionCave_B1F_Text_HikerPhillipAfter::
-	.string "I've been lost for a long time…\p"
-	.string "I don't mind it here, but I am\n"
-	.string "soooo hungry!$"
+	.string "Llevo perdido mucho tiempo…\p"
+	.string "Aquí se está bien, ¡pero tengo\n"
+	.string "muchísima hambre!$"
 
 UnionCave_B1F_Text_HikerPhillipBeaten::
 	.string "Uurggh…$"
 
 UnionCave_B1F_Text_HikerPhillipSeen::
-	.string "It's been a while since I last saw\n"
-	.string "another person.\p"
-	.string "Don't be shy. Let's battle!$"
+	.string "Hacía tiempo que no veía a otra\n"
+	.string "persona.\p"
+	.string "Sin vergüenza. ¡Luchemos!$"
 
 UnionCave_B1F_EventScript_HikerLeonard::
 	trainerbattle_single TRAINER_LEONARD_HNS, UnionCave_B1F_Text_HikerLeonardSeen, UnionCave_B1F_Text_HikerLeonardBeaten
@@ -26,15 +26,15 @@ UnionCave_B1F_EventScript_HikerLeonard::
 	end
 
 UnionCave_B1F_Text_HikerLeonardAfter::
-	.string "I live down here.\p"
-	.string "You can, too, if you'd like.\p"
-	.string "There's plenty of room, you see.$"
+	.string "Vivo aquí abajo.\p"
+	.string "Tú también puedes, si quieres.\p"
+	.string "Hay sitio de sobra, ya ves.$"
 
 UnionCave_B1F_Text_HikerLeonardBeaten::
-	.string "Wahahah! You're a feisty one!$"
+	.string "¡Juajajá! ¡Qué garra tienes!$"
 
 UnionCave_B1F_Text_HikerLeonardSeen::
-	.string "What do you know! A visitor!$"
+	.string "¡Vaya, vaya! ¡Una visita!$"
 
 SE_J_UnionCave_B1F_hns_UnionCave_B1F_EventScript_Item_RockTomb::
 	finditem ITEM_TM_ROCK_TOMB
@@ -50,19 +50,18 @@ UnionCave_B1F_EventScript_PokemaniacCalvin::
 	end
 
 UnionCave_B1F_Text_PokemaniacCalvinAfter::
-	.string "I should compile and announce my\n"
-	.string "study findings.\p"
-	.string "I might even become famous like\n"
-	.string "Prof. Elm.$"
+	.string "Debería recopilar y anunciar mis\n"
+	.string "descubrimientos.\p"
+	.string "Quizá me haga famoso como el Prof. Elm.$"
 
 UnionCave_B1F_Text_PokemaniacCalvinBeaten::
-	.string "You demonstrated on me!$"
+	.string "¡La demostración me la has hecho tú!$"
 
 UnionCave_B1F_Text_PokemaniacCalvinSeen::
-	.string "I came all the way here to conduct\n"
-	.string "my Pokémon research.\p"
-	.string "Let me demonstrate my findings in a\n"
-	.string "real battle!$"
+	.string "He venido hasta aquí para investigar\n"
+	.string "a los Pokémon.\p"
+	.string "¡Te demostraré mis descubrimientos\n"
+	.string "en un combate real!$"
 
 UnionCave_B1F_EventScript_PokemaniacAndrew::
 	trainerbattle_single TRAINER_ANDREW_HNS, UnionCave_B1F_Text_PokemaniacAndrewSeen, UnionCave_B1F_Text_PokemaniacAndrewBeaten
@@ -70,12 +69,12 @@ UnionCave_B1F_EventScript_PokemaniacAndrew::
 	end
 
 UnionCave_B1F_Text_PokemaniacAndrewAfter::
-	.string "Just me and my Pokémon. I'm de-\n"
-	.string "lirious with joy.$"
+	.string "Solo mis Pokémon y yo. Deliro\n"
+	.string "de alegría.$"
 
 UnionCave_B1F_Text_PokemaniacAndrewBeaten::
-	.string "Go… Go away!$"
+	.string "¡Ve… vete!$"
 
 UnionCave_B1F_Text_PokemaniacAndrewSeen::
-	.string "Who's there?\p"
-	.string "Leave me and my Pokémon alone!$"
+	.string "¿Quién anda ahí?\p"
+	.string "¡Déjanos en paz a mis Pokémon y a mí!$"

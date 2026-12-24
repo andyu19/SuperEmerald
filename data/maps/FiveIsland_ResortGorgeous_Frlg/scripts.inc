@@ -44,95 +44,92 @@ FiveIsland_ResortGorgeous_EventScript_SelphysHouseSign::
 	end
 
 FiveIsland_ResortGorgeous_Text_DaisyIntro::
-	.string "With these hands, I will create\n"
-	.string "my victory!$"
+	.string "¡Con estas manos crearé mi victoria!$"
 
 FiveIsland_ResortGorgeous_Text_DaisyDefeat::
-	.string "The shame of this…\n"
-	.string "I'm red-faced…$"
+	.string "Qué vergüenza…\n"
+	.string "Estoy rojo como un tomate…$"
 
 FiveIsland_ResortGorgeous_Text_DaisyPostBattle::
-	.string "Uh-oh, my paint tubes have\n"
-	.string "scattered everywhere!$"
+	.string "¡Ay, se me han caído todos los\n"
+	.string "tubos de pintura!$"
 
 FiveIsland_ResortGorgeous_Text_CelinaIntro::
-	.string "Excuse me!\n"
-	.string "I'm trying to paint.\l"
-	.string "Please keep out of my sight!$"
+	.string "¡Perdona!\n"
+	.string "Intento pintar.\l"
+	.string "¡No te pongas delante!$"
 
 FiveIsland_ResortGorgeous_Text_CelinaDefeat::
-	.string "This loss…\n"
-	.string "I feel like I'm whiting out…$"
+	.string "Esta derrota…\n"
+	.string "Me estoy quedando en blanco…$"
 
 FiveIsland_ResortGorgeous_Text_CelinaPostBattle::
-	.string "Gillian?\n"
-	.string "Please tilt your head slightly…\l"
-	.string "There! That's the look I want!$"
+	.string "¿Gillian? Inclina un poco la cabeza…\n"
+	.string "¡Ahí! ¡Esa es la expresión que quiero!$"
 
 FiveIsland_ResortGorgeous_Text_RaynaIntro::
-	.string "Hmm…\n"
-	.string "The angle, it is not quite there…$"
+	.string "Mmm…\n"
+	.string "El ángulo no es del todo bueno…$"
 
 FiveIsland_ResortGorgeous_Text_RaynaDefeat::
 	.string "Oh…\n"
-	.string "My feelings, they are blue…$"
+	.string "Me siento tan triste…$"
 
 FiveIsland_ResortGorgeous_Text_RaynaPostBattle::
-	.string "The sky and the sea…\n"
-	.string "They are so fickle.\p"
-	.string "Their changing expressions make\n"
-	.string "them difficult to capture.$"
+	.string "El cielo y el mar… Son tan caprichosos.\p"
+	.string "Cambian de expresión y cuesta\n"
+	.string "captarlos.$"
 
 FiveIsland_ResortGorgeous_Text_JackiIntro::
-	.string "I am visiting my friend's retreat,\n"
-	.string "if you must know.$"
+	.string "Estoy de visita en la villa de mi amiga,\n"
+	.string "por si te interesa.$"
 
 FiveIsland_ResortGorgeous_Text_JackiDefeat::
-	.string "Oh, my, so strong.$"
+	.string "Vaya, qué fuerza.$"
 
 FiveIsland_ResortGorgeous_Text_JackiPostBattle::
-	.string "I find it pleasurable to leisurely\n"
-	.string "battle in the gentle sea breeze.$"
+	.string "Es un placer combatir tranquilamente\n"
+	.string "con esta suave brisa.$"
 
 FiveIsland_ResortGorgeous_Text_GillianIntro::
-	.string "I'm thinking of having a pool\n"
-	.string "made specially for Pokémon.$"
+	.string "Estoy pensando en hacer una piscina\n"
+	.string "solo para Pokémon.$"
 
 FiveIsland_ResortGorgeous_Text_GillianDefeat::
-	.string "Oh, my goodness gracious!$"
+	.string "¡Oh, cielo santo!$"
 
 FiveIsland_ResortGorgeous_Text_GillianPostBattle::
-	.string "A pool would be nice, but I must\n"
-	.string "say, a sun-room may be sublime.$"
+	.string "Una piscina estaría bien,\n"
+	.string "pero un solárium sería sublime.$"
 
 FiveIsland_ResortGorgeous_Text_DestinIntro::
-	.string "I'm a good runner.\n"
-	.string "I'm really fast!$"
+	.string "Se me da bien correr.\n"
+	.string "¡Voy muy rápido!$"
 
 FiveIsland_ResortGorgeous_Text_DestinDefeat::
-	.string "Oops!\n"
-	.string "I rushed things!$"
+	.string "¡Vaya!\n"
+	.string "¡Me he precipitado!$"
 
 FiveIsland_ResortGorgeous_Text_DestinPostBattle::
-	.string "When I run with the wind, it feels\n"
-	.string "like I could fly!$"
+	.string "¡Cuando corro con el viento,\n"
+	.string "parece que podría volar!$"
 
 FiveIsland_ResortGorgeous_Text_TobyIntro::
-	.string "I say, this marine life here at\n"
-	.string "this resort agrees with me.$"
+	.string "Vaya, la vida marina de este complejo\n"
+	.string "me sienta de maravilla.$"
 
 FiveIsland_ResortGorgeous_Text_TobyDefeat::
-	.string "That's a shocker!\n"
-	.string "You must be joking.$"
+	.string "¡Qué sorpresa!\n"
+	.string "Tiene que ser broma.$"
 
 FiveIsland_ResortGorgeous_Text_TobyPostBattle::
-	.string "Getting so serious over this…\n"
-	.string "How nonsensical.$"
+	.string "Tomarse esto tan en serio…\n"
+	.string "Qué tontería.$"
 
 FiveIsland_ResortGorgeous_Text_SelphyThanksYouMayGoNow::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thank you.\p"
-	.string "You may go now.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gracias.\p"
+	.string "Ya puedes irte.$"
 
 FiveIsland_ResortGorgeous_Text_SelphysHouse::
-	.string "Selphy's HOUSE$"
+	.string "CASA de Selphy$"
 

@@ -19,10 +19,10 @@ ResortArea_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 ResortArea_PokemonCenter_1F_Text_PtNpc1_0::
-	.string "Do you know there's a sure way to\n"
-	.string "change the world?\p"
-	.string "Do a headstand, and the world turns\n"
-	.string "upside down!$"
+	.string "¿Sabes que hay una forma segura\n"
+	.string "de cambiar el mundo?\p"
+	.string "¡Haz el pino y el mundo se pondrá\n"
+	.string "del revés!$"
 
 ResortArea_PokemonCenter_1F_EventScript_PtNpc2::
 	lock
@@ -32,10 +32,10 @@ ResortArea_PokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 ResortArea_PokemonCenter_1F_Text_PtNpc2_0::
-	.string "Wherever you are in the world!\p"
-	.string "Whoever it is in the world!\p"
-	.string "Everyone knows Pokémon! That's\n"
-	.string "fabulously fantastic!$"
+	.string "¡En cualquier lugar del mundo!\p"
+	.string "¡Sea quien sea!\p"
+	.string "¡Todos conocen a los Pokémon!\n"
+	.string "¡Es fabulosamente fantástico!$"
 
 SE_ResortArea_PC_OnTransition::
 	setrespawn HEAL_LOCATION_RESORT_AREA_SINNOH

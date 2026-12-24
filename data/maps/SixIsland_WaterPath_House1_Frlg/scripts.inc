@@ -74,52 +74,48 @@ SixIsland_WaterPath_House1_EventScript_SizeRecordNonEmpty::
 	end
 
 SixIsland_WaterPath_House1_Text_LoveItNeedItHeracross::
-	.string "Pin, pin, Pinsir!\n"
-	.string "Big strong horns, it's the bug boss!\l"
-	.string "Love it, need it, Pinsir!$"
+	.string "¡Pin, pin, Pinsir! ¡Con sus\n"
+	.string "grandes cuernos es el rey bicho!\l"
+	.string "¡Yo quiero un Pinsir!$"
 
 SixIsland_WaterPath_House1_Text_MayIMeasureHeracross::
-	.string "Eeeeek!\n"
-	.string "That's a Pinsir!\p"
-	.string "Please, please, may I measure how\n"
-	.string "big it is?$"
+	.string "¡Iiiiih! ¡Es un Pinsir!\p"
+	.string "Por favor, por favor, ¿puedo medirlo?$"
 
 SixIsland_WaterPath_House1_Text_ItsXSizeDeserveReward::
-	.string "Eeeek, it's {STR_VAR_2}!\n"
-	.string "I've never seen anything like this!\l"
-	.string "You deserve a reward!$"
+	.string "¡Iiiih, mide {STR_VAR_2}! ¡Nunca había\n"
+	.string "visto nada igual! ¡Mereces un premio!$"
 
 SixIsland_WaterPath_House1_Text_WantToSeeBiggerOne::
-	.string "I want to see a much, much bigger\n"
-	.string "Pinsir than that one.\p"
-	.string "Oh, how I adore them, big\n"
-	.string "Pinsir!$"
+	.string "Quiero ver un Pinsir muchísimo más\n"
+	.string "grande que ese.\p"
+	.string "¡Oh, cómo adoro a los Pinsir grandes!$"
 
 SixIsland_WaterPath_House1_Text_ItsXSizeSameAsBefore::
-	.string "Huh? This {STR_VAR_2} measurement…\n"
-	.string "Oh, boo! It's the same as before.$"
+	.string "¿Eh? {STR_VAR_2}…\n"
+	.string "¡Oh, jo! Mide lo mismo que antes.$"
 
 SixIsland_WaterPath_House1_Text_ItsXSizeYSizeWasBiggest::
-	.string "Oh, it's just {STR_VAR_2}.\n"
-	.string "The Pinsir before was bigger.\p"
-	.string "It was {STR_VAR_3}, the biggest\n"
-	.string "Pinsir you've brought me.$"
+	.string "Oh, solo {STR_VAR_2}.\n"
+	.string "El Pinsir de antes era mayor.\p"
+	.string "Medía {STR_VAR_3}, el más grande\n"
+	.string "que me has traído.$"
 
 SixIsland_WaterPath_House1_Text_ThisWontDo::
-	.string "Oh, no! This won't do!\p"
-	.string "Pinsir looks much more macho\n"
-	.string "and cool, and has lovely horns!$"
+	.string "¡Oh, no! ¡Este no vale!\p"
+	.string "¡Pinsir es mucho más macho y molón,\n"
+	.string "y tiene unos cuernos preciosos!$"
 
 SixIsland_WaterPath_House1_Text_YourBagIsFull::
-	.string "Your Bag is full.\n"
-	.string "My reward won't fit.$"
+	.string "Tu Mochila está llena.\n"
+	.string "Mi premio no cabe.$"
 
 SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXSize::
-	.string "The biggest Pinsir that I have\n"
-	.string "ever seen measured so far is:\p"
-	.string "{STR_VAR_3}!$"
+	.string "El Pinsir más grande que he medido\n"
+	.string "hasta ahora medía:\p"
+	.string "¡{STR_VAR_3}!$"
 
 SixIsland_WaterPath_House1_Text_BlankChartOfSomeSort::
-	.string "It's a blank chart of some sort.\p"
-	.string "It has spaces for writing in\n"
-	.string "records of some kind.$"
+	.string "Es una especie de tabla en blanco.\p"
+	.string "Tiene huecos para apuntar algún\n"
+	.string "tipo de récord.$"

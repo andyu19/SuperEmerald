@@ -10,104 +10,99 @@ SixIsland_WaterPath_EventScript_RouteSign::
 	end
 
 SixIsland_WaterPath_Text_RoseIntro::
-	.string "I let a pleasant breeze lead me\n"
-	.string "all the way here.$"
+	.string "Una agradable brisa me ha guiado\n"
+	.string "hasta aquí.$"
 
 SixIsland_WaterPath_Text_RoseDefeat::
-	.string "Giggle… You're so cute when you're\n"
-	.string "determined.$"
+	.string "Ji, ji… Qué monería cuando te pones\n"
+	.string "así de firme.$"
 
 SixIsland_WaterPath_Text_RosePostBattle::
-	.string "I want to go to the woods over\n"
-	.string "there, but…\p"
-	.string "There are lots of BUG Pokémon.\n"
-	.string "They scare me a little.$"
+	.string "Quiero ir a ese bosque, pero…\p"
+	.string "Hay muchos Pokémon BICHO.\n"
+	.string "Me dan un poco de miedo.$"
 
 SixIsland_WaterPath_Text_EdwardIntro::
-	.string "I'm practicing in secret so no one\n"
-	.string "can see me.$"
+	.string "Practico en secreto para que\n"
+	.string "nadie me vea.$"
 
 SixIsland_WaterPath_Text_EdwardDefeat::
-	.string "Nobody saw me losing, right?$"
+	.string "Nadie me ha visto perder, ¿verdad?$"
 
 SixIsland_WaterPath_Text_EdwardPostBattle::
-	.string "As a performer, I don't want people\n"
-	.string "to know about the effort I put in.$"
+	.string "Como artista, no quiero que se sepa\n"
+	.string "cuánto me esfuerzo.$"
 
 SixIsland_WaterPath_Text_SamirIntro::
-	.string "What, you're suggesting that you're\n"
-	.string "sick of seeing SWIMMERS like me?\p"
-	.string "Aww, don't be hatin'!$"
+	.string "¿Cómo, insinúas que ya no aguantas\n"
+	.string "a los NADADORES como yo?\p"
+	.string "¡Jo, no seas así!$"
 
 SixIsland_WaterPath_Text_SamirDefeat::
 	.string "Oh, no, no, no.$"
 
 SixIsland_WaterPath_Text_SamirPostBattle::
-	.string "I couldn't lift the stigma of being\n"
-	.string "a SWIMMER…$"
+	.string "No he podido limpiar el nombre de\n"
+	.string "los NADADORES…$"
 
 SixIsland_WaterPath_Text_DeniseIntro::
-	.string "My boyfriend's always busy, so I\n"
-	.string "come swimming by myself.$"
+	.string "Mi novio siempre está ocupado, así que\n"
+	.string "vengo a nadar yo sola.$"
 
 SixIsland_WaterPath_Text_DeniseDefeat::
-	.string "Awww, I knew this would happen!$"
+	.string "¡Jooo, sabía que pasaría esto!$"
 
 SixIsland_WaterPath_Text_DenisePostBattle::
-	.string "When I can't be with my boyfriend,\n"
-	.string "I spend time with the Pokémon he\l"
-	.string "gave me.$"
+	.string "Cuando no puedo estar con mi novio,\n"
+	.string "estoy con los Pokémon que me regaló.$"
 
 SixIsland_WaterPath_Text_EarlIntro::
-	.string "Tell me, where are the mountains\n"
-	.string "around these parts?$"
+	.string "Dime, ¿por dónde quedan las montañas?$"
 
 SixIsland_WaterPath_Text_EarlDefeat::
-	.string "I lost my way while I was busy\n"
-	.string "battling!$"
+	.string "¡Me he perdido mientras luchaba!$"
 
 SixIsland_WaterPath_Text_EarlPostBattle::
-	.string "Aren't there any mountains around\n"
-	.string "these parts?$"
+	.string "¿No hay montañas por aquí?$"
 
 SixIsland_WaterPath_Text_MiuIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello, Pokémon!\n"
-	.string "It's time to play!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, Pokémon!\n"
+	.string "¡Es hora de jugar!$"
 
 SixIsland_WaterPath_Text_MiuDefeat::
-	.string "Miu: Oh, no!\n"
-	.string "Mommy!$"
+	.string "Miu: ¡Oh, no!\n"
+	.string "¡Mamá!$"
 
 SixIsland_WaterPath_Text_MiuPostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It makes me all sad inside\n"
-	.string "when we lose…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me pongo muy triste cuando\n"
+	.string "perdemos…$"
 
 SixIsland_WaterPath_Text_MiuNotEnoughMons::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mia and I are TWINS.\n"
-	.string "We want to battle together.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mia y yo somos GEMELAS.\n"
+	.string "Queremos luchar juntas.$"
 
 SixIsland_WaterPath_Text_MiaIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello, Pokémon!\n"
-	.string "It's time to battle!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, Pokémon!\n"
+	.string "¡Es hora de luchar!$"
 
 SixIsland_WaterPath_Text_MiaDefeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're mean!\n"
-	.string "You're bad for winning!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Qué malas pulgas!\n"
+	.string "¡Ganar está muy mal!$"
 
 SixIsland_WaterPath_Text_MiaPostBattle::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ohh…\n"
-	.string "I'm sorry, my Pokémon…$"
+	.string "Lo siento, Pokémon míos…$"
 
 SixIsland_WaterPath_Text_MiaNotEnoughMons::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, you only have one\n"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, ¿solo tienes un\n"
 	.string "Pokémon?\p"
-	.string "Don't you feel lonesome?$"
+	.string "¿No te da pena?$"
 
 SixIsland_WaterPath_Text_WantedUltimateHorn::
-	.string "Wanted!\n"
-	.string "The Ultimate Horn!$"
+	.string "¡Se busca!\n"
+	.string "¡El cuerno definitivo!$"
 
 SixIsland_WaterPath_Text_RouteSign::
-	.string "Water Path\n"
-	.string "Leads to Ruin Valley$"
+	.string "Vía Acuática\n"
+	.string "Lleva al Valle Ruinas$"
 

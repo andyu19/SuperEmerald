@@ -110,38 +110,38 @@ PastoriaCity_GreatMarshGate_Movement_SNExit:
 	step_end
 
 PastoriaCity_GreatMarshGate_Text_SNAsk:
-	.string "Would you like to play the Safari\n"
-	.string "Game? It costs ¥500.$"
+	.string "¿Quieres jugar al Safari?\n"
+	.string "Cuesta 500 ¥.$"
 
 PastoriaCity_GreatMarshGate_Text_SNPay:
-	.string "That will be ¥500, please.\p"
-	.string "Here are your SAFARI BALLS.$"
+	.string "Son 500 ¥, por favor.\p"
+	.string "Aquí tienes tus SAFARI BALLS.$"
 
 PastoriaCity_GreatMarshGate_Text_SNBalls:
-	.string "{PLAYER} received 30 SAFARI BALLS.$"
+	.string "¡{PLAYER} ha recibido 30 SAFARI BALLS!$"
 
 PastoriaCity_GreatMarshGate_Text_SNEnjoyMarsh:
-	.string "Please enjoy the Great Marsh!$"
+	.string "¡Disfruta del Gran Pantano!$"
 
 PastoriaCity_GreatMarshGate_Text_SNFull:
-	.string "Your PC boxes are full. Please make\n"
-	.string "some room before you play.$"
+	.string "Las cajas de tu PC están llenas.\n"
+	.string "Haz sitio antes de jugar, por favor.$"
 
 PastoriaCity_GreatMarshGate_Text_SNNoMoney:
-	.string "I'm sorry, but you don't have\n"
-	.string "enough money.$"
+	.string "Lo siento, pero no tienes dinero\n"
+	.string "suficiente.$"
 
 PastoriaCity_GreatMarshGate_Text_SNGameOver:
-	.string "Your Safari Game is over.\n"
-	.string "Please come again!$"
+	.string "Tu Safari ha terminado.\n"
+	.string "¡Vuelve pronto!$"
 
 PastoriaCity_GreatMarshGate_Text_SNLeaveEarly:
-	.string "Are you going to leave the\n"
-	.string "Great Marsh early?$"
+	.string "¿Vas a salir ya del\n"
+	.string "Gran Pantano?$"
 
 PastoriaCity_GreatMarshGate_Text_SNReturnBalls:
-	.string "Please return any SAFARI BALLS\n"
-	.string "you have left.$"
+	.string "Devuelve las SAFARI BALLS\n"
+	.string "que te queden, por favor.$"
 
 
 PastoriaCity_GreatMarshGate_EventScript_PtNpc1::
@@ -157,15 +157,13 @@ PastoriaCity_GreatMarshGate_EventScript_PtNpc1_CowgirlEnd::
 	end
 
 PastoriaCity_GreatMarshGate_Text_PtNpc1_0::
-	.string "Howdy. You're playing the Safari Game?\p"
-	.string "How would you like to try my game out\n"
-	.string "at the same time?\p"
-	.string "The rule--yep, there's only one--is\n"
-	.string "real simple.\p"
-	.string "All you have to do is capture five or\n"
-	.string "more Pokémon in one Safari Game.\p"
-	.string "If you can do that, I'll give you\n"
-	.string "something real rare!$"
+	.string "Muy buenas. ¿Vas a jugar al Safari?\p"
+	.string "¿Qué te parece probar a la vez mi juego?\p"
+	.string "La regla, sí, solo hay una,\n"
+	.string "es muy sencilla.\p"
+	.string "Solo tienes que atrapar cinco o más\n"
+	.string "Pokémon en un mismo Safari.\p"
+	.string "Si lo logras, ¡te daré algo muy raro!$"
 
 PastoriaCity_GreatMarshGate_EventScript_SNCowgirlPrize::
 	msgbox PastoriaCity_GreatMarshGate_Text_SNCowgirlWin, MSGBOX_DEFAULT
@@ -179,17 +177,17 @@ PastoriaCity_GreatMarshGate_EventScript_PtNpc1_ExplainMatchupChecker::
 	goto PastoriaCity_GreatMarshGate_EventScript_PtNpc1_CowgirlEnd
 
 PastoriaCity_GreatMarshGate_Text_PtNpc1_1::
-	.string "Rare Candies make a Pokémon grow\n"
-	.string "stronger in a snap.\p"
-	.string "Use 'em well, and come back to the\n"
-	.string "Great Marsh anytime, y'hear?$"
+	.string "Los Caramelos Raros fortalecen a un\n"
+	.string "Pokémon en un santiamén.\p"
+	.string "Úsalos bien y vuelve al Gran Pantano\n"
+	.string "cuando quieras, ¿eh?$"
 
 PastoriaCity_GreatMarshGate_Text_SNCowgirlWin::
-	.string "So, how many Pokémon did you catch in\n"
-	.string "your Safari Game? At least five?\p"
-	.string "Ayup! You've done that all right! Isn't\n"
-	.string "that something!\p"
-	.string "Well, here you are, then.$"
+	.string "A ver, ¿cuántos Pokémon has atrapado\n"
+	.string "en el Safari? ¿Al menos cinco?\p"
+	.string "¡Sí, señor! ¡Los tienes!\n"
+	.string "¡Qué barbaridad!\p"
+	.string "Pues aquí tienes.$"
 
 PastoriaCity_GreatMarshGate_EventScript_SNAttendant::
 	lock
@@ -201,15 +199,15 @@ PastoriaCity_GreatMarshGate_EventScript_SNAttendant::
 	end
 
 PastoriaCity_GreatMarshGate_Text_SNExplain::
-	.string "When you enter the Great Marsh, you\n"
-	.string "start with 30 Safari Balls.\p"
-	.string "That's the only kind of Ball you're\n"
-	.string "allowed to use in the Safari Game.\p"
-	.string "The game is over when you run out of\n"
-	.string "Safari Balls, or when you've walked\p"
-	.string "500 steps.\p"
-	.string "Please do enjoy the untamed nature of\n"
-	.string "the Great Marsh!$"
+	.string "Al entrar en el Gran Pantano empiezas\n"
+	.string "con 30 Safari Balls.\p"
+	.string "Son las únicas Balls que se pueden\n"
+	.string "usar en el Safari.\p"
+	.string "El juego acaba cuando te quedas sin\n"
+	.string "Safari Balls o cuando has dado\p"
+	.string "500 pasos.\p"
+	.string "¡Disfruta de la naturaleza salvaje\n"
+	.string "del Gran Pantano!$"
 
 PastoriaCity_GreatMarshGate_EventScript_SNNotFirst::
 	msgbox PastoriaCity_GreatMarshGate_Text_SNEnjoy, MSGBOX_DEFAULT
@@ -217,11 +215,11 @@ PastoriaCity_GreatMarshGate_EventScript_SNNotFirst::
 	end
 
 PastoriaCity_GreatMarshGate_Text_SNEnjoy::
-	.string "I see. Enjoy your Safari Game!$"
+	.string "Ya veo. ¡Disfruta del Safari!$"
 
 PastoriaCity_GreatMarshGate_Text_SNFirst::
-	.string "Welcome to the Great Marsh! Is this\n"
-	.string "your first Safari Game?$"
+	.string "¡Este es el Gran Pantano!\n"
+	.string "¿Es tu primer Safari?$"
 
 PastoriaCity_GreatMarshGate_EventScript_SNBinoculars::
 	lockall
@@ -238,15 +236,16 @@ PastoriaCity_GreatMarshGate_EventScript_SNBinocularsEmpty::
 	end
 
 PastoriaCity_GreatMarshGate_Text_SNBinocularsEmpty::
-	.string "No wild Pokémon in sight yet.$"
+	.string "Todavía no se ve ningún Pokémon\n"
+	.string "salvaje.$"
 
 PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T2::
-	.string "{PLAYER} looked through the\n"
-	.string "binoculars… A wild {STR_VAR_1} can be\l"
-	.string "seen in the Great Marsh right now!$"
+	.string "{PLAYER} miró por los prismáticos…\n"
+	.string "¡Ahora mismo se ve un {STR_VAR_1}\l"
+	.string "salvaje en el Gran Pantano!$"
 
 PastoriaCity_GreatMarshGate_EventScript_SNBinoculars_T1::
-	.string "Use a pair of binoculars to look out\n"
-	.string "over the Great Marsh.\p"
-	.string "You can see what kinds of Pokémon can\n"
-	.string "be caught, and where they are.$"
+	.string "Mira el Gran Pantano con unos\n"
+	.string "prismáticos.\p"
+	.string "Verás qué Pokémon se pueden atrapar\n"
+	.string "y dónde están.$"

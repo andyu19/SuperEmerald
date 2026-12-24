@@ -8,16 +8,16 @@ Route45_EventScript_Erik::
 	end
 
 Route45_Text_HikerErikAfter::
-    .string "I'll head back to Blackthorn's\n"
-    .string "Ice Path and train some more.$"
+    .string "Volveré a la Ruta Helada de\n"
+    .string "Endrino a entrenar un poco más.$"
 
 Route45_Text_HikerErikBeaten::
-    .string "Oh, I lost that!$"
+    .string "¡Oh, la he perdido!$"
 
 Route45_Text_HikerErikSeen::
-    .string "Be prepared for anything!\p"
-    .string "Let me see if your Pokémon have\n"
-    .string "been raised properly!$"
+    .string "¡Hay que estar listo para todo!\p"
+    .string "¡Déjame ver si has criado bien a\n"
+    .string "tus Pokémon!$"
 
 Route45_EventScript_Ryan::
 	trainerbattle_single TRAINER_RYAN_HNS, Route45_Text_CooltrainermRyanSeen, Route45_Text_CooltrainermRyanBeaten
@@ -25,17 +25,15 @@ Route45_EventScript_Ryan::
 	end
 
 Route45_Text_CooltrainermRyanAfter::
-    .string "I see you're raising your Pokémon\n"
-    .string "with care.\p"
-    .string "The bond you build will save you\n"
-    .string "in tough situations.$"
+    .string "Veo que crías a tus Pokémon con esmero.\p"
+    .string "Ese vínculo te salvará en los\n"
+    .string "momentos difíciles.$"
 
 Route45_Text_CooltrainermRyanBeaten::
-    .string "You've won my respect.$"
+    .string "Te has ganado mi respeto.$"
 
 Route45_Text_CooltrainermRyanSeen::
-    .string "What are your thoughts on\n"
-    .string "raising Pokémon?$"
+    .string "¿Qué opinas de criar Pokémon?$"
 
 Route45_EventScript_Item_Full_Heal::
 	finditem ITEM_FULL_HEAL
@@ -47,18 +45,17 @@ Route45_EventScript_Michael::
 	end
 
 Route45_Text_HikerMichaelAfter::
-    .string "Boy, do I love HP UP! Mmmm, yum!\p"
-    .string "I keep drinking my Pokémon's!\p"
-    .string "I can't help it!$"
+    .string "¡Me encanta el MÁS PS! ¡Mmm, qué rico!\p"
+    .string "¡Siempre me bebo el de mis Pokémon!\p"
+    .string "¡No puedo evitarlo!$"
 
 Route45_Text_HikerMichaelBeaten::
-    .string "My Pokémon weren't spunky enough!$"
+    .string "¡A mis Pokémon les faltó garra!$"
 
 Route45_Text_HikerMichaelSeen::
-    .string "Yo! You're spunky! But you know\n"
-    .string "what?\p"
-    .string "When it comes to sheer\n"
-    .string "spunkiness, I'm the man!$"
+    .string "¡Eh! ¡Tienes garra! ¿Pero sabes qué?\p"
+    .string "¡Si se trata de pura garra,\n"
+    .string "aquí mando yo!$"
 
 Route45_EventScript_Item_Nugget::
 	finditem ITEM_NUGGET
@@ -70,30 +67,30 @@ Route45_EventScript_Kelly::
 	end
 
 Route45_Text_CooltrainerfKellyAfter::
-    .string "I'm not in favor of overly\n"
-    .string "powerful moves.\p"
-    .string "I want to win, but I also don't\n"
-    .string "want to harm Pokémon.$"
+    .string "No soy partidario de los movimientos\n"
+    .string "demasiado potentes.\p"
+    .string "Quiero ganar, pero sin hacer daño\n"
+    .string "a los Pokémon.$"
 
 Route45_Text_CooltrainerfKellyBeaten::
-    .string "Fine. I lost.$"
+    .string "Bien. He perdido.$"
 
 Route45_Text_CooltrainerfKellySeen::
-    .string "What is your battle strategy?\p"
-    .string "It is foolish to use strong moves\n"
-    .string "indiscriminately.$"
+    .string "¿Cuál es tu estrategia de combate?\p"
+    .string "Es absurdo usar movimientos fuertes\n"
+    .string "sin ton ni son.$"
 
 Route45_Text_BlackbeltKenjiSeen::
-    .string "I was training here alone.\p"
-    .string "Behold the fruits of my labor!$"
+    .string "Entrenaba aquí a solas.\p"
+    .string "¡Contempla el fruto de mi esfuerzo!$"
 
 Route45_Text_BlackbeltKenjiBeaten::
-    .string "Waaaargh!$"
+    .string "¡Uaaaargh!$"
 
 Route45_Text_BlackbeltKenjiAfter::
-    .string "This calls for extreme measures.\p"
-    .string "I must take to the hills and train\n"
-    .string "in solitude.$"
+    .string "Esto exige medidas extremas.\p"
+    .string "Debo irme a las montañas y entrenar\n"
+    .string "en soledad.$"
 
 SE_J_Route45_hns_Route45_EventScript_Kenji::
 	trainerbattle_single TRAINER_KENJI_HNS, Route45_Text_BlackbeltKenjiSeen, Route45_Text_BlackbeltKenjiBeaten
@@ -110,17 +107,17 @@ Route45_EventScript_Timothy::
 	end
 
 Route45_Text_HikerTimothyAfter::
-    .string "The best thing to ever happen to\n"
-    .string "me was discovering Pokémon.$"
+    .string "Descubrir a los Pokémon es lo mejor\n"
+    .string "que me ha pasado.$"
 
 Route45_Text_HikerTimothyBeaten::
-    .string "Losses… They're there too!$"
+    .string "Derrotas… ¡También están ahí!$"
 
 Route45_Text_HikerTimothySeen::
-    .string "Why do I climb mountains?\p"
-    .string "Because they're there.\p"
-    .string "Why do I train Pokémon?\p"
-    .string "Because they're there!$"
+    .string "¿Por qué subo montañas?\p"
+    .string "Porque están ahí.\p"
+    .string "¿Por qué entreno Pokémon?\p"
+    .string "¡Porque están ahí!$"
 
 Route45_EventScript_Item_Max_Potion::
 	finditem ITEM_MAX_POTION
@@ -134,9 +131,8 @@ Route45_EventScript_Parry::
 	end
 
 Route45_Text_HikerParryAfter::
-    .string "I'm not much good at thinking,\n"
-    .string "see?\p"
-    .string "So, I just plow ahead with power!$"
+    .string "Lo de pensar no es lo mío, ¿sabes?\p"
+    .string "¡Así que avanzo a base de fuerza!$"
 
 Route45_EventScript_RematchParry::
 	trainerbattle_rematch TRAINER_PARRY_HNS, Route45_Text_ParryRematchIntro, Route45_Text_ParryRematchDefeat
@@ -144,15 +140,14 @@ Route45_EventScript_RematchParry::
 	end
 
 Route45_Text_ParryPostRematch::
-    .string "I'm not much good at thinking,\n"
-    .string "see?\p"
-    .string "So, I just plow ahead with power!$"
+    .string "Lo de pensar no es lo mío, ¿sabes?\p"
+    .string "¡Así que avanzo a base de fuerza!$"
 
 Route45_Text_ParryRematchDefeat::
-    .string "Wahahah! I'm the big loser!$"
+    .string "¡Juajajá! ¡Soy todo un perdedor!$"
 
 Route45_Text_ParryRematchIntro::
-    .string "My Pokémon are power packed!$"
+    .string "¡Mis Pokémon rebosan potencia!$"
 
 Route45_EventScript_RegisterParry::
 	special PlayerFaceTrainerAfterBattle
@@ -163,15 +158,14 @@ Route45_EventScript_RegisterParry::
 	end
 
 Route45_Text_ParryRegister::
-    .string "I'm not much good at thinking,\n"
-    .string "see?\p"
-    .string "So, I just plow ahead with power!$"
+    .string "Lo de pensar no es lo mío, ¿sabes?\p"
+    .string "¡Así que avanzo a base de fuerza!$"
 
 Route45_Text_HikerParryBeaten::
-    .string "Wahahah! I'm the big loser!$"
+    .string "¡Juajajá! ¡Soy todo un perdedor!$"
 
 Route45_Text_HikerParrySeen::
-    .string "My Pokémon are power packed!$"
+    .string "¡Mis Pokémon rebosan potencia!$"
 
 Route45_EventScript_Quentin::
 	trainerbattle_single TRAINER_QUENTIN_HNS, Route45_Text_CamperQuentinSeen, Route45_Text_CamperQuentinBeaten
@@ -179,19 +173,19 @@ Route45_EventScript_Quentin::
 	end
 
 Route45_Text_CamperQuentinAfter::
-    .string "Have you been to the Trainer Hill?\p"
-    .string "I never, ever lose there, but…$"
+    .string "¿Has estado en la Colina Entrenador?\p"
+    .string "Allí nunca, nunca pierdo, pero…$"
 
 Route45_Text_CamperQuentinBeaten::
-    .string "I was tough at the Trainer Hill…$"
+    .string "En la Colina Entrenador era fuerte…$"
 
 Route45_Text_CamperQuentinSeen::
-    .string "I'm really, really tough!$"
+    .string "¡Soy muy, pero que muy fuerte!$"
 
 Route45_EventScript_Sign::
 	msgbox Route45_Text_Sign, MSGBOX_SIGN
 	end
 
 Route45_Text_Sign::
-    .string "Route 45\n"
-    .string "MOUNTAIN RD. AHEAD$"
+    .string "Ruta 45\n"
+    .string "CAMINO DE MONTAÑA$"

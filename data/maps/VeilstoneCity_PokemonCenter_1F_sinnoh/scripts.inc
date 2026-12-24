@@ -16,9 +16,9 @@ VeilstoneCity_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 VeilstoneCity_PokemonCenter_1F_Text_PtNpc1::
-	.string "If you use the hidden move FLY, you'll\n"
-	.string "be instantly whisked to any\p"
-	.string "town you've visited before.$"
+	.string "Si usas el movimiento oculto VUELO,\n"
+	.string "irás al instante a cualquier\p"
+	.string "lugar que hayas visitado.$"
 
 VeilstoneCity_PokemonCenter_1F_EventScript_PtNpc2::
 	lock
@@ -28,9 +28,10 @@ VeilstoneCity_PokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 VeilstoneCity_PokemonCenter_1F_Text_PtNpc2_0::
-	.string "Maylene, the gym leader, is a cute girl.\p"
-	.string "But don't let her looks fool you. Even\n"
-	.string "grown-ups have trouble with her.$"
+	.string "Brega, la Líder del Gimnasio,\n"
+	.string "es una chica encantadora.\p"
+	.string "Pero que no te engañe su aspecto.\n"
+	.string "Hasta los adultos lo pasan mal con ella.$"
 
 SE_VeilstoneCity_PC_OnTransition::
 	setrespawn HEAL_LOCATION_VEILSTONE_CITY_SINNOH

@@ -141,70 +141,64 @@ FiveIsland_ResortGorgeous_House_EventScript_Butler::
 	end
 
 FiveIsland_ResortGorgeous_House_Text_PleaseHearMyWish::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh?\n"
-	.string "Do I know you from somewhere?\p"
-	.string "Oh, but that doesn't matter.\p"
-	.string "I am exquisitely bored.\n"
-	.string "Please, hear my wish.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Oh? ¿Te conozco de algo?\p"
+	.string "Bueno, da igual.\p"
+	.string "Estoy aburridísima.\n"
+	.string "Por favor, escucha mi deseo.$"
 
 FiveIsland_ResortGorgeous_House_Text_WishToSeeMonPlease::
-	.string "I wish to see a Pokémon.\n"
-	.string "A darling {STR_VAR_1}.\p"
-	.string "I want to see one right away.\n"
-	.string "Please, make my wish come true.$"
+	.string "Deseo ver un Pokémon.\n"
+	.string "Un adorable {STR_VAR_1}.\p"
+	.string "Quiero verlo ahora mismo.\n"
+	.string "Por favor, cumple mi deseo.$"
 
 FiveIsland_ResortGorgeous_House_Text_OhImTiredOfWaiting::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, I'm tired of this.\n"
-	.string "I'm tired of waiting for you.\p"
-	.string "I'll forgive you this time, but\n"
-	.string "please don't fail me next time.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, ya me he cansado.\n"
+	.string "Me he hartado de esperarte.\p"
+	.string "Esta vez te perdono, pero no me\n"
+	.string "falles la próxima.$"
 
 FiveIsland_ResortGorgeous_House_Text_MonYouCaughtForMeThankYou::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hello, there.\p"
-	.string "Oh, my gracious. That must be the\n"
-	.string "{STR_VAR_1} you caught for me.\p"
-	.string "Giggle…\n"
-	.string "I see a resemblance to you.\p"
-	.string "Thank you so kindly.\p"
-	.string "… …  … …  … …\n"
-	.string "Is something the matter?\p"
-	.string "You may leave.\p"
-	.string "… …  … …  … …\n"
-	.string "Oh, fine. I understand now.\p"
-	.string "Sebastian!\n"
-	.string "I need you here this instant!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hola.\p"
+	.string "Cielo santo. Ese debe de ser el\n"
+	.string "{STR_VAR_1} que has atrapado para mí.\p"
+	.string "Ji, ji… Se parece a ti.\p"
+	.string "Muchísimas gracias.\p"
+	.string "… … … … … … ¿Pasa algo?\p"
+	.string "Puedes retirarte.\p"
+	.string "… … … … … … Oh, vale. Ya lo entiendo.\p"
+	.string "¡Sebastian! ¡Ven aquí ahora mismo!$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerYesMyLady::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yes, my lady.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mayordomo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sí, señorita.$"
 
 FiveIsland_ResortGorgeous_House_Text_SelphyGiveTokenOfAppreciation::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} See to it that this person\n"
-	.string "is given a token of appreciation.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Encárgate de darle una\n"
+	.string "muestra de gratitud.$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerIShallDoAsYouBid::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I shall do as you bid,\n"
-	.string "my lady.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mayordomo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Como ordene, señorita.$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerPleaseAcceptThisAsHerThanks::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I sincerely thank you for\n"
-	.string "pleasing Lady Selphy.\p"
-	.string "Please accept this as her thanks…$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mayordomo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Le agradezco de corazón que\n"
+	.string "haya complacido a la señorita Selphy.\p"
+	.string "Acepte esto en señal de gratitud…$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerBagAppearsToBeFull::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Bag appears to be\n"
-	.string "unfortunately full.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mayordomo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Por desgracia, parece que\n"
+	.string "su Mochila está llena.$"
 
 FiveIsland_ResortGorgeous_House_Text_OhHowDisappointing::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh…\n"
-	.string "How disappointing.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mayordomo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh…\n"
+	.string "Qué decepción.$"
 
 FiveIsland_ResortGorgeous_House_Text_SelphyWishYouBestOfLuck::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I wish you the best of\n"
-	.string "luck.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Selphy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Te deseo la mejor de las\n"
+	.string "suertes.$"
 
 FiveIsland_ResortGorgeous_House_Text_LadySelphySmileHasBrillianceOfSun::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Butler:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The smile of Lady Selphy\n"
-	.string "has the brilliance of the sun.\p"
-	.string "Please, I beg you to bring joy\n"
-	.string "to Lady Selphy.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mayordomo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} La sonrisa de la señorita\n"
+	.string "Selphy brilla como el sol.\p"
+	.string "Se lo ruego, haga feliz a la señorita\n"
+	.string "Selphy.$"
 

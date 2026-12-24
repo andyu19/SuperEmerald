@@ -7,5 +7,5 @@ TwinleafTown_House2_EventScript_PtNpc1::
 	end
 
 TwinleafTown_House2_Text_PtNpc1::
-	.string "Are you looking for Barry? That boy\n"
-	.string "runs past here a hundred times a day!$"
+	.string "¿Buscas a Israel? ¡Ese chico pasa por\n"
+	.string "aquí corriendo cien veces al día!$"

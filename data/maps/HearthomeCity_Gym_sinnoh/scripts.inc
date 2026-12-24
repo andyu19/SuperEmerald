@@ -8,18 +8,18 @@ HearthomeCity_Gym_EventScript_Donny::
 	end
 
 HearthomeCity_Gym_Text_DonnyPost::
-	.string "Read the plaque by each entrance.\n"
-	.string "It tells you which symbol to trust.$"
+	.string "Lee la placa de cada entrada.\n"
+	.string "Te dice en qué símbolo confiar.$"
 
 HearthomeCity_Gym_Text_DonnyDefeat::
-	.string "Argh! You picked the wrong door,\n"
-	.string "but you still beat me!$"
+	.string "¡Argh! ¡Elegiste la puerta equivocada,\n"
+	.string "pero aun así me has ganado!$"
 
 HearthomeCity_Gym_Text_DonnyIntro::
-	.string "Hey, now! You're not even close to\n"
-	.string "Fantina's room yet.\p"
-	.string "You have to beat me before you can go,\n"
-	.string "you know?$"
+	.string "¡Eh, eh! Ni te acercas todavía a la\n"
+	.string "sala de Fantina.\p"
+	.string "Tienes que vencerme antes de seguir,\n"
+	.string "¿sabes?$"
 
 HearthomeCity_Gym_EventScript_Molly::
 	trainerbattle_single TRAINER_JEFFREY_5_SINNOH, HearthomeCity_Gym_Text_MollyIntro, HearthomeCity_Gym_Text_MollyDefeat
@@ -27,14 +27,15 @@ HearthomeCity_Gym_EventScript_Molly::
 	end
 
 HearthomeCity_Gym_Text_MollyPost::
-	.string "Since you're here, you might as well\n"
-	.string "take on every trainer.$"
+	.string "Ya que estás aquí, lucha contra\n"
+	.string "todos los Entrenadores.$"
 
 HearthomeCity_Gym_Text_MollyDefeat::
-	.string "Uh, whoopsie! That didn't end well!$"
+	.string "¡Ay, uy! ¡Esto no ha acabado bien!$"
 
 HearthomeCity_Gym_Text_MollyIntro::
-	.string "Boo! Did I scare you? This battle will!$"
+	.string "¡Bu! ¿Te he asustado?\n"
+	.string "¡Pues este combate lo hará!$"
 
 HearthomeCity_Gym_EventScript_Mackenzie::
 	trainerbattle_single TRAINER_CAMERON_1_SINNOH, HearthomeCity_Gym_Text_MackenzieIntro, HearthomeCity_Gym_Text_MackenzieDefeat
@@ -42,16 +43,16 @@ HearthomeCity_Gym_EventScript_Mackenzie::
 	end
 
 HearthomeCity_Gym_Text_MackenziePost::
-	.string "I'm going over the reasons why I lost.\n"
-	.string "That way, I'll win next time.$"
+	.string "Estoy repasando por qué he perdido.\n"
+	.string "Así ganaré la próxima vez.$"
 
 HearthomeCity_Gym_Text_MackenzieDefeat::
-	.string "Your strength is dazzling! I have to\n"
-	.string "shield my eyes!$"
+	.string "¡Tu fuerza deslumbra!\n"
+	.string "¡Tengo que taparme los ojos!$"
 
 HearthomeCity_Gym_Text_MackenzieIntro::
-	.string "Eek! That's so bright!\p"
-	.string "Surprise attack!$"
+	.string "¡Ay! ¡Cuánta luz!\p"
+	.string "¡Ataque sorpresa!$"
 
 HearthomeCity_Gym_EventScript_Allen::
 	trainerbattle_single TRAINER_CAMERON_2_SINNOH, HearthomeCity_Gym_Text_AllenIntro, HearthomeCity_Gym_Text_AllenDefeat
@@ -59,18 +60,18 @@ HearthomeCity_Gym_EventScript_Allen::
 	end
 
 HearthomeCity_Gym_Text_AllenPost::
-	.string "I'll remember you and your shifty\n"
-	.string "Pokémon, too. I'm watching you…$"
+	.string "Me acordaré de ti y de tus sospechosos\n"
+	.string "Pokémon. Te estaré vigilando…$"
 
 HearthomeCity_Gym_Text_AllenDefeat::
-	.string "I kinda deserved that, didn't I? I\n"
-	.string "gotta stop mouthing off like that…$"
+	.string "Me lo tenía merecido, ¿verdad? Tengo\n"
+	.string "que dejar de ser tan bocazas…$"
 
 HearthomeCity_Gym_Text_AllenIntro::
-	.string "What, were you just dawdling around\n"
-	.string "hoping I'd notice you for a battle?\p"
-	.string "You know you're going to get whupped\n"
-	.string "here, don't you?$"
+	.string "¿Qué, dabas vueltas esperando a que\n"
+	.string "me fijara en ti para luchar?\p"
+	.string "Sabes que aquí te van a dar una paliza,\n"
+	.string "¿no?$"
 
 HearthomeCity_Gym_EventScript_Chance::
 	trainerbattle_single TRAINER_CAMERON_3_SINNOH, HearthomeCity_Gym_Text_ChanceIntro, HearthomeCity_Gym_Text_ChanceDefeat
@@ -78,18 +79,18 @@ HearthomeCity_Gym_EventScript_Chance::
 	end
 
 HearthomeCity_Gym_Text_ChancePost::
-	.string "Whatever happens in life, it's better\n"
-	.string "to try to enjoy it the best one can.\p"
-	.string "Getting lost between these rooms\n"
-	.string "again and again taught me that.$"
+	.string "Pase lo que pase en la vida, es mejor\n"
+	.string "intentar disfrutarlo al máximo.\p"
+	.string "Eso me enseñó perderme una y otra\n"
+	.string "vez entre estas salas.$"
 
 HearthomeCity_Gym_Text_ChanceDefeat::
-	.string "Let me guess. You are enjoying\n"
-	.string "yourself.$"
+	.string "A ver si adivino.\n"
+	.string "Te lo estás pasando bien.$"
 
 HearthomeCity_Gym_Text_ChanceIntro::
-	.string "Are you lost? Are you enjoying\n"
-	.string "yourself?$"
+	.string "¿No encuentras el camino?\n"
+	.string "¿Te lo pasas bien?$"
 
 HearthomeCity_Gym_EventScript_Catherine::
 	trainerbattle_single TRAINER_CAMERON_4_SINNOH, HearthomeCity_Gym_Text_CatherineIntro, HearthomeCity_Gym_Text_CatherineDefeat
@@ -97,17 +98,16 @@ HearthomeCity_Gym_EventScript_Catherine::
 	end
 
 HearthomeCity_Gym_Text_CatherinePost::
-	.string "I think, sometimes, one has to make\n"
-	.string "mistakes to learn what is right.$"
+	.string "Creo que, a veces, hay que equivocarse\n"
+	.string "para aprender lo que está bien.$"
 
 HearthomeCity_Gym_Text_CatherineDefeat::
-	.string "You're the kind of person who can keep\n"
-	.string "going forward even into the unknown.$"
+	.string "Eres de esas personas que siguen\n"
+	.string "adelante incluso hacia lo desconocido.$"
 
 HearthomeCity_Gym_Text_CatherineIntro::
-	.string "What does it feel like, opening one\n"
-	.string "door after another without knowing\l"
-	.string "where it leads?$"
+	.string "¿Qué se siente al abrir una puerta tras\n"
+	.string "otra sin saber adónde llevan?$"
 
 HearthomeCity_Gym_EventScript_Leader::
 	goto_if_set FLAG_SYS_GAME_CLEAR, HearthomeCity_Gym_EventScript_SNRematch
@@ -118,13 +118,13 @@ HearthomeCity_Gym_EventScript_Leader::
 	end
 
 HearthomeCity_Gym_Text_LeaderPostBattle::
-	.string "Another gym badge…\p"
-	.string "But you must not forget this. There\n"
-	.string "are many other trainers.\p"
-	.string "Strong trainers, too. There are many\n"
-	.string "more in Sinnoh.\p"
-	.string "Have patience! You must become\n"
-	.string "stronger, one at a time.$"
+	.string "Otra Medalla más…\p"
+	.string "Pero no debes olvidar esto.\n"
+	.string "Hay muchos otros Entrenadores.\p"
+	.string "Y fuertes también.\n"
+	.string "En Sinnoh hay muchos más.\p"
+	.string "¡Paciencia! Debes hacerte más fuerte,\n"
+	.string "paso a paso.$"
 
 HearthomeCity_Gym_EventScript_GiveTM::
 	giveitem ITEM_TM65
@@ -135,9 +135,9 @@ HearthomeCity_Gym_EventScript_GiveTM::
 	end
 
 HearthomeCity_Gym_Text_ExplainTM::
-	.string "That TM65… It contains SHADOW CLAW.\p"
-	.string "A very startling move it is. Its hits\n"
-	.string "turn critical often!$"
+	.string "Esa MT65… contiene GARRA UMBRÍA.\p"
+	.string "Es un movimiento muy sorprendente.\n"
+	.string "¡Da golpes críticos a menudo!$"
 
 HearthomeCity_Gym_EventScript_LeaderDefeated::
 	message HearthomeCity_Gym_Text_ReceivedBadge
@@ -154,38 +154,37 @@ HearthomeCity_Gym_EventScript_LeaderDefeated::
 	goto HearthomeCity_Gym_EventScript_GiveTM
 
 HearthomeCity_Gym_Text_ExplainBadge::
-	.string "That badge will let you use the hidden\n"
-	.string "move DEFOG outside of battle.\p"
-	.string "Also, you can make use of this\n"
-	.string "Technical Machine.\p"
-	.string "That is what I think.$"
+	.string "Esa Medalla te deja usar el movimiento\n"
+	.string "oculto DESPEJAR fuera de combate.\p"
+	.string "Y también puedes usar esta Máquina\n"
+	.string "Técnica.\p"
+	.string "Eso es lo que pienso yo.$"
 
 HearthomeCity_Gym_Text_ReceivedBadge::
-	.string "{PLAYER} received the Relic badge from\n"
+	.string "¡{PLAYER} recibió la Medalla Reliquia de\n"
 	.string "Fantina!$"
 
 HearthomeCity_Gym_Text_LeaderDefeat::
-	.string "I am dumbfounded!\p"
-	.string "So very, very strong! You, your\n"
-	.string "Pokémon, so strong!\p"
-	.string "Your power is admirable! I shall honor\n"
-	.string "it with this gym badge!$"
+	.string "¡Estoy anonadada!\p"
+	.string "¡Qué fuerza, qué fuerza!\n"
+	.string "¡Tú, tus Pokémon, qué fuerza!\p"
+	.string "¡Tu poder es admirable!\n"
+	.string "¡Lo honraré con esta Medalla!$"
 
 HearthomeCity_Gym_Text_LeaderIntro::
-	.string "Ohohoho!!\p"
-	.string "Finally, you have arrived!\p"
-	.string "Since I came to this country, always I\n"
-	.string "try to learn new things.\p"
-	.string "They hold contests in this city? I say\n"
-	.string "to myself, enfin, I will excel.\p"
-	.string "That is why I dress this way. C'est une\n"
-	.string "performance!\p"
-	.string "Also, I study Pokémon very much. I have\n"
-	.string "come to be gym leader.\p"
-	.string "And, uh, so it shall be that you\n"
-	.string "challenge me.\p"
-	.string "But I shall win. That is what a gym\n"
-	.string "leader does, non?$"
+	.string "¡¡Jojojojo!!\p"
+	.string "¡Por fin has llegado!\p"
+	.string "Desde que vine a este país, siempre\n"
+	.string "intento aprender cosas nuevas.\p"
+	.string "¿En esta ciudad hay concursos?\n"
+	.string "Me digo, enfin, voy a brillar.\p"
+	.string "Por eso visto así.\n"
+	.string "C’est une performance!\p"
+	.string "También estudio mucho los Pokémon.\n"
+	.string "He llegado a ser Líder de Gimnasio.\p"
+	.string "Y, eh, entonces tú vienes a desafiarme.\p"
+	.string "Pero ganaré yo.\n"
+	.string "Eso es lo que hace una Líder, non?$"
 
 HearthomeCity_Gym_EventScript_SNRematch::
 	lock
@@ -200,14 +199,15 @@ HearthomeCity_Gym_EventScript_SNRematch::
 	end
 
 HearthomeCity_Gym_EventScript_SNRematch_After::
-	.string "That was a great battle! Come back\n"
-	.string "anytime for another match!$"
+	.string "¡Ha sido un gran combate!\n"
+	.string "¡Vuelve cuando quieras la revancha!$"
 
 HearthomeCity_Gym_EventScript_SNRematch_Defeat::
-	.string "Amazing… You really are the CHAMPION!$"
+	.string "Increíble… ¡De verdad ganaste la LIGA!$"
 
 HearthomeCity_Gym_EventScript_SNRematch_Go::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then I won't hold back this time!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Entonces esta vez no\n"
+	.string "me contendré!$"
 
 HearthomeCity_Gym_EventScript_SNRematch_No::
 	msgbox HearthomeCity_Gym_EventScript_SNRematch_NoT, MSGBOX_DEFAULT
@@ -215,14 +215,14 @@ HearthomeCity_Gym_EventScript_SNRematch_No::
 	end
 
 HearthomeCity_Gym_EventScript_SNRematch_NoT::
-	.string "Come back whenever you're ready!$"
+	.string "¡Vuelve cuando quieras!$"
 
 HearthomeCity_Gym_EventScript_SNRematch_Ask::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You became the champion!\n"
-	.string "Welcome back!\p"
-	.string "I've been training even harder since\n"
-	.string "our last battle.\p"
-	.string "Will you battle me again?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Has ganado la Liga!\n"
+	.string "¡Qué bien que hayas vuelto!\p"
+	.string "Desde nuestro último combate he\n"
+	.string "entrenado aún más duro.\p"
+	.string "¿Lucharás otra vez conmigo?$"
 
 HearthomeCity_Gym_EventScript_PtGymGuide::
 	lock
@@ -234,33 +234,32 @@ HearthomeCity_Gym_EventScript_PtGymGuide::
 	end
 
 HearthomeCity_Gym_Text_SNGuideInfo::
-	.string "Let me tell you about this gym!\p"
-	.string "The gym leader is Fantina, the\n"
-	.string "Alluring, Soulful Dancer. She is also a\l"
-	.string "famous contest star.\p"
-	.string "She uses Ghost-type Pokémon like\n"
-	.string "Duskull, Haunter and Mismagius.\p"
-	.string "Ghost types are weak to Ghost and\n"
-	.string "Dark moves, and Normal and Fighting\l"
-	.string "moves can't touch them!\p"
-	.string "To reach Fantina, you must pass\n"
-	.string "three rooms, each with two doors.\p"
-	.string "Each door bears a symbol. Only one\n"
-	.string "of them leads onward.\p"
-	.string "Read the plaque by each room's\n"
-	.string "entrance: It tells you which symbol\l"
-	.string "to choose.\p"
-	.string "A wrong door leads to a side room.\n"
-	.string "Leave it by the door you came in\l"
-	.string "and you're back where you chose!\p"
-	.string "The door in each room's south wall\n"
-	.string "always leads back toward me.$"
+	.string "¡Deja que te hable de este Gimnasio!\p"
+	.string "La Líder es Fantina, la bailarina\n"
+	.string "seductora y llena de alma. También es\l"
+	.string "una famosa estrella de los concursos.\p"
+	.string "Usa Pokémon de tipo Fantasma como\n"
+	.string "Duskull, Haunter y Mismagius.\p"
+	.string "¡El tipo Fantasma es débil contra\n"
+	.string "Fantasma y Siniestro, y los movimientos\l"
+	.string "Normales y de Lucha no le hacen nada!\p"
+	.string "Para llegar hasta Fantina hay que pasar\n"
+	.string "tres salas, cada una con dos puertas.\p"
+	.string "Cada puerta lleva un símbolo.\n"
+	.string "Solo una te hace avanzar.\p"
+	.string "Lee la placa de la entrada de cada sala:\n"
+	.string "te dice qué símbolo elegir.\p"
+	.string "La puerta falsa lleva a una sala lateral.\n"
+	.string "¡Sal por donde entraste y volverás\l"
+	.string "al punto de partida!\p"
+	.string "La puerta de la pared sur de cada sala\n"
+	.string "siempre lleva de vuelta hacia mí.$"
 
 HearthomeCity_Gym_Text_PtGymGuide::
-	.string "Hey, there! How's it going,\n"
-	.string "champion?\p"
-	.string "I'm the gym guide! I help out trainers\n"
-	.string "who come to challenge the gym leader.$"
+	.string "¡Eh, hola! ¿Cómo va todo,\n"
+	.string "leyenda de la Liga?\p"
+	.string "¡Soy el guía del Gimnasio! Ayudo a\n"
+	.string "quienes vienen a desafiar al Líder.$"
 
 HearthomeCity_Gym_EventScript_PtGymGuideAfter::
 	msgbox HearthomeCity_Gym_Text_PtGymGuideAfter, MSGBOX_DEFAULT
@@ -268,13 +267,12 @@ HearthomeCity_Gym_EventScript_PtGymGuideAfter::
 	end
 
 HearthomeCity_Gym_Text_PtGymGuideAfter::
-	.string "Oh! {PLAYER}! You've beaten the gym\n"
-	.string "leader!\p"
-	.string "There seems to be no end to how tough\n"
-	.string "you are getting!\p"
-	.string "At least that's how I see it!\p"
-	.string "…You do realize I say that to\n"
-	.string "everyone, right?$"
+	.string "¡Oh! ¡{PLAYER}!\n"
+	.string "¡Has vencido a la Líder del Gimnasio!\p"
+	.string "¡Parece que tu fuerza no tiene límites!\p"
+	.string "¡Al menos, así lo veo yo!\p"
+	.string "…Sabes que se lo digo a todo el mundo,\n"
+	.string "¿verdad?$"
 
 HearthomeCity_Gym_EventScript_PtGymStatue::
 	lockall
@@ -284,10 +282,10 @@ HearthomeCity_Gym_EventScript_PtGymStatue::
 	end
 
 HearthomeCity_Gym_Text_PtGymStatue::
-	.string "Hearthome City POKéMON GYM\n"
-	.string "Leader: Fantina\p"
-	.string "Certified TRAINERS:\n"
-	.string "Barry, Lucas$"
+	.string "GIMNASIO POKéMON de Ciudad Corazón\n"
+	.string "Líder: Fantina\p"
+	.string "ENTRENADORES certificados:\n"
+	.string "Israel, León$"
 
 HearthomeCity_Gym_EventScript_PtGymStatueWon::
 	msgbox HearthomeCity_Gym_Text_PtGymStatueWon, MSGBOX_DEFAULT
@@ -295,10 +293,10 @@ HearthomeCity_Gym_EventScript_PtGymStatueWon::
 	end
 
 HearthomeCity_Gym_Text_PtGymStatueWon::
-	.string "Hearthome City POKéMON GYM\n"
-	.string "Leader: Fantina\p"
-	.string "Certified TRAINERS:\n"
-	.string "Barry, Lucas, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Ciudad Corazón\n"
+	.string "Líder: Fantina\p"
+	.string "ENTRENADORES certificados: Israel,\n"
+	.string "León, {PLAYER}$"
 
 HearthomeCity_Gym_EventScript_HintRoom1::
 	msgbox HearthomeCity_Gym_Text_HintRoom1, MSGBOX_SIGN
@@ -313,17 +311,17 @@ HearthomeCity_Gym_EventScript_HintRoom3::
 	end
 
 HearthomeCity_Gym_Text_HintRoom1::
-	.string "Two doors, two symbols.\p"
-	.string "Look around this room and seek the\n"
-	.string "symbol that appears only once.$"
+	.string "Dos puertas, dos símbolos.\p"
+	.string "Mira por esta sala y busca el símbolo\n"
+	.string "que solo aparece una vez.$"
 
 HearthomeCity_Gym_Text_HintRoom2::
-	.string "The painting on the north wall\n"
-	.string "knows the way.\p"
-	.string "Choose the door that bears its\n"
-	.string "symbol.$"
+	.string "El cuadro de la pared norte conoce\n"
+	.string "el camino.\p"
+	.string "Elige la puerta que lleva su símbolo.$"
 
 HearthomeCity_Gym_Text_HintRoom3::
-	.string "Candles burn beside the false door.\p"
-	.string "Choose the symbol that no flame\n"
-	.string "lights.$"
+	.string "Unas velas arden junto a la puerta\n"
+	.string "falsa.\p"
+	.string "Elige el símbolo que ninguna llama\n"
+	.string "ilumina.$"

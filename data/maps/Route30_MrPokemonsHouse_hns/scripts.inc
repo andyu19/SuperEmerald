@@ -8,9 +8,8 @@ MrPokemonHouse_EventScript_Coins::
 	end
 
 MrPokemonHouse_Text_StrangeCoins::
-	.string "A whole pile of strange coins!\p"
-	.string "Maybe they're from another\n"
-	.string "country…$"
+	.string "¡Un montón enorme de monedas raras!\p"
+	.string "Quizá sean de otro país…$"
 
 MrPokemonHouse_EventScript_Magazine::
 	lock
@@ -19,6 +18,5 @@ MrPokemonHouse_EventScript_Magazine::
 	end
 
 MrPokemonHouse_Text_ForeignMagazines::
-	.string "It's packed with foreign\n"
-	.string "magazines.\p"
-	.string "Can't even read their titles…$"
+	.string "Está lleno de revistas extranjeras.\p"
+	.string "No se entienden ni los títulos…$"

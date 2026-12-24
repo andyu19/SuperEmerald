@@ -80,45 +80,41 @@ GraniteCave_StevensRoom_Movement_StevenExitSouth:
 	step_end
 
 GraniteCave_StevensRoom_Text_ImStevenLetterForMe:
-	.string "My name is Steven.\p"
-	.string "I'm interested in rare stones,\n"
-	.string "so I travel here and there.\p"
-	.string "Oh?\n"
-	.string "A LETTER for me?$"
+	.string "Me llamo Máximo.\p"
+	.string "Me interesan las piedras raras,\n"
+	.string "así que viajo de aquí para allá.\p"
+	.string "¿Oh? ¿Una CARTA para mí?$"
 
 GraniteCave_StevensRoom_Text_ThankYouTakeThis:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Okay, thank you.\p"
-	.string "You went through all this trouble to\n"
-	.string "deliver that. I need to thank you.\p"
-	.string "Let me see…\n"
-	.string "I'll give you this TM.\p"
-	.string "It contains my favorite move,\n"
-	.string "STEEL WING.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vale, gracias.\p"
+	.string "Te has tomado muchas molestias para\n"
+	.string "entregármela. Tengo que agradecértelo.\p"
+	.string "Veamos… Te daré esta MT.\p"
+	.string "Contiene mi movimiento favorito,\n"
+	.string "ALA DE ACERO.$"
 
 GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Pokémon appear quite\n"
-	.string "capable.\p"
-	.string "If you keep training, you could even\n"
-	.string "become the champion of the Pokémon\l"
-	.string "LEAGUE one day. That's what I think.\p"
-	.string "I know, since we've gotten to know each\n"
-	.string "other, let's register one another in\l"
-	.string "our PokéNavs.\p"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tus Pokémon parecen\n"
+	.string "bastante capaces.\p"
+	.string "Si sigues entrenando, quizá algún día\n"
+	.string "llegues a la cima de la LIGA Pokémon.\l"
+	.string "Eso creo.\p"
+	.string "Ya sé, ahora que nos conocemos,\n"
+	.string "registrémonos en nuestros PokéNav.\p"
 	.string "… … … … … …$"
 
 GraniteCave_StevensRoom_Text_RegisteredSteven:
-	.string "Registered Steven\n"
-	.string "in the PokéNav.$"
+	.string "Has registrado a Máximo en el PokéNav.$"
 
 GraniteCave_StevensRoom_Text_IveGotToHurryAlong:
-	.string "One more thing. I found some odd\n"
-	.string "stone fragments deep in this cave.\p"
-	.string "I think they fell from the sky.\n"
-	.string "There may be more all over Hoenn.\p"
-	.string "I'd like to find out what they are.\n"
-	.string "Well, I'd better get going.$"
+	.string "Una cosa más.\n"
+	.string "Encontré unos fragmentos de piedra\l"
+	.string "extraños en el fondo de esta cueva.\p"
+	.string "Creo que cayeron del cielo.\n"
+	.string "Puede que haya más por todo Hoenn.\p"
+	.string "Me gustaría averiguar qué son.\n"
+	.string "Bueno, tengo que irme.$"
 
 GraniteCave_StevensRoom_Text_OhBagIsFull:
-	.string "Oh, your Bag is full…\n"
-	.string "That's too bad, then.$"
+	.string "Oh, tu Mochila está llena… Qué pena.$"
 

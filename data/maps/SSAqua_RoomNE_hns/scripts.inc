@@ -8,15 +8,15 @@ SSAqua_RoomNE_EventScript_Noland::
 	end
 
 SSAqua_RoomNE_Text_HikerNolandAfterBattle::
-    .string "I wonder if there are any\n"
-    .string "mountains worth climbing in Kanto?$"
+    .string "¿Habrá en Kanto montañas que\n"
+    .string "merezca la pena subir?$"
 
 SSAqua_RoomNE_Text_HikerNolandBeaten::
-    .string "That's too much to handle!$"
+    .string "¡Eso es demasiado para mí!$"
 
 SSAqua_RoomNE_Text_HikerNolandSeen::
-    .string "Are you alone?\n"
-    .string "Then let's battle!$"
+    .string "¿No te acompaña nadie?\n"
+    .string "¡Pues luchemos!$"
 
 SSAqua_RoomNE_EventScript_Ethan::
 	trainerbattle_single TRAINER_ETHAN_HNS, SSAqua_RoomNE_Text_PokemaniacEthanSeen, SSAqua_RoomNE_Text_PokemaniacEthanBeaten
@@ -24,15 +24,13 @@ SSAqua_RoomNE_EventScript_Ethan::
 	end
 
 SSAqua_RoomNE_Text_PokemaniacEthanAfterBattle::
-    .string "LILY's nice, but\n"
-    .string "Mary's the best!\n"
-    .string "I want to check\n"
-    .string "out Johto's radio\n"
-    .string "programs!$"
+    .string "LILY está bien, ¡pero Mary es la mejor!\n"
+    .string "¡Quiero oír los programas de radio\l"
+    .string "de Johto!$"
 
 SSAqua_RoomNE_Text_PokemaniacEthanBeaten::
-    .string "Gyaaaah!$"
+    .string "¡Yaaaaah!$"
 
 SSAqua_RoomNE_Text_PokemaniacEthanSeen::
-    .string "Do you know LILY?\n"
-    .string "She's a hot DJ in Kanto.$"
+    .string "¿Conoces a LILY?\n"
+    .string "Es una DJ de moda en Kanto.$"

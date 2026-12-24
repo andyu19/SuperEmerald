@@ -7,19 +7,16 @@ SandgemTown_House1_EventScript_PtNpc1::
 	end
 
 SandgemTown_House1_Text_PtNpc1::
-	.string "Pokémon grow steadily stronger from\n"
-	.string "battling against other Pokémon.\p"
-	.string "At first, you should take it easy,\n"
-	.string "though.\p"
-	.string "Heal your Pokémon regularly at\n"
-	.string "Pokémon Centers while you're leveling\l"
-	.string "them up.$"
+	.string "Los Pokémon se fortalecen poco a\n"
+	.string "poco luchando contra otros.\p"
+	.string "Pero al principio tómatelo con calma.\p"
+	.string "Mientras suben de nivel, cúralos a\n"
+	.string "menudo en los Centros Pokémon.$"
 
 SandgemTown_House1_EventScript_PtNpc2::
 	msgbox SandgemTown_House1_Text_PtNpc2, MSGBOX_NPC
 	end
 
 SandgemTown_House1_Text_PtNpc2::
-	.string "A good trainer is one that takes care\n"
-	.string "not to let their Pokémon faint from\l"
-	.string "losing HP.$"
+	.string "Un buen Entrenador procura que sus\n"
+	.string "Pokémon no se debiliten por perder PS.$"

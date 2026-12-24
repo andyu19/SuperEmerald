@@ -69,41 +69,38 @@ IndigoPlateau_PokemonCenter_1F_EventScript_Nurse::
 	end
 
 IndigoPlateau_PokemonCenter_1F_Text_GymGuyAdvice::
-	.string "Yo!\n"
-	.string "Hey there, champion!\p"
-	.string "At the Pokémon League, you will\n"
-	.string "face the Elite Four all in a row.\p"
-	.string "If you lose, you have to start all\n"
-	.string "over again!\p"
-	.string "This is it!\n"
-	.string "Go for it!$"
+	.string "¡Eh! ¡Hola, futura leyenda!\p"
+	.string "En la Liga Pokémon te enfrentarás al\n"
+	.string "Alto Mando, uno tras otro.\p"
+	.string "¡Si pierdes, tendrás que volver\n"
+	.string "a empezar!\p"
+	.string "¡Ha llegado la hora! ¡A por ellos!$"
 
 IndigoPlateau_PokemonCenter_1F_Text_FaceEliteFourGoodLuck::
-	.string "From here on, you face the\n"
-	.string "Elite Four one by one.\p"
-	.string "If you win, a door opens to the\n"
-	.string "next trainer. Good luck!$"
+	.string "A partir de aquí te enfrentas al\n"
+	.string "Alto Mando, uno por uno.\p"
+	.string "Si ganas, se abrirá la puerta al\n"
+	.string "siguiente. ¡Buena suerte!$"
 
 IndigoPlateau_PokemonCenter_1F_Text_LoreleiIsAbsentClosedForTimeBeing::
-	.string "I am so sorry, but you've wasted\n"
-	.string "your time coming here.\p"
-	.string "Lorelei of the Elite Four is\n"
-	.string "absent, you see.\p"
-	.string "As a result, the Pokémon League is\n"
-	.string "closed for the time being.$"
+	.string "Lo siento mucho, pero has venido\n"
+	.string "para nada.\p"
+	.string "Lorelei, del Alto Mando, no está.\p"
+	.string "Por eso la Liga Pokémon está\n"
+	.string "cerrada por ahora.$"
 
 IndigoPlateau_PokemonCenter_1F_Text_AgathaWhuppedUs::
-	.string "Karen's DARK-type Pokémon are\n"
-	.string "horrifically tough.\p"
-	.string "I took my PSYCHIC-type Pokémon\n"
-	.string "and raised them to the max.\p"
-	.string "But against DARK-type Pokémon,\n"
-	.string "they couldn't do a thing!$"
+	.string "Los Pokémon de tipo SINIESTRO de\n"
+	.string "Karen son fortísimos.\p"
+	.string "Crié a mis Pokémon de tipo PSÍQUICO\n"
+	.string "al máximo.\p"
+	.string "¡Pero contra los de tipo SINIESTRO\n"
+	.string "no pudieron hacer nada!$"
 
 IndigoPlateau_PokemonCenter_1F_Text_LancesCousinGymLeaderFarAway::
-	.string "Maybe being a DRAGON master is in\n"
-	.string "the blood.\p"
-	.string "From what I've heard, Lance has\n"
-	.string "a cousin, Clair, who's the gym\l"
-	.string "leader of Blackthorn City.$"
+	.string "Quizá ser maestro DRAGÓN se lleve\n"
+	.string "en la sangre.\p"
+	.string "He oído que Lance tiene una prima,\n"
+	.string "Débora, que es la Líder del Gimnasio\l"
+	.string "de Ciudad Endrino.$"
 

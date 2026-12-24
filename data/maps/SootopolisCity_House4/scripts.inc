@@ -20,20 +20,19 @@ SootopolisCity_House4_EventScript_Azumarill::
 	end
 
 SootopolisCity_House4_Text_AncientTreasuresWaitingInSea:
-	.string "Listen up, and I'll tell you something\n"
-	.string "good.\p"
-	.string "There's supposed to be an ancient\n"
-	.string "ruin in the sea around here.\p"
-	.string "There could be treasures just waiting\n"
-	.string "to be discovered down there.$"
+	.string "Escucha, que te voy a contar algo\n"
+	.string "interesante.\p"
+	.string "Se supone que por aquí hay unas\n"
+	.string "ruinas antiguas en el mar.\p"
+	.string "Puede que ahí abajo haya tesoros\n"
+	.string "esperando a que alguien los descubra.$"
 
 SootopolisCity_House4_Text_StrollUnderwaterWithPokemon:
-	.string "Ancient treasures…\p"
-	.string "It would be nice if they existed, but\n"
-	.string "even if they didn't, it would be so\l"
-	.string "beautiful to take an underwater\l"
-	.string "stroll with my Pokémon.$"
+	.string "Tesoros antiguos…\p"
+	.string "Estaría bien que existieran, pero,\n"
+	.string "aunque no existan, sería precioso dar\l"
+	.string "un paseo bajo el agua con mis Pokémon.$"
 
 SootopolisCity_House4_Text_Azumarill:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Azumarill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Marurii.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Azumarill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Maruriii.$"
 

@@ -38,22 +38,23 @@ BattleFrontier_PokemonCenter_1F_EventScript_Skitty::
 	end
 
 BattleFrontier_PokemonCenter_1F_Text_NeverSeenPokemon:
-	.string "There was someone here using a \n"
-	.string "Pokémon I've never seen before.\p"
-	.string "I never learned about it at\n"
-	.string "trainer's SCHOOL at least.\p"
-	.string "I wonder where you can catch Pokémon\n"
-	.string "like that.$"
+	.string "Aquí había alguien usando un Pokémon\n"
+	.string "que no había visto nunca.\p"
+	.string "Al menos, no lo estudié en la ESCUELA\n"
+	.string "de Entrenadores.\p"
+	.string "Me pregunto dónde se pueden atrapar\n"
+	.string "Pokémon así.$"
 
 BattleFrontier_PokemonCenter_1F_Text_NextStopBattleArena:
-	.string "Okay! Next stop, the Battle Arena!\n"
-	.string "I'd better get the right Pokémon from\l"
-	.string "the PC Storage System.$"
+	.string "¡Vale! ¡Próxima parada: el Dojo Batalla!\n"
+	.string "Más me vale sacar los Pokémon\l"
+	.string "adecuados del Sistema de\l"
+	.string "Almacenamiento del PC.$"
 
 BattleFrontier_PokemonCenter_1F_Text_GoingThroughEveryChallenge:
-	.string "Giggle… I'm going to go through every\n"
-	.string "challenge with just this baby!$"
+	.string "Jiji… ¡Voy a superar todos los desafíos\n"
+	.string "solo con este pequeñín!$"
 
 BattleFrontier_PokemonCenter_1F_Text_Skitty:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Skitty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mya myaaah!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Skitty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Mya myaaah!$"
 

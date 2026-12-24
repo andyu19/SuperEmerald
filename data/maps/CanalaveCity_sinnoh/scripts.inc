@@ -10,9 +10,9 @@ CanalaveCity_EventScript_PtNpc1::
 	end
 
 CanalaveCity_Text_PtNpc1::
-	.string "What's up? Your clothes look damp.\p"
-	.string "Maybe you took the boat to Iron\n"
-	.string "ISLAND to get a Hidden Machine, right?$"
+	.string "¿Qué pasa? Llevas la ropa húmeda.\p"
+	.string "Quizá fuiste en barco a ISLA Hierro a\n"
+	.string "por una Máquina Oculta, ¿no?$"
 
 CanalaveCity_EventScript_PtNpc1_SNVar0::
 	msgbox CanalaveCity_EventScript_PtNpc1_Text_SNVar0, MSGBOX_DEFAULT
@@ -20,8 +20,9 @@ CanalaveCity_EventScript_PtNpc1_SNVar0::
 	end
 
 CanalaveCity_EventScript_PtNpc1_Text_SNVar0::
-	.string "The tremor earlier was no quake. It\n"
-	.string "seems it was a mysterious explosion!$"
+	.string "El temblor de antes no fue un\n"
+	.string "terremoto. ¡Parece que fue una\l"
+	.string "misteriosa explosión!$"
 
 CanalaveCity_EventScript_SNExplodedEnd::
 	return
@@ -43,8 +44,9 @@ CanalaveCity_EventScript_PtNpc2::
 	end
 
 CanalaveCity_Text_PtNpc2::
-	.string "My Psyduck is very close to me. That\n"
-	.string "makes its RETURN move powerful!$"
+	.string "Mi Psyduck y yo estamos muy unidos.\n"
+	.string "¡Por eso su RETRIBUCIÓN es tan\l"
+	.string "potente!$"
 
 CanalaveCity_EventScript_PtNpc2_SNVar0::
 	msgbox CanalaveCity_EventScript_PtNpc2_Text_SNVar0, MSGBOX_DEFAULT
@@ -52,8 +54,8 @@ CanalaveCity_EventScript_PtNpc2_SNVar0::
 	end
 
 CanalaveCity_EventScript_PtNpc2_Text_SNVar0::
-	.string "E-even PS-PSYDUCK's FUTURE SIGHT\n"
-	.string "couldn't foretell that tremor!$"
+	.string "¡N-ni la PREMONICIÓN de PS-PSYDUCK\n"
+	.string "pudo predecir ese temblor!$"
 
 CanalaveCity_EventScript_PtNpc3_Base::
 	msgbox CanalaveCity_Text_PtNpc3, MSGBOX_DEFAULT
@@ -75,16 +77,16 @@ CanalaveCity_EventScript_PtNpc3_SNVar1::
 	end
 
 CanalaveCity_EventScript_PtNpc3_Text_SNVar1::
-	.string "There's a really impatient-looking boy\n"
-	.string "hanging out in front of the library.\p"
-	.string "He's so jittery, just seeing him makes\n"
-	.string "me feel twitchy.$"
+	.string "Hay un chico con cara de impaciente\n"
+	.string "delante de la biblioteca.\p"
+	.string "Está tan nervioso que solo de verlo\n"
+	.string "me entra la inquietud.$"
 
 CanalaveCity_Text_PtNpc3::
-	.string "Welcome to Canalave City, the Canal\n"
-	.string "City!\p"
-	.string "In the old days, this port used to be a\n"
-	.string "hub of cargo transportation.$"
+	.string "¡Esta es Ciudad Canal, la ciudad\n"
+	.string "de los canales!\p"
+	.string "Antiguamente este puerto era un centro\n"
+	.string "de transporte de mercancías.$"
 
 CanalaveCity_EventScript_PtNpc3_SNVar0::
 	msgbox CanalaveCity_EventScript_PtNpc3_Text_SNVar0, MSGBOX_DEFAULT
@@ -92,8 +94,8 @@ CanalaveCity_EventScript_PtNpc3_SNVar0::
 	end
 
 CanalaveCity_EventScript_PtNpc3_Text_SNVar0::
-	.string "What was that tremor? I thought Mt.\n"
-	.string "CORONET erupted!$"
+	.string "¿Qué fue ese temblor? ¡Creía que el\n"
+	.string "Monte CORONA había estallado!$"
 
 CanalaveCity_EventScript_PtNpc4::
 	lock
@@ -105,9 +107,9 @@ CanalaveCity_EventScript_PtNpc4::
 	end
 
 CanalaveCity_Text_PtNpc4::
-	.string "I'm going to study at the library.\p"
-	.string "I've taken an interest in the subject\n"
-	.string "of time and space.$"
+	.string "Voy a estudiar a la biblioteca.\p"
+	.string "Me interesa el tema del tiempo y\n"
+	.string "el espacio.$"
 
 CanalaveCity_EventScript_PtNpc4_SNVar0::
 	msgbox CanalaveCity_EventScript_PtNpc4_Text_SNVar0, MSGBOX_DEFAULT
@@ -115,12 +117,12 @@ CanalaveCity_EventScript_PtNpc4_SNVar0::
 	end
 
 CanalaveCity_EventScript_PtNpc4_Text_SNVar0::
-	.string "Hey, hey! Old dude and kids! Did you\n"
-	.string "hear?!\p"
-	.string "They're saying there was a huge\n"
-	.string "explosion at Lake Valor!\p"
-	.string "But, I hear everything's fine now. I\n"
-	.string "guess it was just a lot of noise.$"
+	.string "¡Eh, eh! ¡Escuchen todos!\n"
+	.string "¿¡Se han enterado!?\p"
+	.string "¡Dicen que hubo una explosión enorme\n"
+	.string "en el Lago Valor!\p"
+	.string "Pero parece que ya está todo bien.\n"
+	.string "Supongo que solo fue mucho ruido.$"
 
 CanalaveCity_EventScript_PtNpc5::
 	lock
@@ -132,10 +134,10 @@ CanalaveCity_EventScript_PtNpc5::
 	end
 
 CanalaveCity_Text_PtNpc5::
-	.string "The gym leader and trainers of this\n"
-	.string "gym often go out to Iron Island.\p"
-	.string "They not only train their Pokémon, but\n"
-	.string "they work out as well.$"
+	.string "El Líder y los Entrenadores de este\n"
+	.string "Gimnasio van a menudo a Isla Hierro.\p"
+	.string "No solo entrenan a sus Pokémon,\n"
+	.string "también hacen ejercicio.$"
 
 CanalaveCity_EventScript_PtNpc5_SNVar0::
 	msgbox CanalaveCity_EventScript_PtNpc5_Text_SNVar0, MSGBOX_DEFAULT
@@ -143,8 +145,8 @@ CanalaveCity_EventScript_PtNpc5_SNVar0::
 	end
 
 CanalaveCity_EventScript_PtNpc5_Text_SNVar0::
-	.string "I'm flabbergasted! What could explode\n"
-	.string "at Lake Valor?$"
+	.string "¡Me he quedado de piedra!\n"
+	.string "¿Qué pudo explotar en el Lago Valor?$"
 
 CanalaveCity_EventScript_SailorEldritch::
 	lock
@@ -179,14 +181,13 @@ CanalaveCity_EventScript_SNEldritchMenu::
 	goto CanalaveCity_EventScript_SailorMenu
 
 CanalaveCity_Text_DestNewmoon::
-	.string "Newmoon Island$"
+	.string "Isla Novilunio$"
 
 CanalaveCity_Text_DestFullmoon::
-	.string "Fullmoon Island$"
+	.string "Isla Plenilunio$"
 
 CanalaveCity_Text_TellWheneverSetSail::
-	.string "You just tell me whenever you need to\n"
-	.string "set sail!$"
+	.string "¡Tú avísame cuando quieras zarpar!$"
 
 CanalaveCity_EventScript_SailNewmoon::
 	msgbox CanalaveCity_Text_SailorAllAboard, MSGBOX_DEFAULT
@@ -197,7 +198,7 @@ CanalaveCity_EventScript_SailNewmoon::
 	end
 
 CanalaveCity_Text_SailorAllAboard::
-	.string "All right! All aboard!$"
+	.string "¡Muy bien! ¡Todos a bordo!$"
 
 CanalaveCity_EventScript_SailFullmoon::
 	msgbox CanalaveCity_Text_SailorAllAboard, MSGBOX_DEFAULT
@@ -216,34 +217,34 @@ CanalaveCity_EventScript_SailIronIsland::
 	end
 
 CanalaveCity_Text_DestCancel::
-	.string "CANCEL$"
+	.string "SALIR$"
 
 CanalaveCity_Text_DestIronIsland::
-	.string "Iron Island$"
+	.string "Isla Hierro$"
 
 CanalaveCity_Text_DoYouWannaSetSail::
-	.string "Ahoy! I'm Eldritch, a sailor. Do you\n"
-	.string "wanna set sail?$"
+	.string "¡Ah del barco! Soy Eldritch, un marinero.\n"
+	.string "¿Quieres zarpar?$"
 
 CanalaveCity_Text_SNCountingOnYou::
-	.string "We're both counting on you!\p"
-	.string "Only you can awaken my son from his\n"
-	.string "awful nightmare…\p"
-	.string "Please, I need the Lunar Wing from\n"
-	.string "Fullmoon Island to awaken him!\p"
-	.string "I went, but I failed to find it…$"
+	.string "¡Contamos contigo!\p"
+	.string "Solo tú puedes despertar a mi hijo\n"
+	.string "de esa horrible pesadilla…\p"
+	.string "¡Por favor, necesito la Pluma Lunar de\n"
+	.string "Isla Plenilunio para despertarlo!\p"
+	.string "Yo fui, pero no la encontré…$"
 
 CanalaveCity_Text_SNGoingToFullmoon::
-	.string "You… You're going to Fullmoon Island\n"
-	.string "for us?$"
+	.string "¿Vas… vas a ir a Isla Plenilunio\n"
+	.string "por nosotros?$"
 
 CanalaveCity_EventScript_SNEldritchTakeWing::
 	msgbox CanalaveCity_Text_SNTakeLunarWing, MSGBOX_DEFAULT
 	goto CanalaveCity_EventScript_SNEldritchMenu
 
 CanalaveCity_Text_SNTakeLunarWing::
-	.string "That Lunar Wing… Please! Take it to my\n"
-	.string "son…$"
+	.string "Esa Pluma Lunar… ¡Por favor!\n"
+	.string "Llévasela a mi hijo…$"
 
 CanalaveCity_EventScript_SNEldritchWoke::
 	goto_if_set FLAG_SN_ELDRITCH_THANKED, CanalaveCity_EventScript_SNEldritchMenu
@@ -252,10 +253,10 @@ CanalaveCity_EventScript_SNEldritchWoke::
 	goto CanalaveCity_EventScript_SNEldritchMenu
 
 CanalaveCity_Text_SNComeSailWithMe::
-	.string "Seeing my boy back to normal makes me\n"
-	.string "feel great!\p"
-	.string "I've regained my spirit as a sailor!\n"
-	.string "Come sail with me later!$"
+	.string "¡Ver a mi hijo como siempre me hace\n"
+	.string "muy feliz!\p"
+	.string "¡He recuperado mi espíritu marinero!\n"
+	.string "¡Ven a navegar conmigo cuando quieras!$"
 
 CanalaveCity_EventScript_PtNpc6::
 	lock
@@ -269,57 +270,58 @@ CanalaveCity_EventScript_PtNpc6_NPCEnd::
 	end
 
 CanalaveCity_Text_PtNpc6_0::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gua?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Gua?$"
 
 CanalaveCity_EventScript_PtNpc6_PsyduckCryGuaagwa::
 	msgbox CanalaveCity_Text_PtNpc6_1, MSGBOX_DEFAULT
 	goto CanalaveCity_EventScript_PtNpc6_NPCEnd
 
 CanalaveCity_Text_PtNpc6_1::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gua! Gua! Gwa? Guaa!\n"
-	.string "Guuagwa?!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gua! ¡Gua! ¿Gua? ¡Guaa!\n"
+	.string "¿¡Guuagua!?$"
 
 CanalaveCity_EventScript_PtSign1::
 	msgbox CanalaveCity_Text_PtSign1, MSGBOX_SIGN
 	end
 
 CanalaveCity_Text_PtSign1::
-	.string "Canalave Library$"
+	.string "Biblioteca de Canal$"
 
 CanalaveCity_EventScript_PtSign2::
 	msgbox CanalaveCity_Text_PtSign2, MSGBOX_SIGN
 	end
 
 CanalaveCity_Text_PtSign2::
-	.string "Canalave City POKéMON GYM LEADER:\n"
-	.string "Byron The Man with the Steel Body!$"
+	.string "GIMNASIO POKéMON de Ciudad Canal\n"
+	.string "LÍDER: Acerón ¡El hombre de cuerpo\l"
+	.string "de acero!$"
 
 CanalaveCity_EventScript_PtSign3::
 	msgbox CanalaveCity_Text_PtSign3, MSGBOX_SIGN
 	end
 
 CanalaveCity_Text_PtSign3::
-	.string "Canalave Dock$"
+	.string "Muelle de Canal$"
 
 CanalaveCity_EventScript_PtSign4::
 	msgbox CanalaveCity_Text_PtSign4, MSGBOX_SIGN
 	end
 
 CanalaveCity_Text_PtSign4::
-	.string "Canalave City Cargo Port$"
+	.string "Puerto de carga de Ciudad Canal$"
 
 CanalaveCity_EventScript_PtSign5::
 	msgbox CanalaveCity_Text_PtSign5, MSGBOX_SIGN
 	end
 
 CanalaveCity_Text_PtSign5::
-	.string "Sailor ELDRITCH's House$"
+	.string "Casa del marinero ELDRITCH$"
 
 CanalaveCity_EventScript_PtSign6::
 	msgbox CanalaveCity_Text_PtSign6, MSGBOX_SIGN
 	end
 
 CanalaveCity_Text_PtSign6::
-	.string "Harbor Inn A ROOST for Restless\n"
-	.string "Sailors “Enjoy sweet dreams in our\l"
-	.string "sumptuous beds!”$"
+	.string "Posada del Puerto UN REFUGIO para\n"
+	.string "marineros inquietos “¡Dulces sueños\l"
+	.string "en nuestras suntuosas camas!”$"

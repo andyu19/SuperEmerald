@@ -7,32 +7,32 @@ JubilifeCity_PoketchCompany_F1_EventScript_PtNpc1::
 	end
 
 JubilifeCity_PoketchCompany_F1_Text_PtNpc1::
-	.string "We build and test new PokéNav apps\n"
-	.string "here every day.$"
+	.string "Aquí creamos y probamos cada día\n"
+	.string "nuevas aplicaciones del PokéNav.$"
 
 JubilifeCity_PoketchCompany_F1_EventScript_PtNpc2::
 	msgbox JubilifeCity_PoketchCompany_F1_Text_PtNpc2, MSGBOX_NPC
 	end
 
 JubilifeCity_PoketchCompany_F1_Text_PtNpc2::
-	.string "Welcome to the PokéNav COMPANY!\n"
-	.string "Our president is upstairs.$"
+	.string "¡Esta es la COMPAÑÍA PokéNav!\n"
+	.string "Nuestro presidente está arriba.$"
 
 JubilifeCity_PoketchCompany_F1_EventScript_PtNpc3::
 	msgbox JubilifeCity_PoketchCompany_F1_Text_PtNpc3, MSGBOX_NPC
 	end
 
 JubilifeCity_PoketchCompany_F1_Text_PtNpc3::
-	.string "Hey, do you watch TV? “PokéNav\n"
-	.string "Detective” is a great show.\p"
-	.string "Seeing that program compels me to use\n"
-	.string "my PokéNav more!$"
+	.string "Eh, ¿ves la tele? “Detective PokéNav”\n"
+	.string "es un programa genial.\p"
+	.string "¡Cada vez que lo veo me dan ganas\n"
+	.string "de usar más mi PokéNav!$"
 
 JubilifeCity_PoketchCompany_F1_EventScript_SNPtRECEPTIONIST::
 	msgbox JubilifeCity_PoketchCompany_F1_EventScript_SNPtRECEPTIONIST_Text, MSGBOX_NPC
 	end
 
 JubilifeCity_PoketchCompany_F1_EventScript_SNPtRECEPTIONIST_Text::
-	.string "Welcome to the PokéNav Company.\p"
-	.string "We're actually a family-run business,\n"
-	.string "so we're not very impressive.$"
+	.string "Esta es la Compañía PokéNav.\p"
+	.string "En realidad es un negocio familiar,\n"
+	.string "así que no impresiona mucho.$"

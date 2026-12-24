@@ -16,10 +16,10 @@ EcruteakCity_PokemonCenter_EventScript_Nerd::
 	end
 
 EcruteakCity_PokemonCenter1F_Text_GymGuide::
-	.string "My radio keeps picking up a strange\n"
-	.string "signal near the Lake of Rage.\p"
-	.string "It sounds like someone giving\n"
-	.string "orders… Creepy!$"
+	.string "Mi radio capta una señal extraña\n"
+	.string "cerca del Lago de la Furia.\p"
+	.string "Parece alguien dando órdenes…\n"
+	.string "¡Qué mal rollo!$"
 
 EcruteakCity_PokemonCenter_EventScript_Hiker::
 	lock
@@ -30,10 +30,8 @@ EcruteakCity_PokemonCenter_EventScript_Hiker::
 	end
 
 EcruteakCity_PokemonCenter1F_Text_PokefanM::
-	.string "The way the Kimono Girls dance is\n"
-	.string "marvelous.\p"
-	.string "Just like the way they use their\n"
-	.string "Pokémon.$"
+	.string "Las Chicas Kimono bailan de maravilla.\p"
+	.string "Igual que manejan a sus Pokémon.$"
 
 EcruteakCity_PokemonCenter_EventScript_Woman::
 	lock
@@ -44,9 +42,9 @@ EcruteakCity_PokemonCenter_EventScript_Woman::
 	end
 
 EcruteakCity_PokemonCenter1F_Text_CooltrainerF::
-	.string "Morty, the gym leader, is soooo\n"
-	.string "cool.\p"
-	.string "His Pokémon are really tough too.$"
+	.string "Morti, el Líder del Gimnasio,\n"
+	.string "mola muuucho.\p"
+	.string "Sus Pokémon también son muy duros.$"
 
 SE_EcruteakPC_RadioCalm_Script::
 	msgbox SE_EcruteakPC_RadioCalm_Text, MSGBOX_DEFAULT
@@ -55,6 +53,6 @@ SE_EcruteakPC_RadioCalm_Script::
 	end
 
 SE_EcruteakPC_RadioCalm_Text::
-	.string "My radio used to pick up a strange\n"
-	.string "signal near the Lake of Rage.\p"
-	.string "These days all I hear is music.$"
+	.string "Antes mi radio captaba una señal\n"
+	.string "extraña cerca del Lago de la Furia.\p"
+	.string "Ahora solo oigo música.$"

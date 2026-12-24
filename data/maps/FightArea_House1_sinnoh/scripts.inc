@@ -10,12 +10,12 @@ FightArea_House1_EventScript_PtNpc1::
 	end
 
 FightArea_House1_Text_PtNpc1_0::
-	.string "Even from here, we could see the peak\n"
-	.string "of Mt. Coronet.\p"
-	.string "Most people didn't notice what\n"
-	.string "happened up there, but I did.\p"
-	.string "But I don't know what took place\n"
-	.string "exactly, or anything like that.$"
+	.string "Hasta desde aquí se veía la cima\n"
+	.string "del Monte Corona.\p"
+	.string "Casi nadie se dio cuenta de lo que\n"
+	.string "pasó allí arriba, pero yo sí.\p"
+	.string "Eso sí, no sé qué ocurrió exactamente\n"
+	.string "ni nada de eso.$"
 
 FightArea_House1_EventScript_PtNpc2::
 	lock
@@ -25,8 +25,8 @@ FightArea_House1_EventScript_PtNpc2::
 	end
 
 FightArea_House1_Text_PtNpc2_0::
-	.string "Everyone's fanatical about battling\n"
-	.string "here.$"
+	.string "Aquí todo el mundo es un fanático\n"
+	.string "de los combates.$"
 
 FightArea_House1_EventScript_PtNpc3::
 	lock
@@ -36,10 +36,9 @@ FightArea_House1_EventScript_PtNpc3::
 	end
 
 FightArea_House1_Text_PtNpc3_0::
-	.string "People are people, and I'm me. I don't\n"
-	.string "like to be compared.\p"
-	.string "But comparing with other people\n"
-	.string "reveals things about yourself\l"
-	.string "sometimes, too.\p"
-	.string "That's why battling lots of different\n"
-	.string "trainers is so much fun.$"
+	.string "Cada cual es como es, y yo soy yo.\n"
+	.string "No me gusta que me comparen.\p"
+	.string "Pero, a veces, compararse con los demás\n"
+	.string "revela cosas de uno mismo.\p"
+	.string "Por eso es tan divertido luchar contra\n"
+	.string "muchos Entrenadores distintos.$"

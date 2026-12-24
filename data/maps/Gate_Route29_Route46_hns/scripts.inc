@@ -11,9 +11,9 @@ Gate_Route29_Route46_EventScript_Officer::
 	end
 
 Gate_Route29_Route46_Text_Officer::
-	.string "You can't climb ledges.\p"
-	.string "But you can jump down from\n"
-	.string "them to take a shortcut.$"
+	.string "Los desniveles no se pueden subir.\p"
+	.string "Pero puedes saltar por ellos para\n"
+	.string "atajar.$"
 
 Gate_Route29_Route46_EventScript_Youngster::
 	lock
@@ -24,7 +24,6 @@ Gate_Route29_Route46_EventScript_Youngster::
 	end
 
 Gate_Route29_Route46_Text_Youngster::
-	.string "Different kinds of Pokémon\n"
-	.string "appear past here.\p"
-	.string "If you want to catch them all,\n"
-	.string "you have to look everywhere.$"
+	.string "Más allá aparecen Pokémon distintos.\p"
+	.string "Si quieres atraparlos todos,\n"
+	.string "tienes que buscar en todas partes.$"

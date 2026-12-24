@@ -3,10 +3,10 @@ Gate_GoldenrodCity_Route35_hns_MapScripts::
 
 
 Route35GoldenrodGate_Text_RandyAskFavor::
-	.string "My buddy on Route 31 and I used to\n"
-	.string "send MAIL by Pokémon.\p"
-	.string "Now we just call each other on the\n"
-	.string "POKéGEAR. Times change, huh?$"
+	.string "Mi amigo de la Ruta 31 y yo nos\n"
+	.string "mandábamos CARTAS por Pokémon.\p"
+	.string "Ahora nos llamamos por el POKéGEAR.\n"
+	.string "Cómo cambian los tiempos, ¿eh?$"
 
 SE_J_Gate_GoldenrodCity_Route35_hns_Gate_GoldenrodCity_Route35_EventScript_Randy::
 	msgbox Route35GoldenrodGate_Text_RandyAskFavor, MSGBOX_NPC
@@ -22,10 +22,10 @@ Gate_GoldenrodCity_Route35_EventScript_Lady::
 	end
 
 Route35GoldenrodGate_Text_PokefanF_TreeBlocking::
-	.string "A strange tree is blocking the road.\p"
-	.string "It wriggles around if you talk to it.\p"
-	.string "I heard it became wild when someone\n"
-	.string "watered it with a SQUIRTBOTTLE.$"
+	.string "Un árbol extraño corta el camino.\p"
+	.string "Si le hablas, se retuerce.\p"
+	.string "Dicen que se volvió loco cuando alguien\n"
+	.string "lo regó con una REGADERA SQUIRTLE.$"
 
 Gate_GoldenrodCity_Route35_EventScript_Lady2::
 	msgbox Route35GoldenrodGate_Text_PokefanF_Lullaby, MSGBOX_DEFAULT
@@ -34,8 +34,8 @@ Gate_GoldenrodCity_Route35_EventScript_Lady2::
 	end
 
 Route35GoldenrodGate_Text_PokefanF_Lullaby::
-	.string "I like the Pokémon Lullaby they play\n"
-	.string "on the radio.$"
+	.string "Me gusta la nana Pokémon que ponen\n"
+	.string "en la radio.$"
 
 Gate_GoldenrodCity_Route35_EventScript_Fisher::
 	lock
@@ -46,9 +46,8 @@ Gate_GoldenrodCity_Route35_EventScript_Fisher::
 	end
 
 Route35GoldenrodGate_Text_Fisher::
-	.string "I wonder how many kinds of Pokémon\n"
-	.string "there are in the world.\p"
-	.string "Three years ago, Prof. Oak said that\n"
-	.string "there were 150 different kinds.\p"
-	.string "But now I hear there are over\n"
-	.string "a thousand!$"
+	.string "¿Cuántas especies de Pokémon\n"
+	.string "habrá en el mundo?\p"
+	.string "Hace tres años, el Prof.\n"
+	.string "Oak dijo que había 150.\p"
+	.string "¡Pero ahora dicen que hay más de mil!$"

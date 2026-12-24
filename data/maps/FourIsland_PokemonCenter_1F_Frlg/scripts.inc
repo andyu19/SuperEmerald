@@ -28,46 +28,44 @@ FourIsland_PokemonCenter_1F_EventScript_Gentleman::
 
 @ The 5 texts below are supposed to be in FourIsland_House1
 Text_BodySlamTeach::
-	.string "Ready?\n"
-	.string "Boing!\p"
-	.string "We're having a BODY SLAM match\n"
-	.string "to see who wimps out first.\p"
-	.string "If you were to join us, you'd be\n"
-	.string "squashed like a bug, though…\p"
-	.string "How about I teach BODY SLAM to\n"
-	.string "a Pokémon of yours instead?$"
+	.string "¿Todo listo? ¡Boing!\p"
+	.string "Hacemos un duelo de GOLPE CUERPO a\n"
+	.string "ver quién se raja primero.\p"
+	.string "Si te unieras, te aplastaríamos\n"
+	.string "como a un bicho…\p"
+	.string "¿Y si le enseño GOLPE CUERPO a uno\n"
+	.string "de tus Pokémon?$"
 
 Text_BodySlamDeclined::
-	.string "Come again!\n"
-	.string "Boing!$"
+	.string "¡Vuelve otro día!\n"
+	.string "¡Boing!$"
 
 Text_BodySlamWhichMon::
-	.string "Which Pokémon wants to learn how\n"
-	.string "to BODY SLAM?$"
+	.string "¿Qué Pokémon quiere aprender\n"
+	.string "GOLPE CUERPO?$"
 
 Text_BodySlamTaught::
-	.string "Boioing!$"
+	.string "¡Boioing!$"
 
 FourIsland_House1_Text_FatMan::
-	.string "それ　ぼよーん！\n"
-	.string "おまえ　おもいなあー！$"
+	.string "¡Ahí va, boing!\n"
+	.string "¡Cuánto pesas!$"
 
 FourIsland_PokemonCenter_1F_Text_RareIceMonsInCave::
-	.string "There's a rare kind of ICE Pokémon\n"
-	.string "that lives in the cave.\p"
-	.string "We get a lot of visitors hoping to\n"
-	.string "see that Pokémon.$"
+	.string "En la cueva vive un Pokémon de\n"
+	.string "HIELO muy raro.\p"
+	.string "Viene mucha gente con la esperanza\n"
+	.string "de verlo.$"
 
 FourIsland_PokemonCenter_1F_Text_DayCarePeopleFoundEggBefore::
-	.string "Oh? A Pokémon egg?\n"
-	.string "…I have no idea.\p"
-	.string "…Oh, wait. The DAY-CARE people\n"
-	.string "in town were saying something.\p"
-	.string "They said that they'd found eggs\n"
-	.string "before on their property.$"
+	.string "¿Oh? ¿Un Huevo Pokémon? …Ni idea.\p"
+	.string "…Espera. Los de la GUARDERÍA del\n"
+	.string "pueblo decían algo.\p"
+	.string "Contaron que una vez encontraron\n"
+	.string "Huevos en su terreno.$"
 
 FourIsland_PokemonCenter_1F_Text_NewPokemonJournalHasntArrived::
-	.string "What's this?\p"
-	.string "The new Pokémon JOURNAL hasn't\n"
-	.string "arrived on this island?$"
+	.string "¿Qué es esto?\p"
+	.string "¿El nuevo NOTICIERO Pokémon no ha\n"
+	.string "llegado a esta isla?$"
 

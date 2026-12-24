@@ -2630,7 +2630,7 @@ static void DrawFlyDestTextWindow(void)
 
     if (IsSecretBaseFlyDestinationSelected())
     {
-        static const u8 sText_SecretBase[] = _("Secret Base");
+        static const u8 sText_SecretBase[] = _("Base Secreta");
         ClearStdWindowAndFrameToTransparent(WIN_MAPSEC_NAME, FALSE);
         DrawStdFrameWithCustomTileAndPalette(WIN_MAPSEC_NAME_TALL, FALSE, 101, 13);
         AddTextPrinterParameterized(WIN_MAPSEC_NAME_TALL, FONT_NORMAL, sFlyMap->regionMap.mapSecName, 0, 1, 0, NULL);

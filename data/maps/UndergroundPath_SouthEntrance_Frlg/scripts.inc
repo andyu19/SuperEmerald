@@ -6,6 +6,6 @@ UndergroundPath_SouthEntrance_EventScript_Woman::
 	end
 
 UndergroundPath_SouthEntrance_Text_PeopleLoseThingsInTheDarkness::
-	.string "People often lose things in the\n"
-	.string "darkness of the Underground Path.$"
+	.string "La gente suele perder cosas en la\n"
+	.string "oscuridad de la Vía Subterránea.$"
 

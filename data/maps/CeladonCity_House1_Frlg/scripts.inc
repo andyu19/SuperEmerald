@@ -6,7 +6,7 @@ CeladonCity_House1_EventScript_RocketChief::
 	end
 
 CeladonCity_House1_Text_SlotsReelInTheDough::
-	.string "Hehehe!\p"
-	.string "The slots just reel in the dough,\n"
-	.string "big-time!$"
+	.string "¡Je, je, je!\p"
+	.string "¡Las tragaperras dan un montón\n"
+	.string "de pasta!$"
 

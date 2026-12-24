@@ -92,29 +92,29 @@ static const u8 sColor_Title[]  = {TEXT_COLOR_WHITE, TEXT_COLOR_BLUE, TEXT_COLOR
 static const u8 sColor_Place[]  = {TEXT_COLOR_WHITE, TEXT_COLOR_RED, TEXT_COLOR_LIGHT_RED};
 static const u8 sColor_Done[]   = {TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY, TEXT_COLOR_WHITE};
 
-static const u8 sText_NextObjective[] = _("NEXT OBJECTIVE");
-static const u8 sText_TravelJournal[] = _("TRAVEL JOURNAL");
-static const u8 sText_NoEntries[] = _("Nothing here yet.");
-static const u8 sText_Done[] = _("DONE");
-static const u8 sText_Locked[] = _("LOCKED");
-static const u8 sText_Discovered[] = _("DISCOVERED");
-static const u8 sText_Available[] = _("AVAILABLE");
+static const u8 sText_NextObjective[] = _("PRÓXIMO OBJETIVO");
+static const u8 sText_TravelJournal[] = _("DIARIO DE VIAJE");
+static const u8 sText_NoEntries[] = _("Aún no hay nada.");
+static const u8 sText_Done[] = _("HECHO");
+static const u8 sText_Locked[] = _("BLOQUEADO");
+static const u8 sText_Discovered[] = _("DESCUBIERTO");
+static const u8 sText_Available[] = _("DISPONIBLE");
 static const u8 *const sSectionNames[JOURNAL_SECTION_COUNT] =
 {
-    [JOURNAL_SECTION_MAIN]       = COMPOUND_STRING("Main Quests"),
-    [JOURNAL_SECTION_SIDE]       = COMPOUND_STRING("Side Quests"),
-    [JOURNAL_SECTION_HELP]       = COMPOUND_STRING("Helping People"),
-    [JOURNAL_SECTION_ACTIVITIES] = COMPOUND_STRING("Activities"),
-    [JOURNAL_SECTION_LEGENDARIES] = COMPOUND_STRING("Legendary Pokemon"),
+    [JOURNAL_SECTION_MAIN]       = COMPOUND_STRING("Principales"),
+    [JOURNAL_SECTION_SIDE]       = COMPOUND_STRING("Secundarias"),
+    [JOURNAL_SECTION_HELP]       = COMPOUND_STRING("Ayudar a la gente"),
+    [JOURNAL_SECTION_ACTIVITIES] = COMPOUND_STRING("Actividades"),
+    [JOURNAL_SECTION_LEGENDARIES] = COMPOUND_STRING("Legendarios"),
 };
 
-// The place line starts with the region's name ("KANTO · CELADON CITY"); the Sevii Islands count as Kanto
+// The place line starts with the region's name ("KANTO · CIUDAD AZULONA"); the Sevii Islands count as Kanto
 static bool32 PlaceIsInCurrentRegion(const u8 *place)
 {
     static const u8 sHoenn[] = _("HOENN");
     static const u8 sJohto[] = _("JOHTO");
     static const u8 sKanto[] = _("KANTO");
-    static const u8 sSevii[] = _("SEVII");
+    static const u8 sSevii[] = _("ISLAS SETE");
     static const u8 sSinnoh[] = _("SINNOH");
 
     if (place == NULL)

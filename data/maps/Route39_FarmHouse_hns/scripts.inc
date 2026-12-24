@@ -3,21 +3,20 @@ Route39_FarmHouse_hns_MapScripts::
 
 
 Route39_Text_FarmerMBuyMilk::
-	.string "How'd you like my MOOMOO MILK?\p"
-	.string "It's my pride and joy, there.\p"
-	.string "Give it to Pokémon to restore HP!\p"
-	.string "I'll give it to ya fer just\n"
-	.string "¥500.$"
+	.string "¿Te ha gustao mi LECHE MU-MU?\p"
+	.string "Es mi mayor orgullo, sí, señor.\p"
+	.string "¡Dásela a los Pokémon pa’ que\n"
+	.string "recuperen PS!\p"
+	.string "Te la dejo por solo 500 ¥.$"
 
 SE_J_Route39_FarmHouse_hns_Route39_FarmHouse_EventScript_FarmerM::
 	msgbox Route39_Text_FarmerMBuyMilk, MSGBOX_NPC
 	end
 
 Route39_Text_FarmerFInTrouble::
-	.string "Our milk even goes out to\n"
-	.string "Kanto.\p"
-	.string "So if our own Miltank won't\n"
-	.string "give us any milk, we're in trouble.$"
+	.string "Nuestra leche llega hasta Kanto.\p"
+	.string "Si nuestra Miltank no nos da leche,\n"
+	.string "tendremos un problema.$"
 
 SE_J_Route39_FarmHouse_hns_Route39House_EventScript_FarmerF::
 	msgbox Route39_Text_FarmerFInTrouble, MSGBOX_NPC

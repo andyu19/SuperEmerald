@@ -164,8 +164,8 @@ MossdeepCity_StevensHouse_EventScript_DiveBagFull::
 	return
 
 MossdeepCity_StevensHouse_Text_DiveTryAgain:
-	.string "I'll keep Dive here. Come talk to\n"
-	.string "me when there's room in your Bag.$"
+	.string "Te guardaré Buceo aquí. Háblame cuando\n"
+	.string "tengas sitio en la Mochila.$"
 
 MossdeepCity_StevensHouse_EventScript_StevenStory::
 	goto_if_ge VAR_SE_STEVEN_QUEST, 3, MossdeepCity_StevensHouse_EventScript_StevenBackHome
@@ -177,12 +177,12 @@ MossdeepCity_StevensHouse_EventScript_StevenBackHome::
 	end
 
 MossdeepCity_StevensHouse_Text_StevenBackHome:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome, {PLAYER}{KUN}.\n"
-	.string "I told you I'd be back in Mossdeep.\p"
-	.string "The stones I found in Johto, Kanto\n"
-	.string "and Sinnoh are all here now.\p"
-	.string "Each one reminds me of a battle with\n"
-	.string "you. Come by anytime.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Te doy la bienvenida, {PLAYER}.\n"
+	.string "Te dije que volvería a Algaria.\p"
+	.string "Las piedras que encontré en Johto,\n"
+	.string "Kanto y Sinnoh ya están todas aquí.\p"
+	.string "Cada una me recuerda a un combate\n"
+	.string "contigo. Ven cuando quieras.$"
 
 MossdeepCity_StevensHouse_EventScript_Letter::
 	lockall
@@ -197,67 +197,65 @@ MossdeepCity_StevensHouse_EventScript_DiveItemBall::
 	end
 
 MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}…\p"
-	.string "As you can see, there's not much here,\n"
-	.string "but this is my home.\p"
-	.string "Thank you for all that you've done.\p"
-	.string "This is my token of appreciation.\n"
-	.string "It's the HIDDEN MACHINE DIVE.\p"
-	.string "No need to be shy--you've earned\n"
-	.string "this HM.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}…\p"
+	.string "Como ves, aquí no hay gran cosa,\n"
+	.string "pero esta es mi casa.\p"
+	.string "Gracias por todo lo que has hecho.\p"
+	.string "Esto es una muestra\n"
+	.string "de mi agradecimiento.\l"
+	.string "Es la MÁQUINA OCULTA BUCEO.\p"
+	.string "No te cortes: te has ganado esta MO.$"
 
 MossdeepCity_StevensHouse_Text_ExplainDive:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} While you're using SURF, you\n"
-	.string "should notice dark patches of water.\p"
-	.string "Use DIVE if you come to deep water\n"
-	.string "like it. You'll drop to the seafloor.\p"
-	.string "When you want to come back up, use\n"
-	.string "DIVE again.\p"
-	.string "In some places, it won't be possible\n"
-	.string "for you to surface, though.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mientras usas SURF,\n"
+	.string "verás zonas de agua más oscura.\p"
+	.string "Si llegas a aguas profundas como esas,\n"
+	.string "usa BUCEO. Bajarás al fondo del mar.\p"
+	.string "Cuando quieras volver a subir,\n"
+	.string "usa BUCEO otra vez.\p"
+	.string "Aunque en algunos lugares no podrás\n"
+	.string "salir a la superficie.$"
 
 MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Apparently, there's an\n"
-	.string "underwater cavern between\l"
-	.string "Mossdeep and Sootopolis.\p"
-	.string "You know, the one that Capt. Stern\n"
-	.string "found in his submarine.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Al parecer, hay una caverna\n"
+	.string "submarina entre Algaria y Arrecípolis.\p"
+	.string "Ya sabes, la que encontró el Capitán\n"
+	.string "Stern con su submarino.$"
 
 MossdeepCity_StevensHouse_Text_TakeBallContainingBeldum:
-	.string "{PLAYER} checked the Poké Ball.\p"
-	.string "It contained the Pokémon\n"
-	.string "Beldum.\p"
-	.string "Take the Poké Ball?$"
+	.string "{PLAYER} ha mirado la Poké Ball.\p"
+	.string "Contenía al Pokémon Beldum.\p"
+	.string "¿Coger la Poké Ball?$"
 
 MossdeepCity_StevensHouse_Text_ObtainedBeldum:
-	.string "{PLAYER} obtained a Beldum.$"
+	.string "¡{PLAYER} ha conseguido un Beldum!$"
 
 @ Unused
 MossdeepCity_StevensHouse_Text_NoSpaceForAnotherMon:
-	.string "There is no space for another Pokémon.$"
+	.string "No hay sitio para otro Pokémon.$"
 
 MossdeepCity_StevensHouse_Text_LeftPokeBallWhereItWas:
-	.string "{PLAYER} left the Poké Ball where\n"
-	.string "it was.$"
+	.string "{PLAYER} ha dejado la Poké Ball\n"
+	.string "donde estaba.$"
 
 MossdeepCity_StevensHouse_Text_LetterFromSteven:
-	.string "It's a letter.\p"
+	.string "Es una carta.\p"
 	.string "… … … … … …\p"
-	.string "To {PLAYER}{KUN}…\p"
-	.string "I've decided to do a little soul-\n"
-	.string "searching and train on the road.\p"
-	.string "I don't plan to return home for some\n"
-	.string "time.\p"
-	.string "I have a favor to ask of you.\p"
-	.string "I want you to take the Poké Ball on\n"
-	.string "the desk.\p"
-	.string "Inside it is a Beldum, my favorite\n"
-	.string "Pokémon.\p"
-	.string "I'm counting on you.\p"
-	.string "May our paths cross someday.\p"
-	.string "Steven STONE$"
+	.string "Para {PLAYER}…\p"
+	.string "He decidido emprender un viaje para\n"
+	.string "reflexionar y entrenar.\p"
+	.string "No pienso volver a casa en un tiempo.\p"
+	.string "Tengo que pedirte un favor.\p"
+	.string "Quiero que te quedes la Poké Ball\n"
+	.string "que hay en la mesa.\p"
+	.string "Dentro está Beldum, mi Pokémon\n"
+	.string "favorito.\p"
+	.string "Cuento contigo.\p"
+	.string "Ojalá nuestros caminos vuelvan\n"
+	.string "a cruzarse.\p"
+	.string "Máximo PEÑAS$"
 
 MossdeepCity_StevensHouse_Text_CollectionOfRareRocks:
-	.string "It's a collection of rare rocks and\n"
-	.string "stones assembled by Steven.$"
+	.string "Es una colección de rocas y piedras\n"
+	.string "raras que ha reunido Máximo.$"
 

@@ -1,238 +1,227 @@
 .set NUM_OPPONENTS, VAR_0x8009
 
 BerryBlender_Text_WantToMakePokeblocks:
-	.string "Oh? Did you want to make some {POKEBLOCK}S\n"
-	.string "with this old-timer?$"
+	.string "¿Oh? ¿Quieres hacer {POKEBLOCK}S\n"
+	.string "con este viejecito?$"
 
 BerryBlender_Text_Excellent:
-	.string "Excellent!$"
+	.string "¡Excelente!$"
 
 BerryBlender_Text_MadeOldTimerSad:
-	.string "Oh…\n"
-	.string "You've made this old-timer sad…$"
+	.string "Oh… Has entristecido a este viejecito…$"
 
 BerryBlender_Text_KnowHowToMakePokeblocks:
-	.string "Do you know how to make a {POKEBLOCK}?$"
+	.string "¿Sabes cómo se hace un {POKEBLOCK}?$"
 
 BerryBlender_Text_LetsBerryBlender:
-	.string "Let's get started, then!\p"
-	.string "Let's berry BLENDER!$"
+	.string "¡Pues empecemos!\p"
+	.string "¡A la LICUADORA de bayas!$"
 
 BerryBlender_Text_ExplainBerryBlending:
-	.string "Okay, a little explanation, then.\p"
-	.string "Oh, don't worry, it's quite simple.\p"
-	.string "When the BLENDER's arrow comes to\n"
-	.string "your marker, just press the A Button.\p"
-	.string "That's all you have to do.\n"
-	.string "You'll see how easy it is when you try.$"
+	.string "Vale, entonces una pequeña explicación.\p"
+	.string "Oh, no te preocupes, es muy sencillo.\p"
+	.string "Cuando la flecha de la LICUADORA llegue\n"
+	.string "a tu marcador, pulsa el Botón A.\p"
+	.string "Eso es todo. Ya verás lo fácil que\n"
+	.string "es cuando lo pruebes.$"
 
 BerryBlender_Text_DontHaveAnyBerries:
-	.string "Oh?\n"
-	.string "You don't have any berries?\p"
-	.string "If you don't have any berries,\n"
-	.string "you can't make any {POKEBLOCK}S.$"
+	.string "¿Oh? ¿No tienes ninguna baya?\p"
+	.string "Si no tienes bayas, no puedes hacer\n"
+	.string "ningún {POKEBLOCK}.$"
 
 BerryBlender_Text_CanHaveOneOfMyBerries:
-	.string "Well, that won't do at all now, will it?\p"
-	.string "If you don't mind leftovers, you can\n"
-	.string "have one of my berries.\p"
-	.string "That way, we could make some {POKEBLOCK}S\n"
-	.string "together using the berry BLENDER.$"
+	.string "Bueno, eso no puede ser, ¿verdad?\p"
+	.string "Si no te importan las sobras,\n"
+	.string "puedes quedarte una de mis bayas.\p"
+	.string "Así podríamos hacer unos {POKEBLOCK}S\n"
+	.string "con la LICUADORA de bayas.$"
 
 BerryBlender_Text_DontHaveAnyBerriesToSpare:
-	.string "If I had some berries left over,\n"
-	.string "I'd gladly give you one…\p"
-	.string "But, I don't have any to spare today.\n"
-	.string "We'll have to do this another time.$"
+	.string "Si me sobraran bayas, te daría una\n"
+	.string "con mucho gusto…\p"
+	.string "Pero hoy no me sobra ninguna.\n"
+	.string "Tendremos que dejarlo para otro día.$"
 
 BerryBlender_Text_PokeblockCaseIsFull:
-	.string "But your {POKEBLOCK} CASE is full.\p"
-	.string "You should use some {POKEBLOCK}S before\n"
-	.string "you come see me again.$"
+	.string "Pero tienes lleno el TUBO DE\n"
+	.string "{POKEBLOCK}S.\p"
+	.string "Deberías usar algunos {POKEBLOCK}S\n"
+	.string "antes de volver a verme.$"
 
 BerryBlender_Text_DontHavePokeblockCase:
-	.string "But you don't have a {POKEBLOCK} CASE.\p"
-	.string "You should get a {POKEBLOCK} CASE and then\n"
-	.string "come see me.$"
+	.string "Pero no tienes el TUBO DE {POKEBLOCK}S.\p"
+	.string "Deberías conseguir uno y luego\n"
+	.string "venir a verme.$"
 
 BerryBlender_Text_LetsGetBlendingAlready:
-	.string "Let's get blending already!$"
+	.string "¡Venga, vamos a licuar de una vez!$"
 
 BerryBlender_Text_WhatKindOfPokeblockWillIGet:
-	.string "I wonder what kind of {POKEBLOCK} I'll get?\n"
-	.string "This is so exciting!$"
+	.string "¿Qué tipo de {POKEBLOCK} me saldrá?\n"
+	.string "¡Qué emoción!$"
 
 BerryBlender_Text_WantToBlendPokeblocksWithUs:
-	.string "Hi, there! Did you want to blend some\n"
-	.string "{POKEBLOCK}S with us?$"
+	.string "¡Hola! ¿Quieres hacer unos {POKEBLOCK}S\n"
+	.string "con nosotros?$"
 
 BerryBlender_Text_Okay:
-	.string "Okay!$"
+	.string "¡Vale!$"
 
 BerryBlender_Text_ThatsTooBad:
-	.string "That's too bad…\p"
-	.string "But we'll always be around whenever\n"
-	.string "you get the urge to blend!$"
+	.string "Qué lástima…\p"
+	.string "¡Pero siempre estaremos por aquí\n"
+	.string "cuando te entren ganas de licuar!$"
 
 BerryBlender_Text_KnowHowToMakePokeblocks2:
-	.string "Of course, you do know how to\n"
-	.string "blend {POKEBLOCK}S, don't you?$"
+	.string "Sabes cómo se hacen los {POKEBLOCK}S,\n"
+	.string "¿verdad?$"
 
 BerryBlender_Text_LetsBerryBlender2:
-	.string "Let's get started, then!\p"
-	.string "Let's berry BLENDER!$"
+	.string "¡Pues empecemos!\p"
+	.string "¡A la LICUADORA de bayas!$"
 
 BerryBlender_Text_ExplainBerryBlending2:
-	.string "Okay!\n"
-	.string "Let me explain it to you!\p"
-	.string "When the spinning BLENDER's arrow\n"
-	.string "reaches your marker, just press\l"
-	.string "the A Button.\p"
-	.string "That's all it takes.\n"
-	.string "Pretty easy, don't you think?$"
+	.string "¡Vale! ¡Te lo explico!\p"
+	.string "Cuando la flecha giratoria de la\n"
+	.string "LICUADORA llegue a tu marcador,\l"
+	.string "pulsa el Botón A.\p"
+	.string "Con eso basta. ¿A que es fácil?$"
 
 BerryBlender_Text_DontHaveAnyBerries2:
-	.string "Oh, but wait a second here…\n"
-	.string "You don't have any berries.\p"
-	.string "You can't make any {POKEBLOCK}S without\n"
-	.string "berries…\p"
-	.string "We'll always be around whenever you\n"
-	.string "get hold of some berries to blend.$"
+	.string "Oh, espera un momento…\n"
+	.string "No tienes ninguna baya.\p"
+	.string "No se pueden hacer {POKEBLOCK}S\n"
+	.string "sin bayas…\p"
+	.string "Siempre estaremos por aquí cuando\n"
+	.string "consigas bayas para licuar.$"
 
 BerryBlender_Text_PokeblockCaseIsFull2:
-	.string "Oh, but wait a second here…\n"
-	.string "Your {POKEBLOCK} CASE is full.\p"
-	.string "You should use some {POKEBLOCK}S and\n"
-	.string "then come back.$"
+	.string "Oh, espera un momento…\n"
+	.string "Tienes lleno el TUBO DE {POKEBLOCK}S.\p"
+	.string "Deberías usar algunos {POKEBLOCK}S\n"
+	.string "y luego volver.$"
 
 BerryBlender_Text_DontHavePokeblockCase2:
-	.string "Oh, but wait a second here…\n"
-	.string "You don't have a {POKEBLOCK} CASE.\p"
-	.string "You should get a {POKEBLOCK} CASE and\n"
-	.string "then come back.$"
+	.string "Oh, espera un momento…\n"
+	.string "No tienes el TUBO DE {POKEBLOCK}S.\p"
+	.string "Deberías conseguir uno y luego volver.$"
 
 @ Unused
 BerryBlender_Text_MakePokeblocksWithOurGroup:
-	.string "Oh, hello! Did you want to make some\n"
-	.string "{POKEBLOCK}S with our little group?$"
+	.string "¡Oh, hola! ¿Quieres hacer unos\n"
+	.string "{POKEBLOCK}S con nuestro grupito?$"
 
 BerryBlender_Text_OhDear:
-	.string "Oh, dear!$"
+	.string "¡Vaya por Dios!$"
 
 BerryBlender_Text_LeftUsInShock:
-	.string "Oh, dear me…\p"
-	.string "You've left us in shock!$"
+	.string "Vaya por Dios…\p"
+	.string "¡Qué disgusto nos has dado!$"
 
 BerryBlender_Text_KnowHowToMakePokeblocks3:
-	.string "Naturally, you know how to make\n"
-	.string "{POKEBLOCK}S, don't you?$"
+	.string "Sabes hacer {POKEBLOCK}S,\n"
+	.string "naturalmente, ¿no?$"
 
 BerryBlender_Text_LetsBerryBlender3:
-	.string "Okay, dear!\n"
-	.string "Let's get started!\p"
-	.string "Let's berry BLENDER!$"
+	.string "¡Muy bien, cielo! ¡Empecemos!\p"
+	.string "¡A la LICUADORA de bayas!$"
 
 BerryBlender_Text_ExplainBerryBlending3:
-	.string "Oh, dear!\p"
-	.string "Then, I'll explain it to you nicely.\p"
-	.string "When the BLENDER's arrow spins to\n"
-	.string "your marker, press the A Button.\p"
-	.string "That's all it takes.\n"
-	.string "Isn't it simple?$"
+	.string "¡Vaya por Dios!\p"
+	.string "Entonces te lo explicaré con calma.\p"
+	.string "Cuando la flecha de la LICUADORA llegue\n"
+	.string "a tu marcador, pulsa el Botón A.\p"
+	.string "Con eso basta. ¿No es sencillo?$"
 
 BerryBlender_Text_DontHaveAnyBerries3:
-	.string "You don't have any berries,\n"
-	.string "do you?\p"
-	.string "If you don't have any berries,\n"
-	.string "you can't make any {POKEBLOCK}S.\p"
-	.string "We'll always be making {POKEBLOCK}S here,\n"
-	.string "so let's make some together when\l"
-	.string "you get a berry or two.$"
+	.string "No tienes ninguna baya, ¿verdad?\p"
+	.string "Si no tienes bayas, no puedes hacer\n"
+	.string "ningún {POKEBLOCK}.\p"
+	.string "Aquí siempre estaremos haciendo\n"
+	.string "{POKEBLOCK}S, así que hagamos unos\l"
+	.string "juntos cuando consigas una baya o dos.$"
 
 BerryBlender_Text_PokeblockCaseIsFull3:
-	.string "Your {POKEBLOCK} CASE is full,\n"
-	.string "it looks like.\p"
-	.string "You should use some {POKEBLOCK}S up\n"
-	.string "and then come back.$"
+	.string "Parece que tienes lleno el TUBO\n"
+	.string "DE {POKEBLOCK}S.\p"
+	.string "Deberías gastar algunos {POKEBLOCK}S\n"
+	.string "y luego volver.$"
 
 BerryBlender_Text_DontHavePokeblockCase3:
-	.string "You haven't gotten a {POKEBLOCK} CASE\n"
-	.string "yet, it looks like.\p"
-	.string "You need to get a {POKEBLOCK} CASE before\n"
-	.string "you come back.$"
+	.string "Parece que aún no tienes el TUBO\n"
+	.string "DE {POKEBLOCK}S.\p"
+	.string "Tienes que conseguir uno antes\n"
+	.string "de volver.$"
 
 BerryBlender_Text_SetNewBlenderRecord:
-	.string "Okay! Today's going to be the day that\n"
-	.string "I set a new BLENDER speed record!$"
+	.string "¡Muy bien! ¡Hoy será el día en que bata\n"
+	.string "el récord de velocidad de la LICUADORA!$"
 
 BerryBlender_Text_LookGoodAtBlendingJoinUs:
-	.string "Oh, dear!\n"
-	.string "You look as if you're good at blending.\l"
-	.string "Would you like to join us?$"
+	.string "¡Vaya, vaya! Parece que se te da bien\n"
+	.string "licuar. ¿Quieres unirte a nosotros?$"
 
 BerryBlender_Text_MakeDeliciousPokeblocks:
-	.string "I'm going to make delicious {POKEBLOCK}S\n"
-	.string "and make my Pokémon cuter.$"
+	.string "Voy a hacer unos {POKEBLOCK}S riquísimos\n"
+	.string "para que mis Pokémon sean más monos.$"
 
 BerryBlender_Text_SaveGameBeforeBerryBlenderLink:
-	.string "{POKEBLOCK}S will be made with your friends \n"
-	.string "from berries in the berry BLENDER.\p"
-	.string "Is it okay to save the game before\n"
-	.string "linking with your friends?$"
+	.string "Harás {POKEBLOCK}S con tus amistades\n"
+	.string "usando bayas en la LICUADORA.\p"
+	.string "¿Quieres guardar la partida antes\n"
+	.string "de conectarte?$"
 
 BerryBlender_Text_SearchingForFriends:
-	.string "Searching for your friends…\n"
-	.string "… … B Button: Cancel$"
+	.string "Buscando a tus amistades…\n"
+	.string "… … Botón B: Cancelar$"
 
 BerryBlender_Text_Player1Arrived:
-	.string "{STR_VAR_1} arrived.$"
+	.string "Ha llegado {STR_VAR_1}.$"
 
 BerryBlender_Text_Player1And2Arrived:
-	.string "{STR_VAR_1} and {STR_VAR_2} arrived.$"
+	.string "Han llegado {STR_VAR_1}\n"
+	.string "y {STR_VAR_2}.$"
 
 BerryBlender_Text_AllPlayersArrived:
-	.string "{STR_VAR_1}, {STR_VAR_2}, and\n"
-	.string "{STR_VAR_3} arrived.$"
+	.string "Han llegado {STR_VAR_1},\n"
+	.string "{STR_VAR_2} y {STR_VAR_3}.$"
 
 BerryBlender_Text_NoBerriesLink:
-	.string "You have no berries.\n"
-	.string "The berry BLENDER can't be used.$"
+	.string "No tienes bayas.\n"
+	.string "No se puede usar la LICUADORA de bayas.$"
 
 BerryBlender_Text_PokeblockCaseIsFullLink:
-	.string "Your {POKEBLOCK} CASE is full.\n"
-	.string "The berry BLENDER can't be used.$"
+	.string "Tienes lleno el TUBO DE {POKEBLOCK}S.\n"
+	.string "No se puede usar la LICUADORA de bayas.$"
 
 BerryBlender_Text_DontHavePokeblockCaseLink:
-	.string "You don't have a {POKEBLOCK} CASE.\n"
-	.string "The berry BLENDER can't be used.$"
+	.string "No tienes el TUBO DE {POKEBLOCK}S.\n"
+	.string "No se puede usar la LICUADORA de bayas.$"
 
 BerryBlender_Text_LoveMakingPokeblocks:
-	.string "I love making {POKEBLOCK}S.\p"
-	.string "I always have some berries with me.$"
+	.string "Me encanta hacer {POKEBLOCK}S.\p"
+	.string "Siempre llevo bayas encima.$"
 
 BerryBlender_Text_MakePokeblocksUsingBerryBlender:
-	.string "If you'd like, we could make some\n"
-	.string "{POKEBLOCK}S together using the\l"
-	.string "berry BLENDER.$"
+	.string "Si quieres, podríamos hacer unos\n"
+	.string "{POKEBLOCK}S con la LICUADORA de bayas.$"
 
 BerryBlender_Text_DontHaveAnyBerriesHaveOne:
-	.string "Oh?\n"
-	.string "You don't have any berries?\p"
-	.string "Well, that won't do at all now, will it?\p"
-	.string "If you don't mind leftovers, you can\n"
-	.string "have one of my berries.$"
+	.string "¿Oh? ¿No tienes ninguna baya?\p"
+	.string "Bueno, eso no puede ser, ¿verdad?\p"
+	.string "Si no te importan las sobras,\n"
+	.string "puedes quedarte una de mis bayas.$"
 
 BerryBlender_Text_UseItToMakePokeblocksTogether:
-	.string "We'll use it to make {POKEBLOCK}S together\n"
-	.string "using the berry BLENDER.$"
+	.string "La usaremos para hacer {POKEBLOCK}S\n"
+	.string "en la LICUADORA de bayas.$"
 
 BerryBlender_Text_DontHaveAnyBerriesNoneToSpare:
-	.string "Oh?\n"
-	.string "You don't have any berries?\p"
-	.string "If I had some left over, I'd gladly\n"
-	.string "give you one…\p"
-	.string "But, I don't have any to spare today.\n"
-	.string "Sorry about that.$"
+	.string "¿Oh? ¿No tienes ninguna baya?\p"
+	.string "Si me sobrara alguna, te la daría\n"
+	.string "con mucho gusto…\p"
+	.string "Pero hoy no me sobra ninguna. Lo siento.$"
 
 BerryBlender_EventScript_BerryBlender1::
 	lockall

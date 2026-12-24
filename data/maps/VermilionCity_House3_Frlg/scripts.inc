@@ -24,22 +24,21 @@ VermilionCity_House3_EventScript_Letter::
 	end
 
 VermilionCity_House3_Text_PidgeyFlyLetterToSaffron::
-	.string "I'm getting my Pidgey to fly a\n"
-	.string "letter to Saffron in the north.$"
+	.string "Voy a mandar a mi Pidgey con una\n"
+	.string "carta a Azafrán, al norte.$"
 
 VermilionCity_House3_Text_Pidgey::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pidgey:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kurukkoo!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pidgey:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Kurukkú!$"
 
 VermilionCity_House3_Text_DearPippiLetter::
-	.string "Dear Pippi,\n"
-	.string "I hope to see you soon.\p"
-	.string "Saffron is peaceful again now that\n"
-	.string "Team Rocket is gone.\p"
-	.string "Vermilion is as lovely as ever.$"
+	.string "Querida Pippi: Espero verte pronto.\p"
+	.string "Azafrán vuelve a estar en paz sin\n"
+	.string "el Team Rocket.\p"
+	.string "Carmín está tan bonita como siempre.$"
 
 VermilionCity_House3_Text_SendMyPidgeyToUnionRoom::
-	.string "I want to exchange MAIL with all\n"
-	.string "sorts of people.\p"
-	.string "I send my Pidgey to a Union Room\n"
-	.string "to exchange MAIL for me.$"
+	.string "Quiero intercambiar CARTAS con\n"
+	.string "todo tipo de gente.\p"
+	.string "Mando a mi Pidgey a una Sala Unión para\n"
+	.string "que intercambie CARTAS por mí.$"
 

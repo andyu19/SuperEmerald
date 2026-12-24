@@ -105,8 +105,7 @@ SootopolisCity_Gym_1F_EventScript_RecoverWaterfall::
 	end
 
 SootopolisCity_Gym_1F_Text_RecoverWaterfall:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I still have Waterfall\n"
-	.string "here for you.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Plubio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Todavía te guardo Cascada aquí.$"
 
 SootopolisCity_Gym_1F_EventScript_WelcomeChampion::
 	msgbox SootopolisCity_Gym_1F_Text_WelcomeChampion, MSGBOX_DEFAULT
@@ -114,15 +113,16 @@ SootopolisCity_Gym_1F_EventScript_WelcomeChampion::
 	end
 
 SootopolisCity_Gym_1F_Text_WelcomeChampion:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome back, champion.\p"
-	.string "The younger trainers still ask me\n"
-	.string "about the day you crossed that ice.\p"
-	.string "The Cave of Origin has been silent\n"
-	.string "since Rayquaza calmed the skies.\p"
-	.string "Still, I keep watch over it. A gym\n"
-	.string "leader guards more than a badge.\p"
-	.string "So, champion, where will the sea\n"
-	.string "take you next?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Plubio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me alegra volver a verte con\n"
+	.string "la corona del Campeonato.\p"
+	.string "Los ENTRENADORES más jóvenes\n"
+	.string "todavía me preguntan por el día en\l"
+	.string "que cruzaste ese hielo.\p"
+	.string "La Cueva Ancestral está en silencio\n"
+	.string "desde que Rayquaza calmó los cielos.\p"
+	.string "Aun así, sigo vigilándola. Un Líder\n"
+	.string "protege algo más que una medalla.\p"
+	.string "Y bien, ¿adónde te llevará el mar ahora?$"
 
 SootopolisCity_Gym_1F_EventScript_JuanDefeated::
 	message SootopolisCity_Gym_1F_Text_ReceivedRainBadge
@@ -211,131 +211,132 @@ SootopolisCity_Gym_1F_EventScript_GymStatue::
 	end
 
 SootopolisCity_Gym_1F_Text_GymGuideAdvice:
-	.string "Yo! How's it going, champion-\n"
-	.string "bound {PLAYER}?\p"
-	.string "Sootopolis's gym leader Wallace is\n"
-	.string "a master of WATER-type Pokémon.\p"
-	.string "And, to get to Wallace, an icy floor\n"
-	.string "will hamper your progress…\p"
-	.string "Listen, I'm sorry, but that's all the\n"
-	.string "advice that I have for you.\p"
-	.string "The rest of the way, you have to\n"
-	.string "go for it yourself!$"
+	.string "¡Eh! ¿Qué tal te va, {PLAYER},\n"
+	.string "aspirante al Campeonato?\p"
+	.string "Plubio, el Líder del Gimnasio de\n"
+	.string "Arrecípolis, es un maestro de los\l"
+	.string "Pokémon de tipo AGUA.\p"
+	.string "Y, para llegar hasta Plubio, un suelo\n"
+	.string "helado te pondrá las cosas difíciles…\p"
+	.string "Mira, lo siento, pero no tengo más\n"
+	.string "consejos para ti.\p"
+	.string "¡El resto del camino tendrás que\n"
+	.string "recorrerlo por tu cuenta!$"
 
 SootopolisCity_Gym_1F_Text_GymGuidePostVictory:
-	.string "Yow! You've beaten even Wallace, the\n"
-	.string "pride of Sootopolis!\p"
-	.string "Okay! Check out your trainer CARD.\p"
-	.string "If you've gotten all the badges, you're\n"
-	.string "set for the Pokémon League challenge!$"
+	.string "¡Uau! ¡Has vencido incluso a Plubio,\n"
+	.string "el orgullo de Arrecípolis!\p"
+	.string "¡Bien! Echa un vistazo a tu FICHA\n"
+	.string "de ENTRENADOR.\p"
+	.string "Si tienes todas las medallas,\n"
+	.string "¡ya puedes desafiar a la Liga Pokémon!$"
 
 SootopolisCity_Gym_1F_Text_JuanIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome, {PLAYER}{KUN}.\n"
-	.string "I've been expecting you.\p"
-	.string "You saved Sootopolis from the clash\n"
-	.string "of the super-ancient Pokémon.\p"
-	.string "For that, you have my thanks.\p"
-	.string "But now I stand before you as the\n"
-	.string "gym leader of this city.\p"
-	.string "My mentor Juan taught me that a battle\n"
-	.string "should be a work of art.\p"
-	.string "Bear witness to a grand illusion of\n"
-	.string "water, sculpted by my Pokémon\l"
-	.string "and myself!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Plubio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Te doy la bienvenida, {PLAYER}.\n"
+	.string "Te estaba esperando.\p"
+	.string "Salvaste Arrecípolis del choque de\n"
+	.string "los Pokémon superancestrales.\p"
+	.string "Por ello, tienes mi gratitud.\p"
+	.string "Pero ahora me presento ante ti como\n"
+	.string "Líder del Gimnasio de esta ciudad.\p"
+	.string "Mi maestro Galano me enseñó que un\n"
+	.string "combate debe ser una obra de arte.\p"
+	.string "¡Sé testigo de una gran ilusión de agua,\n"
+	.string "esculpida por mis Pokémon y por mí!$"
 
 @ NOTE: This defeat text actually causes a buffer overflow. It's about 50 bytes too long for
 @ the gDisplayedStringBattle buffer that it's put into, and it stomps all over the gBattleTextBuffs
 @ after, as well as the otherwise unused array after that. One wonders if that's the reason for
 @ the existence of that unused array of ints.
 SootopolisCity_Gym_1F_Text_JuanDefeat:
-	.string "Bravo! You are the winner.\p"
-	.string "Your Pokémon shone even brighter\n"
-	.string "than the waters of Sootopolis.\p"
-	.string "Please, accept the Rain Badge!$"
+	.string "¡Bravo! Has ganado.\p"
+	.string "Tus Pokémon han brillado aún más que\n"
+	.string "las aguas de Arrecípolis.\p"
+	.string "¡Acepta la Medalla Lluvia, por favor!$"
 
 SootopolisCity_Gym_1F_Text_ReceivedRainBadge:
-	.string "{PLAYER} received the Rain Badge\n"
-	.string "from Wallace.$"
+	.string "¡{PLAYER} ha recibido la Medalla\n"
+	.string "Lluvia de Plubio!$"
 
 SootopolisCity_Gym_1F_Text_ExplainRainBadgeTakeThis:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Having the Rain Badge shall assure you\n"
-	.string "the full obedience of all your Pokémon\l"
-	.string "to your every command.\p"
-	.string "The Rain Badge also allows the use\n"
-	.string "of the HM move WATERFALL to scale\l"
-	.string "walls of cascading water.\p"
-	.string "And, so that you never forget the\n"
-	.string "battle we shared, take this…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Plubio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Con la Medalla Lluvia,\n"
+	.string "todos tus Pokémon obedecerán por\l"
+	.string "completo cada una de tus órdenes.\p"
+	.string "La Medalla Lluvia también permite\n"
+	.string "usar la MO CASCADA para subir por\l"
+	.string "muros de agua.\p"
+	.string "Y, para que nunca olvides el combate\n"
+	.string "que compartimos, toma esto…$"
 
 SootopolisCity_Gym_1F_Text_ExplainWaterPulse:
-	.string "The TECHNICAL MACHINE I handed you\n"
-	.string "contains WATER PULSE.\p"
-	.string "In use, it will occasionally confuse\n"
-	.string "the target with ultrasonic waves.\p"
+	.string "La MÁQUINA TÉCNICA que te he dado\n"
+	.string "contiene HIDROPULSO.\p"
+	.string "A veces confunde al objetivo con\n"
+	.string "ondas ultrasónicas.\p"
 	.string "… … … … … …$"
 
 SootopolisCity_Gym_1F_Text_RegisteredJuan:
-	.string "Registered gym leader Wallace\n"
-	.string "in the PokéNav.$"
+	.string "Has registrado al Líder Plubio en\n"
+	.string "el PokéNav.$"
 
 SootopolisCity_Gym_1F_Text_JuanPostBattle:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Look at the water today.\n"
-	.string "Not a ripple out of place.\p"
-	.string "Rayquaza has gone back to the sky,\n"
-	.string "and Sootopolis can breathe again.\l"
-	.string "We owe that calm to you.\p"
-	.string "Once you have all eight gym badges,\n"
-	.string "head east to Ever Grande City.\l"
-	.string "The Pokémon League awaits you.\p"
-	.string "The champion who awaits you there is\n"
-	.string "a dear friend of mine.\p"
-	.string "Give Steven my regards!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Plubio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mira el agua hoy.\n"
+	.string "Ni una onda fuera de lugar.\p"
+	.string "Rayquaza ha vuelto al cielo y\n"
+	.string "Arrecípolis puede respirar de nuevo.\l"
+	.string "Esa calma te la debemos a ti.\p"
+	.string "Cuando tengas las ocho medallas,\n"
+	.string "ve al este, a Ciudad Colosalia.\l"
+	.string "La Liga Pokémon te espera.\p"
+	.string "El Campeón que te espera allí es un\n"
+	.string "querido amigo mío.\p"
+	.string "¡Dale recuerdos de mi parte a Máximo!$"
 
 SootopolisCity_Gym_1F_Text_GoGetFortreeBadge:
-	.string "There remains but one badge to\n"
-	.string "obtain in Hoenn.\p"
-	.string "If you wish to challenge the Pokémon\n"
-	.string "LEAGUE, you must obtain the last\l"
-	.string "badge from the gym in Fortree.$"
+	.string "Solo te queda una medalla por\n"
+	.string "conseguir en Hoenn.\p"
+	.string "Si quieres desafiar a la Liga Pokémon,\n"
+	.string "tienes que conseguir la última medalla\l"
+	.string "en el Gimnasio de Arborada.$"
 
 SootopolisCity_Gym_1F_Text_GymStatue:
-	.string "Sootopolis City POKéMON GYM$"
+	.string "GIMNASIO POKéMON de Ciudad Arrecípolis$"
 
 SootopolisCity_Gym_1F_Text_GymStatueCertified:
-	.string "Sootopolis City POKéMON GYM\p"
-	.string "Wallace's Certified Trainers:\n"
+	.string "GIMNASIO POKéMON de Ciudad Arrecípolis\p"
+	.string "Reconocidos por Plubio:\n"
 	.string "{PLAYER}$"
 
 SootopolisCity_Gym_1F_Text_JuanPreRematch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, this gym had returned to\n"
-	.string "its usual state of serenity…\p"
-	.string "But our young typhoon has returned\n"
-	.string "to put us to the test again!\p"
-	.string "Most certainly, my friend!\p"
-	.string "I shall be delighted to dance with you\n"
-	.string "as often as you wish!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Plubio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, este Gimnasio había\n"
+	.string "recuperado su serenidad de siempre…\p"
+	.string "¡Pero nuestro joven tifón ha vuelto\n"
+	.string "para ponernos a prueba otra vez!\p"
+	.string "¡Por supuesto, con mucho gusto!\p"
+	.string "¡Estaré encantado de bailar contigo\n"
+	.string "tantas veces como quieras!$"
 
 SootopolisCity_Gym_1F_Text_JuanRematchDefeat:
-	.string "Ahahaha, you are the winner!\n"
-	.string "You have defeated me again!$"
+	.string "¡Ajajaja, has ganado!\n"
+	.string "¡Me has vuelto a vencer!$"
 
 SootopolisCity_Gym_1F_Text_JuanPostRematch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If I asked you to become my\n"
-	.string "apprentice, you would refuse, I am sure.\p"
-	.string "Just as I once learned from Juan,\n"
-	.string "you learn from every battle you fight.\p"
-	.string "And that, my friend, is a certain sign\n"
-	.string "of greatness!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Plubio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si te pidiera que fueras\n"
+	.string "mi aprendiz, estoy seguro de que\l"
+	.string "te negarías.\p"
+	.string "Igual que yo aprendí de Galano,\n"
+	.string "tú aprendes de cada combate que libras.\p"
+	.string "¡Y eso es una señal inequívoca\n"
+	.string "de grandeza!$"
 
 SootopolisCity_Gym_1F_Text_JuanRematchNeedTwoMons:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wallace:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, this gym had returned to\n"
-	.string "its usual state of serenity…\p"
-	.string "But our young typhoon has returned\n"
-	.string "to put us to the test again!\p"
-	.string "Most certainly, my friend!\n"
-	.string "I shall be delighted to dance with you…\p"
-	.string "Ah, no, no, no.\n"
-	.string "You have with you but one Pokémon.\p"
-	.string "I wish that you would return with\n"
-	.string "two, perhaps more, Pokémon, please.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Plubio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, este Gimnasio había\n"
+	.string "recuperado su serenidad de siempre…\p"
+	.string "¡Pero nuestro joven tifón ha vuelto\n"
+	.string "para ponernos a prueba otra vez!\p"
+	.string "¡Por supuesto, con mucho gusto!\n"
+	.string "Estaré encantado de bailar contigo…\p"
+	.string "Ah, no, no, no. Solo traes un Pokémon.\p"
+	.string "Me gustaría que volvieras con dos\n"
+	.string "Pokémon, o quizá más, por favor.$"
 

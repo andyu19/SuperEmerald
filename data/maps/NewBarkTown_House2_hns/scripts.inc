@@ -11,10 +11,8 @@ NewBarkTown_House2_EventScript_ElmsSon::
 	end
 
 NewBarkTown_House2_Text_ElmsSon::
-	.string "When I grow up, I'm going to\n"
-	.string "help my dad!\p"
-	.string "I'm going to be a great\n"
-	.string "Pokémon professor!$"
+	.string "¡Cuando sea mayor, ayudaré a mi papá!\p"
+	.string "¡Voy a ser todo un profesor Pokémon!$"
 
 NewBarkTown_House2_EventScript_ElmsWife::
 	lock
@@ -25,9 +23,9 @@ NewBarkTown_House2_EventScript_ElmsWife::
 	end
 
 NewBarkTown_House2_Text_ElmsWife::
-	.string "Oh, hello! You're the trainer from\n"
-	.string "Hoenn, aren't you?\p"
-	.string "My husband's always so busy--I hope\n"
-	.string "he's OK.\p"
-	.string "When he's caught up in his Pokémon\n"
-	.string "research, he even forgets to eat.$"
+	.string "¡Oh, hola! Tú vienes de Hoenn, ¿verdad?\p"
+	.string "Mi marido siempre está tan ocupado…\n"
+	.string "Espero que esté bien.\p"
+	.string "Cuando se mete de lleno en sus\n"
+	.string "investigaciones, hasta se olvida\l"
+	.string "de comer.$"

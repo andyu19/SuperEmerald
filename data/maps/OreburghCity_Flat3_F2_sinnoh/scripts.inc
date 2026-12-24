@@ -15,16 +15,15 @@ OreburghCity_Flat3_F2_EventScript_PtNpc1::
 	end
 
 OreburghCity_Flat3_F2_Text_PtNpc1_After::
-	.string "You know how Pokémon stay inside\n"
-	.string "their Poké Balls?\p"
-	.string "I try to think about what would be the\n"
-	.string "best Poké Balls for them.$"
+	.string "¿Sabes que los Pokémon están dentro\n"
+	.string "de sus Poké Balls?\p"
+	.string "Intento pensar cuáles serían las\n"
+	.string "mejores para ellos.$"
 
 OreburghCity_Flat3_F2_Text_PtNpc1::
-	.string "Wow… Your Pokémon's eyes are\n"
-	.string "twinkling brightly!\p"
-	.string "Seeing that makes me happy! Here, I\n"
-	.string "want you to have this!$"
+	.string "Vaya… ¡A tu Pokémon le brillan los ojos!\p"
+	.string "¡Verlo me hace feliz!\n"
+	.string "¡Toma, quiero que tengas esto!$"
 
 OreburghCity_Flat3_F2_EventScript_PtNpc1_Received::
 	msgbox OreburghCity_Flat3_F2_Text_PtNpc1_Received, MSGBOX_DEFAULT
@@ -32,25 +31,25 @@ OreburghCity_Flat3_F2_EventScript_PtNpc1_Received::
 	end
 
 OreburghCity_Flat3_F2_Text_PtNpc1_Received::
-	.string "You know how Pokémon stay inside\n"
-	.string "their Poké Balls?\p"
-	.string "I try to think about what would be the\n"
-	.string "best Poké Balls for them.$"
+	.string "¿Sabes que los Pokémon están dentro\n"
+	.string "de sus Poké Balls?\p"
+	.string "Intento pensar cuáles serían las\n"
+	.string "mejores para ellos.$"
 
 OreburghCity_Flat3_F2_EventScript_PtNpc2::
 	msgbox OreburghCity_Flat3_F2_Text_PtNpc2, MSGBOX_NPC
 	end
 
 OreburghCity_Flat3_F2_Text_PtNpc2::
-	.string "The Oreburgh Mine is operated with\n"
-	.string "the utmost care.\p"
-	.string "We avoid causing any damage to the\n"
-	.string "natural habitats of Pokémon.$"
+	.string "En la Mina Pirita se trabaja con\n"
+	.string "muchísimo cuidado.\p"
+	.string "Evitamos dañar el hábitat natural\n"
+	.string "de los Pokémon.$"
 
 OreburghCity_Flat3_F2_EventScript_PtNpc3::
 	msgbox OreburghCity_Flat3_F2_Text_PtNpc3, MSGBOX_NPC
 	end
 
 OreburghCity_Flat3_F2_Text_PtNpc3::
-	.string "I study fossils. Some can be\n"
-	.string "brought back to life as Pokémon!$"
+	.string "Estudio fósiles. ¡Algunos pueden\n"
+	.string "volver a la vida como Pokémon!$"

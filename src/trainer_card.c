@@ -1607,7 +1607,7 @@ static void PrintPwtChampionshipsOnCard(void)
         return;
 
     u8 winsText[5];
-    const u8 *title = COMPOUND_STRING("PWT TITLES");
+    const u8 *title = COMPOUND_STRING("TÍTULOS PWT");
     ConvertIntToDecimalStringN(winsText, wins, STR_CONV_MODE_LEFT_ALIGN, 4);
 
     if (!sData->trainerCard.contestsWithFriends)
@@ -1626,7 +1626,7 @@ static void PrintPwtChampionshipsOnCard(void)
     {
         // Keep both facility records visible when the other five rows are full.
         u8 label[16];
-        u8 *end = StringCopy(label, COMPOUND_STRING("PWT TITLES "));
+        u8 *end = StringCopy(label, COMPOUND_STRING("TÍTUL. PWT "));
         StringCopy(end, winsText);
         FillWindowPixelRect(WIN_CARD_TEXT, PIXEL_FILL(TEXT_COLOR_TRANSPARENT), 8, 113, 210, 15);
         PrintStatOnBackOfCard(5, label, sData->textBattleFacilityStat, sTrainerCardStatColors);

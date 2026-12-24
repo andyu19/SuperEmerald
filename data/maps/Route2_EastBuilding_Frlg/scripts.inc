@@ -40,28 +40,26 @@ Route2_EastBuilding_EventScript_Rocker::
 	end
 
 Route2_EastBuilding_Text_GiveHM05IfSeen10Mons::
-	.string "Hello! I help Prof. Oak survey\n"
-	.string "the Pokémon of Kanto.\p"
-	.string "If your Kanto Pokédex has data\n"
-	.string "on ten species, I'm supposed to\l"
-	.string "give you a reward.\p"
-	.string "Prof. Oak entrusted me with\n"
-	.string "an Everstone for you.\p"
-	.string "So, {PLAYER}, let me ask you.\p"
-	.string "Have you gathered data on at least\n"
-	.string "ten kinds of Pokémon?$"
+	.string "¡Hola! Ayudo al Prof.\n"
+	.string "Oak a estudiar los Pokémon de Kanto.\p"
+	.string "Si tu Pokédex de Kanto tiene datos de\n"
+	.string "diez especies, debo darte un premio.\p"
+	.string "El Prof. Oak me confió una Piedra\n"
+	.string "Eterna para ti.\p"
+	.string "Así que dime, {PLAYER}.\p"
+	.string "¿Has reunido datos de al menos diez\n"
+	.string "especies de Pokémon?$"
 
 Route2_EastBuilding_Text_GreatHereYouGo::
-	.string "Great! You have caught or owned\n"
-	.string "{STR_VAR_3} kinds of Pokémon!\p"
-	.string "Congratulations!\n"
-	.string "Here you go!$"
+	.string "¡Genial! ¡Has atrapado o tenido\n"
+	.string "{STR_VAR_3} especies de Pokémon!\p"
+	.string "¡Enhorabuena! ¡Aquí tienes!$"
 
 Route2_EastBuilding_Text_ExplainHM05::
-	.string "A Pokémon holding an Everstone\n"
-	.string "won't evolve.$"
+	.string "Un Pokémon que lleva una Piedra\n"
+	.string "Eterna no evoluciona.$"
 
 Route2_EastBuilding_Text_CanGetThroughRockTunnel::
-	.string "Once a Pokémon learns FLASH, you\n"
-	.string "can get through Rock Tunnel.$"
+	.string "Cuando un Pokémon aprende DESTELLO,\n"
+	.string "se puede cruzar el Túnel Roca.$"
 

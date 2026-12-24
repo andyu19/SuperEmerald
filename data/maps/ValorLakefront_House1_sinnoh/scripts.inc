@@ -14,9 +14,9 @@ ValorLakefront_House1_EventScript_PtNpc1::
 	end
 
 ValorLakefront_House1_Text_PtNpc1_0::
-	.string "A visitor from Hoenn!\p"
-	.string "I brought this flute back from a\n"
-	.string "trip there. Would you like it?$"
+	.string "¡Alguien de Hoenn, qué ilusión!\p"
+	.string "Me traje esta flauta de un viaje allí.\n"
+	.string "¿La quieres?$"
 
 ValorLakefront_House1_EventScript_PtNpc1_BlowToAttractPokemon::
 	msgbox ValorLakefront_House1_Text_PtNpc1_1, MSGBOX_DEFAULT
@@ -24,7 +24,7 @@ ValorLakefront_House1_EventScript_PtNpc1_BlowToAttractPokemon::
 	end
 
 ValorLakefront_House1_Text_PtNpc1_1::
-	.string "Blow the WHITE FLUTE if you want to\n"
-	.string "attract more wild Pokémon.\p"
-	.string "It was made from volcanic ash\n"
-	.string "collected in Hoenn.$"
+	.string "Toca la FLAUTA BLANCA si quieres\n"
+	.string "atraer a más Pokémon salvajes.\p"
+	.string "Está hecha con ceniza volcánica\n"
+	.string "de Hoenn.$"

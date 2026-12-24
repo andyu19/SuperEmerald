@@ -7,13 +7,13 @@ JubilifeCity_Flat3_F3_EventScript_PtNpc1::
 	end
 
 JubilifeCity_Flat3_F3_Text_PtNpc1::
-	.string "The top floor is so quiet. I love\n"
-	.string "it up here.$"
+	.string "El último piso es muy tranquilo.\n"
+	.string "Me encanta estar aquí.$"
 
 JubilifeCity_Flat3_F3_EventScript_PtNpc2::
 	msgbox JubilifeCity_Flat3_F3_Text_PtNpc2, MSGBOX_NPC
 	end
 
 JubilifeCity_Flat3_F3_Text_PtNpc2::
-	.string "I collect Pokémon figures. I have\n"
-	.string "over a hundred!$"
+	.string "Colecciono figuras de Pokémon.\n"
+	.string "¡Tengo más de cien!$"

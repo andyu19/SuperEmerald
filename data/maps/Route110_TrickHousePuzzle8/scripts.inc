@@ -28,44 +28,44 @@ Route110_TrickHousePuzzle8_EventScript_Leroy::
 	end
 
 Route110_TrickHousePuzzle8_Text_WroteSecretCodeLockOpened::
-	.string "{PLAYER} wrote down the secret code\n"
-	.string "on the door.\p"
-	.string "“Trick Master I love.”\n"
+	.string "{PLAYER} ha escrito el código secreto\n"
+	.string "en la puerta.\p"
+	.string "“Al MAESTRO TRAMPA amo.”\n"
 	.string "… … … … … … … …\p"
-	.string "The lock clicked open!$"
+	.string "¡La cerradura se ha abierto con un clic!$"
 
 Route110_TrickHousePuzzle8_Text_VincentIntro:
-	.string "Not many trainers have made it\n"
-	.string "this far.$"
+	.string "No mucha gente ha llegado hasta aquí.$"
 
 Route110_TrickHousePuzzle8_Text_VincentDefeat:
-	.string "That must mean you're tough, too…$"
+	.string "Eso significa que tú también debes\n"
+	.string "de tener mucha fuerza…$"
 
 Route110_TrickHousePuzzle8_Text_VincentPostBattle:
-	.string "You've beaten the Pokémon League\n"
-	.string "champion? That's too much!$"
+	.string "¿Has vencido a quien ostenta el\n"
+	.string "Campeonato de la Liga Pokémon?\l"
+	.string "¡Es demasiado!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraIntro:
-	.string "Consider yourself lucky to be\n"
-	.string "battling me!$"
+	.string "¡Considera una suerte combatir\n"
+	.string "contra mí!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraDefeat:
-	.string "This isn't right!\n"
-	.string "I can't lose!$"
+	.string "¡Esto no está bien! ¡No puedo perder!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraPostBattle:
-	.string "It's a miracle that you beat me.\n"
-	.string "You can brag about it.$"
+	.string "Es un milagro que me hayas ganado.\n"
+	.string "Puedes presumir de ello.$"
 
 Route110_TrickHousePuzzle8_Text_LeroyIntro:
-	.string "You've been slugging through the TRICK\n"
-	.string "HOUSE challenge, too.$"
+	.string "Tú también te has estado abriendo paso\n"
+	.string "por el desafío de la CASA TRAMPA.$"
 
 Route110_TrickHousePuzzle8_Text_LeroyDefeat:
-	.string "I see…\n"
-	.string "You possess an extraordinary style.$"
+	.string "Ya veo… Tienes un estilo\n"
+	.string "extraordinario.$"
 
 Route110_TrickHousePuzzle8_Text_LeroyPostBattle:
-	.string "Seeing someone like you should please\n"
-	.string "the Trick Master.$"
+	.string "Ver a alguien como tú debería complacer\n"
+	.string "al MAESTRO TRAMPA.$"
 

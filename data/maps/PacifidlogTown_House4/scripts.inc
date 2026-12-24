@@ -28,26 +28,25 @@ PacifidlogTown_House4_EventScript_No::
 	end
 
 PacifidlogTown_House4_Text_PeopleSawHighFlyingPokemon:
-	.string "People were saying they saw a Pokémon\n"
-	.string "flying high above Hoenn.\p"
-	.string "Is it flying around all the time?\n"
-	.string "Doesn't it need to rest somewhere?$"
+	.string "La gente dice que ha visto un Pokémon\n"
+	.string "volando muy alto sobre Hoenn.\p"
+	.string "¿Estará volando todo el rato?\n"
+	.string "¿No necesita descansar en algún sitio?$"
 
 PacifidlogTown_House4_Text_SkyPokemon:
-	.string "A sky Pokémon!\n"
-	.string "A sky Pokémon!$"
+	.string "¡Un Pokémon del cielo!\n"
+	.string "¡Un Pokémon del cielo!$"
 
 PacifidlogTown_House4_Text_WhereDidYouComeFrom:
-	.string "Where did you come from?$"
+	.string "¿De dónde vienes?$"
 
 PacifidlogTown_House4_Text_YesTown:
-	.string "Yes?\n"
-	.string "YES TOWN?\p"
-	.string "I've never heard of a place like that.$"
+	.string "¿Sí? ¿PUEBLO SÍ?\p"
+	.string "Nunca he oído hablar de un sitio así.$"
 
 PacifidlogTown_House4_Text_YouHaveToComeFromSomewhere:
-	.string "No? That doesn't make any sense.\n"
-	.string "You have to come from somewhere.\p"
-	.string "Oh! Wait! You're not going to say you\n"
-	.string "were born at the bottom of the sea?$"
+	.string "¿No? Eso no tiene sentido.\n"
+	.string "Tienes que venir de algún sitio.\p"
+	.string "¡Oh! ¡Espera! ¿No me irás a decir que\n"
+	.string "naciste en el fondo del mar?$"
 

@@ -7,24 +7,23 @@ OreburghCity_Flat3_F1_EventScript_PtNpc1::
 	end
 
 OreburghCity_Flat3_F1_Text_PtNpc1::
-	.string "Hiya! Your Pokémon could use some\n"
-	.string "toughening up.\p"
-	.string "Why not try training in the Oreburgh\n"
-	.string "MINE?$"
+	.string "¡Hola! A tus Pokémon les vendría bien\n"
+	.string "hacerse más fuertes.\p"
+	.string "¿Por qué no entrenas en la MINA Pirita?$"
 
 OreburghCity_Flat3_F1_EventScript_PtNpc2::
 	msgbox OreburghCity_Flat3_F1_Text_PtNpc2, MSGBOX_NPC
 	end
 
 OreburghCity_Flat3_F1_Text_PtNpc2::
-	.string "I always have a rotten time trying to\n"
-	.string "decide which moves my Pokémon should\l"
-	.string "learn.$"
+	.string "Siempre lo paso fatal para decidir\n"
+	.string "qué movimientos deben aprender\l"
+	.string "mis Pokémon.$"
 
 OreburghCity_Flat3_F1_EventScript_PtNpc3::
 	msgbox OreburghCity_Flat3_F1_Text_PtNpc3, MSGBOX_NPC
 	end
 
 OreburghCity_Flat3_F1_Text_PtNpc3::
-	.string "You remind me so much of the time I\n"
-	.string "got my first Pokémon.$"
+	.string "Me recuerdas mucho a cuando recibí\n"
+	.string "mi primer Pokémon.$"

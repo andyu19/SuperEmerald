@@ -61,123 +61,121 @@ MeteorFalls_1F_2R_EventScript_RematchJay::
 	end
 
 MeteorFalls_1F_2R_Text_NicolasIntro:
-	.string "This is where we DRAGON users do our\n"
-	.string "training.\p"
-	.string "The champion even visits.\n"
-	.string "Now do you see how special it is here?$"
+	.string "Aquí es donde entrenamos quienes\n"
+	.string "usamos Pokémon DRAGÓN.\p"
+	.string "Hasta el Campeón viene de visita. ¿Ves\n"
+	.string "ahora lo especial que es este sitio?$"
 
 MeteorFalls_1F_2R_Text_NicolasDefeat:
-	.string "Urgh!\n"
-	.string "I didn't expect you to be so strong!$"
+	.string "¡Urgh! ¡No esperaba que fueras\n"
+	.string "tan fuerte!$"
 
 MeteorFalls_1F_2R_Text_NicolasPostBattle:
-	.string "The road ahead remains long and harsh.\p"
-	.string "When will my Pokémon and I become\n"
-	.string "the best?$"
+	.string "El camino que queda sigue siendo\n"
+	.string "largo y duro.\p"
+	.string "¿Cuándo seremos los mejores mis\n"
+	.string "Pokémon y yo?$"
 
 MeteorFalls_1F_2R_Text_NicolasRegister:
-	.string "I want to know more about your power.\n"
-	.string "Let me register you in my PokéNav.$"
+	.string "Quiero saber más de tu poder.\n"
+	.string "Deja que te registre en mi PokéNav.$"
 
 MeteorFalls_1F_2R_Text_NicolasRematchIntro:
-	.string "Since we met, we have trained hard\n"
-	.string "with our sights on number one.\p"
-	.string "Help us see how much stronger we've\n"
-	.string "become!$"
+	.string "Desde que nos conocimos,\n"
+	.string "hemos entrenado duro con la vista\l"
+	.string "puesta en el número uno.\p"
+	.string "¡Ayúdanos a ver cuánto más\n"
+	.string "fuertes somos!$"
 
 MeteorFalls_1F_2R_Text_NicolasRematchDefeat:
-	.string "Urgh!\n"
-	.string "I didn't expect you to be so strong!$"
+	.string "¡Urgh! ¡No esperaba que fueras\n"
+	.string "tan fuerte!$"
 
 MeteorFalls_1F_2R_Text_NicolasPostRematch:
-	.string "You've obviously kept up your\n"
-	.string "Pokémon training.\p"
-	.string "So long as you remain strong, I, too,\n"
-	.string "can become stronger!$"
+	.string "Está claro que has seguido entrenando\n"
+	.string "a tus Pokémon.\p"
+	.string "¡Mientras sigas siendo fuerte,\n"
+	.string "yo también podré hacerme más fuerte!$"
 
 MeteorFalls_1F_2R_Text_JohnIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}John:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We've always battled Pokémon\n"
-	.string "together as a twosome.\l"
-	.string "We've confidence in ourselves.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Juan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Siempre hemos combatido juntos,\n"
+	.string "en pareja. Confiamos en nosotros.$"
 
 MeteorFalls_1F_2R_Text_JohnDefeat:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}John:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, my.\n"
-	.string "We've lost, dear wife.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Juan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vaya, vaya.\n"
+	.string "Hemos perdido, querida.$"
 
 MeteorFalls_1F_2R_Text_JohnPostBattle:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}John:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We've been married for\n"
-	.string "fifty years.\p"
-	.string "Come to think of it, I've yet to beat\n"
-	.string "my dear wife in a battle.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Juan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Llevamos cincuenta años casados.\p"
+	.string "Ahora que lo pienso, todavía no\n"
+	.string "le he ganado ni un combate a mi\l"
+	.string "querida esposa.$"
 
 MeteorFalls_1F_2R_Text_JohnNotEnoughMons:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}John:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, well, what a young trainer!\p"
-	.string "Will you battle with us? If so, you'll\n"
-	.string "have to return with more Pokémon.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Juan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vaya, vaya, qué joven eres!\p"
+	.string "¿Quieres combatir con nosotros?\n"
+	.string "Si es así, tendrás que volver con\l"
+	.string "más Pokémon.$"
 
 MeteorFalls_1F_2R_Text_JohnRegister:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}John:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Young trainer, if the chance\n"
-	.string "arises, will you battle with us again?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Juan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si surge la ocasión, ¿volverás\n"
+	.string "a combatir con nosotros?$"
 
 MeteorFalls_1F_2R_Text_JayIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jay:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We've been married for\n"
-	.string "fifty years.\p"
-	.string "The bond we share as a couple could\n"
-	.string "never be broken.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Juana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Llevamos cincuenta años\n"
+	.string "casados.\p"
+	.string "El vínculo que compartimos como\n"
+	.string "pareja nunca podrá romperse.$"
 
 MeteorFalls_1F_2R_Text_JayDefeat:
-	.string "Jay: Oh, dear.\n"
-	.string "We've lost, my dear husband.$"
+	.string "Juana: Ay, vaya. Hemos perdido, querido.$"
 
 MeteorFalls_1F_2R_Text_JayPostBattle:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jay:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fifty years of marriage…\p"
-	.string "If we ever argued, we always settled\n"
-	.string "it with a Pokémon battle…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Juana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cincuenta años de matrimonio…\p"
+	.string "Si alguna vez discutíamos, siempre lo\n"
+	.string "resolvíamos con un combate Pokémon…$"
 
 MeteorFalls_1F_2R_Text_JayNotEnoughMons:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jay:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, well, aren't you a young\n"
-	.string "trainer?\p"
-	.string "If you'd care to battle with us, you'll\n"
-	.string "have to come back with more Pokémon.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Juana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vaya, vaya, qué joven eres!\p"
+	.string "Si quieres combatir con nosotros,\n"
+	.string "tendrás que volver con más Pokémon.$"
 
 MeteorFalls_1F_2R_Text_JohnRematchIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}John:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We've always battled Pokémon\n"
-	.string "together as a twosome.\l"
-	.string "We've confidence in ourselves.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Juan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Siempre hemos combatido juntos,\n"
+	.string "en pareja. Confiamos en nosotros.$"
 
 MeteorFalls_1F_2R_Text_JohnRematchDefeat:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}John:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, my.\n"
-	.string "We've lost, dear wife.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Juan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vaya, vaya.\n"
+	.string "Hemos perdido, querida.$"
 
 MeteorFalls_1F_2R_Text_JohnPostRematch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}John:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Married for fifty years…\p"
-	.string "On reflection, the dear wife and I,\n"
-	.string "we battled day in and day out…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Juan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cincuenta años casados…\p"
+	.string "Ahora que lo pienso, mi querida esposa\n"
+	.string "y yo combatíamos día tras día…$"
 
 MeteorFalls_1F_2R_Text_JohnRematchNotEnoughMons:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}John:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, well, what a young trainer!\p"
-	.string "Will you battle with us? If so, you'll\n"
-	.string "have to return with more Pokémon.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Juan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vaya, vaya, qué joven eres!\p"
+	.string "¿Quieres combatir con nosotros?\n"
+	.string "Si es así, tendrás que volver con\l"
+	.string "más Pokémon.$"
 
 MeteorFalls_1F_2R_Text_JayRematchIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jay:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We've been married for\n"
-	.string "fifty years.\p"
-	.string "We've supported each other all that\n"
-	.string "time. We've made ourselves strong.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Juana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Llevamos cincuenta años\n"
+	.string "casados.\p"
+	.string "Nos hemos apoyado todo este tiempo.\n"
+	.string "Nos hemos hecho fuertes.$"
 
 MeteorFalls_1F_2R_Text_JayRematchDefeat:
-	.string "Jay: Oh, dear.\n"
-	.string "We've lost, my dear husband.$"
+	.string "Juana: Ay, vaya. Hemos perdido, querido.$"
 
 MeteorFalls_1F_2R_Text_JayPostRematch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jay:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fifty years of marriage…\n"
-	.string "Many things have happened.\p"
-	.string "I hope that we will continue to make\n"
-	.string "happy memories together.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Juana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cincuenta años de matrimonio…\n"
+	.string "Han pasado muchas cosas.\p"
+	.string "Espero que sigamos creando recuerdos\n"
+	.string "felices juntos.$"
 
 MeteorFalls_1F_2R_Text_JayRematchNotEnoughMons:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jay:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, well, aren't you a young\n"
-	.string "trainer?\p"
-	.string "If you'd care to battle with us, you'll\n"
-	.string "have to come back with more Pokémon.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Juana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vaya, vaya, qué joven eres!\p"
+	.string "Si quieres combatir con nosotros,\n"
+	.string "tendrás que volver con más Pokémon.$"
 

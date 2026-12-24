@@ -151,104 +151,104 @@ SaffronCity_Dojo_EventScript_DefeatedMasterKoichi::
 	end
 
 SaffronCity_Dojo_Text_MasterKoichiIntro::
-	.string "Grunt!\p"
-	.string "I am the KARATE MASTER!\n"
-	.string "I am the leader here!\p"
-	.string "You wish to challenge us?\n"
-	.string "Expect no mercy!\p"
-	.string "Fwaaa!$"
+	.string "¡Grrr!\p"
+	.string "¡Soy el MAESTRO KARATECA!\n"
+	.string "¡El líder de este lugar!\p"
+	.string "¿Quieres desafiarnos?\n"
+	.string "¡No esperes compasión!\p"
+	.string "¡Fuaaa!$"
 
 SaffronCity_Dojo_Text_MasterKoichiDefeat::
-	.string "Hwa!\n"
-	.string "Arrgh! Beaten!$"
+	.string "¡Hua!\n"
+	.string "¡Arrgh! ¡Vencido!$"
 
 SaffronCity_Dojo_Text_ChoosePrizedFightingMon::
-	.string "Indeed, I have lost!\p"
-	.string "But, I beseech you, do not take\n"
-	.string "our emblem as your trophy!\p"
-	.string "In return, I will give you a prized\n"
-	.string "FIGHTING Pokémon!\p"
-	.string "Choose whichever one you like!$"
+	.string "¡En efecto, he perdido!\p"
+	.string "Pero te lo ruego, ¡no te lleves nuestro\n"
+	.string "emblema como trofeo!\p"
+	.string "¡A cambio te daré un valioso Pokémon\n"
+	.string "de tipo LUCHA!\p"
+	.string "¡Elige el que quieras!$"
 
 SaffronCity_Dojo_Text_StayAndTrainWithUs::
-	.string "Grunt!\n"
-	.string "Stay and train at karate with us!$"
+	.string "¡Grrr!\n"
+	.string "¡Quédate a entrenar kárate!$"
 
 SaffronCity_Dojo_Text_MikeIntro::
-	.string "Hoargh!\n"
-	.string "Take your shoes off!$"
+	.string "¡Joaargh!\n"
+	.string "¡Quítate los zapatos!$"
 
 SaffronCity_Dojo_Text_MikeDefeat::
-	.string "I give up!$"
+	.string "¡Me rindo!$"
 
 SaffronCity_Dojo_Text_MikePostBattle::
-	.string "You wait 'til you see our MASTER!\n"
-	.string "I'm a small fry compared to him!$"
+	.string "¡Espera a ver a nuestro MAESTRO!\n"
+	.string "¡A su lado no soy nadie!$"
 
 SaffronCity_Dojo_Text_HidekiIntro::
-	.string "I hear you're good!\n"
-	.string "Show me!$"
+	.string "¡Dicen que tienes nivel!\n"
+	.string "¡Demuéstramelo!$"
 
 SaffronCity_Dojo_Text_HidekiDefeat::
-	.string "Judge!\n"
-	.string "One point!$"
+	.string "¡Juez!\n"
+	.string "¡Un punto!$"
 
 SaffronCity_Dojo_Text_HidekiPostBattle::
-	.string "Our MASTER is a pro fighter.\n"
-	.string "Be prepared to lose!$"
+	.string "Nuestro MAESTRO es luchador\n"
+	.string "profesional. ¡Prepárate para perder!$"
 
 SaffronCity_Dojo_Text_AaronIntro::
-	.string "Hiyah!\n"
-	.string "I have no fear for anything tough!\p"
-	.string "I shatter boulders for training\n"
-	.string "every day!$"
+	.string "¡Hiyah! ¡No le temo a nada duro!\p"
+	.string "¡Parto rocas todos los días para\n"
+	.string "entrenar!$"
 
 SaffronCity_Dojo_Text_AaronDefeat::
-	.string "Yow!\n"
-	.string "Stubbed fingers!$"
+	.string "¡Ay!\n"
+	.string "¡Mis dedos!$"
 
 SaffronCity_Dojo_Text_AaronPostBattle::
-	.string "The only thing that frightens us is\n"
-	.string "psychic power!$"
+	.string "¡Lo único que nos asusta es el\n"
+	.string "poder psíquico!$"
 
 SaffronCity_Dojo_Text_HitoshiIntro::
-	.string "Hwaah!\p"
-	.string "You're trespassing in our\n"
-	.string "Fighting Dojo!$"
+	.string "¡Huaah!\p"
+	.string "¡Has entrado sin permiso en nuestro\n"
+	.string "Dojo Kárate!$"
 
 SaffronCity_Dojo_Text_HitoshiDefeat::
-	.string "Oof!\n"
-	.string "I give up!$"
+	.string "¡Uf!\n"
+	.string "¡Me rindo!$"
 
 SaffronCity_Dojo_Text_HitoshiPostBattle::
-	.string "The prime fighters across the land\n"
-	.string "train here.$"
+	.string "Aquí entrenan los mejores luchadores\n"
+	.string "del país.$"
 
 SaffronCity_Dojo_Text_YouWantHitmonlee::
-	.string "You want the hard-kicking\n"
+	.string "¿Quieres al de las patadas potentes,\n"
 	.string "Hitmonlee?$"
 
 SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster::
-	.string "{PLAYER} received the {STR_VAR_1}\n"
-	.string "from the KARATE MASTER.$"
+	.string "¡{PLAYER} recibió a {STR_VAR_1}\n"
+	.string "del MAESTRO KARATECA!$"
 
 SaffronCity_Dojo_Text_YouWantHitmonchan::
-	.string "You want the piston-punching\n"
+	.string "¿Quieres al de los puños de pistón,\n"
 	.string "Hitmonchan?$"
 
 SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster2::
-	.string "{PLAYER}は　カラテ　だいおう　から\n"
-	.string "{STR_VAR_1}を　もらった！$"
+	.string "¡{PLAYER} recibió a {STR_VAR_1}\n"
+	.string "del MAESTRO KARATECA!$"
 
 SaffronCity_Dojo_Text_BetterNotGetGreedy::
-	.string "Better not get greedy…$"
+	.string "La avaricia rompe el saco…$"
 
 SaffronCity_Dojo_Text_EnemiesOnEverySide::
-	.string "Enemies on every side!$"
+	.string "¡Enemigos por todas partes!$"
 
 SaffronCity_Dojo_Text_GoesAroundComesAround::
-	.string "What goes around comes around.$"
+	.string "Quien siembra vientos recoge\n"
+	.string "tempestades.$"
 
 SaffronCity_Dojo_Text_FightingDojo::
-	.string "Fighting Dojo$"
+	.string "Dojo Kárate$"
 

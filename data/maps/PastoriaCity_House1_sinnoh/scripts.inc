@@ -10,10 +10,10 @@ PastoriaCity_House1_EventScript_PtNpc1::
 	end
 
 PastoriaCity_House1_Text_PtNpc1_0::
-	.string "In the Great Marsh, Quick Trams on\n"
-	.string "rails are used for transportation.\p"
-	.string "They prevent damage to the GREAT\n"
-	.string "MARSH's ecosystem.$"
+	.string "En el Gran Pantano se usan tranvías\n"
+	.string "sobre raíles para moverse.\p"
+	.string "Así no se daña el ecosistema del\n"
+	.string "GRAN PANTANO.$"
 
 PastoriaCity_House1_EventScript_PtNpc2::
 	lock
@@ -24,7 +24,7 @@ PastoriaCity_House1_EventScript_PtNpc2::
 	end
 
 PastoriaCity_House1_Text_PtNpc2_0::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gwah?!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿¡Guah!?$"
 
 PastoriaCity_House1_EventScript_PtNpc3::
 	lock
@@ -34,7 +34,7 @@ PastoriaCity_House1_EventScript_PtNpc3::
 	end
 
 PastoriaCity_House1_Text_PtNpc3_0::
-	.string "Though the name says “Quick,” their\n"
-	.string "movements are anything but!\p"
-	.string "They're the Quick Trams that traverse\n"
-	.string "the Great Marsh.$"
+	.string "Los llaman “rápidos”, ¡pero de\n"
+	.string "rápidos no tienen nada!\p"
+	.string "Son los tranvías que cruzan el\n"
+	.string "Gran Pantano.$"

@@ -2,66 +2,66 @@ Route24_Frlg_MapScripts::
 	.byte 0
 
 Route24_Text_ShaneIntro::
-	.string "I saw your feat from the grass!$"
+	.string "¡He visto tu hazaña desde la hierba!$"
 
 Route24_Text_ShaneDefeat::
-	.string "I thought not!$"
+	.string "¡Ya decía yo que no!$"
 
 Route24_Text_ShanePostBattle::
-	.string "I hid because the people on the\n"
-	.string "bridge frightened me.$"
+	.string "Me escondí porque la gente del\n"
+	.string "puente me daba miedo.$"
 
 Route24_Text_EthanIntro::
-	.string "Okay! I'm No. 5!\n"
-	.string "I'll stomp you!$"
+	.string "¡Vale! ¡Soy el n.º 5!\n"
+	.string "¡Te aplastaré!$"
 
 Route24_Text_EthanDefeat::
-	.string "Whoa!\n"
-	.string "Too much!$"
+	.string "¡Vaya!\n"
+	.string "¡Demasiado para mí!$"
 
 Route24_Text_EthanPostBattle::
-	.string "I did my best. I have no regrets!$"
+	.string "Hice lo que pude. ¡No me arrepiento!$"
 
 Route24_Text_ReliIntro::
-	.string "I'm No. 4!\n"
-	.string "Getting tired?$"
+	.string "¡Soy el n.º 4!\n"
+	.string "¿Te vas cansando?$"
 
 Route24_Text_ReliDefeat::
-	.string "I lost, too!$"
+	.string "¡Yo también he perdido!$"
 
 Route24_Text_ReliPostBattle::
-	.string "I did my best, so I've no regrets!$"
+	.string "¡Hice lo que pude, así que no me\n"
+	.string "arrepiento!$"
 
 Route24_Text_TimmyIntro::
-	.string "Here's No. 3!\n"
-	.string "I won't be easy!$"
+	.string "¡Aquí el n.º 3!\n"
+	.string "¡No te lo pondré fácil!$"
 
 Route24_Text_TimmyDefeat::
-	.string "Ow!\n"
-	.string "Stomped flat!$"
+	.string "¡Ay!\n"
+	.string "¡Aplastado!$"
 
 Route24_Text_TimmyPostBattle::
-	.string "I did my best. I have no regrets!$"
+	.string "Hice lo que pude. ¡No me arrepiento!$"
 
 Route24_Text_AliIntro::
-	.string "I'm second!\n"
-	.string "Now it's serious!$"
+	.string "¡Soy el segundo!\n"
+	.string "¡Esto se pone serio!$"
 
 Route24_Text_AliDefeat::
-	.string "How could I lose?$"
+	.string "¿Cómo he podido perder?$"
 
 Route24_Text_AliPostBattle::
-	.string "I did my best. I have no regrets!$"
+	.string "Hice lo que pude. ¡No me arrepiento!$"
 
 Route24_Text_CaleIntro::
-	.string "People call this the NUGGET BRIDGE!\p"
-	.string "Beat all five of us trainers in a\n"
-	.string "row, if you think you've got what\l"
-	.string "it takes!$"
+	.string "¡A esto lo llaman el PUENTE PEPITA!\p"
+	.string "¡Vence a los cinco Entrenadores\n"
+	.string "seguidos, si crees que puedes!$"
 
 Route24_Text_CaleDefeat::
-	.string "Whoo!\n"
-	.string "Good stuff!$"
+	.string "¡Uuuh!\n"
+	.string "¡Muy bueno!$"
 
 Route24_Text_CalePostBattle::
-	.string "I did my best. I have no regrets!$"
+	.string "Hice lo que pude. ¡No me arrepiento!$"

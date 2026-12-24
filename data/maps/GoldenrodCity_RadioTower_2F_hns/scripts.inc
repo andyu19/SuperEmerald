@@ -15,8 +15,8 @@ GoldenrodCity_RadioTower_2F_Text_Jigglypuff::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jigglypuff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jiggly…$"
 
 GoldenrodCity_RadioTower_2F_Text_Teacher::
-	.string "Lullabies on the radio may make\n"
-	.string "Pokémon sleep.$"
+	.string "Las nanas de la radio pueden dormir a\n"
+	.string "los Pokémon.$"
 
 SE_J_GoldenrodCity_RadioTower_2F_hns_GoldenrodCity_RadioTower_2F_EventScript_Teacher::
 	msgbox GoldenrodCity_RadioTower_2F_Text_Teacher, MSGBOX_NPC
@@ -31,14 +31,15 @@ GoldenrodCity_RadioTower_2F_EventScript_Boy::
 	end
 
 GoldenrodCity_RadioTower_2F_Text_SuperNerd::
-	.string "You can listen to the radio\n"
-	.string "anywhere. Tune in!$"
+	.string "Puedes oír la radio en cualquier parte.\n"
+	.string "¡Sintonízanos!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAskPassword::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Buena:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi there! I'm Buena, the host\n"
-	.string "of Buena's PASSWORD!\p"
-	.string "The show is taking a little break\n"
-	.string "right now. Tune in again soon!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Buena:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola!\n"
+	.string "¡Soy Buena, la presentadora de “La\l"
+	.string "Contraseña de Buena”!\p"
+	.string "Ahora el programa está de descanso.\n"
+	.string "¡Vuelve a sintonizarnos pronto!$"
 
 SE_J_GoldenrodCity_RadioTower_2F_hns_GoldenrodCity_RadioTower_2F_EventScript_Buena::
 	msgbox GoldenrodCity_RadioTower_2F_Text_BuenaAskPassword, MSGBOX_NPC
@@ -52,7 +53,7 @@ GoldenrodCity_RadioTower_2F_EventScript_Sign1::
 	end
 
 GoldenrodCity_RadioTower_2F_Text_SalesSign::
-	.string "2F SALES$"
+	.string "2P VENTAS$"
 
 GoldenrodCity_RadioTower_2F_EventScript_Sign2::
 	lock
@@ -62,5 +63,5 @@ GoldenrodCity_RadioTower_2F_EventScript_Sign2::
 	end
 
 GoldenrodCity_RadioTower_2F_Text_OakTalkSign::
-	.string "Prof. Oak's POKéMON TALK\p"
-	.string "The Hottest Show on the Air!$"
+	.string "CHARLA POKéMON del Prof. Oak\p"
+	.string "¡El programa de más éxito!$"

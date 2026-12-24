@@ -45,30 +45,27 @@ PewterCity_PokemonCenter_1F_EventScript_GBAKid2::
 	end
 
 PewterCity_PokemonCenter_1F_Text_TeamRocketMtMoonImOnPhone::
-	.string "What!?\p"
-	.string "Clefairy were seen dancing at\n"
-	.string "Mt. Moon last night?\n"
-	.string "Huh?\p"
-	.string "I'm on the phone!\n"
-	.string "Scram!$"
+	.string "¿¡Qué!?\p"
+	.string "¿Que anoche vieron bailar a unos\n"
+	.string "Clefairy en el Monte Moon? ¿Eh?\p"
+	.string "¡Estoy al teléfono! ¡Largo!$"
 
 PewterCity_PokemonCenter_1F_Text_Jigglypuff::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jigglypuff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Puu pupuu!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jigglypuff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Puu pupuu!$"
 
 PewterCity_PokemonCenter_1F_Text_WhenJiggylypuffSingsMonsGetDrowsy::
-	.string "Yawn!\p"
-	.string "When Jigglypuff sings, Pokémon get\n"
-	.string "drowsy…\p"
-	.string "…Me, too…\n"
-	.string "Snore…$"
+	.string "¡Uaaah!\p"
+	.string "Cuando Jigglypuff canta,\n"
+	.string "los Pokémon se amodorran…\p"
+	.string "…Y yo también… Zzz…$"
 
 PewterCity_PokemonCenter_1F_Text_TradingMyClefairyForPikachu::
-	.string "I really want a Pikachu, so I'm\n"
-	.string "trading my Clefairy for one.$"
+	.string "Tengo muchas ganas de un Pikachu,\n"
+	.string "así que lo cambio por mi Clefairy.$"
 
 PewterCity_PokemonCenter_1F_Text_TradingPikachuWithKid::
-	.string "I'm trading Pokémon with that kid\n"
-	.string "there.\p"
-	.string "I had two Pikachu, so I figured\n"
-	.string "I might as well trade one.$"
+	.string "Estoy intercambiando Pokémon\n"
+	.string "con ese niño.\p"
+	.string "Tenía dos Pikachu, así que pensé\n"
+	.string "en cambiar uno.$"
 

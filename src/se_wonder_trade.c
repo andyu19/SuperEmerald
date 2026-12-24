@@ -214,7 +214,7 @@ u16 SE_WonderTradeState(void)
     {
         u32 left = SE_WT_BATTLES_TO_RENEW - BattlesSince(fan);
         u8 *dst = ConvertIntToDecimalStringN(gStringVar1, left, STR_CONV_MODE_LEFT_ALIGN, 2);
-        StringCopy(dst, left == 1 ? COMPOUND_STRING(" more battle") : COMPOUND_STRING(" more battles"));
+        StringCopy(dst, left == 1 ? COMPOUND_STRING(" combate") : COMPOUND_STRING(" combates"));
     }
     return state;
 }

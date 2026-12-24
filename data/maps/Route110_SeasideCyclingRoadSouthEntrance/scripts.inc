@@ -37,13 +37,14 @@ Route110_SeasideCyclingRoadSouthEntrance_EventScript_ClearCyclingRoad::
 	end
 
 Route110_SeasideCyclingRoadSouthEntrance_Text_GoAllOutOnCyclingRoad:
-	.string "On Cycling Road, you can go all out\n"
-	.string "and cycle as fast as you'd like.\p"
-	.string "It feels great to go that fast, but try\n"
-	.string "not to crash into anyone!$"
+	.string "En el Camino Ciclista puedes ir a tope y\n"
+	.string "pedalear tan rápido como quieras.\p"
+	.string "Ir tan rápido es una gozada,\n"
+	.string "¡pero procura no chocar con nadie!$"
 
 Route110_SeasideCyclingRoadSouthEntrance_Text_TooDangerousToWalk:
-	.string "Sorry, you can't walk on CYCLING\n"
-	.string "ROAD. It's too dangerous.\p"
-	.string "Please come back with a BIKE.$"
+	.string "Lo siento, no se puede ir a\n"
+	.string "pie por el CAMINO CICLISTA.\l"
+	.string "Es demasiado peligroso.\p"
+	.string "Vuelve con una BICI, por favor.$"
 

@@ -3,10 +3,10 @@ BlackthornCity_House3_hns_MapScripts::
 
 
 BlackthornCity_MoveDeletersHouse_Text_ICanMakeMonForgetMove::
-	.string "Uh…\n"
-	.string "Oh, yes, I'm the move DELETER.\p"
-	.string "I can make Pokémon forget their moves.\p"
-	.string "Would you like me to do that?$"
+	.string "Eh… Ah, sí, soy el QUITAMOVIMIENTOS.\p"
+	.string "Puedo hacer que los Pokémon olviden\n"
+	.string "movimientos.\p"
+	.string "¿Quieres que lo haga?$"
 
 SE_J_BlackthornCity_House3_hns_BlackthornCity_MoveDeletersHouse_EventScript_MoveDeleter::
 	lockall
@@ -19,10 +19,10 @@ SE_J_BlackthornCity_House3_hns_BlackthornCity_MoveDeletersHouse_EventScript_Move
 	end
 
 BlackthornCity_MoveRelearnersHouse_Text_ImTheMoveTutor::
-	.string "I'm the move TUTOR.\p"
-	.string "I teach Egg Moves to Pokémon that\n"
-	.string "can learn them by breeding.\p"
-	.string "One HEART SCALE per move.$"
+	.string "Soy el TUTOR de movimientos.\p"
+	.string "Enseño movimientos Huevo a los Pokémon\n"
+	.string "que pueden aprenderlos por crianza.\p"
+	.string "Una ESCAMA CORAZÓN por movimiento.$"
 
 SE_J_BlackthornCity_House3_hns_BlackthornCity_MoveRelearnersHouse_EventScript_MoveRelearner::
 	lockall

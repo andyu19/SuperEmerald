@@ -19,134 +19,130 @@ Route12_EventScript_FishingSign::
 	end
 
 Text_SnorlaxWokeUp::
-	.string "Snorlax woke up!\p"
-	.string "It attacked in a grumpy rage!$"
+	.string "¡Snorlax se ha despertado!\p"
+	.string "¡Y ataca de muy mal humor!$"
 
 Text_PlayedPokeFlute::
-	.string "{PLAYER} played the POKé FLUTE.$"
+	.string "{PLAYER} tocó la POKé FLAUTA.$"
 
 Route12_Text_NedIntro::
-	.string "Yeah!\n"
-	.string "I got a bite here!$"
+	.string "¡Sí!\n"
+	.string "¡Ha picado uno!$"
 
 Route12_Text_NedDefeat::
-	.string "Tch!\n"
-	.string "Just a small fry…$"
+	.string "¡Tch!\n"
+	.string "Solo es un pececillo…$"
 
 Route12_Text_NedPostBattle::
-	.string "Hang on!\n"
-	.string "My line's snagged!$"
+	.string "¡Espera!\n"
+	.string "¡Se me ha enganchado el sedal!$"
 
 Route12_Text_ChipIntro::
-	.string "Be patient.\n"
-	.string "Fishing is a waiting game.$"
+	.string "Paciencia.\n"
+	.string "Pescar es saber esperar.$"
 
 Route12_Text_ChipDefeat::
-	.string "That one got away!$"
+	.string "¡Ese se me ha escapado!$"
 
 Route12_Text_ChipPostBattle::
-	.string "With a better Rod, I could catch\n"
-	.string "better Pokémon…$"
+	.string "Con una caña mejor pescaría\n"
+	.string "Pokémon mejores…$"
 
 Route12_Text_JustinIntro::
-	.string "I'm searching for a MOON STONE.\n"
-	.string "Have you found one?$"
+	.string "Busco una PIEDRA LUNAR.\n"
+	.string "¿Has encontrado alguna?$"
 
 Route12_Text_JustinDefeat::
-	.string "Oww!$"
+	.string "¡Ay!$"
 
 Route12_Text_JustinPostBattle::
-	.string "I could have made my Pokémon\n"
-	.string "evolve with a MOON STONE.\p"
-	.string "I would have won then, I bet.$"
+	.string "Con una PIEDRA LUNAR mis Pokémon\n"
+	.string "habrían evolucionado.\p"
+	.string "Seguro que entonces habría ganado.$"
 
 Route12_Text_LucaIntro::
-	.string "Electricity is my specialty.\p"
-	.string "I don't know a thing about Pokémon\n"
-	.string "of the sea, though.$"
+	.string "Mi especialidad es la electricidad.\p"
+	.string "Eso sí, de Pokémon marinos no sé nada.$"
 
 Route12_Text_LucaDefeat::
-	.string "Unplugged!$"
+	.string "¡Desenchufado!$"
 
 Route12_Text_LucaPostBattle::
-	.string "Water conducts electricity, so you\n"
-	.string "should zap sea Pokémon.$"
+	.string "El agua conduce la electricidad, así que\n"
+	.string "electrocuta a los Pokémon marinos.$"
 
 Route12_Text_HankIntro::
-	.string "The FISHING FOOL versus Pokémon\n"
-	.string "KID!$"
+	.string "¡Un loco de la pesca contra los\n"
+	.string "Pokémon!$"
 
 Route12_Text_HankDefeat::
-	.string "Touch too much!$"
+	.string "¡Demasiado para mí!$"
 
 Route12_Text_HankPostBattle::
-	.string "I guess you get to be good at\n"
-	.string "what you like.\p"
-	.string "Well, you beat me at Pokémon,\n"
-	.string "but you can't top me at fishing.$"
+	.string "Supongo que uno acaba siendo bueno\n"
+	.string "en lo que le gusta.\p"
+	.string "Me ganas con los Pokémon,\n"
+	.string "pero no pescando.$"
 
 Route12_Text_ElliotIntro::
-	.string "I love fishing, don't get me wrong.\p"
-	.string "But it'd be best if I also had more\n"
-	.string "work.$"
+	.string "Me encanta pescar, no me\n"
+	.string "malinterpretes.\p"
+	.string "Pero no estaría mal tener también\n"
+	.string "más trabajo.$"
 
 Route12_Text_ElliotDefeat::
-	.string "It's not easy…$"
+	.string "No es fácil…$"
 
 Route12_Text_ElliotPostBattle::
-	.string "It's all right.\n"
-	.string "Losing doesn't bug me anymore.$"
+	.string "No pasa nada.\n"
+	.string "Ya no me molesta perder.$"
 
 Route12_Text_AndrewIntro::
-	.string "What's catching?\p"
-	.string "You never know what you could\n"
-	.string "catch!$"
+	.string "¿Pica algo?\p"
+	.string "¡Nunca se sabe lo que se puede pescar!$"
 
 Route12_Text_AndrewDefeat::
-	.string "Lost it!$"
+	.string "¡Se me escapó!$"
 
 Route12_Text_AndrewPostBattle::
-	.string "What, Magikarp?\p"
-	.string "I catch them all the time, sure.\n"
-	.string "But, boy are they wimpy.$"
+	.string "¿Qué, Magikarp?\p"
+	.string "Los pesco a montones, sí.\n"
+	.string "Pero mira que son flojos.$"
 
 Route12_Text_RouteSign::
-	.string "Route 12 \n"
-	.string "North to Lavender$"
+	.string "Ruta 12 \n"
+	.string "Al norte, Lavanda$"
 
 Route12_Text_SportfishingArea::
-	.string "SPORTFISHING AREA$"
+	.string "ZONA DE PESCA DEPORTIVA$"
 
 Route12_Text_JesIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If I win, I'm going to\n"
-	.string "propose to Gia.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si gano, le pediré a Gia que\n"
+	.string "se case conmigo.$"
 
 Route12_Text_JesDefeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, please, why couldn't you\n"
-	.string "let us win?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, por favor, ¿no podías\n"
+	.string "dejarnos ganar?$"
 
 Route12_Text_JesPostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, Gia, forgive me,\n"
-	.string "my love!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh, Gia, perdóname, amor mío!$"
 
 Route12_Text_JesNotEnoughMons::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gia and I, we'll be\n"
-	.string "together forever.\p"
-	.string "We won't battle unless you have\n"
-	.string "two Pokémon of your own.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gia y yo estaremos juntos\n"
+	.string "para siempre.\p"
+	.string "Solo lucharemos si tienes dos Pokémon.$"
 
 Route12_Text_GiaIntro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, Jes…\p"
-	.string "If we win, I'll marry you!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oye, Jes…\p"
+	.string "¡Si ganamos, me casaré contigo!$"
 
 Route12_Text_GiaDefeat::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, but why?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, ¿pero por qué?$"
 
 Route12_Text_GiaPostBattle::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jes, you silly!\n"
-	.string "You ruined this!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Jes, tontorrón!\n"
+	.string "¡Lo has estropeado!$"
 
 Route12_Text_GiaNotEnoughMons::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I can't bear to battle\n"
-	.string "without my Jes!\p"
-	.string "Don't you have one more Pokémon?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡No soporto luchar sin mi Jes!\p"
+	.string "¿No tienes otro Pokémon?$"

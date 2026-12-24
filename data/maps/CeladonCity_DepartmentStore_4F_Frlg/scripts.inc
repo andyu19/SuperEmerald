@@ -62,20 +62,19 @@ CeladonCity_DepartmentStore_4F_Items::
 	end
 
 CeladonCity_DepartmentStore_4F_Text_GettingPokeDollAsPresent::
-	.string "I'm getting a present for my\n"
-	.string "girlfriend.\p"
-	.string "I guess a POKé DOLL will be it.\n"
-	.string "It's the popular thing.$"
+	.string "Busco un regalo para mi novia.\p"
+	.string "Creo que le llevaré un POKé MUÑECO.\n"
+	.string "Están de moda.$"
 
 CeladonCity_DepartmentStore_4F_Text_CanRunAwayWithPokeDoll::
-	.string "I heard something useful.\p"
-	.string "If a wild Pokémon appears, you can\n"
-	.string "distract it with a POKé DOLL.\p"
-	.string "You can run away while the wild\n"
-	.string "Pokémon is distracted.$"
+	.string "Me han contado algo útil.\p"
+	.string "Si aparece un Pokémon salvaje,\n"
+	.string "puedes distraerlo con un POKé MUÑECO.\p"
+	.string "Así puedes huir mientras el Pokémon\n"
+	.string "salvaje se entretiene.$"
 
 CeladonCity_DepartmentStore_4F_Text_FloorSign::
-	.string "Express yourself with gifts!\n"
-	.string "4F: WISE MAN GIFTS\p"
-	.string "Evolution Special!\n"
-	.string "Element STONES on sale now!$"
+	.string "¡Exprésate con regalos!\n"
+	.string "4P: REGALOS DEL SABIO\p"
+	.string "¡Especial evolución!\n"
+	.string "¡PIEDRAS evolutivas a la venta!$"

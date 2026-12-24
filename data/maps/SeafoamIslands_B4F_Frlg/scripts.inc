@@ -193,31 +193,31 @@ SeafoamIslands_B4F_EventScript_FastCurrentSign::
 	end
 
 Text_RockSlideTeach::
-	.string "When you're up on a rocky mountain\n"
-	.string "like this, rockslides are a threat.\p"
-	.string "Can you imagine?\n"
-	.string "Boulders tumbling down on you?\p"
-	.string "That'd be, like, waaaaaaaaaaah!\n"
-	.string "Total terror!\p"
-	.string "You don't seem to be scared.\n"
-	.string "Want to try using ROCK SLIDE?$"
+	.string "En una montaña rocosa como esta hay\n"
+	.string "peligro de avalanchas.\p"
+	.string "¿Te lo imaginas?\n"
+	.string "¿Rocas cayéndote encima?\p"
+	.string "¡Sería en plan aaaaaaaaaaah!\n"
+	.string "¡Terror total!\p"
+	.string "No parece que te asuste.\n"
+	.string "¿Quieres probar AVALANCHA?$"
 
 Text_RockSlideDeclined::
-	.string "Oh, so you are scared after all.$"
+	.string "Ah, así que sí te da miedo.$"
 
 Text_RockSlideWhichMon::
-	.string "Which Pokémon should I teach\n"
-	.string "ROCK SLIDE?$"
+	.string "¿A qué Pokémon le enseño\n"
+	.string "AVALANCHA?$"
 
 Text_RockSlideTaught::
-	.string "It might be scary to use it in this\n"
-	.string "tunnel…$"
+	.string "Puede que dé miedo usarla en\n"
+	.string "este túnel…$"
 
 SeafoamIslands_B4F_Text_BouldersMightChangeWaterFlow::
-	.string "Hint: Boulders might change the\n"
-	.string "flow of water.$"
+	.string "Pista: las rocas podrían cambiar la\n"
+	.string "corriente del agua.$"
 
 SeafoamIslands_B4F_Text_DangerFastCurrent::
-	.string "DANGER\n"
-	.string "Fast current!$"
+	.string "PELIGRO\n"
+	.string "¡Corriente rápida!$"
 

@@ -3,15 +3,15 @@ VioletCity_Gym_hns_MapScripts::
 
 
 VioletGym_Text_Falkner_Intro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Falkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm Falkner, the Violet Pokémon\n"
-	.string "gym leader!\p"
-	.string "People say you can clip\n"
-	.string "FLYING-type Pokémon's wings\p"
-	.string "with a jolt of electricity…\n"
-	.string "I won't allow such insults to bird\l"
-	.string "Pokémon!\p"
-	.string "I'll show you the real power\n"
-	.string "of the magnificent bird Pokémon!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pegaso:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Soy Pegaso, el Líder del\n"
+	.string "Gimnasio Pokémon de Malva!\p"
+	.string "Dicen que a los Pokémon de tipo VOLADOR\n"
+	.string "se les cortan las alas\p"
+	.string "con una descarga eléctrica…\n"
+	.string "¡No permitiré tales insultos a los\l"
+	.string "Pokémon ave!\p"
+	.string "¡Te enseñaré el verdadero poder de\n"
+	.string "los magníficos Pokémon ave!$"
 
 SE_J_VioletCity_Gym_hns_VioletCity_Gym_EventScript_Falkner::
 	msgbox VioletGym_Text_Falkner_Intro, MSGBOX_NPC
@@ -23,15 +23,14 @@ VioletCity_Gym_EventScript_Abe::
 	end
 
 VioletGym_Text_BirdKeeperAbe_After::
-	.string "This is pathetic, losing to some\n"
-	.string "rookie trainer…$"
+	.string "Qué patético, perder contra alguien\n"
+	.string "que está empezando…$"
 
 VioletGym_Text_BirdKeeperAbe_Beaten::
-	.string "This can't be true!$"
+	.string "¡No puede ser verdad!$"
 
 VioletGym_Text_BirdKeeperAbe_Seen::
-	.string "Let me see if you are good\n"
-	.string "enough to face Falkner!$"
+	.string "¡A ver si estás a la altura de Pegaso!$"
 
 VioletCity_Gym_EventScript_Rod::
 	trainerbattle_single TRAINER_ROD_HNS, VioletGym_Text_BirdKeeperRod_Seen, VioletGym_Text_BirdKeeperRod_Beaten
@@ -39,18 +38,17 @@ VioletCity_Gym_EventScript_Rod::
 	end
 
 VioletGym_Text_BirdKeeperRod_After::
-	.string "Falkner's skills are for real!\p"
-	.string "Don't get cocky just because\n"
-	.string "you beat me!$"
+	.string "¡Lo de Pegaso va en serio!\p"
+	.string "¡No te confíes solo por haberme ganado!$"
 
 VioletGym_Text_BirdKeeperRod_Beaten::
-	.string "Gaaah!$"
+	.string "¡Gaaah!$"
 
 VioletGym_Text_BirdKeeperRod_Seen::
-	.string "The keyword is guts!\p"
-	.string "Those here are training night and\n"
-	.string "day to become bird Pokémon masters.\p"
-	.string "Come on!$"
+	.string "¡La clave es tener agallas!\p"
+	.string "Aquí entrenamos noche y día para ser\n"
+	.string "maestros de los Pokémon ave.\p"
+	.string "¡Vamos!$"
 
 VioletCity_Gym_EventScript_GymGuy::
 	lock
@@ -62,9 +60,10 @@ VioletCity_Gym_EventScript_GymGuy::
 	end
 
 VioletGym_Text_GymGuide_Intro::
-	.string "Falkner's birds can swoop in fast.\p"
-	.string "Save an ELECTRIC or ROCK move for\n"
-	.string "his Pidgeot. It's holding a berry!$"
+	.string "Las aves de Pegaso atacan en\n"
+	.string "picado muy rápido.\p"
+	.string "Guarda un movimiento ELÉCTRICO o de\n"
+	.string "ROCA para su Pidgeot. ¡Lleva una baya!$"
 
 VioletCity_Gym_EventScript_GymGuy2::
 	msgbox VioletGym_Text_GymGuide_Win, MSGBOX_DEFAULT
@@ -72,9 +71,10 @@ VioletCity_Gym_EventScript_GymGuy2::
 	end	
 
 VioletGym_Text_GymGuide_Win::
-	.string "You grounded Falkner's team!\p"
-	.string "That ZEPHYRBADGE looks good on\n"
-	.string "you, {PLAYER}.$"
+	.string "¡Has bajado a tierra al equipo\n"
+	.string "de Pegaso!\p"
+	.string "Esa MEDALLA CÉFIRO te queda bien,\n"
+	.string "{PLAYER}.$"
 
 VioletCity_Gym_EventScript_Statue::
 	lock
@@ -85,9 +85,9 @@ VioletCity_Gym_EventScript_Statue::
 	end
 
 VioletCity_Gym_Text_GymStatue::
-	.string "Violet City POKéMON GYM\p"
-	.string "Falkner's Certified Trainers:\n"
-	.string "Gold$"
+	.string "GIMNASIO POKéMON de Ciudad Malva\p"
+	.string "Entrenadores certificados por Pegaso:\n"
+	.string "Oro$"
 
 VioletCity_Gym_EventScript_Statue2::
 	msgbox VioletCity_Gym_Text_GymStatueCertified, MSGBOX_DEFAULT
@@ -96,6 +96,6 @@ VioletCity_Gym_EventScript_Statue2::
 	end
 
 VioletCity_Gym_Text_GymStatueCertified::
-	.string "Violet City POKéMON GYM\p"
-	.string "Falkner's Certified Trainers:\n"
-	.string "Gold, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Ciudad Malva\p"
+	.string "Entrenadores certificados por Pegaso:\n"
+	.string "Oro, {PLAYER}$"

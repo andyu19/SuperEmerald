@@ -484,146 +484,141 @@ BattleFrontier_BattleArenaBattleRoom_Movement_GretaWalkBackToCenter:
 	step_end
 
 BattleFrontier_BattleArenaBattleRoom_Text_PlayerStepForward:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Referee:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Trainer {PLAYER}!\n"
-	.string "Step forward, please!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Árbitro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Aspirante {PLAYER}!\n"
+	.string "¡Da un paso al frente, por favor!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_OpponentStepForward:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Referee:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Trainer {STR_VAR_1}!\n"
-	.string "Step forward, please!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Árbitro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Rival {STR_VAR_1}!\n"
+	.string "¡Da un paso al frente, por favor!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SetKOTourneyBegin:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Referee:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Set KO Tourney!\n"
-	.string "Begin!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Árbitro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Torneo KO! ¡Comiencen!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsPlayer:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Referee:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The winner is {PLAYER}!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Árbitro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gana {PLAYER}!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsOpponent:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Referee:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The winner is {STR_VAR_1}!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Árbitro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gana\n"
+	.string "{STR_VAR_1}!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_MonsWillBeRestored:
-	.string "Your Pokémon will be restored to\n"
-	.string "full health.$"
+	.string "Tus Pokémon recuperarán toda su salud.$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor2ndOpponent:
-	.string "Next up, your second opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "¡Ahora te toca el segundo rival!\n"
+	.string "¿Todo listo para continuar?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor3rdOpponent:
-	.string "Next up, your third opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "¡Ahora te toca el tercer rival!\n"
+	.string "¿Todo listo para continuar?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor4thOpponent:
-	.string "Next up, your fourth opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "¡Ahora viene tu cuarto rival!\n"
+	.string "¿Todo listo para continuar?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor5thOpponent:
-	.string "Next up, your fifth opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "¡Ahora viene tu quinto rival!\n"
+	.string "¿Todo listo para continuar?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor6thOpponent:
-	.string "Next up, your sixth opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "¡Ahora viene tu sexto rival!\n"
+	.string "¿Todo listo para continuar?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor7thOpponent:
-	.string "Next up, your seventh opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "¡Ahora viene tu séptimo rival!\n"
+	.string "¿Todo listo para continuar?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SaveAndShutDown:
-	.string "Would you like to save the game and\n"
-	.string "shut down now?$"
+	.string "¿Quieres guardar la partida y\n"
+	.string "apagar ahora?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_RetireFromChallenge:
-	.string "Would you like to retire from your\n"
-	.string "Set KO Tourney challenge?$"
+	.string "¿Quieres retirarte del desafío\n"
+	.string "del Torneo KO?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SavingPleaseWait:
-	.string "I am saving your game data.\n"
-	.string "Please wait.$"
+	.string "Estoy guardando los datos de tu\n"
+	.string "partida. Espera, por favor.$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_RecordLastBattle:
-	.string "Would you like to record your last\n"
-	.string "battle on your FRONTIER PASS?$"
+	.string "¿Quieres registrar el último combate\n"
+	.string "en tu PASE FRENTE?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_NowFaceTycoon:
-	.string "My dear challenger!\p"
-	.string "Your skill level is truly astounding!\p"
-	.string "We now would like you to face our\n"
-	.string "leader, the ARENA TYCOON!$"
+	.string "¡Mi estimable aspirante!\p"
+	.string "¡Tu nivel de habilidad es\n"
+	.string "verdaderamente asombroso!\p"
+	.string "Ahora queremos que te enfrentes a\n"
+	.string "nuestra líder, ¡la MAGNATE DEL DOJO!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_PreparedForTycoon:
-	.string "A battle with the ARENA TYCOON!\n"
-	.string "Are you prepared?$"
+	.string "¡Un combate contra la MAGNATE DEL\n"
+	.string "DOJO! ¿Todo a punto?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_MakeWayForGreta:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Referee:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The ARENA TYCOON!\n"
-	.string "Make way for Greta!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Árbitro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡La MAGNATE DEL DOJO!\n"
+	.string "¡Abran paso a Greta!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureChallenger:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Greta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey!\n"
-	.string "Howdy!\p"
-	.string "…Wait, are you the challenger?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Greta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh! ¡Hola!\p"
+	.string "…Un momento, ¿eres tú quien me\n"
+	.string "desafía?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_IsThatRight:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Greta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Is that right? Hmm…\n"
-	.string "Hmhm…$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Greta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿En serio? Mmm… Mmm…$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_YouLookWeakTakeThingsEasy:
-	.string "I don't know how to say it, but…\n"
-	.string "To put it bluntly, you look pretty weak.\l"
-	.string "Are you sure you're up for me?\p"
-	.string "Hmm…\p"
-	.string "Well, all right!\n"
-	.string "We'll take things easy to start with!$"
+	.string "No sé cómo decirlo, pero… Por decirlo sin\n"
+	.string "rodeos, no pareces tener mucha fuerza.\l"
+	.string "¿Seguro que puedes conmigo?\p"
+	.string "Mmm…\p"
+	.string "¡Bueno, vale! ¡Empezaremos con calma!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_IgniteMyPassionForBattle:
-	.string "Okay! Let's see you ignite my passion\n"
-	.string "for battle!$"
+	.string "¡Vale! ¡A ver si logras encender mi\n"
+	.string "pasión por el combate!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureToughAfterAll:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Greta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ow, wait a second!\n"
-	.string "You are tough after all!\p"
-	.string "I like you!\n"
-	.string "Let's see your FRONTIER PASS.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Greta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ay, espera un momento! ¡Al final\n"
+	.string "resulta que tienes mucho aguante!\p"
+	.string "¡Me caes bien! A ver tu PASE FRENTE.$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReceivedGutsSymbol:
-	.string "The Guts Symbol was embossed on\n"
-	.string "the FRONTIER PASS!$"
+	.string "¡El Símbolo Agallas ha quedado grabado\n"
+	.string "en el PASE FRENTE!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GoingToBeFunNextTime:
-	.string "Hmm…\p"
-	.string "It's going to be fun the next time!\n"
-	.string "I'm looking forward to it!$"
+	.string "Mmm…\p"
+	.string "¡La próxima vez será divertido!\n"
+	.string "¡Tengo muchas ganas!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaLookingForwardToSeeingAgain:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Greta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey! Howdy!\n"
-	.string "You finally won your way up to me!\p"
-	.string "I was getting worried waiting for you!\n"
-	.string "I was really looking forward to seeing\l"
-	.string "you again!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Greta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh! ¡Hola!\n"
+	.string "¡Por fin has llegado hasta mí!\p"
+	.string "¡Ya me estaba preocupando de tanto\n"
+	.string "esperar! ¡Tenía muchísimas ganas\l"
+	.string "de volver a verte!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SoAreYouReady:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Greta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} … … …\n"
-	.string "So, are you ready?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Greta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} … … … Bueno, ¿todo listo?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_WontAllowHalfheartedEffort:
-	.string "I won't allow a halfhearted effort!\n"
-	.string "Be ready for a thrashing!$"
+	.string "¡No permitiré que te esfuerces a\n"
+	.string "medias! ¡Prepárate para una paliza!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_LetsGetThisStarted:
-	.string "Come on, REFEREE!\n"
-	.string "Let's get this started!$"
+	.string "¡Vamos, ÁRBITRO!\n"
+	.string "¡Que empiece de una vez!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaBlownAway:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Greta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gaaah! Blown away!\n"
-	.string "Let's see your FRONTIER PASS!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Greta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Aaah! ¡Me has arrollado!\n"
+	.string "¡A ver tu PASE FRENTE!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GutsSymbolTookGoldenShine:
-	.string "The Guts Symbol took on\n"
-	.string "a golden shine!$"
+	.string "¡El Símbolo Agallas ha adquirido\n"
+	.string "un brillo dorado!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_IfWeBattleAgainWontLose:
-	.string "Arrrgh!\n"
-	.string "This is so infuriating!\p"
-	.string "If we ever battle again, I won't lose!\n"
-	.string "Don't you forget it! Bye-bye!$"
+	.string "¡Aaargh! ¡Qué rabia me da!\p"
+	.string "¡Si volvemos a combatir, no perderé!\n"
+	.string "¡Que no se te olvide! ¡Adiós!$"

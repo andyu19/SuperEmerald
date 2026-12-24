@@ -86,17 +86,17 @@ bool32 SeIsExpeditionDest(u32 dest)
 
 static const u8 *const sPortNames[] =
 {
-    [SE_PORT_OLIVINE]         = COMPOUND_STRING("OLIVINE"),
-    [SE_PORT_SLATEPORT]       = COMPOUND_STRING("SLATEPORT"),
-    [SE_PORT_VERMILION]       = COMPOUND_STRING("VERMILION"),
-    [SE_PORT_CANALAVE]        = COMPOUND_STRING("CANALAVE"),
-    [SE_PORT_SEVII]           = COMPOUND_STRING("SEVII ISLANDS"),
-    [SE_PORT_LILYCOVE]        = COMPOUND_STRING("LILYCOVE"),
-    [SE_PORT_FRONTIER]        = COMPOUND_STRING("BATTLE FRONTIER"),
-    [SE_PORT_SOUTHERN_ISLAND] = COMPOUND_STRING("SOUTHERN ISLAND"),
-    [SE_PORT_BIRTH_ISLAND]    = COMPOUND_STRING("BIRTH ISLAND"),
-    [SE_PORT_FARAWAY_ISLAND]  = COMPOUND_STRING("FARAWAY ISLAND"),
-    [SE_PORT_NAVEL_ROCK]      = COMPOUND_STRING("NAVEL ROCK"),
+    [SE_PORT_OLIVINE]         = COMPOUND_STRING("OLIVO"),
+    [SE_PORT_SLATEPORT]       = COMPOUND_STRING("PORTUAL"),
+    [SE_PORT_VERMILION]       = COMPOUND_STRING("CARMÍN"),
+    [SE_PORT_CANALAVE]        = COMPOUND_STRING("CANAL"),
+    [SE_PORT_SEVII]           = COMPOUND_STRING("ISLAS SETE"),
+    [SE_PORT_LILYCOVE]        = COMPOUND_STRING("CALAGUA"),
+    [SE_PORT_FRONTIER]        = COMPOUND_STRING("FRENTE BATALLA"),
+    [SE_PORT_SOUTHERN_ISLAND] = COMPOUND_STRING("ISLA SUR"),
+    [SE_PORT_BIRTH_ISLAND]    = COMPOUND_STRING("ISLA ORIGEN"),
+    [SE_PORT_FARAWAY_ISLAND]  = COMPOUND_STRING("ISLA SUPREMA"),
+    [SE_PORT_NAVEL_ROCK]      = COMPOUND_STRING("ROCA OMBLIGO"),
 };
 
 const u8 *SeGetPortName(u32 port)
@@ -111,19 +111,19 @@ const u8 *SeGetShipRequirement(u32 from, u32 to)
 {
     switch (to)
     {
-    case SE_PORT_OLIVINE:   return COMPOUND_STRING("Ask Norman");
-    case SE_PORT_VERMILION: return COMPOUND_STRING("After JOHTO LEAGUE");
+    case SE_PORT_OLIVINE:   return COMPOUND_STRING("Habla con Norman");
+    case SE_PORT_VERMILION: return COMPOUND_STRING("Tras LIGA DE JOHTO");
     case SE_PORT_CANALAVE:
         if (FlagGet(FLAG_SE_JOHTO_LEAGUE_CLEARED))
-            return COMPOUND_STRING("Ask Prof. Birch");
-        return COMPOUND_STRING("After JOHTO LEAGUE");
-    case SE_PORT_SEVII:     return COMPOUND_STRING("Pass from Bill");
+            return COMPOUND_STRING("Ve al Prof. Abedul");
+        return COMPOUND_STRING("Tras LIGA DE JOHTO");
+    case SE_PORT_SEVII:     return COMPOUND_STRING("Pase de Bill");
     case SE_PORT_FRONTIER:
         if (FlagGet(FLAG_SYS_GAME_CLEAR))
-            return COMPOUND_STRING("Meet Scott aboard"); // the card adds "the S.S. Tidal"
-        return COMPOUND_STRING("After HOENN LEAGUE");
+            return COMPOUND_STRING("Ve a Scott a bordo"); // the card adds "the S.S. Tidal"
+        return COMPOUND_STRING("Tras LIGA DE HOENN");
     case SE_PORT_SLATEPORT:
-    case SE_PORT_LILYCOVE:  return COMPOUND_STRING("After HOENN LEAGUE");
+    case SE_PORT_LILYCOVE:  return COMPOUND_STRING("Tras LIGA DE HOENN");
     }
     return gText_EmptyString2;
 }
@@ -154,11 +154,11 @@ const u8 *SeGetPokenavCardTitle(u32 mapSecId)
 {
     switch (GetPortForMapSec(mapSecId))
     {
-    case SE_PORT_SLATEPORT: return COMPOUND_STRING("SLATEPORT HARBOR");
-    case SE_PORT_LILYCOVE:  return COMPOUND_STRING("LILYCOVE HARBOR");
-    case SE_PORT_VERMILION: return COMPOUND_STRING("VERMILION HARBOR");
-    case SE_PORT_OLIVINE:   return COMPOUND_STRING("OLIVINE PORT");
-    case SE_PORT_CANALAVE:  return COMPOUND_STRING("CANALAVE PORT");
+    case SE_PORT_SLATEPORT: return COMPOUND_STRING("PUERTO DE PORTUAL");
+    case SE_PORT_LILYCOVE:  return COMPOUND_STRING("PUERTO DE CALAGUA");
+    case SE_PORT_VERMILION: return COMPOUND_STRING("PUERTO DE CARMÍN");
+    case SE_PORT_OLIVINE:   return COMPOUND_STRING("PUERTO DE OLIVO");
+    case SE_PORT_CANALAVE:  return COMPOUND_STRING("PUERTO DE CANAL");
     }
     return NULL;
 }
@@ -194,7 +194,7 @@ static u32 AddLine(struct SePokenavCardLine *lines, u32 n, const u8 *text, u32 s
     return n;
 }
 
-static const u8 sText_AgainTomorrow[] = _("  Again tomorrow");
+static const u8 sText_AgainTomorrow[] = _("  Mañana otra vez");
 
 static u32 AddRematch(struct SePokenavCardLine *lines, u32 n, const u8 *name, bool32 doneToday)
 {
@@ -206,23 +206,23 @@ static u32 AddRematch(struct SePokenavCardLine *lines, u32 n, const u8 *name, bo
 
 static const u8 *const sDojoLeaderNames[16] =
 {
-    COMPOUND_STRING("BROCK"), COMPOUND_STRING("MISTY"), COMPOUND_STRING("LT. SURGE"), COMPOUND_STRING("ERIKA"),
-    COMPOUND_STRING("KOGA"), COMPOUND_STRING("SABRINA"), COMPOUND_STRING("BLAINE"), COMPOUND_STRING("BLUE"),
-    COMPOUND_STRING("FALKNER"), COMPOUND_STRING("BUGSY"), COMPOUND_STRING("WHITNEY"), COMPOUND_STRING("MORTY"),
-    COMPOUND_STRING("CHUCK"), COMPOUND_STRING("JASMINE"), COMPOUND_STRING("PRYCE"), COMPOUND_STRING("CLAIR"),
+    COMPOUND_STRING("BROCK"), COMPOUND_STRING("MISTY"), COMPOUND_STRING("TTE. SURGE"), COMPOUND_STRING("ERIKA"),
+    COMPOUND_STRING("KOGA"), COMPOUND_STRING("SABRINA"), COMPOUND_STRING("BLAINE"), COMPOUND_STRING("AZUL"),
+    COMPOUND_STRING("PEGASO"), COMPOUND_STRING("ANTÓN"), COMPOUND_STRING("BLANCA"), COMPOUND_STRING("MORTI"),
+    COMPOUND_STRING("ANÍBAL"), COMPOUND_STRING("YASMINA"), COMPOUND_STRING("FREDO"), COMPOUND_STRING("DÉBORA"),
 };
 
 // Same order as sBattlegroundLeaderFlags in sinnoh_specials.c
 static const struct { const u8 *name; u16 dailyFlag; } sBattlegroundLeaders[8] =
 {
-    { COMPOUND_STRING("ROARK"),    FLAG_DAILY_SN_BG_ROARK },
+    { COMPOUND_STRING("ROCO"),    FLAG_DAILY_SN_BG_ROARK },
     { COMPOUND_STRING("GARDENIA"), FLAG_DAILY_SN_BG_GARDENIA },
-    { COMPOUND_STRING("WAKE"),     FLAG_DAILY_SN_BG_WAKE },
-    { COMPOUND_STRING("MAYLENE"),  FLAG_DAILY_SN_BG_MAYLENE },
+    { COMPOUND_STRING("MANANTI"),     FLAG_DAILY_SN_BG_WAKE },
+    { COMPOUND_STRING("BREGA"),  FLAG_DAILY_SN_BG_MAYLENE },
     { COMPOUND_STRING("FANTINA"),  FLAG_DAILY_SN_BG_FANTINA },
-    { COMPOUND_STRING("CANDICE"),  FLAG_DAILY_SN_BG_CANDICE },
-    { COMPOUND_STRING("BYRON"),    FLAG_DAILY_SN_BG_BYRON },
-    { COMPOUND_STRING("VOLKNER"),  FLAG_DAILY_SN_BG_VOLKNER },
+    { COMPOUND_STRING("INVERNA"),  FLAG_DAILY_SN_BG_CANDICE },
+    { COMPOUND_STRING("ACERÓN"),    FLAG_DAILY_SN_BG_BYRON },
+    { COMPOUND_STRING("LECTRO"),  FLAG_DAILY_SN_BG_VOLKNER },
 };
 
 u32 SeBuildPokenavCard(u32 mapSecId, struct SePokenavCardLine *lines)
@@ -236,8 +236,8 @@ u32 SeBuildPokenavCard(u32 mapSecId, struct SePokenavCardLine *lines)
 
         if ((port == SE_PORT_SLATEPORT || port == SE_PORT_LILYCOVE) && !FlagGet(FLAG_SYS_GAME_CLEAR))
         {
-            n = AddLine(lines, n, COMPOUND_STRING("Ships sail after the"), SE_CARD_LINE_CLOSED);
-            return AddLine(lines, n, COMPOUND_STRING("HOENN LEAGUE."), SE_CARD_LINE_CLOSED);
+            n = AddLine(lines, n, COMPOUND_STRING("Barcos: después de"), SE_CARD_LINE_CLOSED);
+            return AddLine(lines, n, COMPOUND_STRING("la LIGA DE HOENN."), SE_CARD_LINE_CLOSED);
         }
         for (i = 0; dests[i] != SE_PORT_NONE; i++)
         {
@@ -250,8 +250,8 @@ u32 SeBuildPokenavCard(u32 mapSecId, struct SePokenavCardLine *lines)
                 n = AddLine(lines, n, SeGetPortName(dests[i]), SE_CARD_LINE_CLOSED);
                 if (dests[i] == SE_PORT_FRONTIER && FlagGet(FLAG_SYS_GAME_CLEAR))
                 {
-                    n = AddLine(lines, n, COMPOUND_STRING("Meet Scott aboard"), SE_CARD_LINE_NOTE);
-                    n = AddLine(lines, n, COMPOUND_STRING("the S.S. Tidal"), SE_CARD_LINE_NOTE);
+                    n = AddLine(lines, n, COMPOUND_STRING("Ve a Scott a bordo"), SE_CARD_LINE_NOTE);
+                    n = AddLine(lines, n, COMPOUND_STRING("de la S.S. Marea"), SE_CARD_LINE_NOTE);
                 }
                 else
                 {
@@ -265,17 +265,17 @@ u32 SeBuildPokenavCard(u32 mapSecId, struct SePokenavCardLine *lines)
     switch (mapSecId)
     {
     case MAPSEC_INDIGO_PLATEAU:
-        n = AddRematch(lines, n, COMPOUND_STRING("ELITE FOUR"), FlagGet(FLAG_DAILY_SE_KANTO_LEAGUE));
-        n = AddRematch(lines, n, COMPOUND_STRING("ORO (outside)"), FlagGet(FLAG_DAILY_SE_RIVAL_ORO));
+        n = AddRematch(lines, n, COMPOUND_STRING("ALTO MANDO"), FlagGet(FLAG_DAILY_SE_KANTO_LEAGUE));
+        n = AddRematch(lines, n, COMPOUND_STRING("ORO (fuera)"), FlagGet(FLAG_DAILY_SE_RIVAL_ORO));
         break;
     case MAPSEC_POKEMON_LEAGUE_SINNOH:
-        n = AddRematch(lines, n, COMPOUND_STRING("ELITE FOUR"), FlagGet(FLAG_DAILY_SE_SINNOH_LEAGUE));
+        n = AddRematch(lines, n, COMPOUND_STRING("ALTO MANDO"), FlagGet(FLAG_DAILY_SE_SINNOH_LEAGUE));
         break;
     case MAPSEC_SAFFRON_CITY:
     {
         u8 leaders[4];
         SeGetDojoLeadersToday(leaders);
-        n = AddLine(lines, n, COMPOUND_STRING("At the DOJO today:"), SE_CARD_LINE_NOTE);
+        n = AddLine(lines, n, COMPOUND_STRING("Hoy en el DOJO:"), SE_CARD_LINE_NOTE);
         for (i = 0; i < 4; i++)
             n = AddRematch(lines, n, sDojoLeaderNames[leaders[i]], FlagGet(FLAG_DAILY_SE_DOJO_BROCK + leaders[i]));
         break;
@@ -283,7 +283,7 @@ u32 SeBuildPokenavCard(u32 mapSecId, struct SePokenavCardLine *lines)
     case MAPSEC_SURVIVAL_AREA:
     {
         u32 picked = SeGetBattlegroundLeadersToday(NULL);
-        n = AddRematch(lines, n, COMPOUND_STRING("LUCAS"), FlagGet(FLAG_DAILY_SE_RIVAL_LUCAS));
+        n = AddRematch(lines, n, COMPOUND_STRING("LEÓN"), FlagGet(FLAG_DAILY_SE_RIVAL_LUCAS));
         for (i = 0; i < ARRAY_COUNT(sBattlegroundLeaders); i++)
         {
             if (picked & (1u << i))

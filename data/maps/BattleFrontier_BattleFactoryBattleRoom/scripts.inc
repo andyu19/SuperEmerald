@@ -240,71 +240,69 @@ BattleFrontier_BattleFactoryBattleRoom_EventScript_ScientistsFaceBattle::
 	return
 
 BattleFrontier_BattleFactoryBattleRoom_Text_GetAMoveOn:
-	.string "Hey, hey!\n"
-	.string "Get a move on!$"
+	.string "¡Eh, eh! ¡Muévete!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_NolandImFactoryHead:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Noland:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, my name's Noland!\n"
-	.string "I'm basically in charge of this place,\l"
-	.string "which is why I'm the FACTORY HEAD!\p"
-	.string "I had a look at your Battle Swap data.\p"
-	.string "You seem to have the right idea,\n"
-	.string "but you're still square in your head!\p"
-	.string "Listen up, okay? Knowledge isn't only\n"
-	.string "about reading books or doing desk work.\p"
-	.string "Just doing that sort of thing…\n"
-	.string "It may as well be useless!\p"
-	.string "You have to experience things with\n"
-	.string "your heart and your body, understand?\p"
-	.string "I'll take you on under the same\n"
-	.string "conditions as you.\p"
-	.string "I'll be using rental Pokémon, too!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Noland:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh, me llamo Noland!\n"
+	.string "Básicamente, aquí mando yo,\l"
+	.string "¡por eso soy el AMO DE LA FÁBRICA!\p"
+	.string "He echado un vistazo a tus datos de\n"
+	.string "Intercambio Batalla.\p"
+	.string "Parece que vas por buen camino, ¡pero\n"
+	.string "aún piensas de forma muy cuadriculada!\p"
+	.string "Escucha, ¿vale?\n"
+	.string "El conocimiento no consiste solo en\l"
+	.string "leer libros o hacer trabajo de oficina.\p"
+	.string "Hacer solo ese tipo de cosas…\n"
+	.string "¡Como si no sirviera de nada!\p"
+	.string "Tienes que vivir las cosas con el\n"
+	.string "corazón y con el cuerpo, ¿entiendes?\p"
+	.string "Te aceptaré el desafío en las mismas\n"
+	.string "condiciones que tú.\p"
+	.string "¡Yo también usaré Pokémon de alquiler!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_ShakeOutKnowledgeBringItOn:
-	.string "Shake out every last bit of your\n"
-	.string "knowledge and bring it on!$"
+	.string "¡Saca hasta la última gota de tu\n"
+	.string "conocimiento y ven a por mí!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_NolandLetsSeeFrontierPass:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Noland:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Smart going!\n"
-	.string "Let's see your FRONTIER PASS.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Noland:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Bien pensado!\n"
+	.string "A ver tu PASE FRENTE.$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_ReceivedKnowledgeSymbol:
-	.string "The Knowledge Symbol was embossed\n"
-	.string "on the FRONTIER PASS!$"
+	.string "¡El Símbolo Saber ha quedado grabado\n"
+	.string "en el PASE FRENTE!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_NextTimeNoHoldsBarred:
-	.string "Heh…\n"
-	.string "You're a pretty bright spark…\p"
-	.string "Next time, I'll come after you hard.\n"
-	.string "No holds barred, understand?\p"
-	.string "You keep up your studies!$"
+	.string "Je… Tienes una mente brillante…\p"
+	.string "La próxima vez iré a por ti con todo.\n"
+	.string "Sin miramientos, ¿entiendes?\p"
+	.string "¡Sigue estudiando!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_HarderLookThanLastTime:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Noland:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, hey! How's it going?\n"
-	.string "You keeping up with your studies?\p"
-	.string "…Oh?\p"
-	.string "You've taken on a harder look than\n"
-	.string "the last time I saw you.\p"
-	.string "Now, this should be fun!\n"
-	.string "I'm getting excited, hey!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Noland:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh, eh! ¿Qué tal?\n"
+	.string "¿Sigues con tus estudios?\p"
+	.string "…¿Oh?\p"
+	.string "Tienes una mirada más dura que la\n"
+	.string "última vez que te vi.\p"
+	.string "¡Esto va a ser divertido!\n"
+	.string "¡Me estoy emocionando, eh!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_AllRightBringItOn:
-	.string "All right!\n"
-	.string "Bring it on!$"
+	.string "¡Muy bien! ¡Ven a por mí!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_OutOfMyLeagueLetsSeePass:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Noland:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What the…\n"
-	.string "You're getting out of my league!\p"
-	.string "Sheesh!\n"
-	.string "Let's see that FRONTIER PASS!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Noland:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pero qué…\n"
+	.string "¡Me estás superando de largo!\p"
+	.string "¡Caramba! ¡A ver ese PASE FRENTE!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_KnowledgeSymbolTookGoldenShine:
-	.string "The Knowledge Symbol took on\n"
-	.string "a golden shine!$"
+	.string "¡El Símbolo Saber ha adquirido un\n"
+	.string "brillo dorado!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_LastTimeILoseToYou:
-	.string "Pfft, man!\p"
-	.string "That's absolutely the last time\n"
-	.string "I lose to you!\p"
-	.string "We have to do this again, hey?$"
+	.string "¡Bah, hombre!\p"
+	.string "¡Es la última vez que pierdo contra ti,\n"
+	.string "te lo aseguro!\p"
+	.string "Tenemos que repetirlo, ¿eh?$"
 

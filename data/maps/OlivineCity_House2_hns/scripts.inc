@@ -11,8 +11,8 @@ OlivineCity_EventScript_PunisherBoy::
 	end
 
 OlivineCity_Text_PunishmentBoy::
-	.string "Whenever I get in trouble,\n"
-	.string "big bro always scares me.$"
+	.string "Cuando me meto en líos, mi hermano\n"
+	.string "mayor siempre me asusta.$"
 
 OlivineCity_EventScript_Punisher::
 	lock
@@ -23,7 +23,7 @@ OlivineCity_EventScript_Punisher::
 	end
 
 OlivineCity_Text_PunishmentBro::
-	.string "Along the way to Cianwood,\n"
-	.string "there are four deserted islands.\p"
-	.string "Bad kids are taken to those\n"
-	.string "islands as punishment!$"
+	.string "De camino a Orquídea hay cuatro\n"
+	.string "islas desiertas.\p"
+	.string "¡A los niños malos los llevan allí\n"
+	.string "de castigo!$"

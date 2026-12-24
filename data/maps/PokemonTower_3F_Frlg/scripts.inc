@@ -17,38 +17,38 @@ PokemonTower_3F_EventScript_Hope::
 	end
 
 PokemonTower_3F_Text_HopeIntro::
-	.string "Urrg… Awaa…\n"
-	.string "Huhu… Graa…$"
+	.string "Urrg… Auaa…\n"
+	.string "Juju… Graa…$"
 
 PokemonTower_3F_Text_HopeDefeat::
-	.string "Hwa!\n"
-	.string "I'm saved!$"
+	.string "¡Ah!\n"
+	.string "¡Estoy a salvo!$"
 
 PokemonTower_3F_Text_HopePostBattle::
-	.string "The spirits here deserve to rest.\n"
-	.string "Please be gentle with them.$"
+	.string "Los espíritus de aquí merecen\n"
+	.string "descansar. Trátalos con delicadeza.$"
 
 PokemonTower_3F_Text_CarlyIntro::
 	.string "Kekeke…\n"
-	.string "Kwaaah!$"
+	.string "¡Kuaaah!$"
 
 PokemonTower_3F_Text_CarlyDefeat::
-	.string "Hmm?\n"
-	.string "What am I doing?$"
+	.string "¿Mmm?\n"
+	.string "¿Qué estoy haciendo?$"
 
 PokemonTower_3F_Text_CarlyPostBattle::
-	.string "Sorry!\n"
-	.string "I was possessed!$"
+	.string "¡Lo siento!\n"
+	.string "¡Me habían poseído!$"
 
 PokemonTower_3F_Text_PatriciaIntro::
-	.string "Be gone!\n"
-	.string "Malevolent spirit!$"
+	.string "¡Vete!\n"
+	.string "¡Espíritu maligno!$"
 
 PokemonTower_3F_Text_PatriciaDefeat::
-	.string "Whew!\n"
-	.string "The spirit left!$"
+	.string "¡Uf!\n"
+	.string "¡Se ha ido el espíritu!$"
 
 PokemonTower_3F_Text_PatriciaPostBattle::
-	.string "The others above…\n"
-	.string "They must have been possessed.$"
+	.string "Las otras de arriba…\n"
+	.string "También estarán poseídas.$"
 

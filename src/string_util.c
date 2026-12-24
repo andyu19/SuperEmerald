@@ -514,9 +514,9 @@ static const u8 *ExpandPlaceholder_RivalName(void)
 {
     // Super Emerald: each region's own rival.
     if (IsInJohto())
-        return COMPOUND_STRING("Silver");
+        return COMPOUND_STRING("Plata");
     if (IsInSinnoh())
-        return COMPOUND_STRING("Barry");
+        return COMPOUND_STRING("Israel");
     // Super Fire Red: Blue's name in Kanto; in Hoenn May/Brendan are named explicitly
     if (IsInKanto() && gSaveBlock1Ptr->rivalName[0] != EOS)
         return gSaveBlock1Ptr->rivalName;

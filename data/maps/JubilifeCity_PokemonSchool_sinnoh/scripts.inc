@@ -6,39 +6,40 @@ JubilifeCity_PokemonSchool_EventScript_PtNpc1::
 	end
 
 JubilifeCity_PokemonSchool_Text_PtNpc1::
-	.string "It's perfectly fine for trainers and\n"
-	.string "Pokémon to develop at their own pace.\p"
-	.string "If there is anything you're not\n"
-	.string "familiar with, you can look it up here.$"
+	.string "Está muy bien que cada Entrenador y\n"
+	.string "cada Pokémon avance a su ritmo.\p"
+	.string "Si hay algo que no conozcas,\n"
+	.string "aquí puedes consultarlo.$"
 
 JubilifeCity_PokemonSchool_EventScript_PtNpc2::
 	msgbox JubilifeCity_PokemonSchool_Text_PtNpc2, MSGBOX_NPC
 	end
 
 JubilifeCity_PokemonSchool_Text_PtNpc2::
-	.string "We learned about Pokémon types\n"
-	.string "today. Umm…\p"
-	.string "Grass is weak to Fire, Fire is weak to\n"
-	.string "Water, and Water is weak to Grass!$"
+	.string "Hoy hemos estudiado los tipos de\n"
+	.string "Pokémon. Eeeh…\p"
+	.string "¡Planta es débil contra Fuego, Fuego\n"
+	.string "contra Agua y Agua contra Planta!$"
 
 JubilifeCity_PokemonSchool_EventScript_PtNpc3::
 	msgbox JubilifeCity_PokemonSchool_Text_PtNpc3, MSGBOX_NPC
 	end
 
 JubilifeCity_PokemonSchool_Text_PtNpc3::
-	.string "Pokémon are smart enough to use items\n"
-	.string "they're holding.\p"
-	.string "But they won't know what to do with\n"
-	.string "man-made items like Potions and\l"
-	.string "Antidotes.$"
+	.string "Los Pokémon son listos y saben usar\n"
+	.string "los objetos que llevan.\p"
+	.string "Pero no sabrían qué hacer con\n"
+	.string "objetos hechos por el hombre,\l"
+	.string "como Pociones o Antídotos.$"
 
 JubilifeCity_PokemonSchool_EventScript_PtNpc4::
 	msgbox JubilifeCity_PokemonSchool_Text_PtNpc4, MSGBOX_NPC
 	end
 
 JubilifeCity_PokemonSchool_Text_PtNpc4::
-	.string "I wrote an essay in my notebook on\n"
-	.string "what makes a true Pokémon trainer.$"
+	.string "He escrito en mi cuaderno una redacción\n"
+	.string "sobre qué hace falta para ser un\l"
+	.string "verdadero Entrenador Pokémon.$"
 
 JubilifeCity_PokemonSchool_EventScript_PtNpc5::
 	lock
@@ -50,11 +51,11 @@ JubilifeCity_PokemonSchool_EventScript_PtNpc5::
 	end
 
 JubilifeCity_PokemonSchool_Text_PtNpc5_Yes::
-	.string "Go! My Pokémon, go!\p"
-	.string "…Huh? The teacher says no battling\n"
-	.string "at our desks.\p"
-	.string "Battle the students over there\n"
-	.string "instead!$"
+	.string "¡Adelante! ¡Adelante, mi Pokémon!\p"
+	.string "…¿Eh? Dice el profe que no se lucha\n"
+	.string "en los pupitres.\p"
+	.string "¡Lucha mejor contra los estudiantes\n"
+	.string "de allí!$"
 
 JubilifeCity_PokemonSchool_EventScript_PtNpc5_No::
 	msgbox JubilifeCity_PokemonSchool_Text_PtNpc5_No, MSGBOX_DEFAULT
@@ -62,12 +63,12 @@ JubilifeCity_PokemonSchool_EventScript_PtNpc5_No::
 	end
 
 JubilifeCity_PokemonSchool_Text_PtNpc5_No::
-	.string "Aww! But battling is the best way to\n"
-	.string "learn about Pokémon!$"
+	.string "¡Jo! ¡Pero si luchando es como más se\n"
+	.string "aprende sobre los Pokémon!$"
 
 JubilifeCity_PokemonSchool_Text_PtNpc5::
-	.string "Doing it is the best way to learn! Can\n"
-	.string "we get a battle with you?$"
+	.string "¡La mejor forma de aprender es\n"
+	.string "practicar! ¿Luchas con nosotros?$"
 
 JubilifeCity_PokemonSchool_EventScript_PtNpc6::
 	lock
@@ -79,10 +80,10 @@ JubilifeCity_PokemonSchool_EventScript_PtNpc6::
 	end
 
 JubilifeCity_PokemonSchool_Text_PtNpc6_Yes::
-	.string "I need to try the things I learned\n"
-	.string "before I forget them!\p"
-	.string "…Oh, but the teacher is watching.\n"
-	.string "Maybe after class!$"
+	.string "¡Tengo que probar lo que he aprendido\n"
+	.string "antes de que se me olvide!\p"
+	.string "…Oh, pero el profe está mirando.\n"
+	.string "¡Quizá después de clase!$"
 
 JubilifeCity_PokemonSchool_EventScript_PtNpc6_No::
 	msgbox JubilifeCity_PokemonSchool_Text_PtNpc6_No, MSGBOX_DEFAULT
@@ -90,15 +91,15 @@ JubilifeCity_PokemonSchool_EventScript_PtNpc6_No::
 	end
 
 JubilifeCity_PokemonSchool_Text_PtNpc6_No::
-	.string "Boo! Where's your sense of adventure?\p"
-	.string "Don't be shy about talking to people\n"
-	.string "and getting into battles!$"
+	.string "¡Bu! ¿Dónde está tu espíritu\n"
+	.string "aventurero?\p"
+	.string "¡No te dé vergüenza hablar con la\n"
+	.string "gente ni luchar!$"
 
 JubilifeCity_PokemonSchool_Text_PtNpc6::
-	.string "I just became friends with my\n"
-	.string "Pokémon.\p"
-	.string "I'm not sure if we can do this\n"
-	.string "properly, but may we battle?$"
+	.string "Acabo de hacerme amigo de mis Pokémon.\p"
+	.string "No sé si sabremos hacerlo bien,\n"
+	.string "¿pero luchamos?$"
 
 JubilifeCity_PokemonSchool_EventScript_Harrison::
 	trainerbattle_single TRAINER_DAISY_SINNOH, JubilifeCity_PokemonSchool_Text_HarrisonIntro, JubilifeCity_PokemonSchool_Text_HarrisonDefeat
@@ -106,15 +107,15 @@ JubilifeCity_PokemonSchool_EventScript_Harrison::
 	end
 
 JubilifeCity_PokemonSchool_Text_HarrisonPost::
-	.string "Type matchups are harder than they\n"
-	.string "look!$"
+	.string "¡Lo de los tipos es más difícil de\n"
+	.string "lo que parece!$"
 
 JubilifeCity_PokemonSchool_Text_HarrisonDefeat::
-	.string "I need to study more…$"
+	.string "Tengo que estudiar más…$"
 
 JubilifeCity_PokemonSchool_Text_HarrisonIntro::
-	.string "Let's test what we learned in\n"
-	.string "class!$"
+	.string "¡Probemos lo que hemos aprendido\n"
+	.string "en clase!$"
 
 JubilifeCity_PokemonSchool_EventScript_Christine::
 	trainerbattle_single TRAINER_JOHANNA_SINNOH, JubilifeCity_PokemonSchool_Text_ChristineIntro, JubilifeCity_PokemonSchool_Text_ChristineDefeat
@@ -122,13 +123,12 @@ JubilifeCity_PokemonSchool_EventScript_Christine::
 	end
 
 JubilifeCity_PokemonSchool_Text_ChristinePost::
-	.string "I'll review my notes and try\n"
-	.string "again!$"
+	.string "¡Repasaré mis apuntes y lo intentaré\n"
+	.string "otra vez!$"
 
 JubilifeCity_PokemonSchool_Text_ChristineDefeat::
-	.string "Maybe not the top student after\n"
-	.string "all…$"
+	.string "Quizá no soy quien mejores notas saca…$"
 
 JubilifeCity_PokemonSchool_Text_ChristineIntro::
-	.string "I'm the top student here! Battle\n"
-	.string "me!$"
+	.string "¡Aquí nadie saca mejores notas que yo!\n"
+	.string "¡Luchemos!$"

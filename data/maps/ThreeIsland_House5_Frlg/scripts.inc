@@ -15,14 +15,10 @@ ThreeIsland_House5_EventScript_LittleGirlLostelleFound::
 	end
 
 ThreeIsland_House5_Text_ImNotLostelle::
-	.string "Me?\n"
-	.string "I'm not Lostelle.\p"
-	.string "She's probably gone to the\n"
-	.string "Berry Forest, I think.\p"
-	.string "She picks berries there for making\n"
-	.string "lunch.$"
+	.string "¿Yo? Yo no soy Lostelle.\p"
+	.string "Creo que habrá ido al Bosque Baya.\p"
+	.string "Allí recoge bayas para hacer la comida.$"
 
 ThreeIsland_House5_Text_IllGoPlayWithLostelle::
-	.string "I think I'll go play with Lostelle\n"
-	.string "today.$"
+	.string "Creo que hoy iré a jugar con Lostelle.$"
 

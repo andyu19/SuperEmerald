@@ -13,7 +13,7 @@ Route34IlexForestGate_EventScript_Butterfree::
 	end
 
 Route34IlexForestGate_Text_Butterfree::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Butterfree:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Freeh!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Butterfree:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Friih!$"
 
 Route34IlexForestGate_EventScript_Lass::
 	lock
@@ -24,9 +24,7 @@ Route34IlexForestGate_EventScript_Lass::
 	end
 
 Route34IlexForestGate_Text_Lass::
-	.string "Did you see the shrine honoring\n"
-	.string "the protector?\p"
-	.string "It watches over the FOREST from\n"
-	.string "across time.\p"
-	.string "I think that it must be a\n"
-	.string "GRASS-type Pokémon.$"
+	.string "¿Has visto el santuario del protector?\p"
+	.string "Vela por el BOSQUE a través del tiempo.\p"
+	.string "Creo que será un Pokémon de tipo\n"
+	.string "PLANTA.$"

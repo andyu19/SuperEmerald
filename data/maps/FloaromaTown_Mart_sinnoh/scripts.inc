@@ -53,18 +53,17 @@ FloaromaTown_Mart_EventScript_PtNpc1::
 	end
 
 FloaromaTown_Mart_Text_PtNpc1::
-	.string "I'm going to dress up my Pokémon with\n"
-	.string "cute Accessories and take it to the\l"
-	.string "TV station in Jubilife City.\p"
-	.string "That way, everyone in the region will\n"
-	.string "be able to see my Pokémon!$"
+	.string "Voy a ponerle Accesorios lindos\n"
+	.string "a mi Pokémon y a llevarlo a la tele\l"
+	.string "de Ciudad Jubileo.\p"
+	.string "¡Así lo verá todo el mundo en la región!$"
 
 FloaromaTown_Mart_EventScript_PtNpc2::
 	msgbox FloaromaTown_Mart_Text_PtNpc2, MSGBOX_NPC
 	end
 
 FloaromaTown_Mart_Text_PtNpc2::
-	.string "You can't buy Berries or Accessories\n"
-	.string "at POKé MARTs.\p"
-	.string "It's better for me that way. I won't\n"
-	.string "waste money impulse shopping.$"
+	.string "En las TIENDAS POKé no venden ni\n"
+	.string "Bayas ni Accesorios.\p"
+	.string "Mejor para mí.\n"
+	.string "Así no gasto en caprichos.$"

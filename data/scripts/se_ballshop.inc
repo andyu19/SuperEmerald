@@ -24,13 +24,13 @@ SE_EventScript_DeptStoreBallCounter::
 	end
 
 SE_Text_CounterShop:
-	.string "Shop$"
+	.string "Tienda$"
 
 SE_Text_CounterBalls:
 	.string "Poké Balls$"
 
 SE_Text_CounterCancel:
-	.string "Cancel$"
+	.string "Cancelar$"
 
 	.align 2
 SE_Pokemart_AllBalls:

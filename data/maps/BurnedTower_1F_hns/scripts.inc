@@ -13,18 +13,18 @@ BurnedTower_1F_EventScript_Nard::
 	end
 
 BurnedTower_Text_NardAfter::
-	.string "The reason this tower's burned is\n"
-	.string "that it was hit by lightning.\p"
-	.string "The fire I'm breathing is tiny\n"
-	.string "in comparison…$"
+	.string "Esta torre se quemó porque le\n"
+	.string "cayó un rayo.\p"
+	.string "El fuego que yo escupo no es nada\n"
+	.string "en comparación…$"
 
 BurnedTower_Text_NardBeaten::
-	.string "Thanks for such a heated battle!$"
+	.string "¡Gracias por este combate tan ardiente!$"
 
 BurnedTower_Text_NardSeen::
-	.string "Don't worry!\p"
-	.string "We fire-breathers know the true\n"
-	.string "power of fire better than anyone!$"
+	.string "¡Que no cunda el pánico!\p"
+	.string "¡Los tragafuegos conocemos mejor que\n"
+	.string "nadie el verdadero poder del fuego!$"
 
 BurnedTower_1F_EventScript_Richardo::
 	trainerbattle_single TRAINER_RICHARDO_HNS, BurnedTower_Text_RichardoSeen, BurnedTower_Text_RichardoBeaten
@@ -32,16 +32,15 @@ BurnedTower_1F_EventScript_Richardo::
 	end
 
 BurnedTower_Text_RichardoAfter::
-	.string "Maybe a life of crime isn't for\n"
-	.string "me…$"
+	.string "Quizá la vida de delincuente no\n"
+	.string "sea lo mío…$"
 
 BurnedTower_Text_RichardoBeaten::
 	.string "Pfffffffffffffff.$"
 
 BurnedTower_Text_RichardoSeen::
-	.string "I'm practicing my stealing in the\n"
-	.string "Burned Tower! Don't try\l"
-	.string "this at home!$"
+	.string "¡Practico cómo robar en la Torre\n"
+	.string "Quemada! ¡No lo intentes en casa!$"
 
 BurnedTower_1F_EventScript_Item_HpUp::
 	finditem ITEM_HP_UP

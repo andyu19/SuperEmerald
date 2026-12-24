@@ -10,10 +10,10 @@ SolaceonTown_Mart_EventScript_PtNpc1::
 	end
 
 SolaceonTown_Mart_Text_PtNpc1_0::
-	.string "Someone gave me a Seal Case. Now, I'm\n"
-	.string "off to a Pokémon Center.\p"
-	.string "You see, you need to use a PC to put\n"
-	.string "Seals on your Poké Balls.$"
+	.string "Alguien me dio una Caja Sellos.\n"
+	.string "Ahora voy a un Centro Pokémon.\p"
+	.string "Verás, hace falta un PC para poner\n"
+	.string "Sellos en las Poké Balls.$"
 
 SolaceonTown_Mart_EventScript_PtNpc2::
 	lock
@@ -23,5 +23,5 @@ SolaceonTown_Mart_EventScript_PtNpc2::
 	end
 
 SolaceonTown_Mart_Text_PtNpc2_0::
-	.string "If you're not totally happy with REPEL,\n"
-	.string "consider moving up to a SUPER REPEL.$"
+	.string "Si el REPELENTE no te convence del\n"
+	.string "todo, pásate al SUPERREPELENTE.$"

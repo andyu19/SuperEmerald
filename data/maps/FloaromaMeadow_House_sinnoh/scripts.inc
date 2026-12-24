@@ -7,20 +7,19 @@ FloaromaMeadow_House_EventScript_PtNpc1::
 	end
 
 FloaromaMeadow_House_Text_PtNpc1::
-	.string "The flowers that grow in the fields\n"
-	.string "here are special.\p"
-	.string "Do you see how they're more vivid than\n"
-	.string "flowers elsewhere in Sinnoh?\p"
-	.string "You can thank Pokémon for that.$"
+	.string "Las flores que crecen en estos\n"
+	.string "campos son especiales.\p"
+	.string "¿Ves que tienen colores más vivos\n"
+	.string "que en el resto de Sinnoh?\p"
+	.string "Es gracias a los Pokémon.$"
 
 FloaromaMeadow_House_EventScript_PtNpc2::
 	msgbox FloaromaMeadow_House_Text_PtNpc2, MSGBOX_NPC
 	end
 
 FloaromaMeadow_House_Text_PtNpc2::
-	.string "If you put HONEY on a tree, check back\n"
-	.string "later to see if it's rustling.\p"
-	.string "If it is, it's quite often a rare\n"
-	.string "Pokémon.\p"
-	.string "It gets my hopes up if I see that\n"
-	.string "happening.$"
+	.string "Si untas MIEL en un árbol,\n"
+	.string "vuelve luego a ver si se mueve.\p"
+	.string "Si se mueve, muchas veces es un\n"
+	.string "Pokémon raro.\p"
+	.string "Me hago ilusiones cada vez que lo veo.$"

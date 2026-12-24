@@ -56,33 +56,35 @@ LavaridgeTown_HerbShop_EventScript_ExplainCharcoal::
 	end
 
 LavaridgeTown_HerbShop_Text_WelcomeToHerbShop:
-	.string "Welcome to the HERB SHOP, home of\n"
-	.string "effective and inexpensive medicine!$"
+	.string "¡Te damos la bienvenida a la TIENDA\n"
+	.string "DE HIERBAS, hogar de medicinas\l"
+	.string "eficaces y baratas!$"
 
 LavaridgeTown_HerbShop_Text_GoGoggles:
-	.string "Your friend left some Go-Goggles\n"
-	.string "here for you.$"
+	.string "Una amistad tuya ha dejado aquí unas\n"
+	.string "Gafas Aislantes para ti.$"
 
 LavaridgeTown_HerbShop_Text_GoGogglesExplain:
-	.string "They'll protect your eyes from\n"
-	.string "sandstorms in the desert.$"
+	.string "Te protegerán los ojos de las tormentas\n"
+	.string "de arena del desierto.$"
 
 LavaridgeTown_HerbShop_Text_YouveComeToLookAtHerbalMedicine:
-	.string "You've come to look at herbal medicine\n"
-	.string "in Lavaridge?\p"
-	.string "That's rather commendable.\p"
-	.string "I like you! Take this!$"
+	.string "¿Has venido a ver medicinas de\n"
+	.string "hierbas a Lavacalda?\p"
+	.string "Eso es muy loable.\p"
+	.string "¡Me caes bien! ¡Toma esto!$"
 
 LavaridgeTown_HerbShop_Text_ExplainCharcoal:
-	.string "That CHARCOAL I gave you, it's used\n"
-	.string "for making herbal medicine.\p"
-	.string "It also does wonders when held by\n"
-	.string "a Pokémon.\p"
-	.string "It intensifies the power of FIRE-type\n"
-	.string "moves.$"
+	.string "Ese CARBÓN que te he dado se usa para\n"
+	.string "hacer medicinas de hierbas.\p"
+	.string "También hace maravillas si lo lleva\n"
+	.string "un Pokémon.\p"
+	.string "Aumenta la potencia de los movimientos\n"
+	.string "de tipo FUEGO.$"
 
 LavaridgeTown_HerbShop_Text_HerbalMedicineWorksButMonWillDislike:
-	.string "Herbal medicine works impressively well.\n"
-	.string "But your Pokémon will dislike you for it.\l"
-	.string "It must be horribly bitter!$"
+	.string "Las medicinas de hierbas\n"
+	.string "funcionan de maravilla.\l"
+	.string "Pero tus Pokémon te lo reprocharán.\l"
+	.string "¡Deben de ser amarguísimas!$"
 

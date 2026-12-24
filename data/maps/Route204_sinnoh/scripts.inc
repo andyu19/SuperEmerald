@@ -8,15 +8,14 @@ Route204_EventScript_Sarah::
 	end
 
 Route204_Text_SarahPost::
-	.string "Oh, you're so mean! I just started\n"
-	.string "training Pokémon!$"
+	.string "¡Oh, qué malo es esto! ¡Si acabo de\n"
+	.string "empezar a entrenar Pokémon!$"
 
 Route204_Text_SarahDefeat::
-	.string "Aww… I should have said no.$"
+	.string "Jo… Tendría que haber dicho que no.$"
 
 Route204_Text_SarahIntro::
-	.string "Oh, a weak-looking trainer… Do you\n"
-	.string "want to have a go?$"
+	.string "Oh, pareces débil… ¿Quieres intentarlo?$"
 
 Route204_EventScript_Samantha::
 	trainerbattle_single TRAINER_ALBERTO_SINNOH, Route204_Text_SamanthaIntro, Route204_Text_SamanthaDefeat
@@ -26,8 +25,8 @@ Route204_EventScript_Samantha::
 	end
 
 Route204_Text_SamanthaPost::
-	.string "Maybe I could have won if my Pokémon\n"
-	.string "was holding a Berry…$"
+	.string "Quizá habría ganado si mi Pokémon\n"
+	.string "llevara una Baya…$"
 
 Route204_EventScript_Samantha_Rematch::
 	trainerbattle_rematch TRAINER_ALBERTO_SINNOH, Route204_Text_SamanthaIntro, Route204_Text_SamanthaDefeat
@@ -35,10 +34,11 @@ Route204_EventScript_Samantha_Rematch::
 	end
 
 Route204_Text_SamanthaDefeat::
-	.string "Oh… You're so strong…$"
+	.string "Oh… Qué fuerza tienes…$"
 
 Route204_Text_SamanthaIntro::
-	.string "May I please trouble you for a battle?$"
+	.string "¿Te importaría que luchásemos,\n"
+	.string "por favor?$"
 
 Route204_EventScript_Tyler::
 	trainerbattle_single TRAINER_ED_SINNOH, Route204_Text_TylerIntro, Route204_Text_TylerDefeat
@@ -46,17 +46,17 @@ Route204_EventScript_Tyler::
 	end
 
 Route204_Text_TylerPost::
-	.string "Who gave you your first Pokémon?\p"
-	.string "Your first Pokémon is the one with the\n"
-	.string "most fond memories, I think.$"
+	.string "¿Quién te dio tu primer Pokémon?\p"
+	.string "Creo que el primero es el que trae\n"
+	.string "mejores recuerdos.$"
 
 Route204_Text_TylerDefeat::
-	.string "But they're Pokémon I got from my\n"
-	.string "dad…$"
+	.string "Pero si son los Pokémon que me\n"
+	.string "dio mi papá…$"
 
 Route204_Text_TylerIntro::
-	.string "I'll beat you with the Magikarp my dad\n"
-	.string "gave me!$"
+	.string "¡Te ganaré con el Magikarp que me\n"
+	.string "dio mi papá!$"
 
 Route204_EventScript_Brandon::
 	trainerbattle_single TRAINER_DECLAN_SINNOH, Route204_Text_BrandonIntro, Route204_Text_BrandonDefeat
@@ -66,10 +66,10 @@ Route204_EventScript_Brandon::
 	end
 
 Route204_Text_BrandonPost::
-	.string "Bug Pokémon grow quickly, and they do\n"
-	.string "stuff like poison and paralyze, and\l"
-	.string "they're cute and yet cool.\p"
-	.string "You gotta believe me. They're good!$"
+	.string "Los Pokémon bicho crecen rápido,\n"
+	.string "envenenan, paralizan, son lindos\l"
+	.string "y a la vez molan.\p"
+	.string "Tienes que creerme. ¡Son buenos!$"
 
 Route204_EventScript_Brandon_Rematch::
 	trainerbattle_rematch TRAINER_DECLAN_SINNOH, Route204_Text_BrandonIntro, Route204_Text_BrandonDefeat
@@ -77,12 +77,12 @@ Route204_EventScript_Brandon_Rematch::
 	end
 
 Route204_Text_BrandonDefeat::
-	.string "I'm not going to be able to explain the\n"
-	.string "charms of bug Pokémon this way!$"
+	.string "¡Así no podré explicar el encanto\n"
+	.string "de los Pokémon bicho!$"
 
 Route204_Text_BrandonIntro::
-	.string "Hey, hey, let me show off my bug\n"
-	.string "Pokémon!$"
+	.string "¡Eh, eh, deja que te enseñe mis\n"
+	.string "Pokémon bicho!$"
 
 Route204_EventScript_Taylor::
 	trainerbattle_single TRAINER_FREDRICK_SINNOH, Route204_Text_TaylorIntro, Route204_Text_TaylorDefeat
@@ -90,17 +90,17 @@ Route204_EventScript_Taylor::
 	end
 
 Route204_Text_TaylorPost::
-	.string "Have you seen the clowns in Jubilife?\n"
-	.string "They quiz trainers for the PokéNav\l"
-	.string "Company.$"
+	.string "¿Has visto a los payasos de Jubileo?\n"
+	.string "Hacen preguntas para la Compañía\l"
+	.string "PokéNav.$"
 
 Route204_Text_TaylorDefeat::
-	.string "It was a strong trainer who was drawn\n"
-	.string "here by the scent of flowers!$"
+	.string "¡El aroma de las flores atrajo a\n"
+	.string "alguien muy fuerte!$"
 
 Route204_Text_TaylorIntro::
-	.string "What kind of person are you, to be\n"
-	.string "drawn here by the scent of flowers?$"
+	.string "¿Cómo eres, si te ha atraído el\n"
+	.string "aroma de las flores?$"
 
 Route204_EventScript_Twins::
 	trainerbattle_double TRAINER_ZANDER_SINNOH, Route204_Text_TwinsIntro, Route204_Text_TwinsDefeat, Route204_Text_TwinsNotEnough
@@ -108,65 +108,62 @@ Route204_EventScript_Twins::
 	end
 
 Route204_Text_TwinsPost::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This trainer…will brag about\n"
-	.string "beating us, Liz.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Va a presumir de habernos ganado,\n"
+	.string "Liz.$"
 
 Route204_Text_TwinsNotEnough::
-	.string "We battle as a team! Come back\n"
-	.string "with two Pokémon!$"
+	.string "¡Luchamos en equipo!\n"
+	.string "¡Vuelve con dos Pokémon!$"
 
 Route204_Text_TwinsDefeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, oh, oh?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Oh, oh, oh?$"
 
 Route204_Text_TwinsIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We can one-shot this trainer,\n"
-	.string "can't we, Liz?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liv:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Con un golpe nos basta,\n"
+	.string "¿verdad, Liz?$"
 
 Route204_EventScript_PtNpc1::
 	msgbox Route204_Text_PtNpc1, MSGBOX_NPC
 	end
 
 Route204_Text_PtNpc1::
-	.string "There are boulders blocking the way\n"
-	.string "inside the cavern…\p"
-	.string "I think a Pokémon's hidden move will be\n"
-	.string "able to smash those boulders, though.$"
+	.string "Dentro de la cueva hay rocas que\n"
+	.string "cortan el paso…\p"
+	.string "Pero creo que un movimiento oculto de\n"
+	.string "Pokémon podría romperlas.$"
 
 Route204_EventScript_PtNpc2::
 	msgbox Route204_Text_PtNpc2, MSGBOX_NPC
 	end
 
 Route204_Text_PtNpc2::
-	.string "I love this route. The flowers\n"
-	.string "smell so nice as you head north!$"
+	.string "Me encanta esta ruta. ¡Cuanto más al\n"
+	.string "norte, mejor huelen las flores!$"
 
 Route204_EventScript_PtNpcN1::
 	msgbox Route204_Text_PtNpcN1, MSGBOX_NPC
 	end
 
 Route204_Text_PtNpcN1::
-	.string "Are you raising different kinds of\n"
-	.string "Pokémon?\p"
-	.string "If you only have the same type of\n"
-	.string "Pokémon, you'll have a hard time\l"
-	.string "against types it's weak to.$"
+	.string "¿Crías distintas clases de Pokémon?\p"
+	.string "Si solo tienes los de un tipo, lo pasarás\n"
+	.string "mal contra los tipos que lo vencen.$"
 
 Route204_EventScript_PtNpcN2::
 	msgbox Route204_Text_PtNpcN2, MSGBOX_NPC
 	end
 
 Route204_Text_PtNpcN2::
-	.string "I climbed these stairs a hundred\n"
-	.string "times today. My legs hurt!$"
+	.string "Hoy he subido estas escaleras cien\n"
+	.string "veces. ¡Me duelen las piernas!$"
 
 Route204_EventScript_PtNpcN3::
 	msgbox Route204_Text_PtNpcN3, MSGBOX_NPC
 	end
 
 Route204_Text_PtNpcN3::
-	.string "Some trainers battle in pairs.\n"
-	.string "Make sure you have two Pokémon\l"
-	.string "ready!$"
+	.string "Algunos Entrenadores luchan en pareja.\n"
+	.string "¡Ten listos dos Pokémon!$"
 
 Route204_EventScript_LivLiz::
 	trainerbattle_double TRAINER_SHELBY_2_SINNOH, Route204_Text_LivLizIntro, Route204_Text_LivLizDefeat, Route204_Text_LivLizNotEnough
@@ -174,44 +171,45 @@ Route204_EventScript_LivLiz::
 	end
 
 Route204_Text_LivLizPost::
-	.string "That was a good battle.$"
+	.string "Ha sido un buen combate.$"
 
 Route204_Text_LivLizNotEnough::
-	.string "You need two Pokémon to battle us!$"
+	.string "¡Necesitas dos Pokémon para luchar\n"
+	.string "con nosotros!$"
 
 Route204_Text_LivLizDefeat::
-	.string "I lost!$"
+	.string "¡He perdido!$"
 
 Route204_Text_LivLizIntro::
-	.string "Let's battle!$"
+	.string "¡Luchemos!$"
 
 Route204_EventScript_Sign3::
 	msgbox Route204_Text_Sign3, MSGBOX_SIGN
 	end
 
 Route204_Text_Sign3::
-	.string "Route 204$"
+	.string "Ruta 204$"
 
 Route204_EventScript_Sign1::
 	msgbox Route204_Text_Sign1, MSGBOX_SIGN
 	end
 
 Route204_Text_Sign1::
-	.string "Route 204\p"
-	.string "Jubilife City / Floaroma Town$"
+	.string "Ruta 204\p"
+	.string "Ciudad Jubileo / Pueblo Aromaflor$"
 
 Route204_EventScript_Sign2::
 	msgbox Route204_Text_Sign2, MSGBOX_SIGN
 	end
 
 Route204_Text_Sign2::
-	.string "Route 204\p"
-	.string "Jubilife City / Floaroma Town$"
+	.string "Ruta 204\p"
+	.string "Ciudad Jubileo / Pueblo Aromaflor$"
 
 Route204_EventScript_Sign4::
 	msgbox Route204_Text_Sign4, MSGBOX_SIGN
 	end
 
 Route204_Text_Sign4::
-	.string "Route 204\p"
-	.string "Jubilife City / Floaroma Town$"
+	.string "Ruta 204\p"
+	.string "Ciudad Jubileo / Pueblo Aromaflor$"

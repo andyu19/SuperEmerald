@@ -311,203 +311,206 @@ LilycoveCity_ContestHall_EventScript_SmartStageSign::
 	end
 
 LilycoveCity_ContestHall_Text_TodayWonSmartnessContest:
-	.string "This Pokémon won the Beauty Contest\n"
-	.string "here before.\p"
-	.string "Well, guess what? Today, I made it\n"
-	.string "win a Smartness Contest!\p"
-	.string "My abilities scare even me…$"
+	.string "Este Pokémon ya ganó aquí el\n"
+	.string "Concurso de Belleza.\p"
+	.string "¿Y sabes qué? ¡Hoy le he hecho ganar\n"
+	.string "un Concurso de Ingenio!\p"
+	.string "Mis habilidades me dan miedo\n"
+	.string "hasta a mí…$"
 
 LilycoveCity_ContestHall_Text_EnteredBunchOfContests:
-	.string "I've entered a bunch of contests,\n"
-	.string "so I'm seeing how things work.\p"
-	.string "If you're in a Coolness Contest,\n"
-	.string "cool moves go over as appeals.\p"
-	.string "But smart moves and cute moves\n"
-	.string "don't go over well, for instance.$"
+	.string "He participado en un montón de\n"
+	.string "concursos, así que voy viendo\l"
+	.string "cómo funcionan.\p"
+	.string "En un Concurso de Carisma,\n"
+	.string "los movimientos con carisma funcionan\l"
+	.string "bien como exhibición.\p"
+	.string "Pero los movimientos ingeniosos\n"
+	.string "o dulces no funcionan tan bien,\l"
+	.string "por ejemplo.$"
 
 LilycoveCity_ContestHall_Text_ManWhoWonEarlierHadPokeblocks:
-	.string "That young man who won earlier had\n"
-	.string "a whole bunch of different {POKEBLOCK}S.\p"
-	.string "Can you win if you had that many\n"
-	.string "of those things?$"
+	.string "El joven que ganó antes tenía un\n"
+	.string "montón de {POKEBLOCK}S distintos.\p"
+	.string "¿Se puede ganar si tienes tantos?$"
 
 LilycoveCity_ContestHall_Text_IsntThisPlaceHumongous:
-	.string "Whoa, isn't this place humongous!\p"
-	.string "The tension in the air… It's not\n"
-	.string "like a contest hall in the sticks.$"
+	.string "¡Uau! ¡Qué sitio tan enorme!\p"
+	.string "La tensión que hay en el aire… No es\n"
+	.string "como una sala de concursos de pueblo.$"
 
 LilycoveCity_ContestHall_Text_GiveItBestSmartAppeal:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Okay, SMART Pokémon and their\n"
-	.string "trainers, are you ready?!\p"
-	.string "Give it your best showing!\n"
-	.string "Let's appeal!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presentador:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Muy bien, Pokémon\n"
+	.string "INGENIOSOS y quienes los entrenan!\l"
+	.string "¡¿Están listos?!\p"
+	.string "¡Den lo mejor de sí! ¡A exhibirse!$"
 
 LilycoveCity_ContestHall_Text_AreYouEnjoyingThisContest:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Judge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Are you enjoying this contest?\p"
-	.string "Come back with three friends, and\n"
-	.string "all of you may enter a contest!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jurado:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Te está gustando el concurso?\p"
+	.string "¡Vuelve con tres amistades y podrán\n"
+	.string "participar en un concurso!$"
 
 LilycoveCity_ContestHall_Text_EnteredWrongContest:
-	.string "Ayayayay…\n"
-	.string "I entered the wrong contest.\p"
-	.string "I entered this tough Pokémon in\n"
-	.string "the Smartness Contest…\p"
-	.string "Come on, wow them with a smart-looking\n"
-	.string "ROCK SMASH.$"
+	.string "Ayayayay… Me he equivocado de\n"
+	.string "concurso.\p"
+	.string "He metido a este Pokémon tan duro en\n"
+	.string "el Concurso de Ingenio…\p"
+	.string "¡Venga, deslúmbralos con un GOLPE\n"
+	.string "ROCA de lo más ingenioso!$"
 
 LilycoveCity_ContestHall_Text_RaisedMonToBeSmart:
-	.string "I've spent many a year, and all my\n"
-	.string "wisdom besides, raising this Pokémon\l"
-	.string "to be smart.\p"
-	.string "It won't be easily bested by some\n"
-	.string "young pup's Pokémon.\p"
-	.string "My dear wife, are you seeing this?$"
+	.string "He dedicado muchos años, y toda mi\n"
+	.string "sabiduría, a criar a este Pokémon\l"
+	.string "para que sea ingenioso.\p"
+	.string "No lo vencerá fácilmente el Pokémon\n"
+	.string "de cualquier jovenzuelo.\p"
+	.string "Querida esposa, ¿estás viendo esto?$"
 
 LilycoveCity_ContestHall_Text_IfMonPullsSmartMoveNext:
-	.string "There it is!\p"
-	.string "If my Pokémon pulls a smart move next,\n"
-	.string "the audience's excitement will peak!$"
+	.string "¡Ahí está!\p"
+	.string "¡Si mi Pokémon hace ahora un movimiento\n"
+	.string "ingenioso, el público llegará al\l"
+	.string "máximo de emoción!$"
 
 LilycoveCity_ContestHall_Text_DontAppreciateCuteLeechLife:
-	.string "Oh, dear, no!\p"
-	.string "My darling Zubat's LEECH LIFE is so\n"
-	.string "cute I kept using it over and over!\p"
-	.string "But these mean people don't appreciate\n"
-	.string "it at all!$"
+	.string "¡Ay, no!\p"
+	.string "¡El CHUPAVIDAS de mi querido Zubat es\n"
+	.string "tan mono que lo usé una y otra vez!\p"
+	.string "¡Pero esta gente tan mala no lo\n"
+	.string "valora nada!$"
 
 LilycoveCity_ContestHall_Text_YoureBeautifulGrandpa:
-	.string "Kiyaaah! You're beautiful, Grandpa!$"
+	.string "¡Kiyaaah! ¡Qué guapo estás, abuelo!$"
 
 LilycoveCity_ContestHall_Text_AllSeemToUseDifferentMoves:
-	.string "Even when trainers enter the same\n"
-	.string "kind of Pokémon, they all seem to use\l"
-	.string "different moves for appeals.\p"
-	.string "It's just like the way people have\n"
-	.string "different styles for battling.$"
+	.string "Aunque se presente la misma clase de\n"
+	.string "Pokémon, cada cual usa movimientos\l"
+	.string "distintos para exhibirse.\p"
+	.string "Es igual que la gente tiene estilos\n"
+	.string "distintos para combatir.$"
 
 LilycoveCity_ContestHall_Text_PokemonSmarterThanTrainers:
-	.string "I think the Pokémon look smarter\n"
-	.string "than their trainers. By a lot.$"
+	.string "Creo que los Pokémon parecen más\n"
+	.string "listos que quienes los entrenan.\l"
+	.string "Muchísimo más.$"
 
 LilycoveCity_ContestHall_Text_StillLoveSmartnessContests:
-	.string "When all's said and done, I still love\n"
-	.string "Smartness Contests.\p"
-	.string "That intellectual green color…\n"
-	.string "It's so… So… Cool.$"
+	.string "A fin de cuentas, me siguen encantando\n"
+	.string "los Concursos de Ingenio.\p"
+	.string "Ese color verde tan intelectual…\n"
+	.string "Es tan… Tan… Genial.$"
 
 LilycoveCity_ContestHall_Text_AreYouEnteringBeautyContest:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Are you entering the BEAUTY\n"
-	.string "contest, too? Good luck!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presentador:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Tú también participas en\n"
+	.string "el Concurso de BELLEZA? ¡Buena suerte!$"
 
 LilycoveCity_ContestHall_Text_EveryPokemonPristineBeauty:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Judge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, every Pokémon here is\n"
-	.string "a model of pristine beauty!\p"
-	.string "Why, I almost forgot to score them!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jurado:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah, todos los Pokémon de aquí\n"
+	.string "son un modelo de belleza pura!\p"
+	.string "¡Vaya, casi me olvido de puntuarlos!$"
 
 LilycoveCity_ContestHall_Text_EyesWillBeGluedToMyBeauty:
-	.string "A Pokémon this beautiful…\n"
-	.string "There isn't another one like it.\p"
-	.string "Everyone's eyes will be glued to\n"
-	.string "my beauty.$"
+	.string "Un Pokémon tan bello… No hay otro igual.\p"
+	.string "Todo el mundo tendrá los ojos\n"
+	.string "clavados en mi belleza.$"
 
 LilycoveCity_ContestHall_Text_OverdidGrooming:
-	.string "Waaaah!\p"
-	.string "I brushed and groomed my Pokémon\n"
-	.string "carefully for this contest…\p"
-	.string "But I overdid it…\n"
-	.string "My Pokémon's coat turned all scraggly…\p"
-	.string "What should I do?$"
+	.string "¡Buaaaah!\p"
+	.string "Cepillé y arreglé a mi Pokémon con\n"
+	.string "cuidado para este concurso…\p"
+	.string "Pero me pasé… Ahora tiene el pelaje\n"
+	.string "todo enmarañado…\p"
+	.string "¿Qué hago?$"
 
 LilycoveCity_ContestHall_Text_JudgeWontSeeAuroraBeam:
-	.string "This AURORA BEAM is so dazzling,\n"
-	.string "the JUDGE won't be able to see it.\p"
-	.string "Uh, wait a second…\n"
-	.string "That'll be meaningless, then!$"
+	.string "Este RAYO AURORA es tan deslumbrante\n"
+	.string "que el JURADO no podrá verlo.\p"
+	.string "Eh, un momento…\n"
+	.string "¡Entonces no servirá de nada!$"
 
 LilycoveCity_ContestHall_Text_PokemonLooksLikeYoungerMe:
-	.string "This pretty Pokémon looks just like\n"
-	.string "me when I was younger.\p"
-	.string "Right when I said that, my husband\n"
-	.string "spewed the coffee he was drinking.\p"
-	.string "Did I say something funny?$"
+	.string "Este Pokémon tan bonito se parece a\n"
+	.string "mí cuando era más joven.\p"
+	.string "Justo cuando lo dije, mi marido escupió\n"
+	.string "el café que estaba bebiendo.\p"
+	.string "¿He dicho algo gracioso?$"
 
 LilycoveCity_ContestHall_Text_WinBeautyContestMakesMeHappy:
-	.string "You know, if I win at a BEAUTY\n"
-	.string "contest, sure it makes me\l"
-	.string "happy. More than usual, anyway.$"
+	.string "¿Sabes? Si gano un Concurso de\n"
+	.string "BELLEZA, claro que me alegra.\l"
+	.string "Más de lo normal, por lo menos.$"
 
 LilycoveCity_ContestHall_Text_GanderAtAllThosePrettyPokemon:
-	.string "Wahahahah!\p"
-	.string "Will you take a gander at all those\n"
-	.string "pretty Pokémon!\l"
-	.string "I just love this sort of glitz!$"
+	.string "¡Juajuajuajua!\p"
+	.string "¡Mira qué Pokémon tan bonitos!\n"
+	.string "¡Me encanta todo este glamur!$"
 
 LilycoveCity_ContestHall_Text_CantWinOnBeautyAlone:
-	.string "You can't always win on just beauty\n"
-	.string "alone.\p"
-	.string "You have to groom your Pokémon so\n"
-	.string "it's nice and glossy like mine.$"
+	.string "No siempre se gana solo con belleza.\p"
+	.string "Tienes que arreglar a tu Pokémon para\n"
+	.string "que esté bonito y brillante como el mío.$"
 
 LilycoveCity_ContestHall_Text_InTheMiddleOfContest:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}MC:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Uh-oh! Hello!\n"
-	.string "We're in the middle of a contest!\p"
-	.string "Please enter at our registration\n"
-	.string "counter and come out, okay?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Presentador:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ay, ay! ¡Hola!\n"
+	.string "¡Estamos en pleno concurso!\p"
+	.string "Inscríbete en el mostrador de\n"
+	.string "recepción y luego sal, ¿vale?$"
 
 LilycoveCity_ContestHall_Text_SuchCharmingCuteAppeals:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Judge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, such charming and cute\n"
-	.string "appeals!\p"
-	.string "Oh, my goodness! What a perfectly\n"
-	.string "adorable WATER SPORT appeal!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jurado:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh, qué exhibiciones tan\n"
+	.string "encantadoras y dulces!\p"
+	.string "¡Madre mía! ¡Qué exhibición de\n"
+	.string "HIDROCHORRO tan adorable!$"
 
 LilycoveCity_ContestHall_Text_MyAzurillWasDistracted:
-	.string "Oh, no… My sweet Azurill was\n"
-	.string "distracted by another Pokémon.$"
+	.string "Oh, no… Mi querido Azurill se ha\n"
+	.string "distraído con otro Pokémon.$"
 
 LilycoveCity_ContestHall_Text_NeverWonBattleButContest:
-	.string "My Pokémon has never won in a battle,\n"
-	.string "but put it in a contest and look out!$"
+	.string "Mi Pokémon nunca ha ganado un combate,\n"
+	.string "¡pero en un concurso más vale que\l"
+	.string "te prepares!$"
 
 LilycoveCity_ContestHall_Text_PetalDanceIsMarvel:
-	.string "My Pokémon's PETAL DANCE is a marvel\n"
-	.string "of elegance.\p"
-	.string "I won't let anyone disturb its\n"
-	.string "performance.$"
+	.string "La DANZA PÉTALO de mi Pokémon es una\n"
+	.string "maravilla de elegancia.\p"
+	.string "No dejaré que nadie estropee su\n"
+	.string "actuación.$"
 
 LilycoveCity_ContestHall_Text_MyMonAppealSoMuchCuter:
-	.string "Everyone's Pokémon are very cute.\p"
-	.string "However, if my Pokémon were to make\n"
-	.string "a cute appeal…\p"
-	.string "I'm sure that it would be so much \n"
-	.string "cuter than the others.$"
+	.string "Todos los Pokémon son muy monos.\p"
+	.string "Sin embargo, si mi Pokémon hiciera\n"
+	.string "una exhibición dulce…\p"
+	.string "Seguro que sería mucho más mono\n"
+	.string "que los demás.$"
 
 LilycoveCity_ContestHall_Text_MyChildIsInContest:
-	.string "My child is in this contest.$"
+	.string "Mi hija está en este concurso.$"
 
 LilycoveCity_ContestHall_Text_ComeOnDear:
-	.string "Come on, dear. Go for it!\n"
-	.string "Your Pokémon is the best!$"
+	.string "¡Venga, cariño! ¡A por ello!\n"
+	.string "¡Tu Pokémon es el mejor!$"
 
 LilycoveCity_ContestHall_Text_ThatGirlThereIsCutest:
-	.string "I think that girl over there is\n"
-	.string "the cutest of the lot.\p"
-	.string "What's that? They're judging\n"
-	.string "Pokémon by their looks?$"
+	.string "Creo que aquella chica de allí es la\n"
+	.string "más mona de todas.\p"
+	.string "¿Qué dices? ¿Que juzgan a los Pokémon\n"
+	.string "por su aspecto?$"
 
 LilycoveCity_ContestHall_Text_WantCuteMonOfMyOwn:
-	.string "Ohh, seeing all these cute Pokémon,\n"
-	.string "they make we want to get my own!\p"
-	.string "I'm going to go catch some!$"
+	.string "¡Oh, viendo todos estos Pokémon tan\n"
+	.string "monos, me dan ganas de tener uno!\p"
+	.string "¡Voy a ir a atrapar alguno!$"
 
 LilycoveCity_ContestHall_Text_BeautyContestStage:
-	.string "BEAUTY CONTEST STAGE\n"
-	.string "BE ALLURED BY BEAUTIFUL POKéMON!$"
+	.string "ESCENARIO DEL CONCURSO DE BELLEZA\n"
+	.string "¡DÉJATE SEDUCIR POR POKéMON BELLOS!$"
 
 LilycoveCity_ContestHall_Text_CuteContestStage:
-	.string "CUTENESS CONTEST STAGE\n"
-	.string "BE CHARMED BY CUTE POKéMON!$"
+	.string "ESCENARIO DEL CONCURSO DE DULZURA\n"
+	.string "¡DÉJATE ENCANTAR POR POKéMON DULCES!$"
 
 LilycoveCity_ContestHall_Text_SmartContestStage:
-	.string "SMARTNESS CONTEST STAGE\n"
-	.string "BE IMPRESSED BY SMART POKéMON!$"
+	.string "ESCENARIO DEL CONCURSO DE INGENIO\n"
+	.string "¡ADMIRA A LOS POKéMON LISTOS!$"
 

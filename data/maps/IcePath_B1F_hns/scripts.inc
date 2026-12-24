@@ -15,9 +15,9 @@ IcePath_B1F_EventScript_Sign::
 	end
 
 IcePath_B1F_Text_Sign::
-	.string "Mind the holes in the ice!\p"
-	.string "Use STRENGTH to push the boulders\n"
-	.string "down to the floor below.$"
+	.string "¡Cuidado con los agujeros del hielo!\p"
+	.string "Usa FUERZA para empujar las rocas\n"
+	.string "al piso de abajo.$"
 
 IcePath_B1F_EventScript_PuzzleSkipButton::
 	lock
@@ -33,5 +33,4 @@ IcePath_B1F_EventScript_PuzzleSkipButtonNo::
 	end
 
 IcePath_B1F_Text_PuzzleSkipButton::
-	.string "Would you like to skip this\n"
-	.string "puzzle?$"
+	.string "¿Quieres saltarte este puzle?$"

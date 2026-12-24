@@ -70,77 +70,79 @@ FourIsland_LoreleisHouse_EventScript_Doll::
 	end
 
 FourIsland_LoreleisHouse_Text_IfAnythingWereToHappenToIsland::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome to Four Island.\p"
-	.string "I left the Elite Four so I could\n"
-	.string "look after the island where I was\l"
-	.string "born.\p"
-	.string "It's quiet here. I like it that way.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bienvenida sea tu visita\n"
+	.string "a Isla Quarta.\p"
+	.string "Dejé el Alto Mando para cuidar de\n"
+	.string "la isla donde nací.\p"
+	.string "Esto es muy tranquilo. Me gusta así.$"
 
 FourIsland_LoreleisHouse_Text_RocketIsGone::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome to Four Island.\p"
-	.string "Team Rocket used to cause trouble\n"
-	.string "out here. The islands have been\l"
-	.string "quieter since they left.\p"
-	.string "I grew up here. Even now, I like to\n"
-	.string "stay close to home.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me alegra verte en Isla Quarta.\p"
+	.string "El Team Rocket antes\n"
+	.string "causaba problemas aquí.\l"
+	.string "Desde que se fueron hay más calma.\p"
+	.string "Crecí aquí. Todavía me gusta estar\n"
+	.string "cerca de casa.$"
 
 FourIsland_LoreleisHouse_Text_WillDoWhatICanHereAndNow::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Being home lets me keep an\n"
-	.string "eye on the islands.\p"
-	.string "I don't know what the future holds,\n"
-	.string "but I'll do what I can here and now.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Estando en casa puedo\n"
+	.string "vigilar las islas.\p"
+	.string "No sé qué traerá el futuro, pero haré\n"
+	.string "lo que pueda aquí y ahora.$"
 
 FourIsland_LoreleisHouse_Text_RocketsAtWarehouse::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The fishermen say TEAM\n"
-	.string "Rocket is back in the old warehouse\l"
-	.string "on Five Island.\p"
-	.string "I thought we were rid of them…\p"
-	.string "If you're going there, be careful.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Los pescadores dicen que\n"
+	.string "el TEAM ROCKET ha vuelto al viejo\l"
+	.string "almacén de Isla Quinta.\p"
+	.string "Creía que nos habíamos librado\n"
+	.string "de ellos…\p"
+	.string "Si vas, ten cuidado.$"
 
 FourIsland_LoreleisHouse_Text_AfterProton::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The warehouse is quiet again.\p"
-	.string "Celio says the crates were meant\n"
-	.string "for Giovanni in Celadon.\p"
-	.string "I'll keep watch here while you head\n"
-	.string "back to Kanto.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El almacén vuelve a estar\n"
+	.string "en calma.\p"
+	.string "Celio dice que las cajas eran para\n"
+	.string "Giovanni, en Azulona.\p"
+	.string "Yo vigilaré esto mientras vuelves\n"
+	.string "a Kanto.$"
 
 FourIsland_LoreleisHouse_Text_AfterGiovanni::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I heard about Giovanni.\p"
-	.string "The children can play in the meadow\n"
-	.string "again without anyone watching over\l"
-	.string "them. Thank you.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me he enterado de lo de\n"
+	.string "Giovanni.\p"
+	.string "Los niños ya pueden jugar en el prado\n"
+	.string "sin que nadie los vigile. Gracias.$"
 
 FourIsland_LoreleisHouse_Text_StuffedMonDollsGalore::
-	.string "Stuffed Pokémon dolls galore!$"
+	.string "¡Montones de peluches Pokémon!$"
 
 
 FourIsland_LoreleisHouse_Text_LoreleiAsk::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The islands have changed.\n"
-	.string "Alolan Pokémon live here now.\p"
-	.string "I raised a new team with them.\n"
-	.string "Would you like to battle it?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Las islas han cambiado.\n"
+	.string "Ahora viven aquí Pokémon de Alola.\p"
+	.string "He criado un equipo nuevo con ellos.\n"
+	.string "¿Quieres probarlo?$"
 
 FourIsland_LoreleisHouse_Text_LoreleiIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No one can best me\n"
-	.string "when it comes to icy Pokémon.\p"
-	.string "Not even on my own island.\n"
-	.string "Freezing moves are powerful!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Nadie me supera con los\n"
+	.string "Pokémon de hielo.\p"
+	.string "Y menos en mi propia isla.\n"
+	.string "¡Los ataques gélidos son poderosos!$"
 
 FourIsland_LoreleisHouse_Text_LoreleiDecline::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Come back anytime.\n"
-	.string "My team will be waiting.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vuelve cuando quieras.\n"
+	.string "Mi equipo te esperará.$"
 
 FourIsland_LoreleisHouse_Text_LoreleiDefeat::
-	.string "You're better than I thought!$"
+	.string "¡Eres mejor de lo que creía!$"
 
 FourIsland_LoreleisHouse_Text_LoreleiPostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My Alolan Ninetales\n"
-	.string "was born on this island.\p"
-	.string "The Sevii Islands and Alola have\n"
-	.string "become close friends.\p"
-	.string "Thank you for the battle. Look after\n"
-	.string "Four Island for me, too.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi Ninetales de Alola nació\n"
+	.string "en esta isla.\p"
+	.string "Las Islas Sete y Alola se han hecho\n"
+	.string "muy amigas.\p"
+	.string "Gracias por el combate.\n"
+	.string "Cuida tú también de Isla Quarta.$"
 
 FourIsland_LoreleisHouse_Text_LoreleiAfterBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It's quiet again.\n"
-	.string "Just me, my Pokémon and my dolls.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lorelei:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vuelve la calma.\n"
+	.string "Solo mis Pokémon, mis peluches y yo.$"

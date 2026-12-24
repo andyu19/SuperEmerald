@@ -6,10 +6,10 @@ GoldenrodCity_TrainStation_hns_MapScripts::
 
 
 GoldenrodMagnetTrainStation_Text_OfficerTrainHasntComeIn::
-    .string "The train hasn't come in…\p"
-    .string "I know! I'll carry the passengers\n"
-    .string "on my back!\p"
-    .string "That won't work.$"
+    .string "El tren no ha llegado…\p"
+    .string "¡Ya sé! ¡Llevaré a los pasajeros\n"
+    .string "a caballito!\p"
+    .string "Eso no va a funcionar.$"
 
 SE_J_GoldenrodCity_TrainStation_hns_GoldenrodCity_TrainStation_EventScript_Attendant::
 	msgbox GoldenrodMagnetTrainStation_Text_OfficerTrainHasntComeIn, MSGBOX_NPC
@@ -24,11 +24,10 @@ GoldenrodCity_TrainStation_EventScript_Gent::
 	end
 
 GoldenrodMagnetTrainStation_Text_GentlemanPresident::
-    .string "I'm the PRESIDENT.\p"
-    .string "My dream was to build a train that\n"
-    .string "is faster than any Pokémon.\p"
-    .string "It really brings Johto much closer\n"
-    .string "to Kanto.$"
+    .string "Soy el PRESIDENTE.\p"
+    .string "Mi sueño era construir un tren más\n"
+    .string "rápido que cualquier Pokémon.\p"
+    .string "Ha acercado mucho Johto y Kanto.$"
 
 GoldenrodCity_TrainStation_EventScript_Boy::
 	lock
@@ -38,8 +37,7 @@ GoldenrodCity_TrainStation_EventScript_Boy::
 	end
 
 GoldenrodCity_TrainStation_Text_Boy::
-	.string "You brought the Magnet Train PASS,\n"
-	.string "right?$"
+	.string "Has traído el MAGNETOPASE, ¿verdad?$"
 
 GoldenrodCity_TrainStation_EventScript_Psychic::
 	lock
@@ -49,4 +47,4 @@ GoldenrodCity_TrainStation_EventScript_Psychic::
 	end
 
 GoldenrodCity_TrainStation_Text_Psychic::
-	.string "I thought you had it!$"
+	.string "¡Creía que lo tenías tú!$"

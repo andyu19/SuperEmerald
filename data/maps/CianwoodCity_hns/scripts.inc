@@ -10,11 +10,11 @@ CianwoodCity_EventScript_PokefanM::
 	end
 
 CianwoodCity_Text_PokefanM::
-	.string "Boulders to the north of town can\n"
-	.string "be crushed.\p"
-	.string "They may be hiding something.\p"
-	.string "Your Pokémon could use ROCK SMASH\n"
-	.string "to break them.$"
+	.string "Las rocas del norte del pueblo se\n"
+	.string "pueden romper.\p"
+	.string "Quizá escondan algo.\p"
+	.string "Tus Pokémon podrían romperlas\n"
+	.string "con GOLPE ROCA.$"
 
 CianwoodCity_EventScript_Youngster::
 	lock
@@ -25,8 +25,8 @@ CianwoodCity_EventScript_Youngster::
 	end
 
 CianwoodCity_Text_Youngster::
-	.string "If you use FLY, you can get back\n"
-	.string "to Olivine instantly.$"
+	.string "Con VUELO puedes volver a Olivo\n"
+	.string "en un instante.$"
 
 CianwoodCity_EventScript_Lass::
 	lock
@@ -37,14 +37,14 @@ CianwoodCity_EventScript_Lass::
 	end
 
 CianwoodCity_Text_Lass::
-	.string "Chuck, the gym leader, spars with\n"
-	.string "his fighting Pokémon.$"
+	.string "Aníbal, el Líder del Gimnasio, entrena\n"
+	.string "con sus propios Pokémon de lucha.$"
 
 CianwoodCity_Text_ChucksWifeEasierToFly::
-	.string "You crossed the sea to get here?\p"
-	.string "That must have been hard.\p"
-	.string "It would be much easier if your\n"
-	.string "Pokémon knew how to FLY…$"
+	.string "¿Has cruzado el mar para llegar aquí?\p"
+	.string "Habrá sido duro.\p"
+	.string "Sería mucho más fácil si tus Pokémon\n"
+	.string "supieran usar VUELO…$"
 
 SE_J_CianwoodCity_hns_CianwoodCity_EventScript_ChucksWife::
 	msgbox CianwoodCity_Text_ChucksWifeEasierToFly, MSGBOX_NPC
@@ -58,8 +58,8 @@ CianwoodCity_EventScript_CitySign::
 	end
 
 CianwoodCity_Text_Sign::
-	.string "Cianwood City\p"
-	.string "A Port Surrounded by Rough Seas$"
+	.string "Ciudad Orquídea\p"
+	.string "Un puerto rodeado de mares bravos$"
 
 CianwoodCity_EventScript_Pharmacy::
 	lock
@@ -69,9 +69,9 @@ CianwoodCity_EventScript_Pharmacy::
 	end
 
 CianwoodCity_Text_PharmacySign::
-	.string "500 Years of Tradition\p"
-	.string "Cianwood City PHARMACY\p"
-	.string "We Await Your Medicinal Queries$"
+	.string "500 años de tradición\p"
+	.string "FARMACIA de Ciudad Orquídea\p"
+	.string "Resolvemos sus dudas sobre medicinas$"
 
 CianwoodCity_EventScript_GymSign::
 	lock
@@ -81,9 +81,9 @@ CianwoodCity_EventScript_GymSign::
 	end
 
 CianwoodCity_Text_GymSign::
-	.string "Cianwood City POKéMON GYM\p"
-	.string "Leader: Chuck\p"
-	.string "His Roaring Fists Do the Talking$"
+	.string "GIMNASIO POKéMON de Ciudad Orquídea\p"
+	.string "Líder: Aníbal\p"
+	.string "Sus rugientes puños hablan por él$"
 
 CianwoodCity_EventScript_CaveSign::
 	lock
@@ -93,5 +93,5 @@ CianwoodCity_EventScript_CaveSign::
 	end
 
 CianwoodCity_Text_Safari::
-	.string "CLIFF EDGE CAVE\n"
-	.string "Road to the Safari Zone.$"
+	.string "CUEVA ACANTILADO\n"
+	.string "Camino a la Zona Safari$"

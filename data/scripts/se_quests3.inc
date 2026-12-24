@@ -126,32 +126,32 @@ SE_EventScript_EeveeFanDone:
 	end
 
 SE_Text_EeveeFanIntro:
-	.string "I adore Eevee! It can become so many\n"
-	.string "different Pokémon!\p"
-	.string "Show me every evolution of Eevee\n"
-	.string "and I'll give you a little present!$"
+	.string "¡Adoro a Eevee! ¡Puede convertirse en\n"
+	.string "un montón de Pokémon distintos!\p"
+	.string "¡Enséñame todas las evoluciones de\n"
+	.string "Eevee y te daré un regalito!$"
 SE_Text_EeveeFanShown:
-	.string "Oh my! That's a {STR_VAR_1}!\n"
-	.string "Isn't it just gorgeous?\p"
-	.string "Here, take this for showing me!$"
+	.string "¡Madre mía! ¡Es un {STR_VAR_1}!\n"
+	.string "¿No es una preciosidad?\p"
+	.string "Toma esto, ¡por enseñármelo!$"
 SE_Text_EeveeFanNothing:
-	.string "Hmm… You don't have any Eevee\n"
-	.string "evolution I haven't seen yet.\p"
-	.string "Put one in your party and come back!$"
+	.string "Mmm… No tienes ninguna evolución de\n"
+	.string "Eevee que no haya visto ya.\p"
+	.string "¡Pon una en tu equipo y vuelve!$"
 SE_Text_EeveeFanMore:
-	.string "There are still more evolutions of\n"
-	.string "Eevee I want to see!\p"
+	.string "¡Todavía quedan evoluciones de\n"
+	.string "Eevee que quiero ver!\p"
 	.string "Vaporeon, Jolteon, Flareon, Espeon,\n"
 	.string "Umbreon, Leafeon, Glaceon, Sylveon…\p"
-	.string "Come back when you've got another!$"
+	.string "¡Vuelve cuando tengas otra!$"
 SE_Text_EeveeFanAll:
-	.string "That's all eight of them!\n"
-	.string "You truly are an Eevee master!\p"
-	.string "Please take my most precious treasure.\n"
-	.string "It can change a Pokémon's ability!$"
+	.string "¡Ya están las ocho!\n"
+	.string "¡Nadie sabe tanto de Eevee como tú!\p"
+	.string "Toma mi tesoro más preciado. ¡Puede\n"
+	.string "cambiar la habilidad de un Pokémon!$"
 SE_Text_EeveeFanThanks:
-	.string "Thanks to you, I've seen every Eevee\n"
-	.string "evolution. I'm so happy!$"
+	.string "Gracias a ti, he visto todas las\n"
+	.string "evoluciones de Eevee. ¡Qué felicidad!$"
 
 @ ===========================================================================
 @ JOHTO: the Type Master
@@ -182,17 +182,19 @@ SE_EventScript_TypeMasterDone:
 	end
 
 SE_Text_TypeMasterAsk:
-	.string "I'm the type MASTER! Every day I want\n"
-	.string "to see a Pokémon of a different type.\p"
-	.string "Today's type is {STR_VAR_1}!\n"
-	.string "Do you have one with you?$"
+	.string "¡Soy el MAESTRO de los tipos!\n"
+	.string "Cada día quiero ver un Pokémon de\l"
+	.string "un tipo distinto.\p"
+	.string "¡El tipo de hoy es {STR_VAR_1}!\n"
+	.string "¿Llevas alguno?$"
 SE_Text_TypeMasterGood:
-	.string "Splendid! A fine {STR_VAR_1}-type\n"
-	.string "Pokémon! You deserve a reward!$"
+	.string "¡Espléndido! ¡Un magnífico\n"
+	.string "Pokémon de tipo {STR_VAR_1}!\l"
+	.string "¡Te mereces una recompensa!$"
 SE_Text_TypeMasterNone:
-	.string "You don't have a {STR_VAR_1}-type\n"
-	.string "Pokémon in your party…\p"
-	.string "Bring one before the day is over!$"
+	.string "No llevas ningún Pokémon de tipo\n"
+	.string "{STR_VAR_1} en tu equipo…\p"
+	.string "¡Trae uno antes de que acabe el día!$"
 SE_Text_TypeMasterTomorrow:
-	.string "Come back tomorrow! I'll want to see\n"
-	.string "a Pokémon of another type!$"
+	.string "¡Vuelve mañana!\n"
+	.string "¡Querré ver un Pokémon de otro tipo!$"

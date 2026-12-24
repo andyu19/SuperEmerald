@@ -67,4 +67,4 @@ ValleyWindworks_EventScript_Sign1::
 	end
 
 ValleyWindworks_Text_Sign1::
-	.string "Valley Windworks$"
+	.string "Valle Eólico$"

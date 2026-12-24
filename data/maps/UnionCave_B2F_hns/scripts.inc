@@ -12,18 +12,17 @@ UnionCave_B2F_EventScript_CooltrainerNick::
 	end
 
 UnionCave_B2F_Text_CooltrainermNickAfter::
-	.string "Your Pokémon style is stunning and\n"
-	.string "colorful, I admit.\p"
-	.string "You'll just keep getting better!$"
+	.string "Reconozco que tu estilo es\n"
+	.string "deslumbrante y vistoso.\p"
+	.string "¡Seguirás mejorando!$"
 
 UnionCave_B2F_Text_CooltrainermNickBeaten::
-	.string "You've got dazzling style!$"
+	.string "¡Qué estilo tan deslumbrante!$"
 
 UnionCave_B2F_Text_CooltrainermNickSeen::
-	.string "There are two kinds of people.\p"
-	.string "Those who have style, and those\n"
-	.string "who don't.\p"
-	.string "What kind of person are you?$"
+	.string "Hay dos clases de personas.\p"
+	.string "Las que tienen estilo y las que no.\p"
+	.string "¿Tú de cuáles eres?$"
 
 UnionCave_B2F_EventScript_Item_MaxRevive::
 	finditem ITEM_MAX_REVIVE
@@ -35,14 +34,14 @@ UnionCave_B2F_EventScript_CooltrainerfGwen::
 	end
 
 UnionCave_B2F_Text_CooltrainerfGwenAfter::
-	.string "I'm going to train by myself until I\n"
-	.string "improve.$"
+	.string "Voy a entrenar a solas hasta que\n"
+	.string "mejore.$"
 
 UnionCave_B2F_Text_CooltrainerfGwenBeaten::
-	.string "Aww, no! You're too good for me.$"
+	.string "¡Jo, no! Eres demasiado para mí.$"
 
 UnionCave_B2F_Text_CooltrainerfGwenSeen::
-	.string "I'm in training. Care for a round?$"
+	.string "Estoy entrenando. ¿Un asalto?$"
 
 UnionCave_B2F_EventScript_CooltrainerfEmma::
 	trainerbattle_single TRAINER_EMMA_HNS, UnionCave_B2F_Text_CooltrainerfEmmaSeen, UnionCave_B2F_Text_CooltrainerfEmmaBeaten
@@ -50,17 +49,17 @@ UnionCave_B2F_EventScript_CooltrainerfEmma::
 	end
 
 UnionCave_B2F_Text_CooltrainerfEmmaAfter::
-	.string "Just once a week, a Pokémon comes to\n"
-	.string "the water's edge.\p"
-	.string "I wanted to see that Pokémon…$"
+	.string "Una vez por semana, un Pokémon se\n"
+	.string "acerca a la orilla.\p"
+	.string "Quería verlo…$"
 
 UnionCave_B2F_Text_CooltrainerfEmmaBeaten::
-	.string "I'd rather pet my babies than this!$"
+	.string "¡Prefiero acariciar a mis bebés!$"
 
 UnionCave_B2F_Text_CooltrainerfEmmaSeen::
-	.string "If the Pokémon I liked were there,\n"
-	.string "I'd go anywhere.\p"
-	.string "That's what a real trainer does.$"
+	.string "Si allí hay un Pokémon que me gusta,\n"
+	.string "voy a donde sea.\p"
+	.string "Eso es ser un buen Entrenador.$"
 
 UnionCave_B2F_EventScript_Lapras::
 	lock

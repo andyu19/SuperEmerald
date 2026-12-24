@@ -53,52 +53,53 @@ FortreeCity_House2_EventScript_WrongGuess::
 	end
 
 FortreeCity_House2_Text_HiddenPowersArousedByNature:
-	.string "People… Pokémon…\p"
-	.string "Their hidden powers are aroused by\n"
-	.string "living in natural environments…$"
+	.string "Las personas… Los Pokémon…\p"
+	.string "Sus poderes ocultos despiertan al\n"
+	.string "vivir en entornos naturales…$"
 
 FortreeCity_House2_Text_CoinInWhichHand:
-	.string "Let this old woman see if your hidden\n"
-	.string "power has awoken…\p"
-	.string "I hold a coin in my hand.\p"
-	.string "Now, tell me, have I palmed it in\n"
-	.string "the right hand? Or in the left?$"
+	.string "Deja que esta anciana vea si tu poder\n"
+	.string "oculto ha despertado…\p"
+	.string "Tengo una moneda en la mano.\p"
+	.string "Dime, ¿la escondo en la mano derecha?\n"
+	.string "¿O en la izquierda?$"
 
 FortreeCity_House2_Text_CorrectTryAgainWhichHand:
-	.string "Oh! Yes, correct!\p"
-	.string "We shall try again.\p"
-	.string "In which hand have I palmed the coin?\n"
-	.string "The right or left?$"
+	.string "¡Oh! ¡Sí, correcto!\p"
+	.string "Probemos otra vez.\p"
+	.string "¿En qué mano escondo la moneda?\n"
+	.string "¿En la derecha o en la izquierda?$"
 
 FortreeCity_House2_Text_CorrectTryAgainWhichHand2:
-	.string "Oh! Yes, correct!\p"
-	.string "We shall try again.\p"
-	.string "In which hand have I palmed the coin?\n"
-	.string "The right or left?$"
+	.string "¡Oh! ¡Sí, correcto!\p"
+	.string "Probemos otra vez.\p"
+	.string "¿En qué mano escondo la moneda?\n"
+	.string "¿En la derecha o en la izquierda?$"
 
 FortreeCity_House2_Text_YourHiddenPowerHasAwoken:
-	.string "Oh! Splendid!\n"
-	.string "Your hidden power has awoken!\p"
-	.string "Here, take this and awaken the hidden\n"
-	.string "power of your Pokémon.$"
+	.string "¡Oh! ¡Espléndido!\n"
+	.string "¡Tu poder oculto ha despertado!\p"
+	.string "Toma esto y despierta el poder\n"
+	.string "oculto de tus Pokémon.$"
 
 FortreeCity_House2_Text_ExplainHiddenPower:
-	.string "HIDDEN POWER is a move that changes\n"
-	.string "with the Pokémon.$"
+	.string "PODER OCULTO es un movimiento que\n"
+	.string "cambia según el Pokémon.$"
 
 FortreeCity_House2_Text_YouGuessedWrong:
-	.string "No, too bad.\n"
-	.string "You guessed wrong.$"
+	.string "No, qué pena. No has acertado.$"
 
 
 
 FortreeCity_House2_Text_CheckHiddenPower:
-	.string "Shall I tell you which type one of\n"
-	.string "your Pokémon's Hidden Power is?$"
+	.string "¿Quieres que te diga de qué tipo es el\n"
+	.string "Poder Oculto de uno de tus Pokémon?$"
 
 FortreeCity_House2_Text_HiddenPowerType:
-	.string "{STR_VAR_1}'s Hidden Power is\n"
-	.string "{STR_VAR_2}-type.$"
+	.string "El Poder Oculto de\n"
+	.string "{STR_VAR_1}\l"
+	.string "es de tipo {STR_VAR_2}.$"
 
 FortreeCity_House2_Text_EggHiddenPower:
-	.string "Come back after that Egg hatches.$"
+	.string "Vuelve cuando ese huevo se haya\n"
+	.string "abierto.$"

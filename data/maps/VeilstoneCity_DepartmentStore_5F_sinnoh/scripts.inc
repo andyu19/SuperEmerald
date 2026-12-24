@@ -10,9 +10,9 @@ VeilstoneCity_DepartmentStore_5F_EventScript_PtNpc1::
 	end
 
 VeilstoneCity_DepartmentStore_5F_Text_PtNpc1_0::
-	.string "I've had enough of shopping for a\n"
-	.string "while.\p"
-	.string "I'll grab a drink and unwind a bit.$"
+	.string "Ya he tenido bastantes compras\n"
+	.string "por un tiempo.\p"
+	.string "Voy a tomar algo y a relajarme un poco.$"
 
 VeilstoneCity_DepartmentStore_5F_EventScript_PtNpc2::
 	lock
@@ -22,18 +22,19 @@ VeilstoneCity_DepartmentStore_5F_EventScript_PtNpc2::
 	end
 
 VeilstoneCity_DepartmentStore_5F_Text_PtNpc2_0::
-	.string "I've shopped here loyally for years.\n"
-	.string "Now they consider me a regular! Ha!$"
+	.string "Llevo años comprando aquí.\n"
+	.string "¡Por fin soy cliente habitual! ¡Ja!$"
 
 VeilstoneCity_DepartmentStore_5F_EventScript_PtNpc3::
 	msgbox VeilstoneCity_DepartmentStore_5F_Text_PtNpc3, MSGBOX_NPC
 	end
 
 VeilstoneCity_DepartmentStore_5F_Text_PtNpc3::
-	.string "That STICKY BARB is a hold item. If the\n"
-	.string "Pokémon holding it is hit…\p"
-	.string "The STICKY BARB sticks to the foe and\n"
-	.string "inflicts damage!$"
+	.string "Esa TOXIESTRELLA es\n"
+	.string "un objeto para llevar.\l"
+	.string "Si golpean al Pokémon que la lleva…\p"
+	.string "¡La TOXIESTRELLA se pega al rival\n"
+	.string "y le hace daño!$"
 
 VeilstoneCity_DepartmentStore_5F_EventScript_PtNpc4::
 	lock
@@ -43,25 +44,25 @@ VeilstoneCity_DepartmentStore_5F_EventScript_PtNpc4::
 	end
 
 VeilstoneCity_DepartmentStore_5F_Text_PtNpc4_0::
-	.string "Two buff guys standing side by side.\n"
-	.string "That's all. What? What's the problem?$"
+	.string "Dos tíos cachas, uno al lado del otro.\n"
+	.string "Nada más. ¿Qué? ¿Algún problema?$"
 
 VeilstoneCity_DepartmentStore_5F_EventScript_PtSign1::
 	goto LilycoveCity_DepartmentStoreRooftop_EventScript_VendingMachine
 	end
 
 VeilstoneCity_DepartmentStore_5F_Text_PtSign1::
-	.string "It's a Vending Machine. Which drink\n"
-	.string "would you like?$"
+	.string "Es una máquina expendedora.\n"
+	.string "¿Qué bebida quieres?$"
 
 VeilstoneCity_DepartmentStore_5F_EventScript_PtSign3::
 	msgbox VeilstoneCity_DepartmentStore_5F_Text_PtSign3, MSGBOX_SIGN
 	end
 
 VeilstoneCity_DepartmentStore_5F_Text_PtSign3::
-	.string "B1F: Food & Produce\p"
-	.string "1F: TRAINERS' Zone\p"
-	.string "2F: Battle Collection\p"
-	.string "3F: TM Corner\p"
-	.string "4F: Poké Dolls & Goods\p"
-	.string "5F: Rooftop Plaza$"
+	.string "S1: Alimentación\p"
+	.string "1P: Zona para ENTRENADORES\p"
+	.string "2P: Colección de combate\p"
+	.string "3P: Rincón de las MT\p"
+	.string "4P: Muñecos Poké y artículos\p"
+	.string "5P: Plaza de la azotea$"

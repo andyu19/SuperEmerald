@@ -6,8 +6,8 @@ PokemonTower_2F_EventScript_Channeler::
 	end
 
 PokemonTower_2F_Text_SilphScopeCouldUnmaskGhosts::
-	.string "The spirits higher up in the TOWER\n"
-	.string "are restless.\p"
-	.string "Some of us went up to calm them,\n"
-	.string "but they never came back down…$"
+	.string "Los espíritus de lo alto de la TORRE\n"
+	.string "están inquietos.\p"
+	.string "Algunas de nosotras subimos a\n"
+	.string "calmarlos, pero no han bajado…$"
 

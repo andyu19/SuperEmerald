@@ -449,100 +449,90 @@ PalletTown_EventScript_SignLadyStartShowSign::
 	end
 
 PalletTown_Text_OakDontGoOut::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey! Wait!\n"
-	.string "Don't go out!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh! ¡Espera!\n"
+	.string "¡No salgas!$"
 
 PalletTown_Text_OakGrassUnsafeNeedMon::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It's unsafe!\n"
-	.string "Wild Pokémon live in tall grass!\p"
-	.string "You need your own Pokémon for\n"
-	.string "your protection.\p"
-	.string "I know!\n"
-	.string "Here, come with me!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Es peligroso! ¡En la hierba alta\n"
+	.string "viven Pokémon salvajes!\p"
+	.string "Necesitas un Pokémon que te proteja.\p"
+	.string "¡Ya sé! ¡Ven conmigo!$"
 
 PalletTown_Text_RaisingMonsToo::
-	.string "I'm raising Pokémon, too.\p"
-	.string "When they get strong, they can\n"
-	.string "protect me.$"
+	.string "Yo también crío Pokémon.\p"
+	.string "Cuando sean fuertes, me protegerán.$"
 
 PalletTown_Text_CanStoreItemsAndMonsInPC::
-	.string "Technology is incredible!\p"
-	.string "You can now store and recall items\n"
-	.string "and Pokémon as data via PC.$"
+	.string "¡La tecnología es increíble!\p"
+	.string "Ahora puedes guardar y recuperar\n"
+	.string "objetos y Pokémon como datos con el PC.$"
 
 PalletTown_Text_OakPokemonResearchLab::
-	.string "Oak Pokémon RESEARCH LAB$"
+	.string "LABORATORIO Pokémon de Oak$"
 
 PalletTown_Text_PlayersHouse::
-	.string "Red's house$"
+	.string "Casa de Rojo$"
 
 PalletTown_Text_RivalsHouse::
-	.string "Blue and Daisy's house$"
+	.string "Casa de Azul y Daisy$"
 
 PalletTown_Text_TownSign::
-	.string "Pallet Town\n"
-	.string "Shades of your journey await!$"
+	.string "Pueblo Paleta\n"
+	.string "¡Los colores de tu viaje te esperan!$"
 
 PalletTown_Text_OakLetMeSeePokedex::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, {PLAYER}!\n"
-	.string "You're back, are you?\p"
-	.string "How much have you filled in your\n"
-	.string "Pokédex?\p"
-	.string "May I see it?\p"
-	.string "Let's see…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah, {PLAYER}! Ya has vuelto, ¿eh?\p"
+	.string "¿Cuánto has completado de tu Pokédex?\p"
+	.string "¿Puedo verla?\p"
+	.string "Veamos…$"
 
 PalletTown_Text_CaughtXPuttingInHonestEffort::
-	.string "You've caught {STR_VAR_2}…\p"
-	.string "Hm, it looks as if you're putting\n"
-	.string "in an honest effort.\p"
-	.string "When you manage to fill it some\n"
-	.string "more, come show me, please.$"
+	.string "Has atrapado {STR_VAR_2}…\p"
+	.string "Mmm, se nota que te esfuerzas.\p"
+	.string "Cuando la completes un poco más,\n"
+	.string "ven a enseñármela.$"
 
 PalletTown_Text_CaughtXImpressiveFollowMe::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You've caught… {STR_VAR_2}!?\n"
-	.string "Now, this is impressive!\p"
-	.string "There's something I wanted to ask\n"
-	.string "of you, {PLAYER}.\p"
-	.string "Come.\n"
-	.string "Follow me.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿¡Has atrapado… {STR_VAR_2}!?\n"
+	.string "¡Esto sí que es impresionante!\p"
+	.string "Quería pedirte algo, {PLAYER}.\p"
+	.string "Ven, sígueme.$"
 
 PalletTown_Text_OakYouEnjoyingTraveling::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, {PLAYER}!\n"
-	.string "You seem to be enjoying traveling.\p"
-	.string "Knowing you, {PLAYER}, I can easily\n"
-	.string "imagine you going out to even more\l"
-	.string "exotic locales.\p"
-	.string "Good for you, good for you.\n"
-	.string "Hohoho.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah, {PLAYER}!\n"
+	.string "Veo que disfrutas viajando.\p"
+	.string "Conociéndote, {PLAYER}, seguro que\n"
+	.string "irás a lugares aún más exóticos.\p"
+	.string "Bien hecho, bien hecho. Jo, jo, jo.$"
 
 @ For the NPC in Pallet Town that talks about the Trainer Tips sign
 PalletTown_Text_HmmIsThatRight::
-	.string "Hmm…\n"
-	.string "Is that right…$"
+	.string "Mmm…\n"
+	.string "Conque sí…$"
 
 PalletTown_Text_OhLookLook::
-	.string "Oh!\n"
-	.string "Look, look!$"
+	.string "¡Oh!\n"
+	.string "¡Mira, mira!$"
 
 PalletTown_Text_ReadItReadIt::
-	.string "Read it, read it!$"
+	.string "¡Léelo, léelo!$"
 
 @ Used by sign
 PalletTown_Text_PressStartToOpenMenu::
-	.string "Trainer TIPS\p"
-	.string "Press START to open the MENU!$"
+	.string "PISTAS PARA ENTRENADORES\p"
+	.string "¡Pulsa START para abrir el MENÚ!$"
 
 PalletTown_Text_SignsAreUsefulArentThey::
-	.string "Signs are useful, aren't they?$"
+	.string "Los carteles son útiles, ¿verdad?$"
 
 PalletTown_Text_LookCopiedTrainerTipsSign::
-	.string "Look, look!\p"
-	.string "I copied what it said on one of\n"
-	.string "those TRAINER TIPS signs!$"
+	.string "¡Mira, mira!\p"
+	.string "¡He copiado lo que ponía en uno de\n"
+	.string "esos carteles de PISTAS!$"
 
 @ Used by NPC
 PalletTown_Text_PressStartToOpenMenuCopy::
-	.string "Trainer TIPS!\p"
-	.string "Press START to open the MENU!$"
+	.string "¡PISTAS PARA ENTRENADORES!\p"
+	.string "¡Pulsa START para abrir el MENÚ!$"
 
 

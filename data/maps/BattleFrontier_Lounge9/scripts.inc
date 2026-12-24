@@ -7,7 +7,7 @@ BattleFrontier_Lounge9_EventScript_Visitor::
 	end
 
 BattleFrontier_Lounge9_Text_Visitor::
-	.string "I like to take a breather here\n"
-	.string "between battles.\p"
-	.string "The next challenge will still be\n"
-	.string "there when I'm ready.$"
+	.string "Me gusta tomarme un respiro aquí\n"
+	.string "entre combate y combate.\p"
+	.string "El próximo desafío seguirá ahí\n"
+	.string "cuando esté a punto.$"

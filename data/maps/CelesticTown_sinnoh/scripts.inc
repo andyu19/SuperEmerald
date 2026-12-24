@@ -6,25 +6,25 @@ CelesticTown_EventScript_PtNpc1::
 	end
 
 CelesticTown_Text_PtNpc1::
-	.string "Howdy! Studying up on local history?$"
+	.string "¡Muy buenas!\n"
+	.string "¿Estudiando la historia local?$"
 
 CelesticTown_EventScript_PtNpc2::
 	msgbox CelesticTown_Text_PtNpc2, MSGBOX_NPC
 	end
 
 CelesticTown_Text_PtNpc2::
-	.string "Hey, do you know what they say?\p"
-	.string "They say a Pokémon created the\n"
-	.string "Sinnoh region.$"
+	.string "Eh, ¿sabes lo que dicen?\p"
+	.string "Que un Pokémon creó la región de Sinnoh.$"
 
 CelesticTown_EventScript_PtNpc3::
 	msgbox CelesticTown_Text_PtNpc3, MSGBOX_NPC
 	end
 
 CelesticTown_Text_PtNpc3::
-	.string "There's no Pokémon Mart in this town…\p"
-	.string "Instead, you can buy and sell items in\n"
-	.string "this house here.$"
+	.string "En este pueblo no hay Tienda Pokémon…\p"
+	.string "Pero en esta casa puedes comprar\n"
+	.string "y vender objetos.$"
 
 CelesticTown_EventScript_SNCEL_GRUNT::
 	lock
@@ -49,18 +49,18 @@ CelesticTown_EventScript_SNCEL_GRUNT::
 	end
 
 CelesticTown_EventScript_SNCEL_GRUNT_Post::
-	.string "Too much to handle… I can't do\n"
-	.string "anything here…\p"
-	.string "This place is nothing! I'll be happily\n"
-	.string "rid of this place!$"
+	.string "Es demasiado…\n"
+	.string "Aquí no puedo hacer nada…\p"
+	.string "¡Este lugar no es nada!\n"
+	.string "¡Qué alegría perderlo de vista!$"
 
 CelesticTown_EventScript_SNCEL_GRUNT_Defeat::
-	.string "Too much to handle…$"
+	.string "Es demasiado…$"
 
 CelesticTown_EventScript_SNCEL_GRUNT_Intro::
-	.string "You dare to oppose Team Galactic?\p"
-	.string "That means you're taking on the world…\n"
-	.string "No, the universe, even!$"
+	.string "¿Osas oponerte al Equipo Galaxia?\p"
+	.string "¡Eso es enfrentarte al mundo…\n"
+	.string "no, al universo entero!$"
 
 CelesticTown_EventScript_SNCEL_GRUNT_No::
 	msgbox CelesticTown_Text_SNVerySmart, MSGBOX_DEFAULT
@@ -68,41 +68,41 @@ CelesticTown_EventScript_SNCEL_GRUNT_No::
 	end
 
 CelesticTown_Text_SNVerySmart::
-	.string "That's right! Very smart! You know\n"
-	.string "what's good for you!\p"
-	.string "Team Galactic has come out to the\n"
-	.string "boonies like this for everyone's sake.\p"
-	.string "Your cooperation is appreciated. Now,\n"
-	.string "where is my partner…?$"
+	.string "¡Eso es! ¡Muy bien!\n"
+	.string "¡Sabes lo que te conviene!\p"
+	.string "El Equipo Galaxia ha venido a este\n"
+	.string "rincón perdido por el bien de todos.\p"
+	.string "Se agradece la cooperación.\n"
+	.string "A ver, ¿dónde está mi compañero…?$"
 
 CelesticTown_Text_SNWillYouMess::
-	.string "This town is insignificant! There's\n"
-	.string "nothing of value here.\p"
-	.string "It doesn't need to exist, so I'll blow it\n"
-	.string "up with a Galactic Bomb!\p"
-	.string "If you try to mess with me, I'll shut\n"
-	.string "you down with a Pokémon battle.\p"
-	.string "So, what's it going to be? Are you going\n"
-	.string "to mess with me?$"
+	.string "¡Este pueblo es insignificante!\n"
+	.string "Aquí no hay nada de valor.\p"
+	.string "No hace falta que exista, ¡así que lo\n"
+	.string "volaré con una Bomba Galaxia!\p"
+	.string "Si intentas estorbarme, te pararé los\n"
+	.string "pies con un combate Pokémon.\p"
+	.string "Así que ¿qué va a ser?\n"
+	.string "¿Vas a estorbarme?$"
 
 CelesticTown_EventScript_SNElderOut::
 	msgbox CelesticTown_Text_SNOddSpaceman, MSGBOX_NPC
 	end
 
 CelesticTown_Text_SNOddSpaceman::
-	.string "There's an odd spaceman in front of\n"
-	.string "the ruins.\p"
-	.string "There isn't anything there, but that\n"
-	.string "only seemed to make him get angry.\p"
-	.string "He's saying he will blow the town up\n"
-	.string "with a bomb…\p"
-	.string "The nerve of it all…\p"
-	.string "If only I were younger, I'd punish that\n"
-	.string "spaceman with my Pokémon…$"
+	.string "Hay un astronauta raro delante\n"
+	.string "de las ruinas.\p"
+	.string "Ahí no hay nada, pero eso solo\n"
+	.string "pareció enfadarlo más.\p"
+	.string "Dice que va a volar el pueblo con\n"
+	.string "una bomba…\p"
+	.string "Qué descaro…\p"
+	.string "Si tuviera menos años, castigaría a\n"
+	.string "ese astronauta con mis Pokémon…$"
 
 CelesticTown_EventScript_PtSign1::
 	msgbox CelesticTown_Text_PtSign1, MSGBOX_SIGN
 	end
 
 CelesticTown_Text_PtSign1::
-	.string "Celestic Town The Past Lives$"
+	.string "Pueblo Caelestis El pasado vive$"

@@ -65,42 +65,39 @@ VerdanturfTown_FriendshipRatersHouse_EventScript_Pikachu::
 	end
 
 VerdanturfTown_FriendshipRatersHouse_Text_SeeHowMuchPokemonLikesYou:
-	.string "Let me see your Pokémon.\n"
-	.string "I'll check to see how much it likes you.\p"
-	.string "Oh.\n"
-	.string "Your Pokémon…$"
+	.string "Déjame ver a tu Pokémon.\n"
+	.string "Comprobaré cuánto te quiere.\p"
+	.string "Oh. Tu Pokémon…$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_AdoresYou:
-	.string "It adores you.\n"
-	.string "It can't possibly love you any more.\l"
-	.string "I even feel happy seeing it.$"
+	.string "Te adora. Es imposible que te quiera\n"
+	.string "más. Hasta yo me alegro al verlo.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_VeryHappy:
-	.string "It seems to be very happy.\n"
-	.string "It obviously likes you a whole lot.$"
+	.string "Parece muy feliz.\n"
+	.string "Está claro que te quiere muchísimo.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_LikesYouQuiteALot:
-	.string "It likes you quite a lot.\n"
-	.string "It seems to want to be babied a little.$"
+	.string "Te quiere bastante. Parece que le\n"
+	.string "gustaría que lo mimaras un poco.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_GettingUsedToYou:
-	.string "It's getting used to you.\n"
-	.string "It seems to believe in you.$"
+	.string "Se está acostumbrando a ti.\n"
+	.string "Parece que confía en ti.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_NotUsedToYou:
-	.string "It's not very used to you yet.\n"
-	.string "It neither loves nor hates you.$"
+	.string "Todavía no está muy acostumbrado a ti.\n"
+	.string "Ni te quiere ni te odia.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_VeryWary:
-	.string "It's very wary.\n"
-	.string "It has scary viciousness in its eyes.\l"
-	.string "It doesn't like you much at all.$"
+	.string "Desconfía mucho. Tiene una mirada\n"
+	.string "feroz que da miedo. No le gustas nada.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_DetestsYou:
-	.string "This is a little hard for me to say…\p"
-	.string "Your Pokémon simply detests you.\n"
-	.string "Doesn't that make you uncomfortable?$"
+	.string "Esto me cuesta un poco decirlo…\p"
+	.string "Tu Pokémon te detesta sin más.\n"
+	.string "¿No te incomoda?$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_Pikachu:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pika pika!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pika pika!$"
 

@@ -3,7 +3,7 @@ Route7_EventScript_Door::
 	end
 
 Route7_Text_LockedDoor::
-	.string "It's locked…$"
+	.string "Está cerrado con llave…$"
 
 EventScript_Whirlpool::
 	lockall
@@ -73,8 +73,8 @@ EventScript_CantWhirlpool::
 	end
 
 Text_CantWhirlpool::
-	.string "The water is swirling and spinning\n"
-	.string "around with a mighty roar.$"
+	.string "El agua se arremolina y gira con\n"
+	.string "un gran rugido.$"
 
 IlexForest_EventScript_HeadbuttMoveTutor::
 	lock
@@ -89,8 +89,8 @@ MoveTutor_EventScript_HeadbuttTaught::
 	end
 
 MoveTutor_Text_HeadbuttTaught::
-	.string "Rattle trees with HEADBUTT.\n"
-	.string "Sometimes, sleeping Pokémon fall out.$"
+	.string "Sacude los árboles con GOLPE CABEZA.\n"
+	.string "A veces caen Pokémon dormidos.$"
 
 MoveTutor_EventScript_HeadbuttDeclined::
 	msgbox MoveTutor_Text_HeadbuttDeclined, MSGBOX_DEFAULT
@@ -98,17 +98,17 @@ MoveTutor_EventScript_HeadbuttDeclined::
 	end
 
 MoveTutor_Text_HeadbuttDeclined::
-	.string "You don't need to be shy about it.\n"
-	.string "Let's butt heads!$"
+	.string "No te dé vergüenza.\n"
+	.string "¡A darnos cabezazos!$"
 
 MoveTutor_Text_HeadbuttWhichMon::
-	.string "Ehehe, sure thing! It'd be great if\n"
-	.string "the Pokémon looked like me.$"
+	.string "¡Jejeje, claro que sí! Estaría genial\n"
+	.string "que el Pokémon se pareciera a mí.$"
 
 MoveTutor_Text_HeadbuttTeach::
-	.string "What am I doing?\p"
-	.string "I'm shaking trees using HEADBUTT.\p"
-	.string "Do you think your Pokémon will\n"
-	.string "want to HEADBUTT, too?\p"
-	.string "I can teach one the move HEADBUTT\n"
-	.string "if you'd like. It's fun!$"
+	.string "¿Que qué hago?\p"
+	.string "Sacudo árboles con GOLPE CABEZA.\p"
+	.string "¿Querrá tu Pokémon dar cabezazos\n"
+	.string "también?\p"
+	.string "Si quieres, le enseño GOLPE CABEZA\n"
+	.string "a uno. ¡Es divertido!$"

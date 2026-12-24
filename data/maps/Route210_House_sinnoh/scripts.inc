@@ -35,22 +35,22 @@ Route210_House_EventScript_SNDracoMeteor_M0::
 	end
 
 Route210_House_EventScript_SNDracoMeteor_Done::
-	.string "Splendid! Use that move well.$"
+	.string "¡Espléndido! Usa bien ese movimiento.$"
 
 Route210_House_EventScript_SNDracoMeteor_ByeT::
-	.string "Come back anytime.$"
+	.string "Vuelve cuando quieras.$"
 
 Route210_House_EventScript_SNDracoMeteor_WhichMon::
-	.string "Which Pokémon should learn it?$"
+	.string "¿Qué Pokémon lo aprenderá?$"
 
 Route210_House_EventScript_SNDracoMeteor_Cancel::
-	.string "CANCEL$"
+	.string "SALIR$"
 
 Route210_House_EventScript_SNDracoMeteor_N0::
-	.string "DRACO METEOR$"
+	.string "COMETA DRACO$"
 
 Route210_House_EventScript_SNDracoMeteor_Which::
-	.string "Which move shall I teach?$"
+	.string "¿Qué movimiento enseño?$"
 
 Route210_House_EventScript_SNDracoMeteor_NotFriendly::
 	msgbox Route210_House_EventScript_SNDracoMeteor_Friend, MSGBOX_DEFAULT
@@ -58,15 +58,13 @@ Route210_House_EventScript_SNDracoMeteor_NotFriendly::
 	end
 
 Route210_House_EventScript_SNDracoMeteor_Friend::
-	.string "Hmm… The Pokémon at the head of your\n"
-	.string "party doesn't trust you completely\l"
-	.string "yet. Come back when your bond is\l"
-	.string "perfect.$"
+	.string "Mmm… El primer Pokémon de tu equipo\n"
+	.string "aún no confía del todo en ti.\l"
+	.string "Vuelve cuando el vínculo sea perfecto.$"
 
 Route210_House_EventScript_SNDracoMeteor_Hello::
-	.string "Ah, a trainer made it all the way\n"
-	.string "up here! Would you like me to\l"
-	.string "teach the best Dragon-type move I\l"
-	.string "know to one of your Pokémon? It must\l"
-	.string "be a Dragon type that trusts you\l"
-	.string "completely.$"
+	.string "¡Ah, alguien ha llegado hasta aquí\n"
+	.string "arriba! ¿Quieres que enseñe a uno de\l"
+	.string "tus Pokémon el mejor movimiento de tipo\l"
+	.string "Dragón que conozco? Tiene que ser de\l"
+	.string "tipo Dragón y confiar del todo en ti.$"

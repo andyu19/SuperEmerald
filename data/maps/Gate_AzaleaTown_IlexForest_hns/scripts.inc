@@ -11,9 +11,9 @@ Gate_AzaleaTown_IlexForest_EventScript_Officer::
 	end
 
 Gate_AzaleaTown_IlexForest_Text_Officer::
-	.string "Ilex Forest is big.\n"
-	.string "Be careful!\l"
-	.string "Don't get lost.$"
+	.string "El Encinar es grande.\n"
+	.string "¡Ten cuidado!\l"
+	.string "No te pierdas.$"
 
 Gate_AzaleaTown_IlexForest_EventScript_Granny::
 	lock
@@ -24,6 +24,5 @@ Gate_AzaleaTown_IlexForest_EventScript_Granny::
 	end
 
 Gate_AzaleaTown_IlexForest_Text_Granny::
-	.string "The Ilex Forest is watched\n"
-	.string "over by its protector.\p"
-	.string "Stay out of mischief!$"
+	.string "Un protector vela por el Encinar.\p"
+	.string "¡Nada de travesuras!$"

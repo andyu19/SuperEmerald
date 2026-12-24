@@ -90,157 +90,147 @@ FuchsiaCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 FuchsiaCity_Gym_Text_KogaIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufufufu…\p"
-	.string "I'm sorry to disappoint you…\p"
-	.string "I'm only joking!\p"
-	.string "I'm the real deal!\p"
-	.string "Janine of Fuchsia Gym, that's me!\n"
-	.string "My father, Koga, taught me all\l"
-	.string "the arts of the ninja.\p"
-	.string "Now he's one of the Elite Four,\n"
-	.string "and I lead this gym in his place!\p"
-	.string "Prepare for my POISON-type\n"
-	.string "Pokémon!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sachiko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ju, ju, ju…\p"
+	.string "Siento desilusionarte…\p"
+	.string "¡Es broma!\p"
+	.string "¡Yo soy la auténtica!\p"
+	.string "¡Sachiko, del Gimnasio de Fucsia!\n"
+	.string "Mi padre, Koga, me enseñó todas\l"
+	.string "las artes ninja.\p"
+	.string "¡Ahora él está en el Alto Mando y yo\n"
+	.string "dirijo el Gimnasio en su lugar!\p"
+	.string "¡Prepárate para mis Pokémon de\n"
+	.string "tipo VENENO!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 FuchsiaCity_Gym_Text_KogaDefeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …!\n"
-	.string "No! You're too good!\p"
-	.string "I still have much to learn.\n"
-	.string "Here, take the SOULBADGE!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sachiko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡…! ¡No! ¡Eres demasiado!\p"
+	.string "Todavía me queda mucho por aprender.\n"
+	.string "¡Toma, la MEDALLA ALMA!$"
 
 FuchsiaCity_Gym_Text_KogaPostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm going to train even\n"
-	.string "harder with my father.\p"
-	.string "One day, I'll be as strong as him.\n"
-	.string "You'll see!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sachiko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Entrenaré aún más con\n"
+	.string "mi padre.\p"
+	.string "Un día seré tan fuerte como él.\n"
+	.string "¡Ya verás!$"
 
 FuchsiaCity_Gym_Text_KogaExplainSoulBadge::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Now that you have the SOULBADGE,\n"
-	.string "the DEFENSE of your Pokémon rises.\p"
-	.string "It also lets you SURF outside of\n"
-	.string "battle.\p"
-	.string "Ah!\n"
-	.string "Take this, too!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sachiko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Con la MEDALLA ALMA aumenta\n"
+	.string "la DEFENSA de tus Pokémon.\p"
+	.string "Y también puedes usar SURF fuera\n"
+	.string "del combate.\p"
+	.string "¡Ah! ¡Toma esto también!$"
 
 FuchsiaCity_Gym_Text_ReceivedTM06FromKoga::
-	.string "{PLAYER} received TM06\n"
-	.string "from Janine.$"
+	.string "¡{PLAYER} recibió la MT06\n"
+	.string "de Sachiko!$"
 
 FuchsiaCity_Gym_Text_KogaExplainTM06::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sealed within that TM06 lies\n"
-	.string "TOXIC!\p"
-	.string "It is a secret technique dating\n"
-	.string "back some four hundred years.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sachiko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡La MT06 encierra TÓXICO!\p"
+	.string "Es una técnica secreta de hace unos\n"
+	.string "cuatrocientos años.$"
 
 FuchsiaCity_Gym_Text_MakeSpaceForThis::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Make space for this, child!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sachiko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Haz sitio para esto!$"
 
 FuchsiaCity_Gym_Text_KaydenIntro::
-	.string "Strength isn't the key for Pokémon.\n"
-	.string "Do you understand this?\p"
-	.string "Pokémon is about strategy!\p"
-	.string "I'll show you how strategy can\n"
-	.string "beat brute strength.$"
+	.string "La fuerza no es la clave de los Pokémon.\n"
+	.string "¿Lo entiendes?\p"
+	.string "¡Lo importante es la estrategia!\p"
+	.string "Te enseñaré cómo la estrategia\n"
+	.string "vence a la fuerza bruta.$"
 
 FuchsiaCity_Gym_Text_KaydenDefeat::
-	.string "What?\n"
-	.string "Extraordinary!$"
+	.string "¿Qué?\n"
+	.string "¡Extraordinario!$"
 
 FuchsiaCity_Gym_Text_KaydenPostBattle::
-	.string "So, you mix brawn with brains?\n"
-	.string "Good strategy!\p"
-	.string "That's remarkable for a child\n"
-	.string "trainer.$"
+	.string "¿Así que unes fuerza y cerebro?\n"
+	.string "¡Buena estrategia!\p"
+	.string "Es asombroso a tu edad.$"
 
 FuchsiaCity_Gym_Text_KirkIntro::
-	.string "I was a magician once upon a time.\p"
-	.string "But I dreamt of becoming a ninja,\n"
-	.string "so I joined this gym.$"
+	.string "Hace tiempo fui mago.\p"
+	.string "Pero soñaba con ser ninja,\n"
+	.string "así que entré en este Gimnasio.$"
 
 FuchsiaCity_Gym_Text_KirkDefeat::
-	.string "I'm done for!$"
+	.string "¡Estoy acabado!$"
 
 FuchsiaCity_Gym_Text_KirkPostBattle::
-	.string "Even though I've lost, I will keep\n"
-	.string "training according to the teachings\l"
-	.string "of Janine, my ninja master.$"
+	.string "Aunque haya perdido, seguiré\n"
+	.string "entrenando según las enseñanzas de\l"
+	.string "Sachiko, mi maestra ninja.$"
 
 FuchsiaCity_Gym_Text_NateIntro::
-	.string "Let's see you beat my special\n"
-	.string "techniques!$"
+	.string "¡A ver si superas mis técnicas\n"
+	.string "especiales!$"
 
 FuchsiaCity_Gym_Text_NateDefeat::
-	.string "You had me fooled!$"
+	.string "¡Me has engañado!$"
 
 FuchsiaCity_Gym_Text_NatePostBattle::
-	.string "I like poison and sleep techniques,\n"
-	.string "as they linger after battle!$"
+	.string "¡Me gustan las técnicas de veneno y de\n"
+	.string "sueño porque duran tras el combate!$"
 
 FuchsiaCity_Gym_Text_PhilIntro::
-	.string "Stop right there!\p"
-	.string "The famed invisible walls of\n"
-	.string "Fuchsia Gym have you frustrated?$"
+	.string "¡Quieto ahí!\p"
+	.string "¿Te frustran los famosos muros\n"
+	.string "invisibles del Gimnasio de Fucsia?$"
 
 FuchsiaCity_Gym_Text_PhilDefeat::
-	.string "Whoa!\n"
-	.string "You've got it!$"
+	.string "¡Vaya!\n"
+	.string "¡Lo has pillado!$"
 
 FuchsiaCity_Gym_Text_PhilPostBattle::
-	.string "You impressed me!\n"
-	.string "Here's a hint!\p"
-	.string "Look very closely for gaps in the\n"
-	.string "invisible walls!$"
+	.string "¡Me has impresionado! ¡Toma una pista!\p"
+	.string "¡Fíjate muy bien en los huecos de\n"
+	.string "los muros invisibles!$"
 
 FuchsiaCity_Gym_Text_EdgarIntro::
-	.string "I also study the way of the ninja\n"
-	.string "with Master Janine!\p"
-	.string "Ninja have a long history of using\n"
-	.string "animals!$"
+	.string "¡Yo también estudio el camino del ninja\n"
+	.string "con la maestra Sachiko!\p"
+	.string "¡Los ninjas llevan siglos usando\n"
+	.string "animales!$"
 
 FuchsiaCity_Gym_Text_EdgarDefeat::
-	.string "Awoo!$"
+	.string "¡Auuu!$"
 
 FuchsiaCity_Gym_Text_EdgarPostBattle::
-	.string "I still have much to learn.$"
+	.string "Todavía tengo mucho que aprender.$"
 
 FuchsiaCity_Gym_Text_ShawnIntro::
-	.string "Master Janine comes from a long line\n"
-	.string "of ninjas.\p"
-	.string "What did you descend from?$"
+	.string "La maestra Sachiko viene de una\n"
+	.string "larga estirpe ninja.\p"
+	.string "¿Y tú, de quién desciendes?$"
 
 FuchsiaCity_Gym_Text_ShawnDefeat::
-	.string "You're more skilled than I'd\n"
-	.string "thought!$"
+	.string "¡Tienes más destreza de lo que creía!$"
 
 FuchsiaCity_Gym_Text_ShawnPostBattle::
-	.string "Where there is light, there is\n"
-	.string "shadow!\p"
-	.string "Light and shadow!\n"
-	.string "Which do you choose?$"
+	.string "¡Donde hay luz, hay sombra!\p"
+	.string "¡Luz y sombra! ¿Cuál eliges?$"
 
 FuchsiaCity_Gym_Text_GymGuyAdvice::
-	.string "Yo!\n"
-	.string "Hey there, champion!\p"
-	.string "Fuchsia Gym is a tricked-up place.\n"
-	.string "It's riddled with invisible walls!\p"
-	.string "Janine might appear close, but she's\n"
-	.string "blocked off.\p"
-	.string "You have to find gaps in the walls\n"
-	.string "to reach her.$"
+	.string "¡Eh! ¡Hola, futura leyenda!\p"
+	.string "El Gimnasio de Fucsia tiene truco.\n"
+	.string "¡Está lleno de muros invisibles!\p"
+	.string "Sachiko parece estar cerca,\n"
+	.string "pero hay muros en medio.\p"
+	.string "Busca los huecos para llegar hasta ella.$"
 
 FuchsiaCity_Gym_Text_GymGuyPostVictory::
-	.string "It's amazing how ninja can terrify,\n"
-	.string "even now!$"
+	.string "¡Es asombroso que los ninjas sigan\n"
+	.string "dando miedo hoy en día!$"
 
 FuchsiaCity_Gym_Text_GymStatue::
-	.string "Fuchsia POKéMON GYM\n"
-	.string "Leader: Janine\p"
-	.string "Winning Trainers:\n"
-	.string "Red, {RIVAL}$"
+	.string "GIMNASIO POKéMON de Fucsia\n"
+	.string "Líder: Sachiko\p"
+	.string "Entrenadores ganadores:\n"
+	.string "Rojo, {RIVAL}$"
 
 FuchsiaCity_Gym_Text_GymStatuePlayerWon::
-	.string "Fuchsia POKéMON GYM\n"
-	.string "Leader: Janine\p"
-	.string "Winning Trainers:\n"
-	.string "Red, {RIVAL}, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Fucsia Líder:\n"
+	.string "Sachiko\p"
+	.string "Entrenadores ganadores: Rojo,\n"
+	.string "{RIVAL}, {PLAYER}$"
 

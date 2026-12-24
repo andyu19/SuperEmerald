@@ -19,10 +19,10 @@ FightArea_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 FightArea_PokemonCenter_1F_Text_PtNpc1_0::
-	.string "The Battle Frontier's as tough as they\n"
-	.string "say…\p"
-	.string "None of the facilities are cakewalks,\n"
-	.string "that's for sure.$"
+	.string "El Frente Batalla es tan duro\n"
+	.string "como dicen…\p"
+	.string "Ninguna de sus instalaciones es pan\n"
+	.string "comido, eso seguro.$"
 
 FightArea_PokemonCenter_1F_EventScript_PtNpc2::
 	lock
@@ -32,10 +32,9 @@ FightArea_PokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 FightArea_PokemonCenter_1F_Text_PtNpc2_0::
-	.string "The best trainers from around the\n"
-	.string "country…\p"
-	.string "No, the best trainers from around the\n"
-	.string "world gather at the Battle Zone.$"
+	.string "Los mejores Entrenadores del país…\p"
+	.string "No, los mejores del mundo se reúnen\n"
+	.string "en la Zona de Combate.$"
 
 FightArea_PokemonCenter_1F_EventScript_PtNpc3::
 	lock
@@ -45,9 +44,9 @@ FightArea_PokemonCenter_1F_EventScript_PtNpc3::
 	end
 
 FightArea_PokemonCenter_1F_Text_PtNpc3_0::
-	.string "To toughen myself! To toughen my\n"
-	.string "Pokémon!\p"
-	.string "For that alone, I have come!$"
+	.string "¡Para hacerme más fuerte!\n"
+	.string "¡Para que mis Pokémon lo sean!\p"
+	.string "¡Solo por eso he venido!$"
 
 SE_FightArea_PC_OnTransition::
 	setrespawn HEAL_LOCATION_FIGHT_AREA_SINNOH

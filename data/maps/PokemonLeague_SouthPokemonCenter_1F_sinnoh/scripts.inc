@@ -19,13 +19,11 @@ PokemonLeague_SouthPokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 PokemonLeague_SouthPokemonCenter_1F_Text_PtNpc1_0::
-	.string "The objective is to reach the Pokémon\n"
-	.string "LEAGUE.\p"
-	.string "Stay focused and never lose sight of\n"
-	.string "that goal.\p"
-	.string "It will sustain you as you fight\n"
-	.string "through the long and arduous VICTORY\l"
-	.string "ROAD.$"
+	.string "El objetivo es llegar a la LIGA Pokémon.\p"
+	.string "Concéntrate y no pierdas nunca de\n"
+	.string "vista esa meta.\p"
+	.string "Te dará fuerzas para luchar por la\n"
+	.string "larga y ardua CALLE VICTORIA.$"
 
 PokemonLeague_SouthPokemonCenter_1F_EventScript_PtNpc2::
 	lock
@@ -35,8 +33,8 @@ PokemonLeague_SouthPokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 PokemonLeague_SouthPokemonCenter_1F_Text_PtNpc2_0::
-	.string "Victory Road confuses me. I should\n"
-	.string "draw up a map.$"
+	.string "La Calle Victoria me confunde.\n"
+	.string "Debería dibujar un mapa.$"
 
 SE_LeagueSouth_PC_OnTransition::
 	setrespawn HEAL_LOCATION_POKEMON_LEAGUE_SOUTH_POKEMON_CENTER_1F_SINNOH

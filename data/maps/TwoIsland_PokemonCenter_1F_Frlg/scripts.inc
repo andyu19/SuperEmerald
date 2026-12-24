@@ -23,16 +23,12 @@ TwoIsland_PokemonCenter_1F_EventScript_BugCatcher::
 	end
 
 TwoIsland_PokemonCenter_1F_Text_HaveYouVisitedGameCorner::
-	.string "Have you visited the Game Corner\n"
-	.string "already?\p"
-	.string "It's no good to go alone.\n"
-	.string "You have to take a friend along.$"
+	.string "¿Has ido ya a la sala de juegos?\p"
+	.string "No tiene gracia ir sin compañía.\n"
+	.string "Lleva a alguien.$"
 
 TwoIsland_PokemonCenter_1F_Text_OldLadyLivesOutOnCape::
-	.string "Not many people live on\n"
-	.string "Two Island.\p"
-	.string "There is this old lady who lives\n"
-	.string "out on the cape.\p"
-	.string "She's been there since I don't know\n"
-	.string "when.$"
+	.string "En Isla Secunda no vive mucha gente.\p"
+	.string "Hay una anciana que vive en el cabo.\p"
+	.string "Está allí desde no sé cuándo.$"
 

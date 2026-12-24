@@ -268,122 +268,116 @@ BattleFrontier_BattleDomePreBattleRoom_Movement_PlayerEnterDoor:
 	step_end
 
 BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForRound1:
-	.string "Your 1st-round match is next.\n"
-	.string "Are you ready?$"
+	.string "Ahora viene tu enfrentamiento de la\n"
+	.string "1.ª ronda. ¿Todo listo?$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForRound2:
-	.string "Your 2nd-round match is next.\n"
-	.string "Are you ready?$"
+	.string "Ahora viene tu enfrentamiento de la\n"
+	.string "2.ª ronda. ¿Todo listo?$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForSemifinals:
-	.string "Your semifinal match is next.\n"
-	.string "Are you ready?$"
+	.string "Ahora viene tu semifinal. ¿Todo listo?$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForFinals:
-	.string "Your final match is next.\n"
-	.string "Are you ready?$"
+	.string "Ahora viene tu final. ¿Todo listo?$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_ChooseTwoMons:
-	.string "Please choose the two Pokémon\n"
-	.string "that are to appear in battle.$"
+	.string "Elige los dos Pokémon que van a salir\n"
+	.string "al combate, por favor.$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_RightThisWay:
-	.string "Right this way, please.$"
+	.string "Por aquí, por favor.$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_RestoreMonsToFullHealth:
-	.string "Thank you for competing!\p"
-	.string "I'll restore your Pokémon to\n"
-	.string "full health.$"
+	.string "¡Gracias por competir!\p"
+	.string "Voy a restaurar por completo la\n"
+	.string "salud de tus Pokémon.$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_Round1Complete:
-	.string "All 1st-round matches have been\n"
-	.string "completed.\p"
-	.string "These are the teams that advanced!$"
+	.string "Han terminado todos los\n"
+	.string "enfrentamientos de la 1.ª ronda.\p"
+	.string "¡Estos son los equipos que pasan\n"
+	.string "a la siguiente!$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_Round2Complete:
-	.string "All 2nd-round matches have been\n"
-	.string "completed.\p"
-	.string "These are the teams that advanced!$"
+	.string "Han terminado todos los\n"
+	.string "enfrentamientos de la 2.ª ronda.\p"
+	.string "¡Estos son los equipos que pasan\n"
+	.string "a la siguiente!$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_SemifinalsComplete:
-	.string "All semifinal matches have been\n"
-	.string "completed.\p"
-	.string "These are the teams that advanced!$"
+	.string "Han terminado todas las semifinales.\p"
+	.string "¡Estos son los equipos que pasan\n"
+	.string "a la final!$"
 
 @ Unused
 BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForRound2:
-	.string "Congratulations for getting through\n"
-	.string "the 1st round.\p"
-	.string "The 2nd round is next.\n"
-	.string "Are you ready?$"
+	.string "Enhorabuena por superar la 1.ª ronda.\p"
+	.string "Ahora viene la 2.ª ronda. ¿Todo listo?$"
 
 @ Unused
 BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForSemifinals:
-	.string "Congratulations for advancing\n"
-	.string "to the semifinals.\p"
-	.string "The best four teams meet in this round.\n"
-	.string "Are you ready?$"
+	.string "Enhorabuena por llegar a las\n"
+	.string "semifinales.\p"
+	.string "En esta ronda se enfrentan los cuatro\n"
+	.string "mejores equipos. ¿Todo listo?$"
 
 @ Unused
 BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForFinals:
-	.string "Congratulations for advancing\n"
-	.string "to the final match.\p"
-	.string "You're one win from the championship.\n"
-	.string "Are you ready?$"
+	.string "Enhorabuena por llegar a la final.\p"
+	.string "Estás a una victoria del campeonato.\n"
+	.string "¿Todo listo?$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_PlayersNextOpponentIsTrainer:
-	.string "{PLAYER}'s next opponent\n"
-	.string "is this trainer.$"
+	.string "El próximo rival de {PLAYER} es\n"
+	.string "esta persona.$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInRound1:
-	.string "The tournament is in the 1st round.$"
+	.string "El torneo está en la 1.ª ronda.$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInRound2:
-	.string "The tournament is in the 2nd round.$"
+	.string "El torneo está en la 2.ª ronda.$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInSemifinals:
-	.string "The tournament is in the semifinals.$"
+	.string "El torneo está en las semifinales.$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInFinals:
-	.string "The tournament is up to the final.$"
+	.string "El torneo ha llegado a la final.$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_SaveAndQuitGame:
-	.string "Would you like to save and\n"
-	.string "quit the game?$"
+	.string "¿Quieres guardar y salir de la partida?$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_RetireYourChallenge:
-	.string "Would you like to retire from your\n"
-	.string "Battle Tournament challenge?$"
+	.string "¿Quieres retirarte del desafío del\n"
+	.string "Torneo Batalla?$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_SavingDataPleaseWait:
-	.string "I am saving your data.\n"
-	.string "Please wait.$"
+	.string "Estoy guardando tus datos.\n"
+	.string "Espera, por favor.$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_RecordLastMatch:
-	.string "Should I record your last match\n"
-	.string "on your FRONTIER PASS?$"
+	.string "¿Registro tu último enfrentamiento\n"
+	.string "en tu PASE FRENTE?$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerSilver:
-	.string "Congratulations for advancing\n"
-	.string "to the final match.\p"
-	.string "For the final match, you will challenge\n"
-	.string "the DOME ACE Tucker.\p"
-	.string "Are you ready?$"
+	.string "Enhorabuena por llegar a la final.\p"
+	.string "En la final te enfrentarás al AS DE\n"
+	.string "LA CÚPULA, Tucker.\p"
+	.string "¿Todo listo?$"
 
 @ Identical to ReadyForTuckerSilver
 BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerGold:
-	.string "Congratulations for advancing\n"
-	.string "to the final match.\p"
-	.string "For the final match, you will challenge\n"
-	.string "the DOME ACE Tucker.\p"
-	.string "Are you ready?$"
+	.string "Enhorabuena por llegar a la final.\p"
+	.string "En la final te enfrentarás al AS DE\n"
+	.string "LA CÚPULA, Tucker.\p"
+	.string "¿Todo listo?$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerSilverShort:
-	.string "Your final battle against Tucker is\n"
-	.string "next. Are you ready?$"
+	.string "Ahora viene tu combate final contra\n"
+	.string "Tucker. ¿Todo listo?$"
 
 @ Identical again
 BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerGoldShort:
-	.string "Your final battle against Tucker is\n"
-	.string "next. Are you ready?$"
+	.string "Ahora viene tu combate final contra\n"
+	.string "Tucker. ¿Todo listo?$"
 

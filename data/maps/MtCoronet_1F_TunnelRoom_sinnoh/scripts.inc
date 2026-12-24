@@ -8,16 +8,16 @@ MtCoronet_1F_TunnelRoom_EventScript_Grunt::
 	end
 
 MtCoronet_1F_TunnelRoom_Text_GruntPost::
-	.string "Mt. Coronet…\p"
-	.string "I might be just a grunt, but even I can\n"
-	.string "tell it has a weird energy!$"
+	.string "El Monte Corona…\p"
+	.string "Solo soy un soldado, ¡pero hasta yo\n"
+	.string "noto que tiene una energía rara!$"
 
 MtCoronet_1F_TunnelRoom_Text_GruntDefeat::
-	.string "Where do you get that power?!$"
+	.string "¿¡De dónde sacas ese poder!?$"
 
 MtCoronet_1F_TunnelRoom_Text_GruntIntro::
-	.string "A trainer? All the way down here?\n"
-	.string "OK, let's see how tough you are.$"
+	.string "¿Alguien que entrena, aquí abajo?\n"
+	.string "Vale, veamos esa fuerza.$"
 
 MtCoronet_1F_TunnelRoom_EventScript_Grunt2::
 	trainerbattle_single TRAINER_BROOKE_4_SINNOH, MtCoronet_1F_TunnelRoom_Text_Grunt2Intro, MtCoronet_1F_TunnelRoom_Text_Grunt2Defeat
@@ -25,18 +25,18 @@ MtCoronet_1F_TunnelRoom_EventScript_Grunt2::
 	end
 
 MtCoronet_1F_TunnelRoom_Text_Grunt2Post::
-	.string "The closer you are to the peak, the\n"
-	.string "closer you are to space!\p"
-	.string "I still come up here to think about\n"
-	.string "what Team Galactic left behind.$"
+	.string "¡Cuanto más cerca de la cima,\n"
+	.string "más cerca del espacio!\p"
+	.string "Todavía subo aquí a pensar en lo que\n"
+	.string "dejó el Equipo Galaxia.$"
 
 MtCoronet_1F_TunnelRoom_Text_Grunt2Defeat::
-	.string "You turned the tables on me… I call\n"
-	.string "interference…$"
+	.string "Me has dado la vuelta a la tortilla…\n"
+	.string "Eso son interferencias…$"
 
 MtCoronet_1F_TunnelRoom_Text_Grunt2Intro::
-	.string "Team Galactic may be finished, but\n"
-	.string "I can still battle!$"
+	.string "¡El Equipo Galaxia estará acabado,\n"
+	.string "pero yo aún puedo luchar!$"
 
 MtCoronet_1F_TunnelRoom_EventScript_Grunt3::
 	trainerbattle_single TRAINER_BROOKE_5_SINNOH, MtCoronet_1F_TunnelRoom_Text_Grunt3Intro, MtCoronet_1F_TunnelRoom_Text_Grunt3Defeat
@@ -44,31 +44,29 @@ MtCoronet_1F_TunnelRoom_EventScript_Grunt3::
 	end
 
 MtCoronet_1F_TunnelRoom_Text_Grunt3Post::
-	.string "Someone's joy is another person's\n"
-	.string "sorrow…\p"
-	.string "Everyone be happy and laughing? How\n"
-	.string "ridiculous!\p"
-	.string "Team Galactic should be doing all the\n"
-	.string "laughing!$"
+	.string "La alegría de unos es la pena de otros…\p"
+	.string "¿Todos felices y riendo? ¡Qué ridiculez!\p"
+	.string "¡Solo debería reír el Equipo Galaxia!$"
 
 MtCoronet_1F_TunnelRoom_Text_Grunt3Defeat::
-	.string "See? You've left me brokenhearted,\n"
-	.string "too…$"
+	.string "¿Ves? A mí también me has roto\n"
+	.string "el corazón…$"
 
 MtCoronet_1F_TunnelRoom_Text_Grunt3Intro::
-	.string "Say, listen, do you realize you're\n"
-	.string "breaking hearts by being successful?\p"
-	.string "Some of us still haven't moved on\n"
-	.string "since Team Galactic fell.$"
+	.string "Oye, ¿te das cuenta de que tus éxitos\n"
+	.string "rompen corazones?\p"
+	.string "Algunos aún no hemos pasado página\n"
+	.string "desde que cayó el Equipo Galaxia.$"
 
 MtCoronet_1F_TunnelRoom_EventScript_PtNpc1::
 	msgbox MtCoronet_1F_TunnelRoom_Text_PtNpc1, MSGBOX_NPC
 	end
 
 MtCoronet_1F_TunnelRoom_Text_PtNpc1::
-	.string "I used to wear a Galactic uniform.\p"
-	.string "I come here to hike now. I knew\n"
-	.string "these tunnels better than I knew\l"
-	.string "what our boss was planning.\p"
-	.string "Some of the others still train here.\n"
-	.string "I just like the quiet.$"
+	.string "Yo llevaba el uniforme del Equipo\n"
+	.string "Galaxia.\p"
+	.string "Ahora vengo a caminar.\n"
+	.string "Conocía estos túneles mejor que los\l"
+	.string "planes de nuestro jefe.\p"
+	.string "Algunos aún entrenan aquí.\n"
+	.string "A mí solo me gusta el silencio.$"

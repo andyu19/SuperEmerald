@@ -12,9 +12,9 @@ EcruteakCity_Gym_EventScript_GymGuy::
 	end
 
 EcruteakCity_GymGuideText::
-	.string "Watch your step in the dark.\p"
-	.string "Morty's Gengar is just as tricky\n"
-	.string "as the path through this gym!$"
+	.string "Mira dónde pisas en la oscuridad.\p"
+	.string "¡El Gengar de Morti es tan traicionero\n"
+	.string "como el camino de este Gimnasio!$"
 
 EcruteakCity_Gym_EventScript_GymGuy2::
 	msgbox EcruteakCity_GymGuideWinText, MSGBOX_DEFAULT
@@ -22,9 +22,9 @@ EcruteakCity_Gym_EventScript_GymGuy2::
 	end	
 
 EcruteakCity_GymGuideWinText::
-	.string "Whew, {PLAYER}. You did great!\p"
-	.string "I was cowering in the corner\n"
-	.string "out of pure terror!$"
+	.string "¡Uf, {PLAYER}! ¡Qué bien lo has hecho!\p"
+	.string "¡Yo estaba en un rincón temblando\n"
+	.string "de puro terror!$"
 
 EcruteakCity_Gym_EventScript_Jeffrey::
 	trainerbattle_single TRAINER_JEFFREY_HNS, SageJeffreySeenText, SageJeffreyBeatenText
@@ -32,18 +32,17 @@ EcruteakCity_Gym_EventScript_Jeffrey::
 	end
 
 SageJeffreyAfterBattleText::
-	.string "Where did Pokémon come from?$"
+	.string "¿De dónde vinieron los Pokémon?$"
 
 SageJeffreyBeatenText::
-	.string "Wins and losses--I've known\n"
-	.string "them both.$"
+	.string "Victorias y derrotas: conozco ambas.$"
 
 SageJeffreySeenText::
-	.string "I spent the spring with my\n"
-	.string "Pokémon.\p"
-	.string "Then summer, fall, and winter…\p"
-	.string "Then spring came again.\n"
-	.string "We've been together a long time.$"
+	.string "Pasé la primavera con mis Pokémon.\p"
+	.string "Después el verano, el otoño y el\n"
+	.string "invierno…\p"
+	.string "Y volvió la primavera.\n"
+	.string "Llevamos mucho tiempo juntos.$"
 
 EcruteakCity_Gym_EventScript_Martha::
 	trainerbattle_single TRAINER_MARTHA_HNS, MediumMarthaSeenText, MediumMarthaBeatenText
@@ -51,14 +50,13 @@ EcruteakCity_Gym_EventScript_Martha::
 	end
 
 MediumMarthaAfterBattleText::
-	.string "The one who wants to win the\n"
-	.string "most is the one who will!$"
+	.string "¡Ganará quien más ganas tenga de ganar!$"
 
 MediumMarthaBeatenText::
-	.string "I… I… I lost!$"
+	.string "¡He… he… he perdido!$"
 
 MediumMarthaSeenText::
-	.string "I shall win!$"
+	.string "¡Ganaré!$"
 
 EcruteakCity_Gym_EventScript_Ping::
 	trainerbattle_single TRAINER_PING_HNS, SagePingSeenText, SagePingBeatenText
@@ -66,16 +64,16 @@ EcruteakCity_Gym_EventScript_Ping::
 	end
 
 SagePingAfterBattleText::
-	.string "We use GHOST-type Pokémon.\p"
-	.string "No NORMAL-type attacks can\n"
-	.string "harm them!$"
+	.string "Usamos Pokémon de tipo FANTASMA.\p"
+	.string "¡Los ataques de tipo NORMAL no\n"
+	.string "les hacen nada!$"
 
 SagePingBeatenText::
-	.string "Ah! Well done!$"
+	.string "¡Ah! ¡Bien hecho!$"
 
 SagePingSeenText::
-	.string "Can you inflict any damage\n"
-	.string "on our Pokémon?$"
+	.string "¿Puedes hacerles algún daño a\n"
+	.string "nuestros Pokémon?$"
 
 EcruteakCity_Gym_EventScript_Grace::
 	trainerbattle_single TRAINER_GRACE_HNS, MediumGraceSeenText, MediumGraceBeatenText
@@ -83,35 +81,33 @@ EcruteakCity_Gym_EventScript_Grace::
 	end
 
 MediumGraceAfterBattleText::
-	.string "Fine. I'll tell you the secret\n"
-	.string "of the shadows.\p"
-	.string "The path is right in front of\n"
-	.string "your eyes!$"
+	.string "Bien. Te contaré el secreto de\n"
+	.string "las sombras.\p"
+	.string "¡El camino está justo delante de\n"
+	.string "tus ojos!$"
 
 MediumGraceBeatenText::
-	.string "Wha-what?$"
+	.string "¿Q-qué?$"
 
 MediumGraceSeenText::
-	.string "Stumped by our dark corridors?\n"
-	.string "Defeat me if you want a hint!$"
+	.string "¿No aciertas con nuestros oscuros\n"
+	.string "pasillos? ¡Vénceme si quieres una pista!$"
 
 MortyIntroText::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Morty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Good of you to have come.\p"
-	.string "Here in Ecruteak, Pokémon have\n"
-	.string "always been revered.\p"
-	.string "It's said that a rainbow-colored\n"
-	.string "Pokémon will come down to\l"
-	.string "appear before a true trainer.\p"
-	.string "I believed that tale, so I've\n"
-	.string "trained here in secret.\p"
-	.string "As a result, I can now see what\n"
-	.string "others cannot.\p"
-	.string "Just a bit more…\p"
-	.string "With a little more, I could see\n"
-	.string "a future where I meet the\l"
-	.string "rainbow-colored Pokémon.\p"
-	.string "You're going to help me reach\n"
-	.string "that level!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Morti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Qué bien que hayas venido.\p"
+	.string "Aquí, en Iris, siempre se ha venerado\n"
+	.string "a los Pokémon.\p"
+	.string "Se dice que un Pokémon de los colores\n"
+	.string "del arcoíris bajará y se aparecerá\l"
+	.string "ante un verdadero Entrenador.\p"
+	.string "Yo creí esa historia y por eso he\n"
+	.string "entrenado aquí en secreto.\p"
+	.string "Gracias a ello, ahora veo lo que\n"
+	.string "otros no pueden ver.\p"
+	.string "Solo un poco más…\p"
+	.string "Con un poco más podría ver un futuro en\n"
+	.string "el que encuentro al Pokémon arcoíris.\p"
+	.string "¡Tú me ayudarás a alcanzar ese nivel!$"
 
 SE_J_EcruteakCity_Gym_hns_EcruteakCity_Gym_EventScript_Morty::
 	msgbox MortyIntroText, MSGBOX_NPC
@@ -126,9 +122,9 @@ EcruteakCity_Gym_EventScript_Statue::
 	end
 
 EcruteakCity_Gym_Text_GymStatue::
-	.string "Ecruteak City POKéMON GYM\p"
-	.string "Morty's Certified Trainers:\n"
-	.string "Gold$"
+	.string "GIMNASIO POKéMON de Ciudad Iris\p"
+	.string "Entrenadores certificados por Morti:\n"
+	.string "Oro$"
 
 EcruteakCity_Gym_EventScript_Statue2::
 	msgbox EcruteakCity_Gym_Text_GymStatueCertified, MSGBOX_DEFAULT
@@ -137,6 +133,6 @@ EcruteakCity_Gym_EventScript_Statue2::
 	end
 
 EcruteakCity_Gym_Text_GymStatueCertified::
-	.string "Ecruteak City POKéMON GYM\p"
-	.string "Morty's Certified Trainers:\n"
-	.string "Gold, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Ciudad Iris\p"
+	.string "Entrenadores certificados por Morti:\n"
+	.string "Oro, {PLAYER}$"

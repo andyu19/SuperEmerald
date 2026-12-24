@@ -1981,171 +1981,176 @@ Common_EventScript_PlayerHandedOverTheItem::
 
 @ The below and surf.inc could be split into some text/notices.inc
 gText_PokemartSign::
-	.string "“Selected items for your convenience!”\n"
-	.string "POKéMON MART$"
+	.string "“¡Productos selectos para ti!”\n"
+	.string "TIENDA POKéMON$"
 
 gText_PokemonCenterSign::
-	.string "“Rejuvenate your tired partners!”\n"
-	.string "POKéMON CENTER$"
+	.string "“¡Revitaliza a tus compañeros!”\n"
+	.string "CENTRO POKéMON$"
 
 gText_MomOrDadMightLikeThisProgram::
-	.string "{STR_VAR_1} might like this program.\n"
+	.string "Puede que a {STR_VAR_1} le guste\n"
+	.string "este programa.\l"
 	.string "… … … … … … … … … … … … … … … …\p"
-	.string "Better get going!$"
+	.string "¡Más vale ponerse en marcha!$"
 
 gText_WhichFloorWouldYouLike::
-	.string "Welcome to LILYCOVE DEPARTMENT STORE.\p"
-	.string "Which floor would you like?$"
+	.string "Te damos la bienvenida a los GRANDES\n"
+	.string "ALMACENES DE CALAGUA.\p"
+	.string "¿A qué planta quieres ir?$"
 
 gText_SandstormIsVicious::
-	.string "The sandstorm is vicious.\n"
-	.string "It's impossible to keep going.$"
+	.string "La tormenta de arena es terrible.\n"
+	.string "Es imposible seguir avanzando.$"
 
 gText_SelectWithoutRegisteredItem::
-	.string "An item in the BAG can be\n"
-	.string "registered to SELECT for easy use.$"
+	.string "Puedes registrar un objeto de la\n"
+	.string "MOCHILA en SELECT para usarlo\l"
+	.string "con facilidad.$"
 
 gText_PokemonTrainerSchoolEmail::
-	.string "There's an e-mail from POKéMON TRAINER\n"
-	.string "SCHOOL.\p"
+	.string "Hay un correo de la ESCUELA DE\n"
+	.string "ENTRENADORES POKéMON.\p"
 	.string "… … … … … …\p"
-	.string "A POKéMON may learn up to four moves.\p"
-	.string "A TRAINER's expertise is tested on the\n"
-	.string "move sets chosen for POKéMON.\p"
+	.string "Un POKéMON puede aprender hasta\n"
+	.string "cuatro movimientos.\p"
+	.string "La pericia de quien entrena se pone\n"
+	.string "a prueba en los movimientos que\l"
+	.string "elige para sus POKéMON.\p"
 	.string "… … … … … …$"
 
 gText_PlayerHouseBootPC::
-	.string "{PLAYER} booted up the PC.$"
+	.string "{PLAYER} ha encendido el PC.$"
 
 gText_PokeblockLinkCanceled::
-	.string "The link was canceled.$"
+	.string "Se ha cancelado la conexión.$"
 
 gText_UnusedNicknameReceivedPokemon::
-	.string "Want to give a nickname to\n"
-	.string "the {STR_VAR_2} you received?$"
+	.string "¿Quieres ponerle un mote al\n"
+	.string "{STR_VAR_2} que has recibido?$"
 
 gText_PlayerWhitedOut::
-	.string "{PLAYER} is out of usable\n"
-	.string "POKéMON!\p{PLAYER} whited out!$"
+	.string "¡A {PLAYER} no le quedan POKéMON\n"
+	.string "que puedan luchar!\p"
+	.string "¡{PLAYER} ha perdido el conocimiento!$"
 
 gText_FirstShouldRestoreMonsHealth::
-	.string "First, you should restore your\n"
-	.string "POKéMON to full health.$"
+	.string "Primero, deberías restaurar por\n"
+	.string "completo la salud de tus POKéMON.$"
 
 gText_MonsHealedShouldBuyPotions::
-	.string "Your POKéMON have been healed\n"
-	.string "to perfect health.\p"
-	.string "If your POKéMON's energy, HP,\n"
-	.string "is down, please come see us.\p"
-	.string "If you're planning to go far in the\n"
-	.string "field, you should buy some POTIONS\l"
-	.string "at the POKéMON MART.\p"
-	.string "We hope you excel!$"
+	.string "Tus POKéMON se han recuperado\n"
+	.string "por completo.\p"
+	.string "Si la energía de tus POKéMON, sus PS,\n"
+	.string "baja, ven a vernos.\p"
+	.string "Si piensas viajar lejos,\n"
+	.string "deberías comprar algunas POCIONES\l"
+	.string "en la TIENDA POKéMON.\p"
+	.string "¡Te deseamos mucho éxito!$"
 
 gText_MonsHealed::
-	.string "Your POKéMON have been healed\n"
-	.string "to perfect health.\p"
-	.string "We hope you excel!$"
+	.string "Tus POKéMON se han recuperado\n"
+	.string "por completo.\p"
+	.string "¡Te deseamos mucho éxito!$"
 
 gText_HadQuiteAnExperienceTakeRest::
-	.string "MOM: {PLAYER}!\n"
-	.string "Welcome home.\p"
-	.string "It sounds like you had quite\n"
-	.string "an experience.\p"
-	.string "Maybe you should take a quick\n"
-	.string "rest.$"
+	.string "MAMÁ: ¡{PLAYER}!\n"
+	.string "¡Ya estás en casa, cielo!\p"
+	.string "Parece que has vivido toda una\n"
+	.string "experiencia.\p"
+	.string "Quizá deberías descansar un poco.$"
 
 gText_MomExplainHPGetPotions::
-	.string "MOM: Oh, good! You and your\n"
-	.string "POKéMON are looking great.\p"
-	.string "I just heard from {STR_VAR_1}.\p"
-	.string "He said that POKéMON's energy is\n"
-	.string "measured in HP.\p"
-	.string "If your POKéMON lose their HP,\n"
-	.string "you can restore them at any\l"
-	.string "POKéMON CENTER.\p"
-	.string "If you're going to travel far away,\n"
-	.string "the smart TRAINER stocks up on\l"
-	.string "POTIONS at the POKéMON MART.\p"
-	.string "Make me proud, honey!\p"
-	.string "Take care!$"
+	.string "MAMÁ: ¡Oh, qué bien! Tus POKéMON y tú\n"
+	.string "tienen un aspecto estupendo.\p"
+	.string "Acabo de hablar con {STR_VAR_1}.\p"
+	.string "Dice que la energía de los POKéMON\n"
+	.string "se mide en PS.\p"
+	.string "Si tus POKéMON pierden PS,\n"
+	.string "puedes recuperarlos en cualquier\l"
+	.string "CENTRO POKéMON.\p"
+	.string "Si vas a viajar lejos, quien entrena\n"
+	.string "con cabeza se abastece de POCIONES\l"
+	.string "en la TIENDA POKéMON.\p"
+	.string "¡Haz que me sienta orgullosa, cielo!\p"
+	.string "¡Cuídate!$"
 
 gText_RegisteredTrainerinPokeNav::
-	.string "Registered {STR_VAR_1} {STR_VAR_2}\n"
-	.string "in the POKéNAV.$"
+	.string "Has registrado a {STR_VAR_1}\n"
+	.string "{STR_VAR_2} en el POKéNAV.$"
 
 gText_ComeBackWithSecretPower::
-	.string "Do you know the TM SECRET POWER?\p"
-	.string "Our group, we love the TM SECRET\n"
-	.string "POWER.\p"
-	.string "One of our members will give it to you.\n"
-	.string "Come back and show me if you get it.\p"
-	.string "We'll accept you as a member and sell\n"
-	.string "you good stuff in secrecy.$"
+	.string "¿Conoces la MT DAÑO SECRETO?\p"
+	.string "En nuestro grupo nos encanta la\n"
+	.string "MT DAÑO SECRETO.\p"
+	.string "Uno de nuestros miembros te la dará.\n"
+	.string "Vuelve a enseñármela cuando la tengas.\p"
+	.string "Te aceptaremos como miembro y te\n"
+	.string "venderemos cosas buenas en secreto.$"
 
 gText_PokerusExplanation::
-	.string "Your POKéMON may be infected with\n"
-	.string "POKéRUS.\p"
-	.string "Little is known about the POKéRUS\n"
-	.string "except that they are microscopic life-\l"
-	.string "forms that attach to POKéMON.\p"
-	.string "While infected, POKéMON are said to\n"
-	.string "grow exceptionally well.$"
+	.string "Puede que tus POKéMON estén\n"
+	.string "infectados con POKéRUS.\p"
+	.string "Se sabe poco del POKéRUS, salvo que\n"
+	.string "son formas de vida microscópicas que\l"
+	.string "se adhieren a los POKéMON.\p"
+	.string "Dicen que, mientras están infectados,\n"
+	.string "los POKéMON crecen excepcionalmente\l"
+	.string "bien.$"
 
 	.include "data/text/surf.inc"
 
 gText_DoorOpenedFarAway::
-	.string "It sounded as if a door opened\n"
-	.string "somewhere far away.$"
+	.string "Parece que se ha abierto una puerta\n"
+	.string "en algún lugar lejano.$"
 
 gText_BigHoleInTheWall::
-	.string "There is a big hole in the wall.$"
+	.string "Hay un gran agujero en la pared.$"
 
 gText_SorryWirelessClubAdjustments::
-	.string "I'm terribly sorry.\n"
-	.string "The POKéMON WIRELESS CLUB is\l"
-	.string "undergoing adjustments now.$"
+	.string "Lo siento muchísimo.\n"
+	.string "El CLUB INALÁMBRICO POKéMON está\l"
+	.string "en fase de ajustes.$"
 
 gText_UndergoingAdjustments::
-	.string "It appears to be undergoing\n"
-	.string "adjustments…$"
+	.string "Parece que está en fase de ajustes…$"
 
 @ Unused
 gText_SorryTradeCenterInspections::
-	.string "I'm terribly sorry. The TRADE CENTER\n"
-	.string "is undergoing inspections.$"
+	.string "Lo siento muchísimo. El CENTRO DE\n"
+	.string "INTERCAMBIO está en revisión.$"
 
 @ Unused
 gText_SorryRecordCornerPreparation::
-	.string "I'm terribly sorry. The RECORD CORNER\n"
-	.string "is under preparation.$"
+	.string "Lo siento muchísimo. El RINCÓN DE\n"
+	.string "RÉCORDS está en preparación.$"
 
 gText_PlayerHandedOverTheItem::
-	.string "{PLAYER} handed over the\n"
+	.string "{PLAYER} ha entregado\n"
 	.string "{STR_VAR_1}.$"
 
 gText_ThankYouForAccessingMysteryGift::
-	.string "Thank you for accessing the\n"
-	.string "MYSTERY GIFT System.$"
+	.string "Gracias por acceder al sistema de\n"
+	.string "REGALO MISTERIOSO.$"
 
 gText_PlayerFoundOneTMHM::
-	.string "{PLAYER} found one {STR_VAR_1}\n"
-	.string "{STR_VAR_2}!$"
+	.string "¡{PLAYER} ha encontrado:\n"
+	.string "{STR_VAR_1} {STR_VAR_2}!$"
 
 gText_PlayerFoundTMHMs::
-	.string "{PLAYER} found {STR_VAR_3} {STR_VAR_1}\n"
-	.string "{STR_VAR_2}!$"
+	.string "¡{PLAYER} ha encontrado {STR_VAR_3}×\n"
+	.string "{STR_VAR_1} {STR_VAR_2}!$"
 
 gText_Sudowoodo_Attacked::
-	.string "The weird tree doesn't like the\n"
-	.string "WAILMER PAIL!\p"
-	.string "The weird tree attacked!$"
+	.string "¡Al extraño árbol no le gusta la\n"
+	.string "WAILMEGADERA!\p"
+	.string "¡El extraño árbol ataca!$"
 
 gText_LegendaryFlewAway::
-	.string "The {STR_VAR_1} flew away!$"
+	.string "¡{STR_VAR_1} se ha ido volando!$"
 
 gText_WantWhichFloor::
-	.string "Which floor do you want?$"
+	.string "¿A qué planta quieres ir?$"
 
 	.include "data/text/pc_transfer.inc"
 	.include "data/text/questionnaire.inc"
@@ -2272,11 +2277,11 @@ EventScript_TryDarkenRuins::
 	return
 
 Text_MonFlewAway::
-	.string "The {STR_VAR_1} flew away!$"
+	.string "¡{STR_VAR_1} se ha ido volando!$"
 
 @ Call for legendary bird trio
 Text_Gyaoo::
-	.string "Gyaoo!$"
+	.string "¡Gyaoo!$"
 
 EventScript_BrailleCursorWaitButton::
 	special BrailleCursorToggle

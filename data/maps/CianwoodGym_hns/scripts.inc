@@ -3,12 +3,12 @@ CianwoodGym_hns_MapScripts::
 
 
 CianwoodGym_Text_ChuckIntro1::
-	.string "WAHAHAH!\p"
-	.string "So you've come this far!\p"
-	.string "Let me tell you, I'm tough!\p"
-	.string "My Pokémon will crush stones and\n"
-	.string "shatter bones!\p"
-	.string "Watch this!$"
+	.string "¡JUAJAJÁ!\p"
+	.string "¡Así que has llegado hasta aquí!\p"
+	.string "¡Que sepas que soy muy duro!\p"
+	.string "¡Mis Pokémon hacen añicos las\n"
+	.string "piedras y los huesos!\p"
+	.string "¡Mira esto!$"
 
 SE_J_CianwoodGym_hns_CianwoodGym_EventScript_Chuck::
 	msgbox CianwoodGym_Text_ChuckIntro1, MSGBOX_NPC
@@ -20,14 +20,14 @@ CianwoodGym_EventScript_Nob::
 	end
 
 CianwoodGym_Text_BlackbeltNobAfter::
-	.string "I lost! I'm speechless!$"
+	.string "¡He perdido! ¡No tengo palabras!$"
 
 CianwoodGym_Text_BlackbeltNobBeaten::
 	.string "…$"
 
 CianwoodGym_Text_BlackbeltNobSeen::
-	.string "Words are useless.\n"
-	.string "Let your fists do the talking!$"
+	.string "Las palabras no sirven de nada.\n"
+	.string "¡Que hablen los puños!$"
 
 CianwoodGym_EventScript_Yoshi::
 	trainerbattle_single TRAINER_YOSHI_HNS, CianwoodGym_Text_BlackbeltYoshiSeen, CianwoodGym_Text_BlackbeltYoshiBeaten
@@ -35,16 +35,15 @@ CianwoodGym_EventScript_Yoshi::
 	end
 
 CianwoodGym_Text_BlackbeltYoshiAfter::
-	.string "You seem to have a strong bond\n"
-	.string "with your Pokémon too!$"
+	.string "¡Tú también pareces tener un fuerte\n"
+	.string "vínculo con tus Pokémon!$"
 
 CianwoodGym_Text_BlackbeltYoshiBeaten::
-	.string "This isn't real!$"
+	.string "¡Esto no es real!$"
 
 CianwoodGym_Text_BlackbeltYoshiSeen::
-	.string "My Pokémon and I are bound togeth-\n"
-	.string "er by friendship.\p"
-	.string "Our bond will never be broken!$"
+	.string "A mis Pokémon y a mí nos une la amistad.\p"
+	.string "¡Nuestro vínculo nunca se romperá!$"
 
 CianwoodGym_EventScript_Lao::
 	trainerbattle_single TRAINER_LAO_HNS, CianwoodGym_Text_BlackbeltLaoSeen, CianwoodGym_Text_BlackbeltLaoBeaten
@@ -52,14 +51,15 @@ CianwoodGym_EventScript_Lao::
 	end
 
 CianwoodGym_Text_BlackbeltLaoAfter::
-	.string "Fighting Pokémon are afraid of\n"
-	.string "psychics…$"
+	.string "Los Pokémon de lucha temen a los\n"
+	.string "psíquicos…$"
 
 CianwoodGym_Text_BlackbeltLaoBeaten::
-	.string "That's shocking!$"
+	.string "¡Qué fuerte!$"
 
 CianwoodGym_Text_BlackbeltLaoSeen::
-	.string "We martial artists fear nothing!$"
+	.string "¡Los de las artes marciales no\n"
+	.string "tememos a nada!$"
 
 CianwoodGym_EventScript_Lung::
 	trainerbattle_single TRAINER_LUNG_HNS, CianwoodGym_Text_BlackbeltLungSeen, CianwoodGym_Text_BlackbeltLungBeaten
@@ -67,14 +67,14 @@ CianwoodGym_EventScript_Lung::
 	end
 
 CianwoodGym_Text_BlackbeltLungAfter::
-	.string "My Pokémon lost…\n"
-	.string "My… my pride is shattered…$"
+	.string "Mis Pokémon han perdido…\n"
+	.string "Mi… mi orgullo está hecho añicos…$"
 
 CianwoodGym_Text_BlackbeltLungBeaten::
-	.string "I got shattered!$"
+	.string "¡Me has hecho añicos!$"
 
 CianwoodGym_Text_BlackbeltLungSeen::
-	.string "My raging fists will shatter your\n"
+	.string "¡Mis furiosos puños harán añicos a tus\n"
 	.string "Pokémon!$"
 
 CianwoodGym_EventScript_Statue::
@@ -86,9 +86,9 @@ CianwoodGym_EventScript_Statue::
 	end
 
 CianwoodGym_Text_GymStatue::
-	.string "Cianwood City POKéMON GYM\p"
-	.string "Chuck's Certified Trainers:\n"
-	.string "Gold$"
+	.string "GIMNASIO POKéMON de Ciudad Orquídea\p"
+	.string "Entrenadores certificados por Aníbal:\n"
+	.string "Oro$"
 
 CianwoodGym_EventScript_Statue2::
 	msgbox CianwoodGym_Text_GymStatueCertified, MSGBOX_DEFAULT
@@ -97,6 +97,6 @@ CianwoodGym_EventScript_Statue2::
 	end
 
 CianwoodGym_Text_GymStatueCertified::
-	.string "Cianwood City POKéMON GYM\p"
-	.string "Chuck's Certified Trainers:\n"
-	.string "Gold, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Ciudad Orquídea\p"
+	.string "Entrenadores certificados por Aníbal:\n"
+	.string "Oro, {PLAYER}$"

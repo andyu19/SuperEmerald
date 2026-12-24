@@ -113,64 +113,61 @@ OneIsland_EventScript_PokemonNetCenterSign::
 	end
 
 OneIsland_Text_BillLetsGoSeeCelio::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Here we are!\n"
-	.string "This is One Island.\p"
-	.string "There are several islands around\n"
-	.string "here, and this is one of them.\p"
-	.string "My friend Celio sent the boat to\n"
-	.string "fetch me here.\p"
-	.string "He's in charge of the island's PC\n"
-	.string "network by his lonesome.\p"
-	.string "…Why am I telling you this now?\n"
-	.string "Let's just go see Celio!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ya hemos llegado!\n"
+	.string "Esto es Isla Prima.\p"
+	.string "Por aquí hay varias islas,\n"
+	.string "y esta es una de ellas.\p"
+	.string "Mi amigo Celio envió el barco a buscarme.\p"
+	.string "Él solo se encarga de la red de\n"
+	.string "PC de la isla.\p"
+	.string "…¿Pero para qué te lo cuento?\n"
+	.string "¡Vamos a ver a Celio!$"
 
 Text_WhereDoYouWantToSail::
-	.string "Ahoy, there!\n"
-	.string "Where do you want to sail?$"
+	.string "¡Ah del barco!\n"
+	.string "¿Adónde quieres navegar?$"
 
 OneIsland_Text_LuckyToHaveCelioHere::
-	.string "Here we are on an island smack in\n"
-	.string "the middle of nowhere.\p"
-	.string "We're lucky to have an upstanding\n"
-	.string "young man like Celio here.\p"
-	.string "My granddaughter was in a tizzy\n"
-	.string "over Celio's friend.\p"
-	.string "Something about a famous\n"
-	.string "POKéMANIAC?\p"
-	.string "I'm not sure what that means, but\n"
-	.string "Celio is quite the man!$"
+	.string "Aquí estamos, en una isla en medio\n"
+	.string "de la nada.\p"
+	.string "Tenemos suerte de contar con un\n"
+	.string "joven tan formal como Celio.\p"
+	.string "Mi nieta estaba revolucionada con\n"
+	.string "un amigo de Celio.\p"
+	.string "¿Algo de un POKéMANÍACO famoso?\p"
+	.string "No sé qué significa eso, pero ¡Celio\n"
+	.string "es todo un hombre!$"
 
 OneIsland_Text_HavePCLinkageWithKanto::
-	.string "My granddaughter was in a tizzy\n"
-	.string "over a new breakthrough.\p"
-	.string "She said we now have PC linkage\n"
-	.string "with people in Kanto.\p"
-	.string "I'm not sure what that means, but\n"
-	.string "Celio is quite the man!$"
+	.string "Mi nieta estaba revolucionada por\n"
+	.string "un nuevo avance.\p"
+	.string "Dice que ya hay conexión por PC con\n"
+	.string "la gente de Kanto.\p"
+	.string "No sé qué significa eso, pero ¡Celio\n"
+	.string "es todo un hombre!$"
 
 OneIsland_Text_HavePCLinkageWithHoenn::
-	.string "My granddaughter was in a tizzy\n"
-	.string "over a new breakthrough.\p"
-	.string "She said we finally have PC linkage\n"
-	.string "with people in Hoenn.\p"
-	.string "I'm not sure what that means, but\n"
-	.string "Celio is quite the man.\p"
-	.string "He would make a fine husband for\n"
-	.string "my granddaughter!$"
+	.string "Mi nieta estaba revolucionada por\n"
+	.string "un nuevo avance.\p"
+	.string "Dice que por fin hay conexión por PC\n"
+	.string "con la gente de Hoenn.\p"
+	.string "No sé qué significa eso, pero Celio\n"
+	.string "es todo un hombre.\p"
+	.string "¡Sería un buen marido para mi nieta!$"
 
 OneIsland_Text_IslandSign::
-	.string "One Island\n"
-	.string "Friends Gather at Knot Island$"
+	.string "Isla Prima\n"
+	.string "Isla Nudo, donde se unen los amigos$"
 
 OneIsland_Text_PokemonNetCenterSign::
-	.string "Expanding the POKéMON World!\n"
-	.string "POKéMON NET CENTER$"
+	.string "¡Ampliando el mundo POKéMON!\n"
+	.string "CENTRO DE REDES POKéMON$"
 
 @ Unused
 OneIsland_Text_ReturnToCinnabar::
-	.string "グレンタウンに　もどりますか？$"
+	.string "¿Quieres volver a Isla Canela?$"
 
 OneIsland_Text_IsntWarmClimateHereGreat::
-	.string "Hi, sight-seeing, are you?\n"
-	.string "Isn't the warm climate here great?$"
+	.string "Hola, ¿haciendo turismo?\n"
+	.string "¿A que se está bien con este calorcito?$"
 

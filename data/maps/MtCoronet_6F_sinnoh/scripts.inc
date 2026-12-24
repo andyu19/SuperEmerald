@@ -8,15 +8,15 @@ MtCoronet_6F_EventScript_Grunt::
 	end
 
 MtCoronet_6F_Text_GruntPost::
-	.string "I used to dread reporting a loss.\n"
-	.string "Feels good to just shake hands.$"
+	.string "Antes temía informar de una derrota.\n"
+	.string "Qué bien sienta darse la mano y ya.$"
 
 MtCoronet_6F_Text_GruntDefeat::
-	.string "Wh-- How dare you! That's how you\n"
-	.string "respond to my generosity?$"
+	.string "¿Q-qué? ¡Cómo te atreves!\n"
+	.string "¿Así respondes a mi generosidad?$"
 
 MtCoronet_6F_Text_GruntIntro::
-	.string "You've worked so hard to get here. You\n"
-	.string "should be proud of yourself!\p"
-	.string "And now, I'll send you packing home\n"
-	.string "with only that happy thought!$"
+	.string "Con lo que te ha costado llegar hasta\n"
+	.string "aquí, ¡puedes sentir orgullo!\p"
+	.string "¡Y ahora te mandaré a casa solo con\n"
+	.string "ese feliz pensamiento!$"

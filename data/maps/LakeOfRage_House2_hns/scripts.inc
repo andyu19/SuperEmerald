@@ -3,8 +3,8 @@ LakeOfRage_House2_hns_MapScripts::
 
 
 LakeOfRage_House2_Text_MenInBlack::
-    .string "The LAKE hasn't been normal since\n"
-    .string "those men wearing black arrived.$"
+    .string "El LAGO no es el mismo desde que\n"
+    .string "llegaron esos hombres de negro.$"
 
 SE_J_LakeOfRage_House2_hns_LakeOfRage_House2_EventScript_Fisher::
 	goto_if_ne VAR_SE_ROCKET_QUEST, 1, SE_LakeOfRageHouse2_Calm_Script
@@ -16,5 +16,5 @@ SE_LakeOfRageHouse2_Calm_Script::
 	end
 
 SE_LakeOfRageHouse2_Calm_Text::
-	.string "The LAKE is calm again.\n"
-	.string "The fishing's been great lately!$"
+	.string "El LAGO vuelve a estar en calma.\n"
+	.string "¡Últimamente se pesca de maravilla!$"

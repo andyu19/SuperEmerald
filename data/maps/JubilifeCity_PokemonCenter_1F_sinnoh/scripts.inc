@@ -16,34 +16,33 @@ JubilifeCity_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 JubilifeCity_PokemonCenter_1F_Text_PtNpc1::
-	.string "You can still catch a Pokémon if you\n"
-	.string "already have six traveling with you.\p"
-	.string "It automatically gets sent to the PC\n"
-	.string "network in Pokémon Centers.\p"
-	.string "Knowing that, I can keep on catching\n"
-	.string "more and more Pokémon!\p"
-	.string "It'll make it more fun to check the PC\n"
-	.string "in any Pokémon CENTER!$"
+	.string "Puedes atrapar Pokémon aunque\n"
+	.string "ya lleves seis.\p"
+	.string "Se envían solos a la red de PC de\n"
+	.string "los Centros Pokémon.\p"
+	.string "¡Sabiendo eso, puedo seguir\n"
+	.string "atrapando más y más!\p"
+	.string "¡Y mirar el PC de cualquier CENTRO\n"
+	.string "Pokémon será más divertido!$"
 
 JubilifeCity_PokemonCenter_1F_EventScript_PtNpc2::
 	msgbox JubilifeCity_PokemonCenter_1F_Text_PtNpc2, MSGBOX_NPC
 	end
 
 JubilifeCity_PokemonCenter_1F_Text_PtNpc2::
-	.string "In the Union Room upstairs, you can\n"
-	.string "chat and trade with other people.\p"
-	.string "And that's not all you can do. Check it\n"
-	.string "out!$"
+	.string "En la Sala Unión de arriba puedes\n"
+	.string "charlar e intercambiar con otra gente.\p"
+	.string "Y eso no es todo. ¡Échale un vistazo!$"
 
 JubilifeCity_PokemonCenter_1F_EventScript_PtNpc3::
 	msgbox JubilifeCity_PokemonCenter_1F_Text_PtNpc3, MSGBOX_NPC
 	end
 
 JubilifeCity_PokemonCenter_1F_Text_PtNpc3::
-	.string "You know how Pokémon have types like\n"
-	.string "Water, Fire, and Grass?\p"
-	.string "Well, all types have strengths and\n"
-	.string "weaknesses against other types.$"
+	.string "¿Sabes que los Pokémon tienen tipos\n"
+	.string "como Agua, Fuego y Planta?\p"
+	.string "Pues cada tipo es fuerte contra unos\n"
+	.string "y débil contra otros.$"
 
 SE_JubilifeCity_PC_OnTransition::
 	setrespawn HEAL_LOCATION_JUBILIFE_CITY_SINNOH

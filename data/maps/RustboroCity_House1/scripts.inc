@@ -31,32 +31,32 @@ RustboroCity_House1_EventScript_Hiker::
 	end
 
 RustboroCity_House1_Text_IllTradeIfYouWant:
-	.string "Huh? My Pokémon is cute?\n"
-	.string "Sure, I knew that.\p"
-	.string "But if you really want, I'm willing\n"
-	.string "to trade it to you.\p"
-	.string "I'll trade you my {STR_VAR_2} for\n"
-	.string "a {STR_VAR_1} if you want.$"
+	.string "¿Eh? ¿Que mi Pokémon es mono?\n"
+	.string "Claro, ya lo sabía.\p"
+	.string "Pero si de verdad lo quieres,\n"
+	.string "estoy dispuesto a cambiártelo.\p"
+	.string "Te cambio mi {STR_VAR_2} por un\n"
+	.string "{STR_VAR_1}, si quieres.$"
 
 RustboroCity_House1_Text_PleaseBeGoodToMyPokemon:
-	.string "Eheheh…\n"
-	.string "Please be good to my Pokémon.$"
+	.string "Je, je, je… Trata bien a mi Pokémon,\n"
+	.string "por favor.$"
 
 RustboroCity_House1_Text_DoesntLookLikeMonToMe:
-	.string "Huh? That doesn't look anything like\n"
-	.string "a {STR_VAR_1} to me.$"
+	.string "¿Eh? Eso no se parece en nada a\n"
+	.string "un {STR_VAR_1}.$"
 
 RustboroCity_House1_Text_YouDontWantToThatsOkay:
-	.string "Oh, if you don't want to, that's okay.\n"
-	.string "But my Pokémon is cute, you know…$"
+	.string "Oh, si no quieres, no pasa nada.\n"
+	.string "Pero mi Pokémon es muy mono, ¿eh?…$"
 
 RustboroCity_House1_Text_AnyPokemonCanBeCute:
-	.string "Any Pokémon can be cute if you raise\n"
-	.string "it with care and kindness.$"
+	.string "Cualquier Pokémon puede ser mono si\n"
+	.string "lo crías con cuidado y cariño.$"
 
 RustboroCity_House1_Text_AllSortsOfPlaces:
-	.string "In all sorts of places, there are all\n"
-	.string "sorts of Pokémon and people.\p"
-	.string "I find that fascinating, so I go to all\n"
-	.string "sorts of places.$"
+	.string "En todo tipo de lugares hay todo tipo\n"
+	.string "de Pokémon y de gente.\p"
+	.string "Me parece fascinante, así que voy\n"
+	.string "a todo tipo de lugares.$"
 

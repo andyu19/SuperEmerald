@@ -46,86 +46,85 @@ RockTunnel_1F_EventScript_Dana::
 	end
 
 RockTunnel_1F_Text_LennyIntro::
-	.string "This tunnel goes a long way, kid!$"
+	.string "¡Este túnel es larguísimo!$"
 
 RockTunnel_1F_Text_LennyDefeat::
-	.string "Doh!\n"
-	.string "You win!$"
+	.string "¡Ay!\n"
+	.string "¡Tú ganas!$"
 
 RockTunnel_1F_Text_LennyPostBattle::
-	.string "Watch for Onix.\n"
-	.string "They appear only occasionally.\p"
-	.string "High-level ones can put the\n"
-	.string "squeeze on you!$"
+	.string "Cuidado con Onix.\n"
+	.string "Solo aparece de vez en cuando.\p"
+	.string "¡Los de nivel alto te pueden estrujar!$"
 
 RockTunnel_1F_Text_OliverIntro::
-	.string "Hmm.\n"
-	.string "Maybe I'm lost in here…$"
+	.string "Mmm.\n"
+	.string "Igual me he perdido aquí dentro…$"
 
 RockTunnel_1F_Text_OliverDefeat::
-	.string "Ease up!\n"
-	.string "What am I doing?\l"
-	.string "Which way is out?$"
+	.string "¡Calma!\n"
+	.string "¿Qué estoy haciendo?\l"
+	.string "¿Por dónde se sale?$"
 
 RockTunnel_1F_Text_OliverPostBattle::
-	.string "Everyone says Rock Tunnel is the\n"
-	.string "fastest way to Lavender. I'm not\l"
-	.string "so sure anymore…$"
+	.string "Todos dicen que por el Túnel\n"
+	.string "Roca se llega antes a Lavanda.\l"
+	.string "Yo ya no lo tengo tan claro…$"
 
 RockTunnel_1F_Text_LucasIntro::
-	.string "Outsiders like you need to show me\n"
-	.string "some respect!$"
+	.string "¡La gente de fuera como tú debería\n"
+	.string "mostrarme respeto!$"
 
 RockTunnel_1F_Text_LucasDefeat::
-	.string "I give!$"
+	.string "¡Me rindo!$"
 
 RockTunnel_1F_Text_LucasPostBattle::
-	.string "You're talented enough to hike!$"
+	.string "¡Vales para hacer senderismo!$"
 
 RockTunnel_1F_Text_AshtonIntro::
-	.string "Pokémon fight!\n"
-	.string "Ready, go!$"
+	.string "¡Combate Pokémon!\n"
+	.string "¡Listo, ya!$"
 
 RockTunnel_1F_Text_AshtonDefeat::
-	.string "Game over!$"
+	.string "¡Fin del juego!$"
 
 RockTunnel_1F_Text_AshtonPostBattle::
-	.string "Oh well, I'll get a Zubat as I go!$"
+	.string "¡Bueno, ya atraparé un Zubat por\n"
+	.string "el camino!$"
 
 RockTunnel_1F_Text_LeahIntro::
-	.string "Eek!\p"
-	.string "Don't try anything funny in the\n"
-	.string "dark!$"
+	.string "¡Ay!\p"
+	.string "¡No intentes nada raro en la oscuridad!$"
 
 RockTunnel_1F_Text_LeahDefeat::
-	.string "It was too dark…$"
+	.string "Estaba demasiado oscuro…$"
 
 RockTunnel_1F_Text_LeahPostBattle::
-	.string "I saw a Machop in this tunnel.$"
+	.string "He visto un Machop en este túnel.$"
 
 RockTunnel_1F_Text_DanaIntro::
-	.string "I came this far looking for wild\n"
-	.string "Pokémon.$"
+	.string "He llegado hasta aquí buscando\n"
+	.string "Pokémon salvajes.$"
 
 RockTunnel_1F_Text_DanaDefeat::
-	.string "I'm out of Pokémon!$"
+	.string "¡Me he quedado sin Pokémon!$"
 
 RockTunnel_1F_Text_DanaPostBattle::
-	.string "You looked cute and harmless.\n"
-	.string "Was I ever wrong!$"
+	.string "Parecías adorable e inofensivo.\n"
+	.string "¡Cómo me equivoqué!$"
 
 RockTunnel_1F_Text_ArianaIntro::
-	.string "You have Pokémon!\n"
-	.string "Let's start!$"
+	.string "¡Tienes Pokémon!\n"
+	.string "¡Empecemos!$"
 
 RockTunnel_1F_Text_ArianaDefeat::
-	.string "You play hard!$"
+	.string "¡Qué juego más duro!$"
 
 RockTunnel_1F_Text_ArianaPostBattle::
-	.string "Whew!\n"
-	.string "I'm all sweaty now.$"
+	.string "Uf…\n"
+	.string "Estoy sudando.$"
 
 RockTunnel_1F_Text_RouteSign::
-	.string "Rock Tunnel\n"
-	.string "Cerulean City - Lavender Town$"
+	.string "Túnel Roca\n"
+	.string "Ciudad Celeste - Pueblo Lavanda$"
 

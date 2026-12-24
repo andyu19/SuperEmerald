@@ -19,12 +19,12 @@ CanalaveCity_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 CanalaveCity_PokemonCenter_1F_Text_PtNpc1_0::
-	.string "I was lucky enough to get a STRENGTH\n"
-	.string "HM from Iron Island.\p"
-	.string "But I can't use it for moving boulders\n"
-	.string "until I beat Byron, the gym leader.\p"
-	.string "I'd better train a little more\n"
-	.string "before I challenge him.$"
+	.string "Tuve la suerte de conseguir la MO\n"
+	.string "FUERZA en Isla Hierro.\p"
+	.string "Pero no puedo usarla para mover rocas\n"
+	.string "hasta vencer a Acerón, el Líder.\p"
+	.string "Mejor entreno un poco más antes\n"
+	.string "de desafiarlo.$"
 
 CanalaveCity_PokemonCenter_1F_EventScript_PtNpc2::
 	lock
@@ -34,8 +34,8 @@ CanalaveCity_PokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 CanalaveCity_PokemonCenter_1F_Text_PtNpc2_0::
-	.string "It's easy to get to Iron Island. It's\n"
-	.string "one boat trip from here.$"
+	.string "Es fácil llegar a Isla Hierro.\n"
+	.string "Está a un viaje en barco.$"
 
 CanalaveCity_PokemonCenter_1F_EventScript_PtNpc3::
 	lock
@@ -45,11 +45,10 @@ CanalaveCity_PokemonCenter_1F_EventScript_PtNpc3::
 	end
 
 CanalaveCity_PokemonCenter_1F_Text_PtNpc3_0::
-	.string "I heard this cool rumor.\p"
-	.string "A ship from this port can take you\n"
-	.string "all the way to Kanto, Johto and\l"
-	.string "even Hoenn!\p"
-	.string "I wonder what Pokémon live there…$"
+	.string "He oído un rumor genial.\p"
+	.string "¡Un barco de este puerto puede llevarte\n"
+	.string "hasta Kanto, Johto e incluso Hoenn!\p"
+	.string "¿Qué Pokémon vivirán allí?$"
 
 CanalaveCity_PokemonCenter_1F_EventScript_PtNpc4::
 	lock
@@ -59,9 +58,9 @@ CanalaveCity_PokemonCenter_1F_EventScript_PtNpc4::
 	end
 
 CanalaveCity_PokemonCenter_1F_Text_PtNpc4_0::
-	.string "It's possible for one kind of Pokémon\n"
-	.string "to have different abilities.\p"
-	.string "That's news to me!$"
+	.string "Una misma especie de Pokémon puede\n"
+	.string "tener distintas habilidades.\p"
+	.string "¡No tenía ni idea!$"
 
 SE_CanalaveCity_PC_OnTransition::
 	setrespawn HEAL_LOCATION_CANALAVE_CITY_SINNOH

@@ -11,12 +11,11 @@ VioletCity_Mart_EventScript_Granny::
 	end
 
 VioletCity_Mart_Text_Granny::
-	.string "When you first catch a Pokémon,\n"
-	.string "it may be weak.\p"
-	.string "But it will eventually grow to\n"
-	.string "be strong.\p"
-	.string "It's important to treat Pokémon\n"
-	.string "with love.$"
+	.string "Un Pokémon recién atrapado puede\n"
+	.string "ser débil.\p"
+	.string "Pero con el tiempo se hará fuerte.\p"
+	.string "Es importante tratar a los Pokémon\n"
+	.string "con cariño.$"
 
 VioletCity_Mart_EventScript_Rocker::
 	lock
@@ -27,10 +26,10 @@ VioletCity_Mart_EventScript_Rocker::
 	end
 
 VioletCity_Mart_Text_CooltrainerM::
-	.string "Pokémon can hold items like\n"
-	.string "POTION and ANTIDOTE.\p"
-	.string "But they don't appear to know\n"
-	.string "how to use man-made items.$"
+	.string "Los Pokémon pueden llevar objetos\n"
+	.string "como la POCIÓN o el ANTÍDOTO.\p"
+	.string "Pero no parecen saber usar los objetos\n"
+	.string "hechos por el hombre.$"
 
 VioletCity_Mart_EventScript_Clerk::
 	goto SE_EventScript_JohtoMartClerk

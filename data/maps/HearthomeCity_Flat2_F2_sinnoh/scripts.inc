@@ -14,8 +14,8 @@ HearthomeCity_Flat2_F2_EventScript_PtNpc1::
 	end
 
 HearthomeCity_Flat2_F2_Text_PtNpc1_0::
-	.string "I have something for your Pokémon to\n"
-	.string "hold. Take this item.$"
+	.string "Tengo algo para tu Pokémon.\n"
+	.string "Toma este objeto.$"
 
 HearthomeCity_Flat2_F2_EventScript_PtNpc1_ExplainShellBell::
 	msgbox HearthomeCity_Flat2_F2_Text_PtNpc1_1, MSGBOX_DEFAULT
@@ -23,12 +23,12 @@ HearthomeCity_Flat2_F2_EventScript_PtNpc1_ExplainShellBell::
 	end
 
 HearthomeCity_Flat2_F2_Text_PtNpc1_1::
-	.string "The item should be held by a Pokémon in\n"
-	.string "battles.\p"
-	.string "The holder regains HP a little every\n"
-	.string "time it inflicts damage.\p"
-	.string "That was given to me when I was on\n"
-	.string "vacation, but I already had one.$"
+	.string "Un Pokémon tiene que llevar ese\n"
+	.string "objeto en combate.\p"
+	.string "Recupera algunos PS cada vez que\n"
+	.string "hace daño.\p"
+	.string "Me lo dieron en unas vacaciones,\n"
+	.string "pero ya tenía uno.$"
 
 HearthomeCity_Flat2_F2_EventScript_PtNpc2::
 	lock
@@ -39,4 +39,4 @@ HearthomeCity_Flat2_F2_EventScript_PtNpc2::
 	end
 
 HearthomeCity_Flat2_F2_Text_PtNpc2_0::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pippi!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pippi!$"

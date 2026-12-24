@@ -148,97 +148,97 @@ SE_EventScript_WonderBye::
 	end
 
 SE_Text_WonderIntro:
-	.string "I'm a WONDER POKéFAN! I do\n"
-	.string "WONDER TRADES: You send a POKéMON\l"
-	.string "and get a surprise one back.\p"
-	.string "I trade once a day, so choose well!$"
+	.string "¡Soy POKéFAN PRODIGIOSO! Hago\n"
+	.string "INTERCAMBIOS PRODIGIOSOS: ¡envías un\l"
+	.string "POKéMON y recibes otro sorpresa!\p"
+	.string "Intercambio una vez al día,\n"
+	.string "¡así que elige bien!$"
 
 SE_Text_WonderWantToTrade:
-	.string "Do you want to make a\n"
-	.string "WONDER TRADE?$"
+	.string "¿Quieres hacer un INTERCAMBIO\n"
+	.string "PRODIGIOSO?$"
 
 SE_Text_WonderChooseMon:
-	.string "Which POKéMON will you send?$"
+	.string "¿Qué POKéMON vas a enviar?$"
 
 SE_Text_WonderConfirm:
-	.string "You'll send {STR_VAR_1}.\n"
-	.string "It won't come back. Is that okay?$"
+	.string "Enviarás a {STR_VAR_1}. No volverá.\n"
+	.string "¿Te parece bien?$"
 
 SE_Text_WonderSending:
-	.string "Here goes!\n"
-	.string "Let's see what you get…$"
+	.string "¡Allá va! A ver qué te toca…$"
 
 SE_Text_WonderAfterDay:
-	.string "You got {STR_VAR_2}! Take good\n"
-	.string "care of it.\p"
-	.string "Come back tomorrow for another\n"
-	.string "WONDER TRADE!$"
+	.string "¡Te ha tocado {STR_VAR_2}! Cuídalo bien.\p"
+	.string "¡Vuelve mañana para otro INTERCAMBIO\n"
+	.string "PRODIGIOSO!$"
 
 SE_Text_WonderAfterBattles:
-	.string "You got {STR_VAR_2}! Take good\n"
-	.string "care of it.\p"
-	.string "Win or lose ten battles, then come\n"
-	.string "back for another WONDER TRADE!$"
+	.string "¡Te ha tocado {STR_VAR_2}! Cuídalo bien.\p"
+	.string "Gana o pierde diez combates y vuelve\n"
+	.string "para otro INTERCAMBIO PRODIGIOSO.$"
 
 SE_Text_WonderWaitDay:
-	.string "We already traded today.\n"
-	.string "Come back tomorrow!\p"
-	.string "…Is your clock stuck? I can count\n"
-	.string "ten battles instead. Shall I?$"
+	.string "Hoy ya hemos intercambiado.\n"
+	.string "¡Vuelve mañana!\p"
+	.string "…¿Se te ha parado el reloj?\n"
+	.string "Puedo contar diez combates en su lugar.\l"
+	.string "¿Lo hago?$"
 
 SE_Text_WonderNowBattles:
-	.string "Okay! From now on I'll count\n"
-	.string "battles: Ten after each trade.$"
+	.string "¡Vale! A partir de ahora contaré\n"
+	.string "combates: diez después de cada\l"
+	.string "intercambio.$"
 
 SE_Text_WonderWaitBattles:
-	.string "We traded not long ago. Come\n"
-	.string "back after {STR_VAR_1}!$"
+	.string "Hemos intercambiado hace poco.\n"
+	.string "¡Vuelve después de {STR_VAR_1}!$"
 
 SE_Text_WonderClockBack:
-	.string "Does your clock work again?\n"
-	.string "Shall I go back to one a day?$"
+	.string "¿Vuelve a funcionarte el reloj?\n"
+	.string "¿Vuelvo a contar uno al día?$"
 
 SE_Text_WonderNowClock:
-	.string "Okay, one WONDER TRADE a day!\n"
-	.string "Our last trade still counts.$"
+	.string "¡Vale, un INTERCAMBIO PRODIGIOSO al\n"
+	.string "día! El último sigue contando.$"
 
 SE_Text_WonderClockBroken:
-	.string "Hmm, your clock still isn't\n"
-	.string "working. I'll keep counting battles.$"
+	.string "Mmm, tu reloj sigue sin funcionar.\n"
+	.string "Seguiré contando combates.$"
 
 SE_Text_WonderLocked:
-	.string "I'm a WONDER POKéFAN, but I'm\n"
-	.string "still setting up my trades.\p"
-	.string "Come back later!$"
+	.string "Soy POKéFAN PRODIGIOSO, pero aún\n"
+	.string "estoy preparando mis intercambios.\p"
+	.string "¡Vuelve más tarde!$"
 
 SE_Text_WonderNoEgg:
-	.string "An EGG? No, no. I only trade\n"
-	.string "POKéMON that have hatched.$"
+	.string "¿Un HUEVO? No, no. Solo intercambio\n"
+	.string "POKéMON que ya hayan salido del huevo.$"
 
 SE_Text_WonderNoLast:
-	.string "If you sent that one, you'd have\n"
-	.string "no POKéMON left that can battle!$"
+	.string "¡Si enviaras ese, no te quedaría ningún\n"
+	.string "POKéMON que pueda combatir!$"
 
 SE_Text_WonderBye:
-	.string "Okay. Come back whenever you want\n"
-	.string "to make a WONDER TRADE!$"
+	.string "Vale. ¡Vuelve cuando quieras hacer un\n"
+	.string "INTERCAMBIO PRODIGIOSO!$"
 
 SE_Text_WonderHint_Hoenn:
-	.string "Around here, folks send POKéMON\n"
-	.string "from HOENN's routes and seas.$"
+	.string "Por aquí, la gente envía POKéMON de\n"
+	.string "las rutas y los mares de HOENN.$"
 
 SE_Text_WonderHint_Johto:
-	.string "In JOHTO, I mostly get POKéMON\n"
-	.string "from its forests and caves.$"
+	.string "En JOHTO me llegan sobre todo POKéMON\n"
+	.string "de sus bosques y cuevas.$"
 
 SE_Text_WonderHint_Kanto:
-	.string "KANTO trainers send classics:\n"
-	.string "The POKéMON of the old routes.$"
+	.string "En KANTO envían clásicos: los POKéMON\n"
+	.string "de las rutas de siempre.$"
 
 SE_Text_WonderHint_Sevii:
-	.string "Out here, people send POKéMON\n"
-	.string "from far-off ALOLA. Exotic!$"
+	.string "Aquí, tan lejos, envían POKéMON de la\n"
+	.string "remota ALOLA. ¡Qué exótico!$"
 
 SE_Text_WonderHint_Sinnoh:
-	.string "In SINNOH, I get POKéMON from its\n"
-	.string "lakes, snow and mountains.$"
+	.string "En SINNOH me llegan POKéMON de sus\n"
+	.string "lagos, su nieve y sus montañas.$"

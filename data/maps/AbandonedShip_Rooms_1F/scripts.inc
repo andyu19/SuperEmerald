@@ -32,46 +32,44 @@ AbandonedShip_Rooms_1F_EventScript_ThaliaRematch::
 	end
 
 AbandonedShip_Rooms_1F_Text_TakingALookAround:
-	.string "Ships of this sort are rare, so I'm\n"
-	.string "taking a look around.\p"
-	.string "Hmhm…\n"
-	.string "There appear to be other cabins…$"
+	.string "Los barcos de este tipo son raros,\n"
+	.string "así que estoy echando un vistazo.\p"
+	.string "Mmm… Parece que hay otros camarotes…$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaIntro:
-	.string "What on earth would compel you to\n"
-	.string "come here? You must be curious!$"
+	.string "¿Qué demonios te ha traído hasta aquí?\n"
+	.string "¡Debes de tener mucha curiosidad!$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaDefeat:
-	.string "Not just curious, but also strong…$"
+	.string "No solo curiosidad, también fuerza…$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaPostBattle:
-	.string "The man next door…\p"
-	.string "He says he's just sightseeing,\n"
-	.string "but I don't know about that.$"
+	.string "El hombre de al lado…\p"
+	.string "Dice que solo está haciendo turismo,\n"
+	.string "pero no sé yo…$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaRegister:
-	.string "You're such a tough trainer!\n"
-	.string "Let me register you as a memento!$"
+	.string "¡Qué fuerza tienes!\n"
+	.string "¡Deja que te registre como recuerdo!$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaRematchIntro:
-	.string "What on earth would compel you to\n"
-	.string "come back? You must really be curious!$"
+	.string "¿Qué demonios te ha hecho volver?\n"
+	.string "¡Sí que tienes curiosidad!$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaRematchDefeat:
-	.string "Aren't you too strong?$"
+	.string "¿No tienes demasiada fuerza?$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaPostRematch:
-	.string "I'm sure that man's up to something!\n"
-	.string "He just acts so suspiciously!$"
+	.string "¡Seguro que ese hombre trama algo!\n"
+	.string "¡Se comporta de forma muy sospechosa!$"
 
 AbandonedShip_Rooms_1F_Text_DemetriusIntro:
-	.string "Waaah!\n"
-	.string "I've been found! …Huh?$"
+	.string "¡Buaaah! ¡Me han encontrado! …¿Eh?$"
 
 AbandonedShip_Rooms_1F_Text_DemetriusDefeat:
-	.string "Oh, you're not my mom.$"
+	.string "Oh, no eres mi mamá.$"
 
 AbandonedShip_Rooms_1F_Text_DemetriusPostBattle:
-	.string "I'm in trouble with my mom, so I ran.\n"
-	.string "Keep it a secret where I am!$"
+	.string "Mi mamá me ha regañado, así que me\n"
+	.string "escapé. ¡No le digas dónde estoy!$"
 
