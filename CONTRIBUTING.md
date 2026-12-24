@@ -4,7 +4,7 @@ Este repositorio es un fork en español de [Pokémon Super Emerald](https://gith
 
 | Qué quieres hacer | Dónde |
 | --- | --- |
-| Avisar de una errata o corregir un texto en español | En este fork |
+| Avisar de una errata o corregir un texto en español | En las [incidencias de este fork](https://github.com/andyu19/SuperEmerald/issues/new/choose) |
 | Avisar de un fallo de Super Emerald que también ocurre en la versión en inglés | En el [proyecto original](https://github.com/LiderMorti00/SuperEmerald) |
 | Mejorar el motor `pokeemerald-expansion` | En el [repositorio de RHH](https://github.com/rh-hideout/pokeemerald-expansion), con las normas de más abajo |
 

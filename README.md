@@ -128,7 +128,7 @@ Los generadores de datos están en `tools/sfr/` (consulta la cabecera de cada sc
 
 ## Avisar de un error de traducción
 
-Si encuentras una errata, una frase sin sentido o un texto que se corta, indica en qué lugar del juego aparece, con quién hablas y, si puedes, añade una captura. Los errores del propio juego que también ocurran en la versión en inglés son cosa del [proyecto original](https://github.com/LiderMorti00/SuperEmerald).
+Si encuentras una errata, una frase sin sentido o un texto que se corta, [abre una incidencia](https://github.com/andyu19/SuperEmerald/issues/new/choose) e indica en qué lugar del juego aparece, con quién hablas y, si puedes, añade una captura. Los errores del propio juego que también ocurran en la versión en inglés son cosa del [proyecto original](https://github.com/LiderMorti00/SuperEmerald).
 
 ## Reconocimientos
 

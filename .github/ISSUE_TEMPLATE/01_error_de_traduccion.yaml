@@ -1,0 +1,46 @@
+name: Error de traducción
+description: Erratas, frases sin sentido, textos cortados o que siguen en inglés.
+title: "[Traducción] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudar a mejorar la traducción. Rellena lo que sepas: con el lugar y el texto suele bastar.
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de error
+      options:
+        - Errata o falta de ortografía
+        - Frase sin sentido o mal traducida
+        - Texto cortado o que se sale del cuadro
+        - Texto que sigue en inglés
+        - Nombre distinto del oficial
+        - Otro
+    validations:
+      required: true
+  - type: input
+    id: lugar
+    attributes:
+      label: ¿Dónde aparece?
+      description: Región, lugar y personaje, o el menú donde lo has visto.
+      placeholder: "Hoenn, Ciudad Portual, marinero del puerto"
+    validations:
+      required: true
+  - type: textarea
+    id: texto
+    attributes:
+      label: Texto tal como aparece
+      description: Cópialo o describe lo que se ve.
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: ¿Cómo debería decir?
+      description: Opcional. Si se te ocurre una traducción mejor, escríbela aquí.
+  - type: textarea
+    id: captura
+    attributes:
+      label: Captura de pantalla
+      description: Opcional. Arrastra aquí la imagen. No adjuntes la ROM.

@@ -1,0 +1,45 @@
+name: Error del juego
+description: Bloqueos, cierres o fallos que ocurren al jugar esta versión en español.
+title: "[Juego] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Si el fallo también ocurre en la versión en inglés, avisa en el [proyecto original](https://github.com/LiderMorti00/SuperEmerald).
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: ¿Qué ocurre?
+      description: Explica qué ha pasado y qué esperabas que pasara.
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para que ocurra
+      placeholder: |
+        1. Ir a...
+        2. Hablar con...
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: ingles
+    attributes:
+      label: ¿Ocurre también en la versión en inglés?
+      options:
+        - No lo sé
+        - No, solo en español
+        - Sí, en las dos
+    validations:
+      required: true
+  - type: input
+    id: emulador
+    attributes:
+      label: Emulador o consola
+      placeholder: "mGBA 0.10"
+  - type: textarea
+    id: captura
+    attributes:
+      label: Captura de pantalla
+      description: Opcional. Arrastra aquí la imagen. No adjuntes la ROM.
