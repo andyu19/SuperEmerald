@@ -12,8 +12,10 @@ Route32_EventScript_BaldingMan::
 	end
 
 Route32_Text_CooltrainerM_Experiences::
-	.string "Lo que viviste en Ciudad Malva te\n"
-	.string "será útil en tu viaje.$"
+	.string "Ciudad Malva está siguiendo este\n"
+	.string "camino.\p"
+	.string "Allí los Entrenadores pueden enseñarte\n"
+	.string "un par de cosas sobre los Pokémon.$"
 
 Route32_Text_RoarIntro::
 	.string "¡GRUAAAAR! ¡LA GENTE HUYE CUANDO RUJO!\n"

@@ -8,8 +8,9 @@ Kanto, Johto y las Islas Sete se sitúan después de los sucesos de Rojo Fuego /
 
 ## Sobre esta traducción
 
-- **Versión de partida:** la traducción parte del commit `f022091ac` del juego original, del 20 de diciembre de 2026. Los cambios posteriores del original no están incluidos.
+- **Versión de partida:** la traducción parte del commit `98267467b` del juego original, del 24 de diciembre de 2026. Los cambios posteriores del original no están incluidos.
 - **Nombres:** se usan los nombres oficiales en español de Pokémon, movimientos, objetos, lugares y personajes siempre que existen.
+- **Diferencia con el original:** al usar Vuelo se elige primero la región en el mapamundi y luego la ciudad, entre las ya visitadas (el mapamundi sale a partir de la segunda región disponible). En el original solo se puede volar dentro de la región en la que estás.
 - **Lo que sigue en inglés:** los rótulos que son imágenes, como los botones del PokéNav (JOURNAL, SWITCH OFF…), los nombres propios de los Entrenadores corrientes, los créditos y los menús de depuración, que están desactivados.
 - **Estado:** el juego compila y se ha comprobado que los textos caben en sus cuadros, pero aún no se ha revisado jugándolo entero. Puede haber frases fuera de contexto o erratas.
 - **Cómo se ha hecho:** con ayuda de inteligencia artificial (Claude).
@@ -50,6 +51,7 @@ El PokéNav incluye un **Diario de viaje** (JOURNAL en su menú). Se abre en tu 
 - Pokémon salvajes, niveles y equipos de los Entrenadores de Rubí Omega y Zafiro Alfa (ambas versiones).
 - Plubio es el Líder del Gimnasio de Arrecípolis, Máximo es el Campeón y Galano es coordinador de Concursos en Calagua.
 - Máximo te da el Mega-Aro a la salida del Gimnasio de Petalia después de vencer a Norman.
+- Se pueden conseguir todas las megapiedras. La mayoría están escondidas donde viven sus Pokémon, el Prof. Elm da la Meganiumita y la Feraligatrita tras la Liga de Johto, y el mostrador de canje del PWT vende la Emboarita, la Chesnaughtita, la Delphoxita, la Greninjanita y la Lucarita Z por 48 PB. Lista completa: [docs/se/mega_stones.md](docs/se/mega_stones.md).
 
 **Hoenn tras la Liga**
 - Norman te da el Ticket Johto. El Prof. Abedul te da un inicial de Johto (nivel 45, con una Piedra Eterna).

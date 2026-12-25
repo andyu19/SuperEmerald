@@ -80,10 +80,14 @@ TurnbackCave_GiratinaRoom_EventScript_PtSign4::
 	end
 
 TurnbackCave_GiratinaRoom_Text_PtSign4::
-	.string "Es un portal que lleva al Mundo\n"
-	.string "Distorsión…\p"
-	.string "Parece que se ha cerrado.\n"
-	.string "El paso está sellado.$"
+	.string "Este portal sellado llevaba al\n"
+	.string "Mundo Distorsión.\p"
+	.string "La Griseosfera aumenta el poder de\n"
+	.string "Giratina, pero no cambia su forma.\p"
+	.string "Para ver su Forma Origen, haz que\n"
+	.string "Giratina lleve la Gran Griseosfera.\p"
+	.string "Las diecisiete Tablas la revelan en\n"
+	.string "la Sala del Origen.$"
 
 
 SE_Coronet_ReadCave:

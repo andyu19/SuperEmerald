@@ -1679,6 +1679,10 @@ bool8 IsMapTypeOutdoors(enum MapType mapType)
 
 bool8 Overworld_MapTypeAllowsTeleportAndFly(enum MapType mapType)
 {
+    if (gMapHeader.regionMapSectionId == MAPSEC_FULLMOON_ISLAND
+     || gMapHeader.regionMapSectionId == MAPSEC_NEWMOON_ISLAND)
+        return FALSE;
+
     if (mapType == MAP_TYPE_ROUTE
      || mapType == MAP_TYPE_TOWN
      || mapType == MAP_TYPE_OCEAN_ROUTE
@@ -2431,6 +2435,61 @@ bool32 SE_RefreshSavedMapObjects(void)
             return FALSE;
         CopyMapObjectTemplate(&templates[slot], &events->objectEvents[slot]);
         return TRUE;
+    }
+
+    u16 movedObjectFlag = 0;
+    switch (map)
+    {
+    case MAP_BELLCHIME_TRAIL_HNS:
+        movedObjectFlag = FLAG_SE_LEG_PECHARUNT;
+        break;
+    case MAP_AMITY_SQUARE_SINNOH:
+        movedObjectFlag = FLAG_ITEM_AMITYSQUARE_TM43;
+        break;
+    case MAP_ROUTE204_SINNOH:
+        movedObjectFlag = FLAG_SN_ITEM_ROUTE_110_RARE_CANDY;
+        break;
+    case MAP_ROUTE207_SINNOH:
+        movedObjectFlag = FLAG_SN_ITEM_GRANITE_CAVE_B2F_RARE_CANDY;
+        break;
+    case MAP_ROUTE210_NORTH_SINNOH:
+        movedObjectFlag = FLAG_ITEM_SN_ROUTE210_NORTH_TM30;
+        break;
+    case MAP_ROUTE225_SINNOH:
+        movedObjectFlag = FLAG_SN_ITEM_ROUTE_121_REVIVE;
+        break;
+    case MAP_STARK_MOUNTAIN_ROOM2_EAST_SINNOH:
+        movedObjectFlag = FLAG_ITEM_STARKMOUNTAIN_ROOM2_MAX_ELIXIR;
+        break;
+    }
+    if (movedObjectFlag != 0 || map == MAP_ROUTE206_SINNOH)
+    {
+        // Refresh the moved objects when Continue loads a save made before the update.
+        for (u32 i = 0; i < events->objectEventCount && i < OBJECT_EVENT_TEMPLATES_COUNT; i++)
+        {
+            const struct ObjectEventTemplate *rom = &events->objectEvents[i];
+            struct ObjectEventTemplate *saved = &templates[i];
+            u8 objectEventId;
+
+            if (saved->localId != rom->localId || saved->graphicsId != rom->graphicsId
+             || (saved->x == rom->x && saved->y == rom->y && saved->elevation == rom->elevation))
+                continue;
+            if (movedObjectFlag != 0)
+            {
+                if (rom->flagId != movedObjectFlag)
+                    continue;
+            }
+            else if (rom->graphicsId != OBJ_EVENT_GFX_CYCLING_TRIATHLETE_F || rom->y != 49)
+            {
+                continue;
+            }
+
+            if (!TryGetObjectEventIdByLocalIdAndMap(saved->localId, location->mapNum, location->mapGroup, &objectEventId))
+                gObjectEvents[objectEventId].active = FALSE;
+            CopyMapObjectTemplate(saved, rom);
+            return TRUE;
+        }
+        return FALSE;
     }
 
     if (VarGet(VAR_SE_MAPVIEW_VERSION) >= 6)

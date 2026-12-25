@@ -424,7 +424,7 @@ static void Side_Plates(struct JournalBuilder *b)
     if (FlagGet(FLAG_SE_PLATES_REWARD))
     {
         e->progress = 17;
-        SET(e, "SINNOH · SALA DEL ORIGEN", "Las Tablas respondieron en la Sala\ndel Origen. Cuéntaselo a Cintia en\nPueblo Caelestis.");
+        SET(e, "SINNOH · SALA DEL ORIGEN", "Haz que Giratina lleve la Gran\nGriseosfera y verás su Forma Origen.\nCuéntale a Cintia lo de la sala.");
         e->status = JOURNAL_STATUS_DONE;
         return;
     }
@@ -708,12 +708,12 @@ static void LegendCounter(struct JournalBuilder *b, const u8 *title, const u8 *p
     e->progress = caught;
     if (caught >= total)
     {
-        e->text = COMPOUND_STRING("Tienes en la Pokédex a todos los\nlegendarios que has visto en esta\nregión.");
+        e->text = COMPOUND_STRING("Has atrapado a todos los Pokémon de\nla lista del Diario de esta región.");
         e->status = JOURNAL_STATUS_DONE;
     }
     else
     {
-        e->text = COMPOUND_STRING("Pokémon legendarios y singulares te\nesperan en rincones de esta región.\nLa Pokédex cuenta los atrapados.");
+        e->text = COMPOUND_STRING("El Diario tiene una lista por región.\nCuenta los atrapados según tu\nPokédex, sin importar dónde los\natrapaste.");
     }
 }
 

@@ -121,7 +121,7 @@ BlackthornGym_Text_CooltrainermCodyAfterBattleText::
     .string "MAESTRO lo permite.$"
 
 BlackthornGym_Text_CooltrainermCodyBeatenText::
-    .string "¡Porras! ¡Si tuviera un Dragonite…!$"
+    .string "¡Ni con dos Dragonite he podido!$"
 
 BlackthornGym_Text_CooltrainermCodySeenText::
     .string "¡Acaban de darme permiso para usar\n"

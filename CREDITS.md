@@ -172,6 +172,12 @@ Gracias a todas estas personas maravillosas ([significado de los emojis, en ingl
 - Sprites de Sachiko (Janine) aportados por LiderMorti00 (convertidos con `tools/sfr/convert_rmxp_npc.py`)
 - Sprites de mapa de Sachiko (Janine) y Karen convertidos con `tools/sfr/convert_rmxp_npc.py`
 
+### Super Emerald: sprites de Entrenadores del Asset Repo de Team Aqua's Hideout
+- Sprites frontales de Oro y Maya, de hyo ([Asset Repo de Team Aqua's Hideout](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/tree/main/Trainer%20Front%20Sprites/hyo))
+- Sprites frontales de Atlas, Atenea, Petrel y Protón, de Black Fragrant, sacados de [Pokémon FireGold](https://www.pokecommunity.com/threads/pok%C3%A9mon-fire-gold-1-4.473130/) ([Asset Repo de Team Aqua's Hideout](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/tree/main/Trainer%20Front%20Sprites/Black%20Fragrant))
+- Sprites frontales de Corelia y Rika, de Kasen ([Asset Repo de Team Aqua's Hideout](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/tree/main/Trainer%20Front%20Sprites/Kasen))
+- Sprite frontal de la Bruja redibujado por mudskip a partir del original de KinectedWires ([Asset Repo de Team Aqua's Hideout](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo/tree/main/Trainer%20Front%20Sprites/mudskip/Redraws))
+
 ### Super Emerald: datos del juego
 - Entrenadores de ROZA y HGSS y Pokémon salvajes de ROZA: [páginas de Pokémon de Altissimo1](https://github.com/Altissimo1/altissimo1.github.io)
 - Pokémon salvajes de HGSS y equipos de la Liga de Kanto: [pret/pokeheartgold](https://github.com/pret/pokeheartgold)

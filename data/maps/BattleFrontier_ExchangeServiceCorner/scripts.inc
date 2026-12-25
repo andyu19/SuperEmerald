@@ -275,7 +275,13 @@ BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem::
 	case 6, BattleFrontier_ExchangeServiceCorner_EventScript_KingsRock
 	case 7, BattleFrontier_ExchangeServiceCorner_EventScript_FocusBand
 	case 8, BattleFrontier_ExchangeServiceCorner_EventScript_ScopeLens
-	case 9, BattleFrontier_ExchangeServiceCorner_EventScript_ClerkGoodbye
+	case 9, BattleFrontier_ExchangeServiceCorner_EventScript_FlameOrb
+	case 10, BattleFrontier_ExchangeServiceCorner_EventScript_ToxicOrb
+	case 11, BattleFrontier_ExchangeServiceCorner_EventScript_LifeOrb
+	case 12, BattleFrontier_ExchangeServiceCorner_EventScript_WideLens
+	case 13, BattleFrontier_ExchangeServiceCorner_EventScript_RockyHelmet
+	case 14, BattleFrontier_ExchangeServiceCorner_EventScript_FocusSash
+	case 15, BattleFrontier_ExchangeServiceCorner_EventScript_ClerkGoodbye
 	case MULTI_B_PRESSED, BattleFrontier_ExchangeServiceCorner_EventScript_ClerkGoodbye
 	end
 
@@ -320,6 +326,30 @@ BattleFrontier_ExchangeServiceCorner_EventScript_FocusBand::
 
 BattleFrontier_ExchangeServiceCorner_EventScript_ScopeLens::
 	setitemandprice ITEM_SCOPE_LENS, 64
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseHoldItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_FlameOrb::
+	setitemandprice ITEM_FLAME_ORB, 48
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseHoldItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_ToxicOrb::
+	setitemandprice ITEM_TOXIC_ORB, 48
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseHoldItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_LifeOrb::
+	setitemandprice ITEM_LIFE_ORB, 64
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseHoldItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_WideLens::
+	setitemandprice ITEM_WIDE_LENS, 48
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseHoldItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_RockyHelmet::
+	setitemandprice ITEM_ROCKY_HELMET, 64
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseHoldItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_FocusSash::
+	setitemandprice ITEM_FOCUS_SASH, 48
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseHoldItem
 
 BattleFrontier_ExchangeServiceCorner_EventScript_Man::
@@ -514,3 +544,26 @@ BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc::
 BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc::
 	.string "Objeto para llevar que aumenta el\n"
 	.string "índice de golpes críticos.$"
+
+BattleFrontier_ExchangeServiceCorner_Text_FlameOrbDesc::
+	.string "Quema a quien la lleva al final del turno.$"
+
+BattleFrontier_ExchangeServiceCorner_Text_ToxicOrbDesc::
+	.string "Envenena gravemente a quien la lleva\n"
+	.string "al final del turno.$"
+
+BattleFrontier_ExchangeServiceCorner_Text_LifeOrbDesc::
+	.string "Aumenta el daño que causa quien la\n"
+	.string "lleva, pero le cuesta PS.$"
+
+BattleFrontier_ExchangeServiceCorner_Text_WideLensDesc::
+	.string "Aumenta un poco la precisión de\n"
+	.string "los movimientos.$"
+
+BattleFrontier_ExchangeServiceCorner_Text_RockyHelmetDesc::
+	.string "Daña a los rivales que hacen contacto\n"
+	.string "con quien lo lleva.$"
+
+BattleFrontier_ExchangeServiceCorner_Text_FocusSashDesc::
+	.string "Con todos los PS, permite aguantar\n"
+	.string "un golpe letal con 1 PS.$"

@@ -59,7 +59,7 @@ Route30_EventScript_RematchJoey::
 
 Route30_Text_JoeyPostRematch::
 	.string "Estoy mirando los movimientos de mi\n"
-	.string "Rattata y pensando estrategias.\p"
+	.string "Raticate y pensando estrategias.\p"
 	.string "Cuando se me ocurra una buena,\n"
 	.string "¡luchemos!$"
 
@@ -81,7 +81,7 @@ Route30_EventScript_RegisterJoey::
 
 Route30_Text_JoeyRegister::
 	.string "¡Se te da bastante bien!\p"
-	.string "Mi Rattata tiene tantas ganas\n"
+	.string "Mi Raticate tiene tantas ganas\n"
 	.string "como siempre.\p"
 	.string "Es el único que tengo.\n"
 	.string "¡Con él seré un gran Entrenador!\p"

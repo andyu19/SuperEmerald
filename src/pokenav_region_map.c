@@ -4,6 +4,11 @@
 #include "decompress.h"
 #include "landmark.h"
 #include "event_data.h"
+#include "gpu_regs.h"
+#include "graphics.h"
+#include "international_string_util.h"
+#include "party_menu.h"
+#include "strings.h"
 #include "item.h"
 #include "constants/items.h"
 #include "field_effect.h"
@@ -358,23 +363,27 @@ static void LoadWorldMapPalettes(u32 sel)
 }
 
 // Gently pulse the selected region so it stands out, even the small Sevii groups
-static void Task_WorldMapPulse(u8 taskId)
+static void PulseWorldMap(u32 sel, s16 *timer)
 {
-    struct Pokenav_RegionMapMenu *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP_STATE);
-    s16 *data = gTasks[taskId].data;
     u32 i, coeff;
 
     if (gPaletteFade.active)
         return;
-    data[0] = (data[0] + 1) & 63;
-    coeff = data[0] < 32 ? data[0] / 6 : (63 - data[0]) / 6;
+    *timer = (*timer + 1) & 63;
+    coeff = *timer < 32 ? *timer / 6 : (63 - *timer) / 6;
     for (i = 0; i < WORLD_MAP_NUM_PALS; i++)
     {
         // Only the group A opens pulses (and the Sevii name with it)
         u32 owner = sWorldMapPalettes[i].owner;
-        if (owner == menu->worldSel || (owner == WORLD_SEVII_ALL && IsSeviiWorldOwner(menu->worldSel)))
+        if (owner == sel || (owner == WORLD_SEVII_ALL && IsSeviiWorldOwner(sel)))
             BlendPalette(BG_PLTT_ID(WORLD_MAP_FIRST_PAL + i) + 3, 10, coeff, RGB_WHITE);
     }
+}
+
+static void Task_WorldMapPulse(u8 taskId)
+{
+    struct Pokenav_RegionMapMenu *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP_STATE);
+    PulseWorldMap(menu->worldSel, &gTasks[taskId].data[0]);
 }
 
 static void StopWorldMapPulse(void)
@@ -493,12 +502,10 @@ static u32 GetExitRegionMapMenuId(struct Pokenav_RegionMapMenu *state)
     return POKENAV_MAIN_MENU_CURSOR_ON_MAP;
 }
 
-// Flying from the PokeNav only works on the map of the region the player is in.
-// Other regions are reached by ship.
+// Se puede volar a cualquier ciudad visitada, esté en la región que esté.
 static bool32 CanFlyFromPokenavMap(struct RegionMap *regionMap)
 {
     return regionMap->mapSecType == MAPSECTYPE_CITY_CANFLY
-        && !IsRegionMapShowingOtherRegion()
         && FlagGet(OW_FLAG_POKE_RIDER)
         && Overworld_MapTypeAllowsTeleportAndFly(gMapHeader.mapType) == TRUE;
 }
@@ -1501,4 +1508,206 @@ static void DrawSeCard(struct Pokenav_RegionMapGfx *state, struct RegionMap *reg
     }
     CopyWindowToVram(state->infoWindowId, COPYWIN_FULL);
     SetCityZoomTextInvisibility(TRUE);
+}
+
+// ---------------------------------------------------------------------------
+// Vuelo entre regiones: el mismo mapamundi, fuera del PokéNav, para elegir a qué
+// región se vuela. Solo se puede entrar en las que tienen alguna ciudad visitada.
+// Lo abre CB2_OpenFlyMap (region_map.c) cuando hay más de una región disponible.
+
+extern bool8 gSeFlyMapFromField;
+
+static EWRAM_DATA u8 sFlyWorldSel = 0;
+static EWRAM_DATA s16 sFlyWorldPulse = 0;
+
+static const struct BgTemplate sFlyWorldBgTemplates[] =
+{
+    {
+        .bg = 0,
+        .charBaseIndex = 0,
+        .mapBaseIndex = 31,
+        .screenSize = 0,
+        .paletteMode = 0,
+        .priority = 0,
+        .baseTile = 0
+    },
+    {
+        .bg = 2,
+        .charBaseIndex = 2,
+        .mapBaseIndex = 30,
+        .screenSize = 0,
+        .paletteMode = 0,
+        .priority = 2,
+        .baseTile = 0
+    },
+};
+
+static const struct WindowTemplate sFlyWorldWindowTemplates[] =
+{
+    {
+        .bg = 0,
+        .tilemapLeft = 0,
+        .tilemapTop = 18,
+        .width = 30,
+        .height = 2,
+        .paletteNum = 15,
+        .baseBlock = 1
+    },
+    DUMMY_WIN_TEMPLATE
+};
+
+static const u8 *const sFlyWorldNames[WORLD_COUNT] =
+{
+    [WORLD_HOENN]    = COMPOUND_STRING("Hoenn"),
+    [WORLD_JOHTO]    = COMPOUND_STRING("Johto"),
+    [WORLD_KANTO]    = COMPOUND_STRING("Kanto"),
+    [WORLD_SINNOH]   = COMPOUND_STRING("Sinnoh"),
+    [WORLD_SEVII123] = COMPOUND_STRING("Islas Sete 1-3"),
+    [WORLD_SEVII45]  = COMPOUND_STRING("Islas Sete 4-5"),
+    [WORLD_SEVII67]  = COMPOUND_STRING("Islas Sete 6-7"),
+};
+
+static void CB2_FlyWorldMap(void);
+
+void OpenFlyWorldMap(enum RegionMapType type)
+{
+    sFlyWorldSel = GetWorldTargetForRegionMap(type);
+    sFlyWorldPulse = 0;
+    SetMainCallback2(CB2_FlyWorldMap);
+}
+
+static void PrintFlyWorldRegion(void)
+{
+    const u8 *name = sFlyWorldNames[sFlyWorldSel];
+    const u8 *prompt = IsFlyRegionAvailable(sWorldTargetRegionMap[sFlyWorldSel]) ? gText_FlyToWhere : COMPOUND_STRING("Sin visitar");
+
+    FillWindowPixelBuffer(0, PIXEL_FILL(1));
+    AddTextPrinterParameterized(0, FONT_NORMAL, prompt, 6, 1, TEXT_SKIP_DRAW, NULL);
+    AddTextPrinterParameterized(0, FONT_NORMAL, name, GetStringRightAlignXOffset(FONT_NORMAL, name, 234), 1, TEXT_SKIP_DRAW, NULL);
+    CopyWindowToVram(0, COPYWIN_GFX);
+}
+
+static void HandleFlyWorldInput(void)
+{
+    u32 dir, next;
+
+    if (JOY_NEW(A_BUTTON))
+    {
+        if (!IsFlyRegionAvailable(sWorldTargetRegionMap[sFlyWorldSel]))
+        {
+            PlaySE(SE_FAILURE);
+            return;
+        }
+        PlaySE(SE_SELECT);
+        BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
+        gMain.state = 7;
+        return;
+    }
+    if (JOY_NEW(B_BUTTON))
+    {
+        PlaySE(SE_SELECT);
+        BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
+        gMain.state = 8;
+        return;
+    }
+
+    if (JOY_NEW(DPAD_UP))
+        dir = 0;
+    else if (JOY_NEW(DPAD_DOWN))
+        dir = 1;
+    else if (JOY_NEW(DPAD_LEFT))
+        dir = 2;
+    else if (JOY_NEW(DPAD_RIGHT))
+        dir = 3;
+    else
+        return;
+
+    next = sWorldTargetNeighbors[sFlyWorldSel][dir];
+    if (next == NO_TARGET)
+        return;
+    sFlyWorldSel = next;
+    PlaySE(SE_DEX_SCROLL);
+    LoadWorldMapPalettes(sFlyWorldSel);
+    PrintFlyWorldRegion();
+}
+
+static void CB2_FlyWorldMap(void)
+{
+    switch (gMain.state)
+    {
+    case 0:
+        SetVBlankCallback(NULL);
+        SetGpuReg(REG_OFFSET_DISPCNT, 0);
+        SetGpuReg(REG_OFFSET_BLDCNT, 0);
+        ResetPaletteFade();
+        ResetSpriteData();
+        FreeAllSpritePalettes();
+        ResetBgsAndClearDma3BusyFlags(0);
+        InitBgsFromTemplates(0, sFlyWorldBgTemplates, ARRAY_COUNT(sFlyWorldBgTemplates));
+        ChangeBgX(0, 0, BG_COORD_SET);
+        ChangeBgY(0, 0, BG_COORD_SET);
+        ChangeBgX(2, 0, BG_COORD_SET);
+        ChangeBgY(2, 0, BG_COORD_SET);
+        InitWindows(sFlyWorldWindowTemplates);
+        DeactivateAllTextPrinters();
+        ClearScheduledBgCopiesToVram();
+        ResetTempTileDataBuffers();
+        DecompressAndCopyTileDataToVram(2, sWorldMap_Gfx, 0, 0, 0);
+        gMain.state++;
+        break;
+    case 1:
+        if (FreeTempTileDataBuffersIfPossible())
+            break;
+        DecompressAndCopyTileDataToVram(2, sWorldMap_Tilemap, 0, 0, 1);
+        gMain.state++;
+        break;
+    case 2:
+        if (FreeTempTileDataBuffersIfPossible())
+            break;
+        LoadWorldMapPalettes(sFlyWorldSel);
+        LoadPalette(gStandardMenuPalette, BG_PLTT_ID(15), PLTT_SIZE_4BPP);
+        PutWindowTilemap(0);
+        PrintFlyWorldRegion();
+        CopyBgTilemapBufferToVram(0);
+        gMain.state++;
+        break;
+    case 3:
+        if (IsDma3ManagerBusyWithBgCopy())
+            break;
+        BlendPalettes(PALETTES_ALL, 16, RGB_BLACK);
+        BeginNormalPaletteFade(PALETTES_ALL, 0, 16, 0, RGB_BLACK);
+        SetVBlankCallback(VBlankCB_WorldMap);
+        gMain.state++;
+        break;
+    case 4:
+        ShowBg(0);
+        ShowBg(2);
+        gMain.state++;
+        break;
+    case 5:
+        if (!UpdatePaletteFade())
+            gMain.state++;
+        break;
+    case 6:
+        PulseWorldMap(sFlyWorldSel, &sFlyWorldPulse);
+        HandleFlyWorldInput();
+        break;
+    case 7: // región elegida
+    case 8: // salir sin volar
+        if (UpdatePaletteFade())
+            break;
+        FreeAllWindowBuffers();
+        if (gMain.state == 7)
+        {
+            OpenFlyMapForRegion(sWorldTargetRegionMap[sFlyWorldSel]);
+            break;
+        }
+        ClearRegionMapViewType();
+        if (gSeFlyMapFromField)
+            SetMainCallback2(CB2_ReturnToField);
+        else
+            SetMainCallback2(CB2_ReturnToPartyMenuFromFlyMap);
+        gSeFlyMapFromField = FALSE;
+        break;
+    }
 }

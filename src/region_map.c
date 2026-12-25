@@ -82,6 +82,10 @@ static EWRAM_DATA struct {
     bool8 choseFlyLocation;
 } *sFlyMap = NULL;
 
+// Vuelo entre regiones: región cuyo mapa hay que abrir (REGION_MAP_* + 1).
+// 0 = sin elegir: primero sale el mapamundi si hay más de una región disponible.
+static EWRAM_DATA u8 sFlyMapNextRegion = 0;
+
 static bool32 sDrawFlyDestTextWindow;
 
 static u8 ProcessRegionMapInput_Full(void);
@@ -120,6 +124,8 @@ static void SpriteCB_FlyDestIconLocked(struct Sprite *sprite);
 static void CB_FadeInFlyMap(void);
 static void CB_HandleFlyMapInput(void);
 static void CB_ExitFlyMap(void);
+static bool32 HasSeveralFlyRegions(void);
+static void CB_BackToFlyWorldMap(void);
 extern bool8 gSeFlyMapFromField;
 
 static const u16 sRegionMapCursorPal[] = INCGFX_U16("graphics/pokenav/region_map/cursor.pal", ".gbapal");
@@ -364,6 +370,7 @@ const struct RegionMapInfo gRegionMapInfos[] =
         .dexMapTilemap = sPokedexAreaMapSinnoh_Tilemap,
         .dexMapPaletteSize = sizeof(sPokedexAreaMapSinnoh_Pal),
         .regionMapPalette = sRegionMapSinnoh_Pal,
+        .regionMapPaletteSize = sizeof(sRegionMapSinnoh_Pal),
         .regionMapGfx = sRegionMapSinnoh_Gfx,
         .regionMapTilemap = sRegionMapSinnoh_Tilemap,
     },
@@ -374,6 +381,7 @@ const struct RegionMapInfo gRegionMapInfos[] =
         .dexMapTilemap = sPokedexAreaMapJohto_Tilemap,
         .dexMapPaletteSize = sizeof(sPokedexAreaMapJohto_Pal),
         .regionMapPalette = sRegionMapJohtoKanto_Pal,
+        .regionMapPaletteSize = sizeof(sRegionMapJohtoKanto_Pal),
         .regionMapGfx = sRegionMapJohtoKanto_Gfx,
         .regionMapTilemap = sRegionMapJohtoKanto_Tilemap,
     },
@@ -384,6 +392,7 @@ const struct RegionMapInfo gRegionMapInfos[] =
         .dexMapTilemap = sPokedexAreaMap_Tilemap,
         .dexMapPaletteSize = sizeof(sPokedexAreaMap_Pal),
         .regionMapPalette = sRegionMapBg_Pal,
+        .regionMapPaletteSize = sizeof(sRegionMapBg_Pal),
         .regionMapGfx = sRegionMapBg_GfxLZ,
         .regionMapTilemap = sRegionMapBg_TilemapLZ,
     },
@@ -394,6 +403,7 @@ const struct RegionMapInfo gRegionMapInfos[] =
         .dexMapTilemap = sPokedexAreaMapKanto_Tilemap,
         .dexMapPaletteSize = sizeof(sPokedexAreaMapKanto_Pal),
         .regionMapPalette = sRegionMapJohtoKanto_Pal,
+        .regionMapPaletteSize = sizeof(sRegionMapJohtoKanto_Pal),
         .regionMapGfx = sRegionMapJohtoKanto_Gfx,
         .regionMapTilemap = sRegionMapJohtoKanto_Tilemap,
     },
@@ -404,6 +414,7 @@ const struct RegionMapInfo gRegionMapInfos[] =
         .dexMapTilemap = sPokedexAreaMapSevii123_Tilemap,
         .dexMapPaletteSize = sizeof(sPokedexAreaMapSevii123_Pal),
         .regionMapPalette = sRegionMapSevii123_Pal,
+        .regionMapPaletteSize = sizeof(sRegionMapSevii123_Pal),
         .regionMapGfx = sRegionMapSevii123_Gfx,
         .regionMapTilemap = sRegionMapSevii123_Tilemap,
     },
@@ -414,6 +425,7 @@ const struct RegionMapInfo gRegionMapInfos[] =
         .dexMapTilemap = sPokedexAreaMapSevii45_Tilemap,
         .dexMapPaletteSize = sizeof(sPokedexAreaMapSevii45_Pal),
         .regionMapPalette = sRegionMapSevii45_Pal,
+        .regionMapPaletteSize = sizeof(sRegionMapSevii45_Pal),
         .regionMapGfx = sRegionMapSevii45_Gfx,
         .regionMapTilemap = sRegionMapSevii45_Tilemap,
     },
@@ -424,6 +436,7 @@ const struct RegionMapInfo gRegionMapInfos[] =
         .dexMapTilemap = sPokedexAreaMapSevii67_Tilemap,
         .dexMapPaletteSize = sizeof(sPokedexAreaMapSevii67_Pal),
         .regionMapPalette = sRegionMapSevii67_Pal,
+        .regionMapPaletteSize = sizeof(sRegionMapSevii67_Pal),
         .regionMapGfx = sRegionMapSevii67_Gfx,
         .regionMapTilemap = sRegionMapSevii67_Tilemap,
     },
@@ -443,6 +456,7 @@ static const u8 sMapHealLocations[][3] =
     [MAPSEC_PASTORIA_CITY] = {MAP_GROUP(MAP_PASTORIA_CITY_SINNOH), MAP_NUM(MAP_PASTORIA_CITY_SINNOH), HEAL_LOCATION_PASTORIA_CITY_SINNOH},
     [MAPSEC_CELESTIC_TOWN] = {MAP_GROUP(MAP_CELESTIC_TOWN_SINNOH), MAP_NUM(MAP_CELESTIC_TOWN_SINNOH), HEAL_LOCATION_CELESTIC_TOWN_SINNOH},
     [MAPSEC_CANALAVE_CITY] = {MAP_GROUP(MAP_CANALAVE_CITY_SINNOH), MAP_NUM(MAP_CANALAVE_CITY_SINNOH), HEAL_LOCATION_CANALAVE_CITY_SINNOH},
+    [MAPSEC_IRON_ISLAND] = {MAP_GROUP(MAP_IRON_ISLAND_SINNOH), MAP_NUM(MAP_IRON_ISLAND_SINNOH), HEAL_LOCATION_IRON_ISLAND_SINNOH},
     [MAPSEC_SNOWPOINT_CITY] = {MAP_GROUP(MAP_SNOWPOINT_CITY_SINNOH), MAP_NUM(MAP_SNOWPOINT_CITY_SINNOH), HEAL_LOCATION_SNOWPOINT_CITY_SINNOH},
     [MAPSEC_SUNYSHORE_CITY] = {MAP_GROUP(MAP_SUNYSHORE_CITY_SINNOH), MAP_NUM(MAP_SUNYSHORE_CITY_SINNOH), HEAL_LOCATION_SUNYSHORE_CITY_SINNOH},
     [MAPSEC_POKEMON_LEAGUE_SINNOH] = {MAP_GROUP(MAP_POKMON_LEAGUE_SINNOH), MAP_NUM(MAP_POKMON_LEAGUE_SINNOH), HEAL_LOCATION_POKEMON_LEAGUE_NORTH_SINNOH},
@@ -1249,8 +1263,9 @@ bool8 LoadRegionMapGfx(void)
         regionMapType = GetDisplayedRegionMapType();
         if (sRegionMap->bgManaged)
         {
-            if (!FreeTempTileDataBuffersIfPossible())
-                DecompressAndCopyTileDataToVram(sRegionMap->bgNum, gRegionMapInfos[regionMapType].regionMapTilemap, 0, 0, 1);
+            if (FreeTempTileDataBuffersIfPossible())
+                return TRUE;
+            DecompressAndCopyTileDataToVram(sRegionMap->bgNum, gRegionMapInfos[regionMapType].regionMapTilemap, 0, 0, 1);
         }
         else
         {
@@ -1258,10 +1273,16 @@ bool8 LoadRegionMapGfx(void)
         }
         break;
     case 2:
+    {
+        if (sRegionMap->bgManaged && FreeTempTileDataBuffersIfPossible())
+            return TRUE;
         regionMapType = GetDisplayedRegionMapType();
-        if (!FreeTempTileDataBuffersIfPossible())
-            LoadPalette(gRegionMapInfos[regionMapType].regionMapPalette, BG_PLTT_ID(7), 3 * PLTT_SIZE_4BPP);
+        const struct RegionMapInfo *map = &gRegionMapInfos[regionMapType];
+        LoadPalette(map->regionMapPalette, BG_PLTT_ID(7), map->regionMapPaletteSize);
+        if (map->regionMapPaletteSize < 3 * PLTT_SIZE_4BPP)
+            FillPalette(0, BG_PLTT_ID(7) + map->regionMapPaletteSize / sizeof(u16), 3 * PLTT_SIZE_4BPP - map->regionMapPaletteSize);
         break;
+    }
     case 3:
         DecompressDataWithHeaderWram(sRegionMapCursorSmallGfxLZ, sRegionMap->cursorSmallImage);
         break;
@@ -1964,15 +1985,10 @@ static void RegionMap_InitializeStateBasedOnSSTidalLocation(void)
 
 static u8 GetMapsecType_Internal(mapsec_u16_t mapSecId);
 
-// Super Emerald: on the joint Johto + Kanto map, the other region's towns are shown but
-// can't be flown to (travel between regions is by ship)
+// Se puede volar a cualquier ciudad visitada, también a las de otra región
 static u8 GetMapsecType(mapsec_u16_t mapSecId)
 {
-    u8 type = GetMapsecType_Internal(mapSecId);
-    if (type == MAPSECTYPE_CITY_CANFLY && IsRegionMapJoint()
-     && GetRegionForSectionId(mapSecId) != GetRegionForSectionId(gMapHeader.regionMapSectionId))
-        return MAPSECTYPE_CITY_CANTFLY;
-    return type;
+    return GetMapsecType_Internal(mapSecId);
 }
 
 static u8 GetMapsecType_Internal(mapsec_u16_t mapSecId)
@@ -2506,6 +2522,11 @@ void CB2_OpenFlyMap(void)
     switch (gMain.state)
     {
     case 0:
+        if (sFlyMapNextRegion == 0 && HasSeveralFlyRegions())
+        {
+            OpenFlyWorldMap(GetPlayerRegionMapType());
+            return;
+        }
         SetVBlankCallback(NULL);
         SetGpuReg(REG_OFFSET_DISPCNT, 0);
         SetGpuReg(REG_OFFSET_BG0HOFS, 0);
@@ -2546,11 +2567,21 @@ void CB2_OpenFlyMap(void)
         gMain.state++;
         break;
     case 4:
-        InitRegionMap(&sFlyMap->regionMap, FALSE);
+        if (sFlyMapNextRegion != 0)
+        {
+            SetRegionMapViewType(sFlyMapNextRegion - 1);
+            InitRegionMapData(&sFlyMap->regionMap, NULL, FALSE);
+            while (LoadRegionMapGfx());
+        }
+        else
+        {
+            InitRegionMap(&sFlyMap->regionMap, FALSE);
+        }
+        sFlyMapNextRegion = 0;
         CreateRegionMapCursor(TAG_CURSOR, TAG_CURSOR);
         CreateRegionMapPlayerIcon(TAG_PLAYER_ICON, TAG_PLAYER_ICON);
         sFlyMap->secretBaseMapSec = MAPSEC_NONE;
-        if (GetRegionMapType(gMapHeader.regionMapSectionId) == REGION_MAP_HOENN)
+        if (GetDisplayedRegionMapType() == REGION_MAP_HOENN)
             sFlyMap->secretBaseMapSec = GetSecretBaseFlyDestination(&sFlyMap->secretBaseDestination);
         StringFill(sFlyMap->nameBuffer, CHAR_SPACE, MAP_NAME_LENGTH);
         sDrawFlyDestTextWindow = TRUE;
@@ -2730,6 +2761,7 @@ static const struct FlyLocation sFlyLocations[] =
     { .regionMapType = REGION_MAP_SINNOH, .mapsec = MAPSEC_PASTORIA_CITY, .flag = FLAG_SE_VISITED_PASTORIA_CITY_SINNOH },
     { .regionMapType = REGION_MAP_SINNOH, .mapsec = MAPSEC_CELESTIC_TOWN, .flag = FLAG_SE_VISITED_CELESTIC_TOWN_SINNOH },
     { .regionMapType = REGION_MAP_SINNOH, .mapsec = MAPSEC_CANALAVE_CITY, .flag = FLAG_SE_VISITED_CANALAVE_CITY_SINNOH },
+    { .regionMapType = REGION_MAP_SINNOH, .mapsec = MAPSEC_IRON_ISLAND, .flag = FLAG_SE_VISITED_IRON_ISLAND_SINNOH },
     { .regionMapType = REGION_MAP_SINNOH, .mapsec = MAPSEC_SNOWPOINT_CITY, .flag = FLAG_SE_VISITED_SNOWPOINT_CITY_SINNOH },
     { .regionMapType = REGION_MAP_SINNOH, .mapsec = MAPSEC_SUNYSHORE_CITY, .flag = FLAG_SE_VISITED_SUNYSHORE_CITY_SINNOH },
     { .regionMapType = REGION_MAP_SINNOH, .mapsec = MAPSEC_POKEMON_LEAGUE_SINNOH, .flag = FLAG_SE_VISITED_POKEMON_LEAGUE_SINNOH },
@@ -2939,7 +2971,7 @@ static const struct FlyLocation sFlyLocations[] =
 
 static void CreateFlyDestIcons(void)
 {
-    enum RegionMapType regionMapType = GetRegionMapType(gMapHeader.regionMapSectionId);
+    enum RegionMapType regionMapType = GetDisplayedRegionMapType();
     u32 i;
     s16 x;
     s16 y;
@@ -2950,8 +2982,7 @@ static void CreateFlyDestIcons(void)
 
     for (i = 0; i < ARRAY_COUNT(sFlyLocations); i++)
     {
-        // Super Emerald: the joint Johto + Kanto map shows both regions' destinations,
-        // but you can only fly within the region you are in
+        // Super Emerald: the joint Johto + Kanto map shows both regions' destinations
         if (sFlyLocations[i].regionMapType != regionMapType
          && (!IsRegionMapJoint() || !IsJointRegionMapType(sFlyLocations[i].regionMapType)))
             continue;
@@ -3014,7 +3045,7 @@ static void CreateRedOutlineFlyDestIcon(mapsec_u16_t mapSecId)
 
 static void TryCreateRedOutlineFlyDestIcons(void)
 {
-    if (GetRegionMapType(gMapHeader.regionMapSectionId) != REGION_MAP_HOENN)
+    if (GetDisplayedRegionMapType() != REGION_MAP_HOENN)
         return;
 
     if (FlagGet(FLAG_LANDMARK_BATTLE_FRONTIER))
@@ -3094,10 +3125,74 @@ static void CB_HandleFlyMapInput(void)
             break;
         case MAP_INPUT_B_BUTTON:
             m4aSongNumStart(SE_SELECT);
+            if (HasSeveralFlyRegions())
+            {
+                SetFlyMapCallback(CB_BackToFlyWorldMap);
+                break;
+            }
             sFlyMap->choseFlyLocation = FALSE;
             SetFlyMapCallback(CB_ExitFlyMap);
             break;
         }
+    }
+}
+
+// ---------------------------------------------------------------------------
+// Vuelo entre regiones: primero se elige la región en el mapamundi (CB2_FlyWorldMap,
+// en pokenav_region_map.c) y luego la ciudad. Cuentan la región del jugador y las que
+// tienen alguna ciudad visitada; si no hay otra, el mapa se abre directamente.
+
+bool32 IsFlyRegionAvailable(enum RegionMapType type)
+{
+    u32 i;
+    if (type == GetPlayerRegionMapType())
+        return TRUE;
+    for (i = 0; i < ARRAY_COUNT(sFlyLocations); i++)
+    {
+        if (sFlyLocations[i].regionMapType == type && FlagGet(sFlyLocations[i].flag))
+            return TRUE;
+    }
+    return FALSE;
+}
+
+static bool32 HasSeveralFlyRegions(void)
+{
+    u32 i;
+    for (i = 0; i < ARRAY_COUNT(sFlyLocations); i++)
+    {
+        if (sFlyLocations[i].regionMapType != GetPlayerRegionMapType() && FlagGet(sFlyLocations[i].flag))
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// La llama el mapamundi con la región elegida
+void OpenFlyMapForRegion(enum RegionMapType type)
+{
+    sFlyMapNextRegion = type + 1;
+    SetMainCallback2(CB2_OpenFlyMap);
+}
+
+static void CB_BackToFlyWorldMap(void)
+{
+    enum RegionMapType type;
+    switch (sFlyMap->state)
+    {
+    case 0:
+        BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
+        sFlyMap->state++;
+        break;
+    case 1:
+        if (!UpdatePaletteFade())
+        {
+            type = GetDisplayedRegionMapType();
+            FreeRegionMapIconResources();
+            ClearRegionMapViewType();
+            TRY_FREE_AND_SET_NULL(sFlyMap);
+            FreeAllWindowBuffers();
+            OpenFlyWorldMap(type);
+        }
+        break;
     }
 }
 
@@ -3136,6 +3231,7 @@ static void CB_ExitFlyMap(void)
                 SetMainCallback2(CB2_ReturnToPartyMenuFromFlyMap);
             }
             gSeFlyMapFromField = FALSE;
+            ClearRegionMapViewType();
             TRY_FREE_AND_SET_NULL(sFlyMap);
             FreeAllWindowBuffers();
         }
@@ -3171,6 +3267,7 @@ void SetFlyDestination(struct RegionMap* regionMap)
         SetWarpDestinationToHealLocation(flyDestination);
     else
         SetWarpDestinationToMapWarp(sMapHealLocations[regionMap->mapSecId][0], sMapHealLocations[regionMap->mapSecId][1], WARP_ID_NONE);
+    ClearRegionMapViewType();
 }
 
 // Super Emerald: Johto towns become Fly destinations the first time the player enters them

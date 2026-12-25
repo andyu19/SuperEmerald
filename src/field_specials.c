@@ -2475,7 +2475,7 @@ void ShowScrollableMultichoice(void)
         break;
     case SCROLL_MULTI_BF_EXCHANGE_CORNER_HOLD_ITEM_VENDOR:
         task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
-        task->tNumItems = 10;
+        task->tNumItems = 16;
         task->tLeft = 14;
         task->tTop = 1;
         task->tWidth = 15;
@@ -2639,6 +2639,12 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         COMPOUND_STRING("ROCA DEL REY{CLEAR_TO 94}64PB"),
         COMPOUND_STRING("BANDA FOCUS{CLEAR_TO 94}64PB"),
         COMPOUND_STRING("PERISCOPIO{CLEAR_TO 94}64PB"),
+        COMPOUND_STRING("LLAMASFERA{CLEAR_TO 94}48PB"),
+        COMPOUND_STRING("TOXISFERA{CLEAR_TO 94}48PB"),
+        COMPOUND_STRING("VIDASFERA{CLEAR_TO 94}64PB"),
+        COMPOUND_STRING("LUPA{CLEAR_TO 94}48PB"),
+        COMPOUND_STRING("CASCO DENTADO{CLEAR_TO 94}64PB"),
+        COMPOUND_STRING("BANDA AGUANTE{CLEAR_TO 94}48PB"),
         gText_Exit
     },
     [SCROLL_MULTI_BERRY_POWDER_VENDOR] =
