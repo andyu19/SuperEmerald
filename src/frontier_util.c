@@ -1,4 +1,5 @@
 #include "global.h"
+#include "nuzlocke.h"
 #include "constants/se_pwt.h"
 #include "se_pwt.h"
 #include "frontier_util.h"
@@ -2141,6 +2142,8 @@ static void CheckPartyIneligibility(void)
             enum Item heldItem = GetMonData(&gParties[B_TRAINER_PLAYER][monId], MON_DATA_HELD_ITEM);
             u8 level = GetMonData(&gParties[B_TRAINER_PLAYER][monId], MON_DATA_LEVEL);
             u16 hp = GetMonData(&gParties[B_TRAINER_PLAYER][monId], MON_DATA_HP);
+            if (Nuzlocke_EstaMuerto(&gParties[B_TRAINER_PLAYER][monId]))
+                species = SPECIES_NONE; // No puede participar
             if (VarGet(VAR_FRONTIER_FACILITY) == FRONTIER_FACILITY_PYRAMID)
             {
                 if (heldItem == ITEM_NONE)

@@ -1,4 +1,5 @@
 #include "global.h"
+#include "nuzlocke.h"
 #include "se_pwt.h"
 #include "malloc.h"
 #include "battle.h"
@@ -5910,7 +5911,7 @@ void ItemUseCB_RareCandy(u8 taskId, TaskFunc task)
     u8 holdEffectParam = GetItemHoldEffectParam(*itemPtr);
 
     sInitialLevel = GetMonData(mon, MON_DATA_LEVEL);
-    if (!(B_RARE_CANDY_CAP && sInitialLevel >= GetCurrentLevelCap()))
+    if (!((B_RARE_CANDY_CAP || Nuzlocke_ReglaActiva(NUZLOCKE_TOPE)) && sInitialLevel >= GetCurrentLevelCap()))
     {
         BufferMonStatsToTaskData(mon, arrayPtr);
         cannotUseEffect = ExecuteTableBasedItemEffect(mon, *itemPtr, (enum PartySlot)gPartyMenu.slotId, 0);
@@ -7401,6 +7402,7 @@ static bool8 GetBattleEntryEligibility(struct Pokemon *mon)
     enum Species species;
 
     if (GetMonData(mon, MON_DATA_IS_EGG)
+        || Nuzlocke_EstaMuerto(mon)
         || GetMonData(mon, MON_DATA_LEVEL) > GetBattleEntryLevelCap()
         || (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_BATTLE_FRONTIER_BATTLE_PYRAMID_LOBBY)
             && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_BATTLE_FRONTIER_BATTLE_PYRAMID_LOBBY)

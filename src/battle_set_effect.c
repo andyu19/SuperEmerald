@@ -1,4 +1,5 @@
 #include "global.h"
+#include "nuzlocke.h"
 #include "assertf.h"
 #include "battle.h"
 #include "battle_set_effect.h"
@@ -4101,7 +4102,8 @@ static void HandleSetEffectInstruct(struct BattleCalcValues *cv, struct SetEffec
 
 static void HandleSetEffectRevivalBlessing(struct BattleCalcValues *cv, struct SetEffect *se)
 {
-    if (GetFirstFaintedPartyIndex(cv->battlerAtk) == PARTY_SIZE)
+    if (GetFirstFaintedPartyIndex(cv->battlerAtk) == PARTY_SIZE
+     || (IsOnPlayerSide(cv->battlerAtk) && Nuzlocke_CombateCuenta()))
     {
         SetEffectFail(BattleScript_ButItFailedRet, cv->isStatusMove);
     }

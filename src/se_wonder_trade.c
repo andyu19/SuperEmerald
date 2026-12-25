@@ -1,4 +1,5 @@
 #include "global.h"
+#include "nuzlocke.h"
 #include "event_data.h"
 #include "item.h"
 #include "pokedex.h"
@@ -239,6 +240,8 @@ u16 SE_WonderTradeCheckMon(void)
 
     if (GetMonData(mon, MON_DATA_IS_EGG))
         return SE_WT_MON_EGG;
+    if (Nuzlocke_EstaMuerto(mon))
+        return SE_WT_MON_DEAD;
     for (i = 0; i < PARTY_SIZE; i++)
     {
         struct Pokemon *other = &gParties[B_TRAINER_PLAYER][i];

@@ -1,4 +1,5 @@
 #include "global.h"
+#include "nuzlocke.h"
 #include "se_bikes.h"
 #include "item_use.h"
 #include "battle.h"
@@ -1137,6 +1138,10 @@ static u32 GetBallThrowableState(void)
         return BALL_THROW_UNABLE_SEMI_INVULNERABLE;
     else if (FlagGet(WE_FLAG_NO_CATCHING) || !IsAllowedToUseBag())
         return BALL_THROW_UNABLE_DISABLED_FLAG;
+    else if (Nuzlocke_EstadoCaptura() == NUZLOCKE_CAPTURA_ZONA_GASTADA)
+        return BALL_THROW_UNABLE_NUZLOCKE_ZONA;
+    else if (Nuzlocke_EstadoCaptura() == NUZLOCKE_CAPTURA_REPETIDO)
+        return BALL_THROW_UNABLE_NUZLOCKE_REPETIDO;
 
     return BALL_THROW_ABLE;
 }
@@ -1149,6 +1154,8 @@ bool32 CanThrowBall(void)
 static const u8 sText_CantThrowPokeBall_TwoMons[] = _("¡No puedes lanzar la Ball!\n¡Hay dos Pokémon ahí fuera!\p");
 static const u8 sText_CantThrowPokeBall_SemiInvulnerable[] = _("¡No puedes lanzar la Ball!\n¡No se ve ningún Pokémon!\p");
 static const u8 sText_CantThrowPokeBall_Disabled[] = _("¡Ahora no se pueden usar\nPOKé BALLS!\p");
+static const u8 sText_CantThrowPokeBall_NuzlockeZona[] = _("¡Ya gastaste la captura\nde esta zona!\p");
+static const u8 sText_CantThrowPokeBall_NuzlockeRepetido[] = _("¡Ya has tenido un Pokémon\nde esta familia!\p");
 
 static void ItemUseInBattle_ShowPartyMenu(u8 taskId)
 {
@@ -1263,6 +1270,14 @@ bool32 CannotUseItemsInBattle(enum Item itemId, struct Pokemon *mon)
             failStr = sText_CantThrowPokeBall_Disabled;
             cannotUse = TRUE;
             break;
+        case BALL_THROW_UNABLE_NUZLOCKE_ZONA:
+            failStr = sText_CantThrowPokeBall_NuzlockeZona;
+            cannotUse = TRUE;
+            break;
+        case BALL_THROW_UNABLE_NUZLOCKE_REPETIDO:
+            failStr = sText_CantThrowPokeBall_NuzlockeRepetido;
+            cannotUse = TRUE;
+            break;
         }
         break;
     case EFFECT_ITEM_INCREASE_ALL_STATS:
@@ -1300,7 +1315,7 @@ bool32 CannotUseItemsInBattle(enum Item itemId, struct Pokemon *mon)
             cannotUse = TRUE;
         break;
     case EFFECT_ITEM_REVIVE:
-        if (hp != 0)
+        if (hp != 0 || Nuzlocke_CombateCuenta())
             cannotUse = TRUE;
         break;
     case EFFECT_ITEM_RESTORE_PP:

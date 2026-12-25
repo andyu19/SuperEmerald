@@ -1,4 +1,5 @@
 #include "global.h"
+#include "nuzlocke.h"
 #include "se_bikes.h"
 #include "bug_contest.h"
 #include "regions.h"
@@ -183,6 +184,9 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
         return TRUE;
 
     if (TryRunOnFrameMapScript() == TRUE)
+        return TRUE;
+
+    if (Nuzlocke_ProbarAviso(input->tookStep) == TRUE)
         return TRUE;
 
     if (input->pressedBButton && TrySetupDiveEmergeScript() == TRUE)

@@ -1,4 +1,5 @@
 #include "global.h"
+#include "nuzlocke.h"
 #include "se_pwt.h"
 #include "malloc.h"
 #include "apprentice.h"
@@ -1474,6 +1475,8 @@ void BoxMonToMon(const struct BoxPokemon *src, struct Pokemon *dest)
     value = GetBoxMonData(&dest->box, MON_DATA_HP_LOST);
     CalculateMonStats(dest);
     value = GetMonData(dest, MON_DATA_MAX_HP) - value;
+    if (Nuzlocke_EstaMuerto(dest))
+        value = 0;
     SetMonData(dest, MON_DATA_HP, &value);
 }
 
@@ -3501,6 +3504,10 @@ bool8 PokemonUseItemEffects(struct Pokemon *mon, enum Item item, enum PartySlot 
     // Determine the EV cap to use
     u32 maxAllowedEVs = !B_EV_ITEMS_CAP ? MAX_TOTAL_EVS : GetCurrentEVCap();
 
+    // Reglas nuzlocke: ningún objeto sirve con los muertos
+    if (Nuzlocke_EstaMuerto(mon))
+        return TRUE;
+
     // Get item hold effect
     heldItem = GetMonData(mon, MON_DATA_HELD_ITEM);
     holdEffect = GetItemHoldEffect(heldItem);
@@ -3551,7 +3558,7 @@ bool8 PokemonUseItemEffects(struct Pokemon *mon, enum Item item, enum PartySlot 
                     enum Species species = GetMonData(mon, MON_DATA_SPECIES);
                     dataUnsigned = sExpCandyExperienceTable[param - 1] + GetMonData(mon, MON_DATA_EXP);
 
-                    if (B_RARE_CANDY_CAP && B_EXP_CAP_TYPE == EXP_CAP_HARD)
+                    if ((B_RARE_CANDY_CAP && B_EXP_CAP_TYPE == EXP_CAP_HARD) || Nuzlocke_ReglaActiva(NUZLOCKE_TOPE))
                     {
                         u32 currentLevelCap = GetCurrentLevelCap();
                         if (dataUnsigned > gExperienceTables[gSpeciesInfo[species].growthRate][currentLevelCap])
@@ -6622,6 +6629,9 @@ void HealPokemon(struct Pokemon *mon)
 {
     u32 data;
 
+    if (Nuzlocke_EstaMuerto(mon))
+        return;
+
     data = GetMonData(mon, MON_DATA_MAX_HP);
     SetMonData(mon, MON_DATA_HP, &data);
 
@@ -6634,6 +6644,9 @@ void HealPokemon(struct Pokemon *mon)
 void HealBoxPokemon(struct BoxPokemon *boxMon)
 {
     u32 data;
+
+    if (Nuzlocke_CajaMuerta(boxMon))
+        return;
 
     data = 0;
     SetBoxMonData(boxMon, MON_DATA_HP_LOST, &data);

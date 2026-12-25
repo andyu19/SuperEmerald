@@ -1,4 +1,5 @@
 #include "global.h"
+#include "nuzlocke.h"
 #include "battle.h"
 #include "event_data.h"
 #include "caps.h"
@@ -21,6 +22,9 @@ u32 GetCurrentLevelCap(void)
     };
 
     u32 i;
+
+    if (Nuzlocke_ReglaActiva(NUZLOCKE_TOPE))
+        return Nuzlocke_TopeDeNivel();
 
     if (B_LEVEL_CAP_TYPE == LEVEL_CAP_FLAG_LIST)
     {

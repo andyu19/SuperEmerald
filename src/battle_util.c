@@ -1,4 +1,5 @@
 #include "global.h"
+#include "nuzlocke.h"
 #include "assertf.h"
 #include "battle.h"
 #include "battle_anim.h"
@@ -11059,6 +11060,9 @@ bool32 IsBattlerInvalidForSpreadMove(enum BattlerId battlerAtk, enum BattlerId b
 
 bool32 IsAllowedToUseBag(void)
 {
+    if (IsTrainerBattle() && Nuzlocke_ReglaActiva(NUZLOCKE_OBJETOS))
+        return FALSE;
+
     switch (VarGet(B_VAR_NO_BAG_USE))
     {
     case NO_BAG_RESTRICTION:

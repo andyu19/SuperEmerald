@@ -674,6 +674,8 @@ struct RankingHall2P
     //u8 padding;
 };
 
+#define NUZLOCKE_ZONAS_BYTES 50 // MAPSEC_TOTAL_COUNT / 8
+
 struct SaveBlock2
 {
     /*0x00*/ u8 playerName[PLAYER_NAME_LENGTH + 1];
@@ -712,7 +714,11 @@ struct SaveBlock2
 #endif //FREE_RECORD_MIXING_HALL_RECORDS
     /*0x624*/ u16 contestLinkResults[CONTEST_CATEGORIES_COUNT][CONTESTANT_COUNT];
     /*0x64C*/ struct BattleFrontier frontier;
-}; // sizeof=0xF2C
+    // Reglas nuzlocke (src/nuzlocke.c). Van al final: en las partidas anteriores se leen como 0.
+    /*0xF2C*/ u8 nuzlockeZonas[NUZLOCKE_ZONAS_BYTES]; // Un bit por MAPSEC: zona con la captura gastada
+    u8 nuzlockeEstado;
+    u8 nuzlockeTopeVisto; // Último tope de nivel anunciado
+}; // sizeof=0xF60
 
 extern struct SaveBlock2 *gSaveBlock2Ptr;
 

@@ -1,4 +1,6 @@
 #include "global.h"
+#include "nuzlocke.h"
+#include "dexnav.h"
 void SE_CountCompletedBattle(void);
 #include "bug_contest.h"
 #include "data.h"
@@ -409,6 +411,7 @@ void BattleSetup_StartBattlePikeWildBattle(void)
 
 static void DoStandardWildBattle(bool32 isDouble)
 {
+    Nuzlocke_AlEmpezarSalvaje();
     LockPlayerFieldControls();
     FreezeObjectEvents();
     StopPlayerAvatar();
@@ -500,6 +503,7 @@ void BattleSetup_StartRoamerBattle(void)
 
 static void DoSafariBattle(void)
 {
+    Nuzlocke_AlEmpezarSalvaje();
     LockPlayerFieldControls();
     FreezeObjectEvents();
     StopPlayerAvatar();
@@ -581,6 +585,8 @@ void StartOldManTutorialBattle(void)
 
 void BattleSetup_StartScriptedWildBattle(void)
 {
+    if (gDexNavSpecies != SPECIES_NONE)
+        Nuzlocke_AlEmpezarSalvaje();
     LockPlayerFieldControls();
     gMain.savedCallback = CB2_EndScriptedWildBattle;
     gBattleTypeFlags = 0;

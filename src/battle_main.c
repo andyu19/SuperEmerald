@@ -1,4 +1,5 @@
 #include "global.h"
+#include "nuzlocke.h"
 #include "regions.h"
 #include "battle.h"
 #include "battle_anim.h"
@@ -2790,6 +2791,8 @@ static void ClearSetBScriptingStruct(void)
 
     gBattleScripting.windowsType = temp;
     gBattleScripting.battleStyle = gSaveBlock2Ptr->optionsBattleStyle;
+    if (Nuzlocke_ReglaActiva(NUZLOCKE_FIJO))
+        gBattleScripting.battleStyle = OPTIONS_BATTLE_STYLE_SET;
     #if TESTING
     gBattleScripting.battleStyle = OPTIONS_BATTLE_STYLE_SET;
     #endif
@@ -4036,9 +4039,12 @@ static void HandleTurnActionSelectionState(void)
                     MarkBattlerForControllerExec(battler);
                     break;
                 case B_ACTION_SAFARI_BALL:
-                    if (IsPlayerPartyAndPokemonStorageFull())
+                    if (Nuzlocke_EstadoCaptura() != NUZLOCKE_CAPTURA_LIBRE || IsPlayerPartyAndPokemonStorageFull())
                     {
-                        gSelectionBattleScripts[battler] = BattleScript_PrintFullBox;
+                        if (Nuzlocke_EstadoCaptura() != NUZLOCKE_CAPTURA_LIBRE)
+                            gSelectionBattleScripts[battler] = BattleScript_PrintNuzlockeNoCatch;
+                        else
+                            gSelectionBattleScripts[battler] = BattleScript_PrintFullBox;
                         gBattleCommunication[battler] = STATE_SELECTION_SCRIPT;
                         gBattleStruct->battlerState[battler].selectionScriptFinished = FALSE;
                         gBattleStruct->stateIdAfterSelScript[battler] = STATE_BEFORE_ACTION_CHOSEN;
@@ -5289,6 +5295,7 @@ static void HandleEndTurn_FinishBattle(void)
 {
     if (gCurrentActionFuncId == B_ACTION_TRY_FINISH || gCurrentActionFuncId == B_ACTION_FINISHED)
     {
+        Nuzlocke_AlTerminarCombate();
         if (!HasAnyBattleFlags(BATTLE_TYPE_LINK
                                   | BATTLE_TYPE_RECORDED_LINK
                                   | BATTLE_TYPE_FIRST_BATTLE
@@ -5493,6 +5500,7 @@ static void ReturnFromBattleToOverworld(void)
     if (HasAnyBattleFlags(BATTLE_TYPE_LINK) && gReceivedRemoteLinkPlayers)
         return;
 
+    Nuzlocke_OlvidarSalvaje();
     gSpecialVar_Result = gBattleOutcome;
     gMain.inBattle = FALSE;
     gMain.callback1 = gPreBattleCallback1;

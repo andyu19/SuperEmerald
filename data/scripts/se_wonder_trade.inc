@@ -56,6 +56,7 @@ SE_EventScript_WonderPokefan::
 	specialvar VAR_RESULT, SE_WonderTradeCheckMon
 	goto_if_eq VAR_RESULT, SE_WT_MON_EGG, SE_EventScript_WonderNoEgg
 	goto_if_eq VAR_RESULT, SE_WT_MON_LAST, SE_EventScript_WonderNoLast
+	goto_if_eq VAR_RESULT, SE_WT_MON_DEAD, Nuzlocke_EventScript_NoCambiarMuerto
 	bufferpartymonnick STR_VAR_1, VAR_0x8004
 	msgbox SE_Text_WonderConfirm, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SE_EventScript_WonderBye

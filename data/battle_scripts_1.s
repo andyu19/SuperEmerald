@@ -1764,6 +1764,10 @@ BattleScript_PrintFullBox::
 	printselectionstring STRINGID_BOXISFULL
 	endselectionscript
 
+BattleScript_PrintNuzlockeNoCatch::
+	printselectionstring STRINGID_NUZLOCKENOCATCH
+	endselectionscript
+
 BattleScript_ActionSwitch::
 	hpthresholds2 BS_ATTACKER
 	printstring STRINGID_RETURNMON
