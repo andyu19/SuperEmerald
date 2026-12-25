@@ -2,7 +2,7 @@
 
 **Este fork contiene Pokémon Super Emerald traducido al español.** Es una traducción no oficial, hecha por aficionados, de [Pokémon Super Emerald](https://github.com/LiderMorti00/SuperEmerald), el juego creado por **LiderMorti00**. Están en español los diálogos, los menús, los combates, la Pokédex, los objetos, los movimientos, las habilidades y el Diario de viaje de todas las regiones.
 
-📖 **[Guía de Super Emerald](https://andyu19.github.io/SuperEmerald/):** dónde está cada Pokémon y cada objeto, incluidas las megapiedras, y cómo conseguir los legendarios. Tiene buscador y se puede usar desde el móvil.
+📖 **[Guía de Super Emerald](https://andyu19.github.io/SuperEmerald/):** dónde está cada Pokémon y cada objeto, incluidas las megapiedras, y cómo conseguir los legendarios. Tiene buscador y se puede usar desde el móvil. También puedes leerla por páginas en la [Wiki de GitHub](https://github.com/andyu19/SuperEmerald/wiki).
 
 Super Emerald es un ROM hack hecho sobre [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion) 1.18.0. Cuenta la historia de Pokémon Esmeralda en Hoenn con los datos de Rubí Omega y Zafiro Alfa. La Liga de Hoenn abre el camino a Johto. Después de la Liga de Johto puedes perseguir al Team Rocket por Kanto y las Islas Sete o aceptar la invitación del Profesor Abedul para viajar a Sinnoh.
 
