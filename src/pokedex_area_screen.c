@@ -397,7 +397,7 @@ static void FindMapsWithMon(enum Species species)
         if (GetRegionMapType(headerSectionId) != sAreaRegion)
             continue;
 
-        if (MapHasSpecies(&gWildMonHeaders[i].encounterTypes[gAreaTimeOfDay], headerSectionId, species))
+        if (MapHasSpecies(gWildMonHeaders[i].encounterTypes, headerSectionId, species))
         {
             switch (gWildMonHeaders[i].mapGroup)
             {
@@ -494,7 +494,13 @@ static mapsec_u16_t GetRegionMapSectionId(u8 mapGroup, u8 mapNum)
     return Overworld_GetMapHeaderByGroupAndId(mapGroup, mapNum)->regionMapSectionId;
 }
 
-static bool8 MapHasSpecies(const struct WildEncounterTypes *info, u32 headerSectionId, enum Species species)
+// Igual que GetTimeOfDayForEncounters: si la franja elegida no tiene lista propia, valen los Pokémon de la franja por defecto
+#define AREA_MONS_INFO(field) \
+    ((encounterTypes[gAreaTimeOfDay].field == NULL && !OW_TIME_OF_DAY_DISABLE_FALLBACK) \
+        ? encounterTypes[OW_TIME_OF_DAY_FALLBACK].field \
+        : encounterTypes[gAreaTimeOfDay].field)
+
+static bool8 MapHasSpecies(const struct WildEncounterTypes *encounterTypes, u32 headerSectionId, enum Species species)
 {
     // If this is a header for Altering Cave, skip it if it's not the current Altering Cave encounter set
     if (headerSectionId == MAPSEC_ALTERING_CAVE)
@@ -504,22 +510,24 @@ static bool8 MapHasSpecies(const struct WildEncounterTypes *info, u32 headerSect
             return FALSE;
     }
 
-    if (MonListHasSpecies(info->landMonsInfo, species, NUM_LAND_MONS_ENCOUNTER_SLOTS))
+    if (MonListHasSpecies(AREA_MONS_INFO(landMonsInfo), species, NUM_LAND_MONS_ENCOUNTER_SLOTS))
         return TRUE;
-    if (MonListHasSpecies(info->waterMonsInfo, species, NUM_WATER_MONS_ENCOUNTER_SLOTS))
+    if (MonListHasSpecies(AREA_MONS_INFO(waterMonsInfo), species, NUM_WATER_MONS_ENCOUNTER_SLOTS))
         return TRUE;
 // When searching the fishing encounters, this incorrectly uses the size of the land encounters.
 // As a result it's reading out of bounds of the fishing encounters tables.
 #ifdef BUGFIX
-    if (MonListHasSpecies(info->fishingMonsInfo, species, NUM_FISHING_MONS_ENCOUNTER_SLOTS))
+    if (MonListHasSpecies(AREA_MONS_INFO(fishingMonsInfo), species, NUM_FISHING_MONS_ENCOUNTER_SLOTS))
 #else
-    if (MonListHasSpecies(info->fishingMonsInfo, species, NUM_LAND_MONS_ENCOUNTER_SLOTS))
+    if (MonListHasSpecies(AREA_MONS_INFO(fishingMonsInfo), species, NUM_LAND_MONS_ENCOUNTER_SLOTS))
 #endif
         return TRUE;
-    if (MonListHasSpecies(info->rockSmashMonsInfo, species, NUM_ROCK_SMASH_MONS_ENCOUNTER_SLOTS))
+    if (MonListHasSpecies(AREA_MONS_INFO(rockSmashMonsInfo), species, NUM_ROCK_SMASH_MONS_ENCOUNTER_SLOTS))
         return TRUE;
     return FALSE;
 }
+
+#undef AREA_MONS_INFO
 
 static bool8 MonListHasSpecies(const struct WildPokemonInfo *info, enum Species species, u16 size)
 {
