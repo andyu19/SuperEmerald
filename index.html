@@ -94,6 +94,69 @@ footer{background:var(--head);color:#dcf3e8;padding-top:24px;padding-bottom:28px
 #vmapa .bot>a{background:var(--em);color:var(--bg)}
 @media(prefers-reduced-motion:reduce){.mapa .on{animation:none}}
 /*fin mapas*/
+/*atlas*/
+main:has(#atlas:not([hidden])){max-width:none;padding-top:12px;padding-bottom:28px}
+#atlas{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:10px 18px}
+#atlas .mig,#atlas .mig nav{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:0 6px;min-height:36px;font-weight:700}
+#atlas .mig a{display:inline-flex;align-items:center;min-height:36px}
+#atlas .mig i{font-style:normal;color:var(--soft)}
+#lienzo{position:relative;height:calc(100dvh - 130px);min-height:440px;overflow:hidden;border-radius:16px;background:#0b1a24;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#lienzo.mueve{cursor:grabbing}
+#mundo{position:absolute;left:0;top:0;transform-origin:0 0}
+#mundo img{position:absolute;display:block;max-width:none;pointer-events:none}
+#mundo.nitido img{image-rendering:pixelated}
+#mundo .pz{position:absolute}
+#mundo .pz.u{outline:calc(2px*var(--k)) dashed #9db8ab}
+#mundo .pz.sel{outline:calc(3px*var(--k)) solid #ffd23f;z-index:1}
+#mundo .rot{position:absolute;transform:translate(-50%,-50%) scale(var(--k));white-space:nowrap;font:700 13px/1.2 "Nunito Sans",system-ui,sans-serif;color:#fff;background:#04120cd9;border-radius:7px;padding:3px 7px;pointer-events:none;z-index:1}
+#mundo .rot.c{background:#ffd23f;color:#2b2200}
+#mundo .pta{position:absolute;transform:translate(-50%,-50%) scale(var(--k));width:26px;height:26px;padding:0;border:2px solid #fff;border-radius:50%;background:#c8102e;color:#fff;font:700 13px/1 "Nunito Sans",system-ui,sans-serif;cursor:pointer;z-index:3}
+#mundo .pta.evento{background:#5b6470}
+#mundo .pta:hover,#mundo .pta.on{background:#ffd23f;color:#2b2200;z-index:5}
+#mundo .pta.aqui{z-index:4;animation:aqui 1s ease-out 5}
+@keyframes aqui{from{box-shadow:0 0 0 0 #ffd23f}to{box-shadow:0 0 0 26px #ffd23f00}}
+#mundo.lejos .pz:not(.sel) .pta,#mundo.lejos .pz:not(.sel) .pun,#mundo:not(.v-p) .pta,#mundo:not(.v-o) .pun.o,#mundo:not(.v-h) .pun.h,#mundo:not(.v-b) .pun.b,#mundo:not(.v-e) .pun.e{display:none}
+.pun{position:absolute;transform:translate(-50%,-50%) scale(var(--k));width:22px;height:22px;padding:0;border:2px solid #fff;border-radius:6px;color:#fff;font:700 12px/1 "Nunito Sans",system-ui,sans-serif;cursor:pointer;z-index:2}
+.o{--cap:#1d63c4}.h{--cap:#7b3fb0}.b{--cap:#2e7a34}.e{--cap:#a8500a}
+.pun,.cap[aria-pressed=true]{background:var(--cap)}
+#mundo .pun:hover,#mundo .pun.on{background:#ffd23f;color:#2b2200;z-index:5}
+#mundo .pun.aqui{z-index:4;animation:aqui 1s ease-out 5}
+#capas{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}
+.p{--cap:#c8102e}
+.cap{min-height:38px;padding:0 12px;border:2px solid var(--line);border-radius:19px;background:none;color:var(--ink);font:700 14px "Nunito Sans",system-ui,sans-serif;cursor:pointer}
+.cap[aria-pressed=true]{border-color:transparent;color:#fff}
+#ficha .gru summary i{font-style:normal;display:inline-grid;place-items:center;width:22px;height:22px;margin-right:8px;border-radius:6px;background:var(--cap);color:#fff;font:700 12px/1 "Nunito Sans",system-ui,sans-serif}
+#ficha .gru ul{list-style:none;margin:0 0 10px;padding:0}
+#ficha .gru li{padding:4px 6px;border-radius:10px}#ficha .gru li.on{background:var(--bg)}
+#ficha .gru li>a:first-child{display:inline-flex;align-items:center;min-height:36px;color:var(--ink);font-weight:700}
+#ficha .gru li small{display:block}#ficha .gru li .fi{margin-left:10px;font-size:14px}
+#lienzo .bt{position:absolute;right:12px;bottom:10px;display:flex;gap:6px;z-index:6}
+#lienzo .bt button{width:44px;height:44px;border:0;border-radius:12px;background:#fff;color:#10231b;font:700 22px/1 "Nunito Sans",system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 8px #0006}
+#globo{position:absolute;z-index:7;max-width:250px;padding:8px 10px;border-radius:12px;background:#fff;color:#10231b;font-size:14px;line-height:1.35;box-shadow:0 6px 24px #0008;pointer-events:none}
+#globo img{display:block;max-width:100%;max-height:130px;margin:6px auto 0;border-radius:6px;image-rendering:pixelated}
+#ficha{background:var(--zone);border-radius:16px;padding:18px;height:calc(100dvh - 130px);min-height:440px;overflow:auto;overscroll-behavior:contain}
+#ficha h2{margin:0 0 4px}#ficha h3{margin:20px 0 6px}
+#ficha .sal,#ficha .lis{list-style:none;margin:0;padding:0}
+#ficha .sal a,#ficha .sal .na{display:grid;grid-template-columns:28px minmax(0,1fr);gap:0 10px;align-items:center;min-height:44px;padding:6px;border-radius:10px;color:var(--ink);text-decoration:none}
+#ficha .sal a:hover,#ficha .sal a.on,#ficha .lis a:hover{background:var(--bg)}
+#ficha .sal .nu{grid-row:span 2;width:26px;height:26px;border-radius:50%;background:#c8102e;color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center}
+#ficha .sal .nu.evento{background:#5b6470}#ficha .sal .nu.sn{background:none;color:var(--em);font-size:18px}
+#ficha small{color:var(--soft);font-size:14px;line-height:1.35}
+#ficha .sal small{grid-column:2}
+#ficha .lis a{display:block;min-height:44px;padding:8px 6px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600}
+#ficha .lis small{display:block;font-weight:400}
+#ficha .pis{display:grid;gap:6px}
+#ficha .pis a{display:grid;grid-template-columns:88px minmax(0,1fr);gap:12px;align-items:center;min-height:56px;padding:5px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:700;border:2px solid transparent}
+#ficha .pis a:hover{background:var(--bg)}#ficha .pis a[aria-current]{border-color:var(--em);background:var(--bg)}
+#ficha .pis img{width:88px;height:48px;object-fit:contain;image-rendering:pixelated;background:#0b1a24;border-radius:6px}
+#ficha input{width:100%;min-height:46px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--bg);color:var(--ink);font:16px "Nunito Sans",system-ui,sans-serif}
+#ficha details{border-top:1px solid var(--line)}#ficha summary{cursor:pointer;font:600 18px/1.2 Fredoka,system-ui,sans-serif;padding:13px 0}
+#ficha .hay{padding-left:20px;margin:6px 0}
+.vatlas{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+@media(max-width:860px){#atlas{display:block}#lienzo{height:56dvh;min-height:320px}#ficha{height:auto;min-height:0;margin-top:12px;overflow:visible}}
+@media(max-width:600px){nav.tabs a{padding:0 2px;font-size:13px}#capas{gap:4px;margin:0 0 10px}.cap{padding:0 7px;font-size:12.5px}}
+@media(prefers-reduced-motion:reduce){#mundo .pta.aqui{animation:none;box-shadow:0 0 0 6px #ffd23f}}
+/*fin atlas*/
 </style>
 </head>
 <body>
@@ -101,12 +164,15 @@ footer{background:var(--head);color:#dcf3e8;padding-top:24px;padding-bottom:28px
 <div><h1>Guía de Super Emerald</h1><p>Dónde está cada Pokémon y cada objeto en las cinco regiones, y cómo conseguirlo. Pulsa un lugar para verlo en el mapa.</p>
 <form class="q" id="buscar" role="search"><input id="q" type="search" autocomplete="off" placeholder="Pokémon, objeto o lugar" aria-label="Buscar Pokémon, objeto o lugar"><button>Buscar</button></form></div></header>
 <nav class="tabs pad" aria-label="Apartados"><div>
-<a href="#pokemon" id="t-pokemon">Pokémon<span></span></a><a href="#objetos" id="t-objetos">Objetos<span></span></a><a href="#lugares" id="t-lugares">Lugares<span></span></a><a href="#legendarios" id="t-legendarios">Legendarios<span></span></a><a href="#guia" id="t-guia">Guía</a></div></nav>
+<a href="#pokemon" id="t-pokemon">Pokémon<span></span></a><a href="#objetos" id="t-objetos">Objetos<span></span></a><a href="#lugares" id="t-lugares">Lugares<span></span></a><a href="#legendarios" id="t-legendarios">Legendarios<span></span></a><a href="#mapas" id="t-mapas">Mapas</a><a href="#guia" id="t-guia">Guía</a></div></nav>
 <main class="pad">
 <div id="busq">
 <div class="fil" id="fil"></div>
 <div class="md" id="md"><div class="lst"><p class="cnt" id="cnt" aria-live="polite"></p><ul class="res" id="res"></ul><button class="more" id="more" type="button">Mostrar más</button></div><article class="det" id="det" tabindex="-1"></article></div>
 </div>
+<div id="atlas" hidden><div class="mig"><nav aria-label="Dónde estás"></nav><div id="capas" role="group" aria-label="Qué se ve en el mapa"></div></div>
+<div id="lienzo"><div id="mundo"></div><div class="bt"><button type="button" data-z="1.6" aria-label="Acercar">+</button><button type="button" data-z="0.625" aria-label="Alejar">−</button><button type="button" data-z="0" aria-label="Ver entero">⤢</button></div><div id="globo" hidden></div></div>
+<aside id="ficha" aria-live="polite"></aside></div>
 <div id="legendarios-v" hidden></div>
 <div id="guia" hidden><nav class="idx" aria-label="Secciones de la guía"></nav>
 <section id="guia-orden"><h2>Hoenn va primero y cada Liga abre la región siguiente</h2>
@@ -322,6 +388,135 @@ for(const t of ts){const h=esc(t.data).replace(re,x=>`<button type="button" clas
 </script>
 <!--fin mapas-->
 <script>
+// Atlas: región entera, edificios por pisos y destino de cada puerta. Lo genera tools/wiki_atlas.py
+{
+const LS={"hoenn-bajo-el-agua":"bajo-el-agua-cueva-marina","hoenn-bajo-el-agua-ruta-124":"bajo-el-agua-ruta-124","hoenn-bajo-el-agua-ruta-126":"bajo-el-agua-ruta-126","hoenn-barco-abandonado-p1":"barco-abandonado-p1","hoenn-barco-abandonado":"barco-abandonado-mas-camarotes-p1","hoenn-barco-abandonado-camarotes-p1":"barco-abandonado-camarotes-p1","hoenn-barco-abandonado-despacho-del-capitan":"barco-abandonado-despacho-del-capitan","hoenn-barco-abandonado-pasillos-ocultos":"barco-abandonado-pasillos-ocultos","hoenn-barco-abandonado-s1":"barco-abandonado-s1","hoenn-barco-abandonado-camarotes-s1":"barco-abandonado-camarotes-s1","hoenn-bosque-petalia":"bosque-petalia","hoenn-calle-victoria-p1":"calle-victoria-p1","hoenn-calle-victoria-s1":"calle-victoria-s1","hoenn-calle-victoria-s2":"calle-victoria-s2","hoenn-camino-escabroso":"camino-escabroso","hoenn-cascada-meteoro-p1-sala-1":"cascada-meteoro-p1-sala-1","hoenn-cascada-meteoro-p1-sala-2":"cascada-meteoro-p1-sala-2","hoenn-cascada-meteoro-sala-de-maximo":"cascada-meteoro-sala-de-maximo","hoenn-cascada-meteoro-s1-sala-1":"cascada-meteoro-s1-sala-1","hoenn-cascada-meteoro-s1-sala-2":"cascada-meteoro-s1-sala-2","hoenn-ciudad-algaria":"ciudad-algaria","hoenn-ciudad-algaria-casa-3":"ciudad-algaria-casa-3","hoenn-ciudad-algaria-casa-de-maximo":"ciudad-algaria-casa-de-maximo","hoenn-ciudad-algaria-centro-espacial-p1":"ciudad-algaria-centro-espacial-p1","hoenn-ciudad-algaria-gimnasio":"ciudad-algaria-gimnasio","hoenn-ciudad-algaria-tienda":"ciudad-algaria-tienda","hoenn-ciudad-arborada":"ciudad-arborada","hoenn-ciudad-arborada-casa-1":"ciudad-arborada-casa-1","hoenn-ciudad-arborada-casa-2":"ciudad-arborada-casa-2","hoenn-ciudad-arborada-casa-4":"ciudad-arborada-casa-4","hoenn-ciudad-arborada-gimnasio":"ciudad-arborada-gimnasio","hoenn-ciudad-arborada-tienda":"ciudad-arborada-tienda","hoenn-ciudad-arrecipolis":"ciudad-arrecipolis","hoenn-ciudad-arrecipolis-casa-1":"ciudad-arrecipolis-casa-1","hoenn-ciudad-arrecipolis-casa-de-los-hermanos":"ciudad-arrecipolis-casa-de-los-hermanos","hoenn-ciudad-arrecipolis-gimnasio-p1":"ciudad-arrecipolis-gimnasio-p1","hoenn-ciudad-arrecipolis-tienda":"ciudad-arrecipolis-tienda","hoenn-ciudad-calagua":"ciudad-calagua","hoenn-ciudad-calagua-casa-2":"ciudad-calagua-casa-2","hoenn-ciudad-calagua-centro-comercial-p4":"ciudad-calagua-centro-comercial-p4","hoenn-ciudad-calagua-centro-comercial-p3":"ciudad-calagua-centro-comercial-p3","hoenn-ciudad-calagua-centro-comercial-p2":"ciudad-calagua-centro-comercial-p2","hoenn-ciudad-calagua-centro-comercial-p1":"ciudad-calagua-centro-comercial-p1","hoenn-ciudad-calagua-sala-de-concursos":"ciudad-calagua-sala-de-concursos-recepcion","hoenn-ciudad-colosalia":"ciudad-colosalia","hoenn-ciudad-colosalia-p1":"ciudad-colosalia-liga-pokemon-p1","hoenn-ciudad-ferrica":"ciudad-ferrica","hoenn-ciudad-ferrica-bloque-2-p2":"ciudad-ferrica-bloque-2-p2","hoenn-ciudad-ferrica-casa-1":"ciudad-ferrica-casa-1","hoenn-ciudad-ferrica-casa-de-corte":"ciudad-ferrica-casa-de-corte","hoenn-ciudad-ferrica-devon-s-a-p3":"ciudad-ferrica-devon-s-a-p3","hoenn-ciudad-ferrica-devon-s-a-p2":"ciudad-ferrica-devon-s-a-p2","hoenn-ciudad-ferrica-escuela":"ciudad-ferrica-escuela-de-entrenadores","hoenn-ciudad-ferrica-gimnasio":"ciudad-ferrica-gimnasio","hoenn-ciudad-ferrica-tienda":"ciudad-ferrica-tienda","hoenn-ciudad-malvalona":"ciudad-malvalona","hoenn-ciudad-malvalona-tienda-de-bicis":"ciudad-malvalona-bicicletas-rydel","hoenn-ciudad-malvalona-casa-1":"ciudad-malvalona-casa-1","hoenn-ciudad-malvalona-casa-2":"ciudad-malvalona-casa-2","hoenn-ciudad-malvalona-casino":"ciudad-malvalona-casino","hoenn-ciudad-malvalona-gimnasio":"ciudad-malvalona-gimnasio","hoenn-ciudad-malvalona-tienda":"ciudad-malvalona-tienda","hoenn-ciudad-petalia":"ciudad-petalia","hoenn-ciudad-petalia-casa-de-blasco":"ciudad-petalia-casa-de-blasco","hoenn-ciudad-petalia-gimnasio":"ciudad-petalia-gimnasio","hoenn-ciudad-petalia-tienda":"ciudad-petalia-tienda","hoenn-ciudad-portual":"ciudad-portual","hoenn-ciudad-portual-club-de-fans":"ciudad-portual-club-de-fans","hoenn-ciudad-portual-museo-oceanico-p1":"ciudad-portual-museo-oceanico-p1","hoenn-ciudad-portual-puerto":"ciudad-portual-puerto","hoenn-ciudad-portual-tienda":"ciudad-portual-tienda","hoenn-ciudad-portual-tienda-de-batalla":"ciudad-portual-tienda-batalla-recepcion","hoenn-colina-entrenador-entrada":"colina-entrenador-entrada","hoenn-cueva-abisal-entrada":"cueva-abisal-entrada","hoenn-cueva-abisal-sala-1":"cueva-abisal-sala-1","hoenn-cueva-abisal-sala-2":"cueva-abisal-sala-2","hoenn-cueva-abisal-sala-3":"cueva-abisal-sala-3","hoenn-cueva-abisal-sala-4":"cueva-abisal-sala-4","hoenn-cueva-abisal-sala-5":"cueva-abisal-sala-5","hoenn-cueva-abisal-sala-6":"cueva-abisal-sala-6","hoenn-cueva-abisal-sala-7":"cueva-abisal-sala-7","hoenn-cueva-abisal-sala-8":"cueva-abisal-sala-8","hoenn-cueva-abisal-sala-9":"cueva-abisal-sala-9","hoenn-cueva-ancestral-p1":"cueva-ancestral-p1","hoenn-cueva-ancestral-entrada":"cueva-ancestral-entrada","hoenn-cueva-artesana-p1":"cueva-artesana-p1","hoenn-cueva-artesana-s1":"cueva-artesana-s1","hoenn-cueva-cambiante":"cueva-cambiante","hoenn-cueva-cardumen-entrada-marea-baja":"cueva-cardumen-entrada-marea-baja","hoenn-cueva-cardumen-sala-helada-marea-baja":"cueva-cardumen-sala-helada-marea-baja","hoenn-cueva-cardumen-interior-marea-baja":"cueva-cardumen-interior-marea-baja","hoenn-cueva-cardumen-nivel-inferior-marea-baja":"cueva-cardumen-nivel-inferior-marea-baja","hoenn-cueva-cardumen-escaleras-marea-baja":"cueva-cardumen-escaleras-marea-baja","hoenn-cueva-granito-p1":"cueva-granito-p1","hoenn-cueva-granito-sala-de-maximo":"cueva-granito-sala-de-maximo","hoenn-cueva-granito-s1":"cueva-granito-s1","hoenn-cueva-granito-s2":"cueva-granito-s2","hoenn-cueva-insular":"cueva-insular","hoenn-cueva-marina":"cueva-marina-entrada","hoenn-cueva-terrestre":"cueva-terrestre-entrada","hoenn-frente-batalla":"frente-batalla-este","hoenn-frente-batalla-casa-de-scott":"frente-batalla-casa-de-scott","hoenn-frente-batalla-rincon-de-canje":"frente-batalla-punto-de-canje","hoenn-frente-batalla-tienda":"frente-batalla-tienda","hoenn-guarida-aqua-s1":"guarida-aqua-s1","hoenn-guarida-aqua-s2":"guarida-aqua-s2","hoenn-guarida-magma-p4":"guarida-magma-p4","hoenn-guarida-magma-p3-sala-1":"guarida-magma-p3-sala-1","hoenn-guarida-magma-p3-sala-2":"guarida-magma-p3-sala-2","hoenn-guarida-magma-p3-sala-3":"guarida-magma-p3-sala-3","hoenn-guarida-magma-p2-sala-1":"guarida-magma-p2-sala-1","hoenn-guarida-magma-p2-sala-2":"guarida-magma-p2-sala-2","hoenn-guarida-magma-p2-sala-3":"guarida-magma-p2-sala-3","hoenn-guarida-magma-p1":"guarida-magma-p1","hoenn-isla-origen-exterior":"isla-origen","hoenn-isla-suprema-interior":"isla-suprema-interior","hoenn-isla-del-sur":"isla-del-sur","hoenn-losa-calcinada":"losa-calcinada","hoenn-monte-cenizo":"monte-cenizo","hoenn-monte-pirico-cima":"monte-pirico-cima","hoenn-monte-pirico-p6":"monte-pirico-p6","hoenn-monte-pirico-p5":"monte-pirico-p5","hoenn-monte-pirico-p4":"monte-pirico-p4","hoenn-monte-pirico-p3":"monte-pirico-p3","hoenn-monte-pirico-p2":"monte-pirico-p2","hoenn-monte-pirico-p1":"monte-pirico-p1","hoenn-monte-pirico-exterior":"monte-pirico-exterior","hoenn-nuevo-malvalona-entrada":"nuevo-malvalona-entrada","hoenn-nuevo-malvalona-interior":"nuevo-malvalona-interior","hoenn-pilar-celeste-superior":"pilar-celeste-superior","hoenn-pilar-celeste-p5":"pilar-celeste-p5","hoenn-pilar-celeste-p3":"pilar-celeste-p3","hoenn-pilar-celeste-p1":"pilar-celeste-p1","hoenn-pueblo-azuliza":"pueblo-azuliza","hoenn-pueblo-azuliza-casa-2":"pueblo-azuliza-casa-2","hoenn-pueblo-azuliza-gimnasio":"pueblo-azuliza-gimnasio","hoenn-pueblo-azuliza-ayuntamiento":"pueblo-azuliza-salon-de-azuliza","hoenn-pueblo-escaso":"pueblo-escaso","hoenn-pueblo-escaso-tienda":"pueblo-escaso-tienda","hoenn-pueblo-lavacalda":"pueblo-lavacalda","hoenn-pueblo-lavacalda-gimnasio-p1":"pueblo-lavacalda-gimnasio-p1","hoenn-pueblo-lavacalda-herboristeria":"pueblo-lavacalda-herboristeria","hoenn-pueblo-lavacalda-tienda":"pueblo-lavacalda-tienda","hoenn-pueblo-pacifico":"pueblo-pacifico","hoenn-pueblo-pacifico-casa-2":"pueblo-pacifico-casa-2","hoenn-pueblo-pacifico-casa-3":"pueblo-pacifico-casa-3","hoenn-pueblo-pardal":"pueblo-pardal","hoenn-pueblo-pardal-casa-del-prof-cosmo":"pueblo-pardal-casa-del-prof-cosmo","hoenn-pueblo-pardal-tienda":"pueblo-pardal-tienda","hoenn-pueblo-verdegal":"pueblo-verdegal","hoenn-pueblo-verdegal-casa-de-los-tios-de-blasco":"pueblo-verdegal-casa-de-los-tios-de-blasco","hoenn-pueblo-verdegal-tienda":"pueblo-verdegal-tienda","hoenn-pueblo-verdegal-tienda-de-batalla":"pueblo-verdegal-tienda-batalla-recepcion","hoenn-roca-ombligo":"roca-ombligo","hoenn-roca-ombligo-superior":"roca-ombligo-superior","hoenn-ruinas-desierto":"ruinas-desierto","hoenn-ruta-101":"ruta-101","hoenn-ruta-102":"ruta-102","hoenn-ruta-103":"ruta-103","hoenn-ruta-104":"ruta-104","hoenn-ruta-104-casa-del-sr-arenque":"ruta-104-casa-del-sr-arenque","hoenn-ruta-104-floristeria":"ruta-104-floristeria","hoenn-ruta-105":"ruta-105","hoenn-ruta-106":"ruta-106","hoenn-ruta-107":"ruta-107","hoenn-ruta-108":"ruta-108","hoenn-ruta-109":"ruta-109","hoenn-ruta-109-casa-de-la-playa":"ruta-109-casa-de-la-playa","hoenn-ruta-110":"ruta-110","hoenn-ruta-110-casa-trampa":"ruta-110-casa-trampa-entrada","hoenn-ruta-111":"ruta-111","hoenn-ruta-111-casa-de-los-estratega":"ruta-111-casa-de-los-vencedor","hoenn-ruta-112":"ruta-112","hoenn-ruta-113":"ruta-113","hoenn-ruta-113-taller-de-vidrio":"ruta-113-taller-de-vidrio","hoenn-ruta-114":"ruta-114","hoenn-ruta-114-casa-del-fan-de-fosiles":"ruta-114-casa-del-maniaco-de-los-fosiles-casa","hoenn-ruta-114-tunel-del-fan-de-fosiles":"ruta-114-casa-del-maniaco-de-los-fosiles-tunel","hoenn-ruta-115":"ruta-115","hoenn-ruta-116":"ruta-116","hoenn-ruta-117":"ruta-117","hoenn-ruta-118":"ruta-118","hoenn-ruta-119":"ruta-119","hoenn-ruta-119-instituto-meteorologico-p2":"ruta-119-instituto-meteorologico-p2","hoenn-ruta-119-instituto-meteorologico-p1":"ruta-119-instituto-meteorologico-p1","hoenn-ruta-120":"ruta-120","hoenn-ruta-121":"ruta-121","hoenn-ruta-122":"ruta-122","hoenn-ruta-123":"ruta-123","hoenn-ruta-123-casa-del-maestro-de-las-bayas":"ruta-123-casa-del-maestro-de-las-bayas","hoenn-ruta-124":"ruta-124","hoenn-ruta-124-casa-del-buscador-de-tesoros":"ruta-124-casa-del-buscador-de-tesoros","hoenn-ruta-125":"ruta-125","hoenn-ruta-126":"ruta-126","hoenn-ruta-127":"ruta-127","hoenn-ruta-128":"ruta-128","hoenn-ruta-129":"ruta-129","hoenn-ruta-130":"ruta-130","hoenn-ruta-131":"ruta-131","hoenn-ruta-132":"ruta-132","hoenn-ruta-133":"ruta-133","hoenn-ruta-134":"ruta-134","hoenn-s-s-marea":"s-s-marea-pasillo","hoenn-sendero-igneo":"sendero-igneo","hoenn-subsuelo-desierto":"subsuelo-desierto","hoenn-torre-espejismo-p4":"torre-espejismo-p4","hoenn-torre-espejismo-p3":"torre-espejismo-p3","hoenn-torre-espejismo-p2":"torre-espejismo-p2","hoenn-torre-espejismo-p1":"torre-espejismo-p1","hoenn-tumba-antigua":"tumba-antigua","hoenn-tunel-fervergal":"tunel-fervergal","hoenn-villa-raiz":"villa-raiz","hoenn-villa-raiz-tu-casa-p1":"villa-raiz-casa-de-bruno-p1","hoenn-villa-raiz-laboratorio-de-abedul":"villa-raiz-laboratorio-de-abedul","hoenn-zona-safari-norte":"zona-safari-norte","hoenn-zona-safari-noreste":"zona-safari-noreste","hoenn-zona-safari-noroeste":"zona-safari-noroeste","hoenn-zona-safari-sur":"zona-safari-sur","hoenn-zona-safari-sureste":"zona-safari-sureste","hoenn-zona-safari-suroeste":"zona-safari-suroeste","hoenn-zona-safari-casa-de-descanso":"zona-safari-casa-de-descanso"};
+const $=i=>document.getElementById(i),at=$('atlas'),li=$('lienzo'),mu=$('mundo'),fi=$('ficha'),gl=$('globo'),mi=at.querySelector('.mig nav');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const nrm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+const MODO={puerta:'',escalera:'Escalera',mecanica:'Escalera mecánica',panel:'Panel de teletransporte',hoyo:'Agujero: caes a otro piso',evento:'Se abre con la historia o solo sirve de llegada'};
+const OTRO={bucea:'Usando Buceo',sube:'Saliendo a la superficie',ascensor:'En ascensor',ferri:'En ferri',historia:'Durante un desafío o por la historia'};
+// capas: letra, nombre y título en el panel
+const CAP={p:['','Puertas'],o:['O','Objetos'],h:['?','Ocultos'],b:['B','Bayas'],e:['E','Entrenadores']},EL=['o','h','b','e'];
+let vis;try{vis=new Set(JSON.parse(localStorage.atlasCapas))}catch{vis=new Set('p')}
+const ficha=s=>atlas.guia?.(s),niv=a=>a.length?(Math.min(...a)===Math.max(...a)?'nv. '+a[0]:`nv. ${Math.min(...a)}–${Math.max(...a)}`):'';
+// texto de un elemento: título, detalle en HTML y enlace a su ficha
+function elem(m,c,i){const x=m.k[c][i];if(c!=='e'){const [n,s]=A.O[x[2]];return{t:n+(x[3]?` ×${x[3]}`:''),d:'',f:s&&'o-'+s}}
+const q=A.T[x[2]],una=([cl,n,p,db,ga])=>{if(db===2)return `Equipo según tu inicial, ${niv(p)}`;const l=[];for(let j=0;j<p.length;j+=2)l.push(`<a href="#p-${p[j]}">${esc(ficha('p-'+p[j])?.m??'N.º '+p[j])}</a> ${p[j+1]}`);return l.join(', ')+(db?'. Combate doble':'')+(ga?'. Van cambiando de ruta':'')},nom=q=>[...new Set([q[0],q[1]])].filter(Boolean).join(' ');
+return{t:q.map(nom).join(' / '),d:q.map(z=>(q.length>1?`<b>${esc(z[1])}:</b> `:'')+una(z)).join('<br>'),f:''}}
+const TIPOS=['Ciudades y pueblos','Rutas','Cuevas, islas y otros lugares','Bajo el agua'],CERCA=.42;
+let A,M,por,esc0=null,pz=[],rots=[],sel=-1,s=1,tx=0,ty=0,W=1,H=1,min=.1;
+const img=m=>`mapas/hoenn/${m.s}.png`,enReg=m=>m.x!==undefined;
+const piso=t=>t.replace(/^P(\d+)/,'Planta $1').replace(/^S(\d+)/,'Sótano $1');
+const zona=m=>A.Z[m.z][0],edif=m=>m.e===undefined?'':A.E[m.e][0];
+const corto=m=>[edif(m)&&edif(m)!==zona(m)?edif(m):zona(m),m.t&&piso(m.t)].filter(Boolean).join(', ');
+const largo=m=>edif(m)&&edif(m)!==zona(m)?`${corto(m)} (${zona(m)})`:corto(m);
+// nombre de un destino visto desde el mapa m
+const dest=(m,b)=>b.e!==undefined&&b.e===m.e?piso(b.t)||corto(b):b.z===m.z||edif(b)===zona(b)?corto(b):largo(b);
+
+function cargar(){return cargar.p??=new Promise((ok,no)=>{const e=document.createElement('script');e.src='mapas/hoenn.js?v=9be02f74';e.onload=()=>{A=ATLAS.hoenn;M=A.M;por=new Map(M.map((m,i)=>[m.s,i]));ok()};e.onerror=()=>{cargar.p=null;no()};document.head.append(e)})}
+
+// ---------------------------------------------------------------- lienzo
+let pend=0;
+function pintar(){pend=0;mu.style.transform=`translate(${tx}px,${ty}px) scale(${s})`;mu.style.setProperty('--k',1/s);
+mu.classList.toggle('lejos',esc0==='r'&&s<CERCA);mu.classList.toggle('nitido',s>=1);for(const c in CAP)mu.classList.toggle('v-'+c,vis.has(c));
+const w=li.clientWidth,h=li.clientHeight,oc=[];
+for(const p of pz){const x=p.x*s+tx,y=p.y*s+ty,an=p.w*s,al=p.h*s,v=x<w&&y<h&&x+an>0&&y+al>0;
+if(v&&!p.i&&(esc0!=='r'||s>.3)){p.i=new Image;p.i.alt='';p.i.src=img(p.m);p.i.width=p.w;p.i.height=p.h;p.e.prepend(p.i)}
+if(p.i)p.i.hidden=esc0==='r'&&s<=.3}
+// rótulos: primero ciudades y lugares sueltos; los que se pisarían no salen
+for(const p of rots){const cx=(p.x+p.w/2)*s+tx,cy=(p.y+p.h/2)*s+ty,q=[cx-p.l/2-3,cy-14,cx+p.l/2+3,cy+14];
+const ok=s<.6&&!(p.m===M[sel]&&p.w*s>90)&&(p.pr<2||p.w*s>p.l*.6)&&q[0]>-4&&q[2]<w+4&&!oc.some(o=>q[0]<o[2]&&o[0]<q[2]&&q[1]<o[3]&&o[1]<q[3]);p.r.hidden=!ok;if(ok)oc.push(q)}}
+const pide=()=>{if(!pend)pend=requestAnimationFrame(pintar)};
+function lim(){const w=li.clientWidth,h=li.clientHeight,m=80;tx=Math.min(w-m,Math.max(m-W*s,tx));ty=Math.min(h-m,Math.max(m-H*s,ty))}
+function zoom(f,cx=li.clientWidth/2,cy=li.clientHeight/2){const n=Math.min(4,Math.max(min,s*f));tx=cx-(cx-tx)*n/s;ty=cy-(cy-ty)*n/s;s=n;gl.hidden=true;lim();pide()}
+function encuadra(x,y,w,h,mx=3){const a=li.clientWidth,b=li.clientHeight-44,c=20;s=Math.min(mx,Math.max(min,Math.min((a-2*c)/w,(b-2*c)/h)));tx=a/2-(x+w/2)*s;ty=b/2-(y+h/2)*s;gl.hidden=true;pide()}
+function escena(k,ms){if(esc0===k)return false;esc0=k;const reg=k==='r';
+W=(reg?A.w:ms[0].w)*16;H=(reg?A.h:ms[0].h)*16;min=Math.min(1,li.clientWidth/W*.9,li.clientHeight/H*.9);
+mu.style.width=W+'px';mu.style.height=H+'px';mu.innerHTML=reg?`<img src="mapas/hoenn/0-region.png" alt="" width="${W}" height="${H}">`:'';
+pz=ms.map(m=>{const p={m,x:reg?m.x*16:0,y:reg?m.y*16:0,w:m.w*16,h:m.h*16},e=p.e=document.createElement('div');e.className='pz'+(m.u&&reg?' u':'');e.style.cssText=`left:${p.x}px;top:${p.y}px;width:${p.w}px;height:${p.h}px`;
+const n=M.indexOf(m);e.innerHTML=m.d.map((d,i)=>`<button type="button" tabindex="-1" class="pta ${d[4]}" data-m="${n}" data-d="${i}" style="left:${d[0]*16}px;top:${d[1]*16}px">${i+1}</button>`).join('')+EL.map(c=>(m.k?.[c]??[]).map((x,i)=>`<button type="button" tabindex="-1" class="pun ${c}" data-m="${n}" data-c="${c}" data-d="${i}" style="left:${x[0]*16+8}px;top:${x[1]*16+8}px">${CAP[c][0]}</button>`).join('')).join('');
+if(reg){p.c=A.Z[m.z][1]===0;p.pr=p.c?0:m.u?1:2;const t=corto(m);p.l=t.length*7.4+14;p.r=document.createElement('span');p.r.className='rot'+(p.c?' c':'');p.r.textContent=t;p.r.style.cssText=`left:${p.w/2}px;top:${p.h/2}px`;e.append(p.r)}
+mu.append(e);return p});rots=reg?[...pz].sort((a,b)=>a.pr-b.pr):[];return true}
+const boton=(m,d,c)=>mu.querySelector(`.${c?'pun.'+c:'pta'}[data-m="${m}"][data-d="${d}"]`);
+
+const pun=new Map;let mov=0,ult=null;
+li.addEventListener('pointerdown',e=>{if(e.target.closest('.bt')||e.button)return;pun.set(e.pointerId,[e.clientX,e.clientY]);if(pun.size===1)mov=0;ult=null});
+li.addEventListener('pointermove',e=>{const a=pun.get(e.pointerId);if(!a)return;const b=[e.clientX,e.clientY];
+if(pun.size===1){const dx=b[0]-a[0],dy=b[1]-a[1];mov+=Math.abs(dx)+Math.abs(dy);if(mov>6){if(!li.hasPointerCapture(e.pointerId))li.setPointerCapture(e.pointerId);li.classList.add('mueve');gl.hidden=true}tx+=dx;ty+=dy;lim();pide();pun.set(e.pointerId,b);return}
+pun.set(e.pointerId,b);const [p,q]=[...pun.values()],r=li.getBoundingClientRect(),d=Math.hypot(p[0]-q[0],p[1]-q[1]),c=[(p[0]+q[0])/2-r.left,(p[1]+q[1])/2-r.top];mov=99;
+if(ult){tx+=c[0]-ult.c[0];ty+=c[1]-ult.c[1];zoom(d/ult.d,...c)}ult={d,c}});
+for(const t of ['pointerup','pointercancel'])addEventListener(t,e=>{pun.delete(e.pointerId);ult=null;if(!pun.size)li.classList.remove('mueve')});
+li.addEventListener('wheel',e=>{e.preventDefault();const r=li.getBoundingClientRect();zoom(Math.exp(-e.deltaY*(e.deltaMode?.05:.0016)),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+li.addEventListener('click',e=>{const z=e.target.closest('[data-z]');if(z){+z.dataset.z?zoom(+z.dataset.z):encuadra(0,0,W,H);return}
+if(mov>6)return;const b=e.target.closest('.pta');if(b){const d=M[b.dataset.m].d[b.dataset.d];if(d[2]>=0)ir(d[2],d[3]);return}
+const u=e.target.closest('.pun');if(u){const {m,c,d}=u.dataset;if(sel!==+m){quieto=true;location.hash=`m-${M[m].s}/${c}${+d+1}`}else{globo(u);filaDe(c,d,true)}return}
+if(esc0!=='r')return;const r=li.getBoundingClientRect(),x=(e.clientX-r.left-tx)/s,y=(e.clientY-r.top-ty)/s,p=[...pz].reverse().find(p=>x>=p.x&&y>=p.y&&x<p.x+p.w&&y<p.y+p.h);
+if(p){quieto=s>=CERCA;const h='#m-'+p.m.s;if(location.hash===h)ver(h.slice(1));else location.hash=h}});
+let quieto=false;
+const ir=(m,d)=>{location.hash='m-'+M[m].s+(d>=0?'/'+(d+1):'')};
+const url=(m,d)=>'#m-'+M[m].s+(d>=0?'/'+(d+1):'');
+
+// ---------------------------------------------------------------- globo y resalte
+function filaDe(c,d,abre){const f=fi.querySelector(`li[data-c="${c}"][data-d="${d}"]`);if(f&&abre){f.closest('details').open=true;f.scrollIntoView({block:'nearest'});fi.querySelectorAll('li.on').forEach(x=>x.classList.remove('on'));f.classList.add('on')}return f}
+function marca(m,d,on){const b=boton(m,d);b?.classList.toggle('on',on);fi.querySelector(`.sal a[data-d="${d}"][data-m="${m}"]`)?.classList.toggle('on',on);return b}
+function globo(b){const m=M[b.dataset.m],c=b.dataset.c,d=c?0:m.d[b.dataset.d],q=M[d[2]],z=c&&elem(m,c,b.dataset.d);
+gl.innerHTML=z?`<b>${esc(z.t)}</b><br>${c==='h'?'Objeto oculto':z.d.replace(/<\/?a[^>]*>/g,'')||(c==='b'?'Planta de Bayas':'Objeto en el suelo')}`:`<b>${esc(q?dest(m,q)===''?corto(q):q===m?'Otro punto de este mapa':dest(m,q):'Vuelves por donde entraste')}</b>${MODO[d[4]]?`<br>${MODO[d[4]]}`:''}${q&&q!==m&&!enReg(q)?`<img src="${img(q)}" alt="">`:''}`;
+gl.hidden=false;const r=li.getBoundingClientRect(),p=b.getBoundingClientRect(),x=p.left-r.left+p.width/2,y=p.top-r.top,put=()=>{const w=gl.offsetWidth,h=gl.offsetHeight;gl.style.left=Math.max(6,Math.min(r.width-w-6,x-w/2))+'px';gl.style.top=(y-h-8>6?y-h-8:Math.min(r.height-h-6,y+p.height+8))+'px'};put();const i=gl.querySelector('img');if(i)i.onload=put}
+mu.addEventListener('pointerover',e=>{const b=e.target.closest('.pta,.pun');if(b&&e.pointerType!=='touch'&&!li.classList.contains('mueve')){if(!b.dataset.c)marca(b.dataset.m,b.dataset.d,true);globo(b)}});
+mu.addEventListener('pointerout',e=>{const b=e.target.closest('.pta,.pun');if(b&&e.pointerType!=='touch'){if(!b.dataset.c)marca(b.dataset.m,b.dataset.d,false);gl.hidden=true}});
+for(const [t,on] of [['pointerover',1],['pointerout',0]])fi.addEventListener(t,e=>{const f=e.target.closest('li[data-c]');if(f&&e.pointerType!=='touch')boton(sel,f.dataset.d,f.dataset.c)?.classList.toggle('on',!!on)});
+// botones de las capas: se recuerdan de una visita a otra
+const cp=$('capas'),botones=()=>{cp.innerHTML=Object.entries(CAP).map(([c,[l,n]])=>`<button type="button" class="cap ${c}" data-c="${c}" aria-pressed="${vis.has(c)}">${n}</button>`).join('')},guarda=()=>{try{localStorage.atlasCapas=JSON.stringify([...vis])}catch{}};
+const pon=(c,on)=>{on?vis.add(c):vis.delete(c);guarda();cp.querySelector(`[data-c="${c}"]`).setAttribute('aria-pressed',on);gl.hidden=true;pide()};
+cp.addEventListener('click',e=>{const b=e.target.closest('.cap');if(!b)return;const c=b.dataset.c,on=!vis.has(c);pon(c,on);const g=fi.querySelector(`.gru.${c}`);if(g)g.open=on;if(on&&esc0==='r'&&s<CERCA)zoom(CERCA*1.05/s)});botones();
+for(const [t,on] of [['pointerover',1],['pointerout',0],['focusin',1],['focusout',0]])fi.addEventListener(t,e=>{const a=e.target.closest('.sal a[data-d]');if(a&&e.pointerType!=='touch')marca(a.dataset.m,a.dataset.d,!!on)});
+
+// ---------------------------------------------------------------- panel
+const linea=(h,n,c,t,x,at='')=>`<li>${h?`<a href="${h}"${at}>`:'<span class="na">'}<span class="nu ${c}">${n}</span><span>${esc(t)}</span>${x?`<small>${esc(x)}</small>`:''}${h?'</a>':'</span>'}</li>`;
+const PIS=/^[PS]\d|^azotea|^ascensor/i,plantas=e=>e[2].every(i=>PIS.test(M[i].t));
+const cuantos=e=>{const a=plantas(e),n=e[2].filter(i=>!a||M[i].t!=='Ascensor').length;return n<2?'':n+(a?' plantas':' pisos o salas')};
+function hay(m){const l=m.l&&ficha('l-'+m.l);if(!l)return '';const uni=(a,n)=>[...new Map(a.map(([o])=>[o.id,o[n]]))],
+lis=(t,a)=>a.length?`<h3>${t}</h3><ul class="hay">${a.slice(0,8).map(([i,n])=>`<li><a href="#${i}">${esc(n)}</a></li>`).join('')}${a.length>8?`<li>y ${a.length-8} más</li>`:''}</ul>`:'';
+const h=lis('Pokémon',uni(l.p,'m'))+lis('Otros objetos: tiendas, regalos y premios',uni(l.o.filter(([,v])=>!['Suelo','Oculto','Árbol'].includes(v.k)),'n'));return h&&h+`<a class="vatlas" href="#l-${m.l}">Ver niveles, probabilidades y sitio exacto</a>`}
+function panelMapa(n){const m=M[n],e=A.E[m.e];let h=`<h2>${esc(e&&e[0]!==zona(m)?e[0]:zona(m))}</h2><p class="cnt">${esc([m.t&&piso(m.t),e&&e[0]!==zona(m)&&zona(m)].filter(Boolean).join(' · ')||'Hoenn')}</p>${e&&e[1]?`<p class="st">${esc(e[1])}</p>`:''}`;
+if(zona(m)==='Cueva Cardumen')h+='<p>Este es el mapa con marea baja. Con marea alta, parte de la cueva queda bajo el agua.</p>';
+if(e&&e[2].length>1)h+=`<h3>${plantas(e)?'Pisos':'Pisos y salas'}</h3><div class="pis">${e[2].map(i=>`<a href="${url(i,-1)}"${i===n?' aria-current="true"':''}><img src="${img(M[i])}" alt="" loading="lazy"><span>${esc(piso(M[i].t)||corto(M[i]))}</span></a>`).join('')}</div>`;
+if(m.d.length)h+=`<h3>${enReg(m)?'Puertas y entradas':'Salidas'}</h3><ul class="sal">${m.d.map((d,i)=>{const q=M[d[2]],x=[];if(MODO[d[4]])x.push(MODO[d[4]]);
+if(q&&enReg(m)&&q.e!==undefined){if(A.E[q.e][1])x.push(A.E[q.e][1]);const c=cuantos(A.E[q.e]);if(c)x.push(c)}
+return linea(q?url(d[2],d[3]):'',i+1,d[4],!q?'Vuelves por donde entraste':q===m?'Otro punto de este mapa':enReg(m)&&edif(q)?(q.z===m.z||edif(q)===zona(q)?edif(q):edif(q)+` (${zona(q)})`):dest(m,q),x.join('. '),` data-m="${n}" data-d="${i}"`)}).join('')}</ul>`;
+if(m.o)h+=`<h3>Otros pasos</h3><ul class="sal">${m.o.map(([b,t])=>linea(url(b,-1),'→','sn',dest(m,M[b]),OTRO[t])).join('')}</ul>`;
+if(m.v)h+=`<h3>Al lado</h3><ul class="sal">${m.v.map(([r,b])=>linea(url(b,-1),{norte:'↑',sur:'↓',oeste:'←',este:'→'}[r],'sn',corto(M[b]),'Por el '+r)).join('')}</ul>`;
+const TI={o:'Objetos en el suelo',h:'Objetos ocultos',b:'Bayas',e:'Entrenadores'};
+if(m.k)h+=EL.filter(c=>m.k[c]).map(c=>`<details class="gru ${c}"${vis.has(c)?' open':''}><summary><i>${CAP[c][0]}</i>${TI[c]} (${m.k[c].length})</summary><ul>${m.k[c].map((_,i)=>{const x=elem(m,c,i);return `<li data-c="${c}" data-d="${i}"><a href="#m-${m.s}/${c}${i+1}">${esc(x.t)}</a>${x.f?`<a class="fi" href="#${x.f}">Ver ficha</a>`:''}${x.d?`<small>${x.d}</small>`:''}</li>`}).join('')}</ul></details>`).join('');
+fi.innerHTML=h+hay(m);fi.scrollTop=0}
+// mapa por el que se entra a una zona: el de la región o el que tiene una puerta a ella
+const entrada=z=>{const a=M.map((m,i)=>i).filter(i=>M[i].z===z);return a.find(i=>enReg(M[i]))??a.find(i=>M[i].d.some(d=>d[2]>=0&&enReg(M[d[2]])))??a[0]};
+function panelRegion(){const T=[[],[],[],[]];A.Z.forEach(([n,t],z)=>T[t].push([n,z]));
+fi.innerHTML=`<h2>Hoenn</h2><p>Acércate o pulsa una zona para ver sus puertas. Cada número lleva a un edificio o una cueva.</p><input type="search" id="q-atlas" placeholder="Lugar, objeto o Entrenador" aria-label="Buscar en los mapas de Hoenn" autocomplete="off"><div id="r-atlas">${TIPOS.map((t,i)=>`<details${i?'':' open'}><summary>${t} (${T[i].length})</summary><ul class="lis">${T[i].sort((a,b)=>a[0].localeCompare(b[0],'es',{numeric:true})).map(([n,z])=>`<li><a href="${url(entrada(z),-1)}">${esc(n)}</a></li>`).join('')}</ul></details>`).join('')}</div>`;
+const r=$('r-atlas'),ini=r.innerHTML;$('q-atlas').addEventListener('input',e=>{const q=nrm(e.target.value).split(/\s+/).filter(Boolean);if(!q.length){r.innerHTML=ini;return}
+const a=M.map((m,i)=>[i,largo(m),m.e===undefined?'':A.E[m.e][1]]).filter(x=>{const t=nrm(x[1]+' '+x[2]);return q.every(p=>t.includes(p))});
+const b=[];M.forEach(m=>{for(const c of EL)(m.k?.[c]??[]).forEach((_,i)=>{const n=c==='e'?A.T[m.k.e[i][2]].map(z=>z[0]+' '+z[1]).join(' / '):elem(m,c,i).t,t=nrm(n);if(q.every(p=>t.includes(p)))b.push([`#m-${m.s}/${c}${i+1}`,n,`${{o:'En el suelo',h:'Oculto',b:'Planta de Bayas',e:'Entrenador'}[c]} · ${largo(m)}`])})});
+const mas=b.length?`<h3>Objetos y Entrenadores (${b.length})</h3><ul class="lis">${b.slice(0,60).map(([h,n,d])=>`<li><a href="${h}">${esc(n)}<small>${esc(d)}</small></a></li>`).join('')}</ul>`:'';
+r.innerHTML=a.length||b.length?(a.length?`<ul class="lis">${a.slice(0,60).map(([i,t,n])=>`<li><a href="${url(i,-1)}">${esc(t)}${n?`<small>${esc(n)}</small>`:''}</a></li>`).join('')}</ul>`:'')+mas:'<p>Nada con ese nombre en Hoenn.</p>'})}
+function migas(m){const p=[['#mapas','Hoenn']];if(m){const f=M.findIndex(x=>x.z===m.z&&enReg(x));if(!(edif(m)===zona(m)))p.push([url(f>=0?f:M.indexOf(m),-1),zona(m)]);if(edif(m))p.push([url(A.E[m.e][2][0],-1),edif(m)]);if(m.t)p.push(['',piso(m.t)])}
+mi.innerHTML=p.map(([h,t],i)=>i===p.length-1?`<span aria-current="page">${esc(t)}</span>`:`<a href="${h}">${esc(t)}</a>`).join('<i>›</i>')}
+
+// ---------------------------------------------------------------- rutas: #mapas, #m-lugar, #m-lugar/puerta de llegada y #m-lugar/o3 (objeto, h oculto, b Baya, e Entrenador)
+async function ver(h,ini){try{await cargar()}catch{fi.innerHTML='<p>No se han podido cargar los mapas. Comprueba la conexión y vuelve a entrar en este apartado.</p>';return}
+const [a,b]=h.slice(2).split('/'),n=h==='mapas'?-1:por.get(a)??-1,m=M[n],q=quieto;quieto=false;sel=n;gl.hidden=true;migas(m);
+if(!m){escena('r',M.filter(enReg));encuadra(0,0,W,H);panelRegion()}
+else{const r=enReg(m),nueva=escena(r?'r':n,r?M.filter(enReg):[m]),[,c,i]=/^([ohbe])(\d+)$/.exec(b??'')??[],el=c&&m.k?.[c]?.[i-1],d=el?[el[0]+.5,el[1]+.5]:m.d[b-1];if(el)pon(c,true);panelMapa(n);if(el)filaDe(c,i-1,true);
+if(r){if(d&&!q){s=Math.max(1,nueva?0:Math.min(s,2));const x=(m.x+d[0])*16,y=(m.y+d[1])*16;tx=li.clientWidth/2-x*s;ty=li.clientHeight/2-y*s;pide()}else if(!q||nueva)encuadra(m.x*16,m.y*16,m.w*16,m.h*16,2)}
+else encuadra(0,0,W,H);
+if(d){const x=el?boton(n,i-1,c):boton(n,b-1);x.classList.remove('aqui');void x.offsetWidth;x.classList.add('aqui')}}
+for(const p of pz)p.e.classList.toggle('sel',esc0==='r'&&p.m===m);
+const y=at.getBoundingClientRect().top;if((!ini||m)&&(y<50||y>innerHeight*.35))scrollTo(0,scrollY+y-60)}
+addEventListener('resize',()=>{if(!at.hidden&&A&&esc0!==null){min=Math.min(1,li.clientWidth/W*.9,li.clientHeight/H*.9);lim();pide()}});
+globalThis.atlas={ver,boton:id=>{const s=LS[id.slice(2)];return s?`<a class="vatlas" href="#m-${s}">Ver el mapa detallado</a>`:''}};
+}
+</script>
+<script>
 {
 const D=JSON.parse(document.getElementById('datos').textContent),$=i=>document.getElementById(i),R=D.R;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -332,7 +527,7 @@ const I=D.I.map(a=>({id:'o-'+a[0],n:a[1],c:a[2],d:a[3],s:a[4].map(v=>({l:v[0],k:
 const L=D.L.map(a=>({r:a[0],n:a[1],id:'l-'+a[2],x:nrm(a[1]),p:[],o:[]}));
 for(const p of P)for(const v of p.v)L[v.l].p.push([p,v]);
 for(const i of I)for(const v of i.s)L[v.l].o.push([i,v]);
-const byId=new Map([...P,...I,...L].map(o=>[o.id,o]));
+const byId=new Map([...P,...I,...L].map(o=>[o.id,o]));atlas.guia=s=>byId.get(s);
 const S={tab:'pokemon',q:'',lim:80,f:{pokemon:{reg:'',tipo:'',como:'',gen:''},objetos:{cat:'',reg:'',como:''},lugares:{reg:''}}};
 const num=n=>String(n).padStart(4,'0'),low=s=>s[0].toLowerCase()+s.slice(1);
 const cats=[...new Set(I.map(i=>i.c))].sort((a,b)=>D.C.indexOf(a)-D.C.indexOf(b));
@@ -372,7 +567,7 @@ function dI(i){let h=back+`<h2>${esc(i.n)}</h2><p class="cnt">${esc(i.c)}</p>${i
 if(!i.s.length&&!i.h.length)h+='<p class="st">Sin origen conocido: no he encontrado ninguna forma de conseguirlo en el juego.</p>';
 for(const [r,vs] of grp(i.s,v=>L[v.l].r))h+=`<h3 class="reg">${esc(R[r])}<span>${vs.length} ${vs.length===1?'sitio':'sitios'}</span></h3>`+vs.map(v=>`<div class="way">${pl(L[v.l])}<div><span>${esc(v.k)}</span></div>${v.c?`<p>${esc(v.c)}</p>`:''}</div>`).join('');
 if(i.h.length)h+='<h3>Equipado en Pokémon salvajes</h3><ul>'+i.h.map(x=>`<li><a href="#p-${x[0]}">${esc(P[x[0]-1].m)}</a>, ${esc(x[1])}</li>`).join('')+'</ul>';return h}
-function dL(l){let h=back+`<h2>${esc(l.n)}</h2><p class="cnt">${esc(R[l.r])}</p>`+mapaDe(l.id);const g=new Map;for(const x of l.p){g.has(x[1].k)?g.get(x[1].k).push(x):g.set(x[1].k,[x])}
+function dL(l){let h=back+`<h2>${esc(l.n)}</h2><p class="cnt">${esc(R[l.r])}</p>`+mapaDe(l.id)+atlas.boton(l.id);const g=new Map;for(const x of l.p){g.has(x[1].k)?g.get(x[1].k).push(x):g.set(x[1].k,[x])}
 for(const [k,a] of g)h+=`<h3>${esc(k)}</h3>`+a.sort((x,y)=>(parseInt(y[1].pc.split('–').pop())||0)-(parseInt(x[1].pc.split('–').pop())||0)).map(([p,v])=>`<div class="way"><a href="#${p.id}">${esc(p.m)}</a>${v.f?` · ${esc(v.f)}`:''}<div>${v.lv?`<span>${esc(v.lv)}</span>`:''}${v.pc?`<span class="pc">${esc(v.pc)}</span>`:''}${v.c?`<span>${esc(v.c)}</span>`:''}</div></div>`).join('');
 if(l.o.length)h+='<h3>Objetos</h3>'+l.o.map(([i,v])=>`<div class="way"><a href="#${i.id}">${esc(i.n)}</a><div><span>${esc(v.k)}</span></div>${v.c?`<p>${esc(v.c)}</p>`:''}</div>`).join('');return h}
 function legs(){const q=nrm(S.q),a=P.filter(p=>p.leg&&mt(p,q)),w=a.filter(p=>p.v.length&&p.v.every(v=>WILD.test(v.k)||v.k==='Regalo')),d=a.filter(p=>!w.includes(p)&&p.v.length),n=a.filter(p=>!p.v.length);
@@ -391,11 +586,12 @@ $('cnt').textContent=a.length?`${a.length} ${a.length===1?'resultado':'resultado
 $('res').innerHTML=a.slice(0,S.lim).map(row[S.tab]).join('');$('more').hidden=a.length<=S.lim;mark();return a}
 function mark(){for(const x of $('res').querySelectorAll('a'))x.getAttribute('href')==='#'+cur?x.setAttribute('aria-current','true'):x.removeAttribute('aria-current')}
 function show(o){cur=o.id;$('det').innerHTML=o.id[0]==='p'?dP(o):o.id[0]==='o'?dI(o):dL(o);$('det').scrollTop=0;mark()}
-function tab(t){const ch=S.tab!==t;S.tab=t;for(const x of ['pokemon','objetos','lugares','legendarios','guia']){const e=$('t-'+x);x===t?e.setAttribute('aria-current','page'):e.removeAttribute('aria-current')}
-$('busq').hidden=!FIL[t];$('legendarios-v').hidden=t!=='legendarios';$('guia').hidden=t!=='guia';if(ch)S.lim=80;filters();return list()}
+function tab(t){const ch=S.tab!==t;S.tab=t;for(const x of ['pokemon','objetos','lugares','legendarios','mapas','guia']){const e=$('t-'+x);x===t?e.setAttribute('aria-current','page'):e.removeAttribute('aria-current')}
+$('busq').hidden=!FIL[t];$('legendarios-v').hidden=t!=='legendarios';$('guia').hidden=t!=='guia';$('atlas').hidden=t!=='mapas';if(ch)S.lim=80;filters();return list()}
 function route(first){const h=location.hash.slice(1),o=byId.get(h),wide=innerWidth>860;
 if(o){tab(o.id[0]==='p'?'pokemon':o.id[0]==='o'?'objetos':'lugares');show(o);$('md').classList.add('open');if(!first||!wide){const y=$('md').getBoundingClientRect().top;if(!wide||y<0)scrollTo(0,scrollY+$('busq').getBoundingClientRect().top-64)}return}
 $('md').classList.remove('open');
+if(h==='mapas'||h.startsWith('m-')){tab('mapas');atlas.ver(h,first);return}
 if(h.startsWith('guia')){tab('guia');const e=$(h);if(h!=='guia'&&e)e.scrollIntoView();else if(!first)scrollTo(0,$('guia').getBoundingClientRect().top+scrollY-64);return}
 const t=['pokemon','objetos','lugares','legendarios'].includes(h)?h:'pokemon',a=tab(t);if(FIL[t]&&a&&a.length)show(t==='pokemon'&&!S.q&&a.length===P.length?P[383]:a[0])}
 const cnt=t=>t==='legendarios'?P.filter(p=>p.leg&&mt(p,nrm(S.q))).length:T[t](nrm(S.q),Object.fromEntries(Object.keys(S.f[t]).map(k=>[k,'']))).length;
@@ -406,7 +602,7 @@ $('more').addEventListener('click',()=>{S.lim+=160;list()});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-back]');if(b){e.preventDefault();location.hash=S.tab;return}const c=e.target.closest('[data-cat]');if(c){S.q='';$('q').value='';S.f.objetos={cat:c.dataset.cat,reg:'',como:''}}});
 for(const t of document.querySelectorAll('#guia table'))for(const r of t.tBodies[0].rows)[...r.cells].forEach((c,i)=>c.dataset.l=t.rows[0].cells[i].textContent);
 $('guia').querySelector('.idx').innerHTML=D.S.map(([i,t])=>`<a href="#${i}">${esc(t)}</a>`).join('');
-const home=()=>{S.home=S.tab};addEventListener('hashchange',()=>{route(false);home()});route(true);home();
+const home=()=>{S.home=S.tab==='mapas'?'guia':S.tab};addEventListener('hashchange',()=>{route(false);home()});route(true);home();
 }
 </script>
 </body>
