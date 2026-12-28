@@ -587,7 +587,12 @@ static void LoadSavedMapView(void)
     // included). When map fixes change those blocks, a save from an older version would bring
     // the old, broken blocks back until the player left the map. Such saves draw the screen
     // from the ROM instead (once); objects and script changes are set up again on load.
-    if (VarGet(VAR_SE_MAPVIEW_VERSION) != SE_MAPVIEW_VERSION)
+    // Las rutas 40 y 41 de Johto se dibujan siempre desde la ROM: las partidas anteriores guardan las casillas de la
+    // antigua unión, que bloqueaban el paso. No se sube SE_MAPVIEW_VERSION para no chocar con la numeración del original.
+    if (VarGet(VAR_SE_MAPVIEW_VERSION) != SE_MAPVIEW_VERSION
+     || (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE40_HNS)
+      && (gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE40_HNS)
+       || gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE41_HNS))))
     {
         ClearSavedMapView();
         return;

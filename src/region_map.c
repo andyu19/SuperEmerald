@@ -1896,6 +1896,15 @@ static void InitMapBasedOnPlayerLocation(void)
 
     switch (sRegionMap->mapSecId)
     {
+    case MAPSEC_ROUTE_40:
+        // El acceso, el recinto y las salas del Torneo Mundial también son "Ruta 40", pero con sus propias medidas:
+        // están al norte de la ruta, junto a Ciudad Olivo
+        if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE40_HNS)
+         && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE40_HNS))
+            y = min(gSaveBlock1Ptr->pos.y / 13, ShownMapSecHeight(MAPSEC_ROUTE_40) - 1);
+        else
+            y = 0;
+        break;
     case MAPSEC_ROUTE_114:
         if (y != 0)
             x = 0;

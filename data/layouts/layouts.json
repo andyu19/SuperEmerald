@@ -9768,7 +9768,7 @@
       "id": "LAYOUT_ROUTE40_HNS",
       "name": "Route40_hns_Layout",
       "width": 34,
-      "height": 71,
+      "height": 61,
       "primary_tileset": "gTileset_Johto_General_Hns",
       "secondary_tileset": "gTileset_Route40_Hns",
       "border_filepath": "data/layouts/Route40_hns/border.bin",

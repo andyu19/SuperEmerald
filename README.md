@@ -15,6 +15,7 @@ Kanto, Johto y las Islas Sete se sitúan después de los sucesos de Rojo Fuego /
 - **Diferencia con el original:** al usar Vuelo se elige primero la región en el mapamundi y luego la ciudad, entre las ya visitadas (el mapamundi sale a partir de la segunda región disponible). En el original solo se puede volar dentro de la región en la que estás.
 - **Arca de Zygarde:** cuando captures a Zygarde, el Fan de Fósiles te la da en su túnel de la Ruta 114. Cambia su forma (10 % o 50 %) y su habilidad; con Agrupamiento alcanza la forma completa en combate y puede usar la Zygardita. En el original no se puede conseguir.
 - **Área de la Pokédex:** muestra dónde aparece cada Pokémon a cualquier hora. En el original, fuera de la mañana salía «DESCONOCIDA» en todo Hoenn y en casi todo Sinnoh, aunque los Pokémon sí aparecían.
+- **Rutas 40 y 41 de Johto:** se pasa de una a otra nadando, sin cortes. En el original la unión funcionaba como una puerta. Además, el recinto del Torneo Mundial Pokémon sale en su sitio en el mapa, junto a Ciudad Olivo.
 - **Lo que sigue en inglés:** los rótulos que son imágenes, como los botones del PokéNav (JOURNAL, SWITCH OFF…), los nombres propios de los Entrenadores corrientes, los créditos y los menús de depuración, que están desactivados.
 - **Estado:** el juego compila y se ha comprobado que los textos caben en sus cuadros, pero aún no se ha revisado jugándolo entero. Puede haber frases fuera de contexto o erratas.
 - **Cómo se ha hecho:** con ayuda de inteligencia artificial (Claude).
