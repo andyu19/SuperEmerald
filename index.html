@@ -534,7 +534,9 @@ const nrm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCa
 const TC={Normal:'#6d6d5c',Fuego:'#c4491a',Agua:'#2f62c9',Planta:'#3d8128',Eléctrico:'#8a6a00',Hielo:'#28797d',Lucha:'#a52a24',Veneno:'#8a3a8c',Tierra:'#8b6a26',Volador:'#6255b8',Psíquico:'#c72d5f',Bicho:'#667800',Roca:'#77692a',Fantasma:'#5d4a80',Dragón:'#5427d6',Siniestro:'#57473b',Acero:'#5c5c78',Hada:'#b1457a'};
 const P=D.P.map(a=>({n:a[0],m:a[1],t:a[2],d:[...new Set(a[6].map(v=>D.L[v[0]][0]))].sort(),g:a[3],o:a[4],r:a[5],v:a[6].map(v=>({l:v[0],k:D.K[v[1]],lv:v[2],pc:v[3],c:D.N[v[4]],f:v[5]||''})),e:a[7],s:a[8],b:a[9],w:a[10],leg:a[11],id:'p-'+a[0],x:nrm(a[1])}));
 const I=D.I.map(a=>({id:'o-'+a[0],n:a[1],c:a[2],d:a[3],s:a[4].map(v=>({l:v[0],k:D.K[v[1]],c:D.N[v[2]]})),h:a[5]||[],x:nrm(a[1])}));
-const L=D.L.map(a=>({r:a[0],n:a[1],id:'l-'+a[2],x:nrm(a[1]),p:[],o:[]}));
+// Lugares agrupa aparte las islas a las que solo se va por un legendario (g); r sigue siendo su región para Pokémon y Objetos
+const ISLA=/^(hoenn-(isla-(del-sur|suprema|origen)|roca-ombligo)|sinnoh-isla-(novilunio|plenilunio))/,G=[...R,'Islas de legendarios'];
+const L=D.L.map(a=>({r:a[0],g:ISLA.test(a[2])?R.length:a[0],n:a[1],id:'l-'+a[2],x:nrm(a[1]),p:[],o:[]}));
 for(const p of P)for(const v of p.v)L[v.l].p.push([p,v]);
 for(const i of I)for(const v of i.s)L[v.l].o.push([i,v]);
 const byId=new Map([...P,...I,...L].map(o=>[o.id,o]));atlas.guia=s=>byId.get(s);
@@ -545,7 +547,7 @@ const regs=R.map((r,i)=>[i,r]);
 const FIL={
 pokemon:[['reg','Región',[['','Todas'],...regs]],['como','Cómo se consigue',[['','De cualquier forma'],['salvaje','Salvaje'],['regalo','Regalo, huevo o fósil'],['fijo','Combate fijo o errante'],['evo','Solo por evolución o crianza'],['no','No disponible']]],['tipo','Tipo',[['','Todos'],...Object.keys(TC).map(t=>[t,t])]],['gen','Generación',[['','Todas'],...D.G.map(g=>[g,g])]]],
 objetos:[['cat','Categoría',[['','Todas'],...cats.map(c=>[c,c])]],['reg','Región',[['','Todas'],...regs]],['como','Cómo se consigue',[['','De cualquier forma'],['Suelo','En el suelo'],['Oculto','Oculto'],['Regalo','Regalo o premio'],['Tienda','Tienda'],['pb','Puntos de Batalla'],['h','Equipado en salvajes'],['no','Sin origen conocido']]]],
-lugares:[['reg','Región',[['','Todas'],...regs]]]};
+lugares:[['reg','Región',[['','Todas'],...G.map((r,i)=>[i,r])]]]};
 const WILD=/Hierba|Surf|Caña|Pesca|Golpe|DexNav|miel/i,FIX=/fijo|Errante/;
 const mt=(o,q)=>!q||o.x.includes(q)||(o.n===+q&&/^\d+$/.test(q));
 const T={pokemon:(q,f)=>P.filter(p=>mt(p,q)&&(f.tipo===''||p.t.includes(f.tipo))&&(f.gen===''||p.g===f.gen)&&(()=>{
@@ -557,12 +559,12 @@ objetos:(q,f)=>I.filter(i=>mt(i,q)&&(f.cat===''||i.c===f.cat)&&(()=>{
  if(f.como==='no')return !i.s.length&&!i.h.length;if(f.como==='h')return i.h.length>0;
  const v=i.s.filter(v=>(f.reg===''||L[v.l].r===+f.reg)&&(f.como===''||(f.como==='pb'?v.k==='Puntos de Batalla':f.como==='Regalo'?!['Suelo','Oculto','Tienda','Puntos de Batalla'].includes(v.k):v.k===f.como)));
  return (f.reg===''&&f.como==='')||v.length>0})()),
-lugares:(q,f)=>L.filter(l=>mt(l,q)&&(f.reg===''||l.r===+f.reg)).sort((a,b)=>a.r-b.r||a.n.localeCompare(b.n,'es',{numeric:true}))};
+lugares:(q,f)=>L.filter(l=>mt(l,q)&&(f.reg===''||l.g===+f.reg)).sort((a,b)=>a.g-b.g||a.n.localeCompare(b.n,'es',{numeric:true}))};
 const pz=(n,a,b)=>n?`${n} ${n===1?a:b}`:'';
 const sum=p=>p.o===0?'No disponible':p.v.length?[...new Set(p.v.map(v=>R[L[v.l].r]))].join(', '):p.e.length?'Evoluciona de '+[...new Set(p.e.map(e=>P[e[0]-1].m))].join(' o '):'Solo por crianza';
 const row={pokemon:p=>`<li><a href="#${p.id}"><span class="n">${num(p.n)}</span><b>${esc(p.m)}</b><small>${esc(sum(p))}</small></a></li>`,
 objetos:i=>`<li><a class="nn" href="#${i.id}"><b>${esc(i.n)}</b><small>${esc(i.s.length?(i.s.length===1?R[L[i.s[0].l].r]+' · '+L[i.s[0].l].n+' · '+low(i.s[0].k):i.s.length+' sitios · '+[...new Set(i.s.map(v=>R[L[v.l].r]))].join(', ')):i.h.length?'Lo llevan Pokémon salvajes':'Sin origen conocido')}</small></a></li>`,
-lugares:l=>`<li><a class="nn" href="#${l.id}"><b>${esc(l.n)}</b><small>${esc([R[l.r],pz(new Set(l.p.map(x=>x[0].n)).size,'Pokémon','Pokémon'),pz(new Set(l.o.map(x=>x[0].id)).size,'objeto','objetos')].filter(Boolean).join(' · '))}</small></a></li>`};
+lugares:l=>`<li><a class="nn" href="#${l.id}"><b>${esc(l.n)}</b><small>${esc([G[l.g],pz(new Set(l.p.map(x=>x[0].n)).size,'Pokémon','Pokémon'),pz(new Set(l.o.map(x=>x[0].id)).size,'objeto','objetos')].filter(Boolean).join(' · '))}</small></a></li>`};
 const pl=l=>`<a href="#${l.id}">${esc(l.n)}</a>`;
 const grp=(a,k)=>{const m=new Map;for(const x of a){const y=k(x);m.has(y)?m.get(y).push(x):m.set(y,[x])}return[...m].sort((a,b)=>a[0]-b[0])};
 const back='<a class="back" href="#" data-back>Volver a la lista</a>';
@@ -577,7 +579,7 @@ function dI(i){let h=back+`<h2>${esc(i.n)}</h2><p class="cnt">${esc(i.c)}</p>${i
 if(!i.s.length&&!i.h.length)h+='<p class="st">Sin origen conocido: no he encontrado ninguna forma de conseguirlo en el juego.</p>';
 for(const [r,vs] of grp(i.s,v=>L[v.l].r))h+=`<h3 class="reg">${esc(R[r])}<span>${vs.length} ${vs.length===1?'sitio':'sitios'}</span></h3>`+vs.map(v=>`<div class="way">${pl(L[v.l])}<div><span>${esc(v.k)}</span></div>${v.c?`<p>${esc(v.c)}</p>`:''}</div>`).join('');
 if(i.h.length)h+='<h3>Equipado en Pokémon salvajes</h3><ul>'+i.h.map(x=>`<li><a href="#p-${x[0]}">${esc(P[x[0]-1].m)}</a>, ${esc(x[1])}</li>`).join('')+'</ul>';return h}
-function dL(l){let h=back+`<h2>${esc(l.n)}</h2><p class="cnt">${esc(R[l.r])}</p>`+mapaDe(l.id)+atlas.boton(l.id);const g=new Map;for(const x of l.p){g.has(x[1].k)?g.get(x[1].k).push(x):g.set(x[1].k,[x])}
+function dL(l){let h=back+`<h2>${esc(l.n)}</h2><p class="cnt">${esc(G[l.g])}</p>`+mapaDe(l.id)+atlas.boton(l.id);const g=new Map;for(const x of l.p){g.has(x[1].k)?g.get(x[1].k).push(x):g.set(x[1].k,[x])}
 for(const [k,a] of g)h+=`<h3>${esc(k)}</h3>`+a.sort((x,y)=>(parseInt(y[1].pc.split('–').pop())||0)-(parseInt(x[1].pc.split('–').pop())||0)).map(([p,v])=>`<div class="way"><a href="#${p.id}">${esc(p.m)}</a>${v.f?` · ${esc(v.f)}`:''}<div>${v.lv?`<span>${esc(v.lv)}</span>`:''}${v.pc?`<span class="pc">${esc(v.pc)}</span>`:''}${v.c?`<span>${esc(v.c)}</span>`:''}</div></div>`).join('');
 if(l.o.length)h+='<h3>Objetos</h3>'+l.o.map(([i,v])=>`<div class="way"><a href="#${i.id}">${esc(i.n)}</a><div><span>${esc(v.k)}</span></div>${v.c?`<p>${esc(v.c)}</p>`:''}</div>`).join('');return h}
 function legs(){const q=nrm(S.q),a=P.filter(p=>p.leg&&mt(p,q)),w=a.filter(p=>p.v.length&&p.v.every(v=>WILD.test(v.k)||v.k==='Regalo')),d=a.filter(p=>!w.includes(p)&&p.v.length),n=a.filter(p=>!p.v.length);
